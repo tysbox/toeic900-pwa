@@ -619,6 +619,10 @@
   let dayOnlyVocabFilter = false;
   let activeDrawerKey = null;
 
+  // Listen-page speech state (script playback only; pause/resume without restart)
+  let listenUtterance = null;
+  let listenDay = null;
+
   // Ear-Training Player State
   let earPlaying = false;
   let earLoop = true;
@@ -906,7 +910,10 @@
     const v = state.vocabState[activeDrawerKey];
     if (!v) return;
     stopEarPlayer();
+    listenUtterance = null;
+    listenDay = null;
     speechSynthesis.cancel();
+    setPlayPauseLabel();
     const u1 = new SpeechSynthesisUtterance(v.term);
     u1.lang = 'en-GB';
     u1.rate = 0.9;
@@ -919,7 +926,10 @@
 
   function speakSinglePhrase(text) {
     if (earPlaying) return;
+    listenUtterance = null;
+    listenDay = null;
     speechSynthesis.cancel();
+    setPlayPauseLabel();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'en-GB';
     u.rate = 0.92;
@@ -1068,46 +1078,64 @@
     }
   }
 
+  function setPlayPauseLabel() {
+    const btn = document.getElementById('playPauseBtn');
+    if (!btn) return;
+    if (listenUtterance && speechSynthesis.paused) btn.textContent = '▶ 再開';
+    else if (listenUtterance && speechSynthesis.speaking) btn.textContent = '⏸ 一時停止';
+    else btn.textContent = '▶ 再生';
+  }
+
   function toggleSpeak() {
     const pack = getCurrentPack();
     if (!pack) return;
+    // Same lesson already loaded: pause/resume in place (no restart).
+    if (listenUtterance && listenDay === Number(pack.day)) {
+      if (speechSynthesis.paused) {
+        speechSynthesis.resume();
+      } else if (speechSynthesis.speaking) {
+        speechSynthesis.pause();
+      } else {
+        // Finished (or errored): fall through and replay from the start.
+        listenUtterance = null;
+        listenDay = null;
+      }
+      if (listenUtterance) { setPlayPauseLabel(); return; }
+    }
     stopEarPlayer();
-    if (speechSynthesis.speaking && !speechSynthesis.paused) {
-      speechSynthesis.pause();
-      document.getElementById('playPauseBtn').textContent = '▶ 再開';
-      return;
-    }
-    if (speechSynthesis.paused) {
-      speechSynthesis.resume();
-      document.getElementById('playPauseBtn').textContent = '⏸ 一時停止';
-      return;
-    }
     speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(pack.listening.script);
     u.lang = currentAccent;
     u.rate = currentRate;
-    u.onend = () => { document.getElementById('playPauseBtn').textContent = '▶ 再生'; };
+    u.onend = () => {
+      if (listenUtterance === u) { listenUtterance = null; listenDay = null; }
+      setPlayPauseLabel();
+    };
+    u.onerror = u.onend;
+    listenUtterance = u;
+    listenDay = Number(pack.day);
     speechSynthesis.speak(u);
-    document.getElementById('playPauseBtn').textContent = '⏸ 一時停止';
+    setPlayPauseLabel();
   }
 
   function stopSpeak() {
+    listenUtterance = null;
+    listenDay = null;
     speechSynthesis.cancel();
-    const btn = document.getElementById('playPauseBtn');
-    if (btn) btn.textContent = '▶ 再生';
+    setPlayPauseLabel();
   }
 
   function toggleAccent() {
     currentAccent = currentAccent === 'en-GB' ? 'en-US' : 'en-GB';
     document.getElementById('accentBtn').textContent = currentAccent === 'en-GB' ? 'UK英語' : 'US英語';
-    if (speechSynthesis.speaking) { stopSpeak(); toggleSpeak(); }
+    if (listenUtterance) { stopSpeak(); toggleSpeak(); }
   }
 
   function cycleRate() {
     const rates = [0.85, 1.0, 1.15, 1.25];
     currentRate = rates[(rates.indexOf(currentRate) + 1) % rates.length];
     document.getElementById('rateBtn').textContent = `${currentRate}x`;
-    if (speechSynthesis.speaking) { stopSpeak(); toggleSpeak(); }
+    if (listenUtterance) { stopSpeak(); toggleSpeak(); }
   }
 
   function toggleScriptBlur() {
@@ -1181,7 +1209,10 @@
 
   function speakPrompt(text) {
     stopEarPlayer();
+    listenUtterance = null;
+    listenDay = null;
     speechSynthesis.cancel();
+    setPlayPauseLabel();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = currentAccent;
     speechSynthesis.speak(u);
