@@ -846,7 +846,7 @@
 
     // Build regex matching exact term or simple verb/noun inflection on first/last word
     const patternParts = entries.map(v => {
-      const escaped = v.term.replace(/[.*+?^${}()|[\]\]/g, '\$&');
+      const escaped = v.term.replace(/[.*+?^${}()|[\]\\]/g, '\$&');
       return escaped.replace(/\s+/g, '\s+');
     });
 
