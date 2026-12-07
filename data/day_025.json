@@ -1,0 +1,170 @@
+{
+  "day": 25,
+  "level": 900,
+  "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+  "partFocus": "Part 3・4（財務決算説明・為替影響と利益率分析）",
+  "title": "Q3 Earnings Call: Currency Headwinds & SaaS ARR Growth",
+  "listening": {
+    "title": "Investor Relations Briefing: Q3 Financial Performance",
+    "accent": "en-GB",
+    "summaryJa": "CFOが投資家向け決算説明会で、ポンド高による為替逆風（currency headwinds）を受けつつも、経常収益（ARR）の伸びと販管費抑制により営業利益率を維持した決算内容を解説する高速音声。",
+    "script": "Good afternoon, analysts, and thank you for joining Thames Global's third-quarter earnings call. On a constant-currency basis, total revenue grew eleven-point-four percent year over year, driven primarily by strong enterprise adoption of our cloud analytics suite. However, appreciation of the British pound against the US dollar created a roughly two-hundred-basis-point headwind on reported top-line figures. Despite that foreign-exchange drag, disciplined cost management and lower customer-acquisition costs enabled us to expand operating margins by ninety basis points. Looking ahead to Q4, our pipeline remains robust, though we are taking a measured approach to discretionary hiring until macroeconomic visibility improves.",
+    "phoneticNotes": [
+      {
+        "phrase": "On a constant-currency basis",
+        "note": "「恒常為替レートベースで（為替変動の影響を除いた実質ベースで）」。"
+      },
+      {
+        "phrase": "two-hundred-basis-point headwind",
+        "note": "basis point（ベーシスポイント＝0.01%、200bp＝2%）。headwind（逆風）。"
+      },
+      {
+        "phrase": "foreign-exchange drag",
+        "note": "drag（足を引っ張る要因・重荷）。"
+      },
+      {
+        "phrase": "taking a measured approach to",
+        "note": "measured approach（慎重で節度あるアプローチ）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（決算プレスリリース＋アナリストQ&A議事録：Lv.900）",
+    "title": "Q3 Financial Highlights & Earnings Call Q&A Excerpt",
+    "text": "[Document 1: Q3 Financial Results Summary]\n- Reported Revenue: £84.2M (+9.4% YoY; +11.4% on a constant-currency basis)\n- Annual Recurring Revenue (ARR): £318.0M (+14.2% YoY)\n- Operating Margin: 22.8% (up from 21.9% in Q3 prior year)\n- Net Dollar Retention Rate: 112%\n\n[Document 2: Earnings Call Q&A Transcript]\nAnalyst (Barclays): 'Your operating margin expanded by 90 basis points despite currency headwinds. Should we expect similar margin expansion in Q4?'\nCFO (Thames Global): 'We remain focused on profitable growth. While Q4 typically carries higher seasonal marketing expenses for our annual user conference in London, pausing non-essential recruitment and automating tier-one onboarding should allow us to hold operating margins steady around 22.5% to 23.0%.'",
+    "model3Points": {
+      "p1": "Q3決算報告（売上8,420万ポンド・恒常為替ベース+11.4%増、ARR 3.18億ポンド、営業利益率22.8%）とQ4利益率見通し。",
+      "p2": "Q4はロンドン年次ユーザー会議の販促費が増えるものの、不要な採用凍結と初期導入自動化により営業利益率22.5〜23.0%を維持する方針。",
+      "p3": "ポンド高による2%（200bp）の為替逆風を受けながらも、顧客獲得コスト低下により前年同期比で営業利益率が0.9%（90bp）改善した。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "headwind",
+      "meaning": "（業績や経済に対する）逆風・阻害要因（対義語：tailwind）",
+      "category": "ビジネス",
+      "scene": "財務・市場分析",
+      "example": "Currency fluctuations created a 200-basis-point headwind."
+    },
+    {
+      "term": "drag",
+      "meaning": "足を引っ張る要因・重荷",
+      "category": "ビジネス",
+      "scene": "業績報告",
+      "example": "Foreign-exchange movements acted as a drag on reported revenue."
+    },
+    {
+      "term": "discretionary",
+      "meaning": "裁量的な・必須ではない（削ろうと思えば削れる）",
+      "category": "ビジネス",
+      "scene": "予算・採用",
+      "example": "Management paused discretionary hiring during Q4."
+    },
+    {
+      "term": "measured",
+      "meaning": "慎重な・節度ある・計算された",
+      "category": "ビジネス",
+      "scene": "経営判断",
+      "example": "We are taking a measured approach to capital expenditures."
+    },
+    {
+      "term": "recurring",
+      "meaning": "定期的に発生する・継続的な（ARR＝年間経常収益）",
+      "category": "ビジネス",
+      "scene": "SaaS・財務",
+      "example": "Annual recurring revenue rose fourteen percent year over year."
+    },
+    {
+      "term": "appreciation",
+      "meaning": "（通貨・資産価値の）上昇・値上がり（感謝の意味も）",
+      "category": "ビジネス",
+      "scene": "為替・金融",
+      "example": "Appreciation of the pound reduced overseas revenue in GBP."
+    },
+    {
+      "term": "top-line",
+      "meaning": "売上高の（損益計算書の一番上の行から。bottom-lineは最終利益）",
+      "category": "ビジネス",
+      "scene": "決算説明",
+      "example": "Strong enterprise sales boosted top-line growth."
+    },
+    {
+      "term": "basis point",
+      "meaning": "ベーシスポイント（0.01%、100bp＝1%）",
+      "category": "ビジネス",
+      "scene": "金融・利益率",
+      "example": "Operating margins expanded by ninety basis points."
+    },
+    {
+      "term": "pipeline",
+      "meaning": "（進行中の）商談案件群・開発予定案件",
+      "category": "ビジネス",
+      "scene": "営業・企画",
+      "example": "Our enterprise sales pipeline remains robust heading into Q4."
+    },
+    {
+      "term": "visibility",
+      "meaning": "（将来の業績や市場の）見通し・透明性",
+      "category": "ビジネス",
+      "scene": "経営予測",
+      "example": "We will resume hiring once macroeconomic visibility improves."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d25_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "What does the speaker say about hiring plans for Q4?",
+      "choices": [
+        "A) The company is limiting non-essential recruitment for now.",
+        "B) Aggressive hiring will begin immediately across all hubs.",
+        "C) The HR department is laying off ten percent of staff."
+      ],
+      "answerIndex": 0,
+      "explanation": "taking a measured approach to discretionary hiring の言い換えである A が正解です。"
+    },
+    {
+      "id": "d25_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Rising raw material costs served as a significant _______ on manufacturing profitability throughout the first half of the year.",
+      "choices": [
+        "A) drag",
+        "B) perk",
+        "C) surge",
+        "D) truce"
+      ],
+      "answerIndex": 0,
+      "explanation": "製造業の収益性の重荷・足かせ（drag）となったという文脈が適合します。"
+    },
+    {
+      "id": "d25_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Until quarterly revenue stabilizes, department heads must obtain CFO approval for all _______ travel and entertainment expenses.",
+      "choices": [
+        "A) discretionary",
+        "B) mandatory",
+        "C) consecutive",
+        "D) hereditary"
+      ],
+      "answerIndex": 0,
+      "explanation": "必須ではない裁量的な経費（discretionary expenses）が正解です。"
+    },
+    {
+      "id": "d25_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Based on both documents, how did foreign currency exchange affect Q3 reported revenue growth?",
+      "choices": [
+        "A) It lowered reported growth by two percentage points.",
+        "B) It increased operating margins by 90 basis points.",
+        "C) It boosted ARR growth to 14.2%.",
+        "D) It had no measurable impact on Q3 figures."
+      ],
+      "answerIndex": 0,
+      "explanation": "文書1の「報告ベース+9.4% vs 恒常為替ベース+11.4%（差は2.0%）」と音声の200bp headwindが一致する A が正解です。"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "day": 0.02,
+  "dayLabel": "000-2",
+  "level": 800,
+  "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+  "partFocus": "耳鳴らし 2/10 · 中央銀行・インフレと金融政策",
+  "title": "Central Bank Rate Decisions & European Inflation Trends",
+  "listening": {
+    "title": "World Business Report: Balancing Rate Cuts and Services Inflation",
+    "accent": "en-GB",
+    "summaryJa": "イングランド銀行と欧州中央銀行の金融政策をめぐり、モノのインフレが落ち着く一方でサービス価格と賃金上昇が根強く、利下げペースを慎重に見極める経済ニュース。",
+    "script": "Turning to financial markets in London, investors are closely watching this Thursday's interest rate decision from the Bank of England. While headline inflation has cooled considerably from its peak thanks to lower wholesale energy prices, policymakers remain cautious about stubborn price pressures in the services sector. Wage growth is still running above four percent, prompting several committee members to argue against cutting borrowing costs too rapidly. Currency analysts say sterling could strengthen if the central bank signals a gradual, data-dependent path for rate reductions over the coming quarters.",
+    "phoneticNotes": [
+      {
+        "phrase": "Turning to financial markets",
+        "note": "Turning to（話題を〜に移すと、ニュース番組の定番転換句）。"
+      },
+      {
+        "phrase": "cooled considerably from its peak",
+        "note": "cool（インフレや景気が落ち着く・冷え込む）。"
+      },
+      {
+        "phrase": "stubborn price pressures",
+        "note": "stubborn（根強い・なかなか下がらないインフレ圧力）。"
+      },
+      {
+        "phrase": "data-dependent path",
+        "note": "data-dependent（経済指標次第の・データ重視の、金融政策ニュース頻出語）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "金融・経済ニュース解説（耳鳴らし編）",
+    "title": "Central Banks Tread Carefully as Services Inflation Proves Sticky",
+    "text": "FRANKFURT — Central bankers across Europe face a delicate balancing act this quarter as they weigh further interest rate cuts against lingering inflation in labor-intensive industries.\n\nGoods prices have largely stabilized over the past twelve months as global shipping bottlenecks eased. However, hospitality, insurance, and business services continue to pass higher wage bills on to consumers. As a result, monetary policymakers have pushed back against market expectations for aggressive back-to-back rate reductions.\n\nFor corporate treasurers and mid-sized exporters, elevated borrowing costs mean refinancing existing debt remains expensive—encouraging many firms to fund capital projects out of internal cash reserves rather than new bank loans.",
+    "model3Points": {
+      "p1": "サービス業の根強いインフレと賃金上昇を受け、欧州の中央銀行が連続利下げに慎重な姿勢を示している金融ニュース。",
+      "p2": "商品の価格は安定した一方、外食・保険・企業向けサービスでは人件費上昇の価格転嫁が続いている。",
+      "p3": "借入金利が高止まりしているため、多くの輸出企業は新規銀行融資ではなく手元資金で設備投資を賄っている。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "headline inflation",
+      "meaning": "総合インフレ率（エネルギー・食品を含む全体の物価上昇率）",
+      "category": "ビジネス",
+      "scene": "金融・経済ニュース",
+      "example": "Headline inflation cooled as wholesale gas prices fell."
+    },
+    {
+      "term": "stubborn / sticky",
+      "meaning": "（インフレや失業率が）根強い・なかなか下がらない",
+      "category": "ビジネス",
+      "scene": "経済報道",
+      "example": "Policymakers remain concerned about sticky services inflation."
+    },
+    {
+      "term": "borrowing costs",
+      "meaning": "借入コスト・金利負担",
+      "category": "ビジネス",
+      "scene": "金融・企業財務",
+      "example": "High borrowing costs have slowed commercial property investment."
+    },
+    {
+      "term": "back-to-back",
+      "meaning": "連続の・相次ぐ",
+      "category": "ビジネス",
+      "scene": "会議・金融政策",
+      "example": "Economists ruled out back-to-back interest rate cuts."
+    },
+    {
+      "term": "sterling",
+      "meaning": "英ポンド（British pound sterling）",
+      "category": "ビジネス",
+      "scene": "為替・ロンドン金融",
+      "example": "Sterling rose against the euro following the rate announcement."
+    },
+    {
+      "term": "policymaker",
+      "meaning": "政策立案者・金融政策委員",
+      "category": "ビジネス",
+      "scene": "政府・中央銀行",
+      "example": "Central bank policymakers meet eight times a year."
+    },
+    {
+      "term": "lingering",
+      "meaning": "長引く・残存する",
+      "category": "ビジネス",
+      "scene": "経済・健康",
+      "example": "Lingering wage pressures kept bond yields elevated."
+    },
+    {
+      "term": "refinance",
+      "meaning": "（債務・ローンを）借り換える",
+      "category": "ビジネス",
+      "scene": "財務・銀行",
+      "example": "Many companies delayed refinancing corporate bonds until rates fall."
+    },
+    {
+      "term": "wholesale",
+      "meaning": "卸売の（wholesale energy prices＝卸売エネルギー価格）",
+      "category": "ビジネス",
+      "scene": "流通・経済",
+      "example": "Lower wholesale electricity prices eased factory costs."
+    },
+    {
+      "term": "tread carefully",
+      "meaning": "慎重に行動する・注意深く進む",
+      "category": "日常会話",
+      "scene": "経営・政策判断",
+      "example": "Central banks must tread carefully to avoid reigniting inflation."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d002_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "Why are some central bank committee members hesitant to lower interest rates quickly?",
+      "choices": [
+        "A) Wages and service-sector prices are still rising briskly.",
+        "B) Wholesale energy prices hit an all-time record this week.",
+        "C) The British pound has fallen sharply against the dollar."
+      ],
+      "answerIndex": 0,
+      "explanation": "stubborn price pressures in the services sector. Wage growth is still running above four percent と一致する A が正解です。"
+    },
+    {
+      "id": "d002_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The board scheduled _______ strategy meetings on Monday and Tuesday to finalize the overseas expansion budget.",
+      "choices": [
+        "A) back-to-back",
+        "B) out-of-town",
+        "C) retroactive",
+        "D) perishable"
+      ],
+      "answerIndex": 0,
+      "explanation": "月曜・火曜と連続した（back-to-back）戦略会議という定番表現です。"
+    },
+    {
+      "id": "d002_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Despite _______ supply chain disruptions in early spring, annual export volume reached a record high.",
+      "choices": [
+        "A) lingering",
+        "B) unanimous",
+        "C) complimentary",
+        "D) statutory"
+      ],
+      "answerIndex": 0,
+      "explanation": "春先まで長引いていた（lingering）サプライチェーン混乱にもかかわらず、という文脈が適合します。"
+    },
+    {
+      "id": "d002_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "How are many companies adapting to high borrowing costs according to the article?",
+      "choices": [
+        "A) By paying for investments using their own cash reserves.",
+        "B) By taking out larger short-term loans from overseas banks.",
+        "C) By freezing employee wages across all service divisions.",
+        "D) By shifting production back to domestic suppliers."
+      ],
+      "answerIndex": 0,
+      "explanation": "fund capital projects out of internal cash reserves rather than new bank loans の言い換え A が正解です。"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "day": 59,
+  "level": 900,
+  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+  "partFocus": "Part 3・4（意図問題・顧客価格改定とインフレ条項の適用）",
+  "title": "Annual SaaS Price Indexation & Multi-Year Renewal Outreach",
+  "listening": {
+    "title": "Commercial Strategy Call: Communicating CPI Price Adjustments",
+    "accent": "en-GB",
+    "summaryJa": "コマーシャルディレクターが、契約上の消費者物価指数（CPI）連動価格改定条項を適用するにあたり、単なる値上げ通知ではなく新機能追加の価値を強調し、複数年契約への切替で改定幅を抑える営業戦略を語る音声。",
+    "script": "Good morning, account directors. As we prepare Q2 renewal notices, we'll be applying our contractual CPI plus two-percent indexation adjustment to legacy annual plans. Rather than sending a dry automated billing notice that invites pushback, I want account managers to lead with the three major AI analytics features we rolled out at no extra cost over the past year. Furthermore, if an annual client agrees to lock in a two-year renewal before thirty days out, we're authorized to cap their price increase at a flat three percent.",
+    "phoneticNotes": [
+      {
+        "phrase": "CPI plus two-percent indexation",
+        "note": "indexation（物価指数連動改定）。"
+      },
+      {
+        "phrase": "invites pushback",
+        "note": "invite pushback（反発・異議申し立てを招く）。"
+      },
+      {
+        "phrase": "lead with the three major",
+        "note": "lead with（〜を真っ先に切り出す・前面に出す）。"
+      },
+      {
+        "phrase": "before thirty days out",
+        "note": "thirty days out（満了日・予定日の30日前時点で）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（営業向け価格改定プレイブック＋顧客案内テンプレート：Lv.900）",
+    "title": "Q2 Renewal Pricing Guidelines & Client Value Summary",
+    "text": "[Document 1: Commercial Operations Memo – Q2 Renewal Indexation]\nTo: EMEA & APAC Account Management Teams\nSubject: Q2 Annual Renewal Uplift & Early Multi-Year Incentive\n\nUnder Section 7.3 of our standard subscription agreement, annual renewal fees are subject to an inflationary uplift equal to UK CPI (3.2%) + 2.0% = 5.2% total adjustment.\n\nRetention Offer for Early Multi-Year Conversion:\nTo encourage multi-year predictability, Account Directors may offer a capped 3.0% annual uplift (waiving the remaining 2.2%) if the client executes a 24-month renewal addendum at least 30 days prior to their current contract expiration date.\n\n[Document 2: Client Account Summary – Northern Rail Logistics Ltd.]\n- Current Annual Subscription Fee: £50,000\n- Current Contract Expiration Date: May 31, 2027\n- Standard 5.2% Uplift Renewal Fee: £52,600/year\n- Early 24-Month Conversion Offer (if signed by May 1, 2027): £51,500/year",
+    "model3Points": {
+      "p1": "Q2更新顧客に対する物価指数連動値上げ（CPI 3.2% + 2.0% = 5.2%）の適用と、早期2年契約切替による値上げ幅3.0%上限特典の営業指針。",
+      "p2": "自動通知ではなく過去1年の無料新機能追加の価値を前面に出して交渉し、契約満了30日前までに2年更新合意書を締結させること。",
+      "p3": "Northern Rail Logistics社（現行50,000ポンド・5月31日満了）の場合、5月1日までに2年契約へ切り替えれば年額51,500ポンド（1,100ポンド節約）となる。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "lead with",
+      "meaning": "（交渉やプレゼンで〜を）真っ先に切り出す・前面に出す",
+      "category": "会議・交渉",
+      "scene": "営業・プレゼン",
+      "example": "Lead with the new AI features before mentioning renewal pricing."
+    },
+    {
+      "term": "indexation",
+      "meaning": "物価指数連動制・スライド制",
+      "category": "ビジネス",
+      "scene": "契約・経済",
+      "example": "Multi-year contracts include an annual CPI indexation clause."
+    },
+    {
+      "term": "uplift",
+      "meaning": "（価格・売上・業績の）引き上げ・上昇",
+      "category": "ビジネス",
+      "scene": "価格改定・財務",
+      "example": "Standard annual renewals carry a 5.2% inflationary uplift."
+    },
+    {
+      "term": "days out",
+      "meaning": "（基準日・満了日の）〜日前時点で",
+      "category": "ビジネス",
+      "scene": "スケジュール",
+      "example": "Send renewal proposals at least sixty days out."
+    },
+    {
+      "term": "predictability",
+      "meaning": "予測可能性・安定性",
+      "category": "ビジネス",
+      "scene": "財務・経営",
+      "example": "Multi-year agreements improve revenue predictability."
+    },
+    {
+      "term": "inflationary",
+      "meaning": "インフレの・物価上昇に伴う",
+      "category": "ビジネス",
+      "scene": "経済・契約",
+      "example": "The clause adjusts fees for inflationary cost increases."
+    },
+    {
+      "term": "dry",
+      "meaning": "無味乾燥な・そっけない（乾いたの意味も）",
+      "category": "日常会話",
+      "scene": "文書・表現",
+      "example": "Avoid sending a dry automated notice to enterprise accounts."
+    },
+    {
+      "term": "conversion",
+      "meaning": "転換・切り替え（単年契約から複数年契約への移行等）",
+      "category": "ビジネス",
+      "scene": "営業・マーケ",
+      "example": "Offer a capped rate to incentivize multi-year conversion."
+    },
+    {
+      "term": "subject to",
+      "meaning": "〜の対象となる・〜を条件として",
+      "category": "ビジネス",
+      "scene": "契約・規定",
+      "example": "Annual fees are subject to an annual indexation adjustment."
+    },
+    {
+      "term": "flat",
+      "meaning": "一律の・固定の（at a flat three percent＝一律3%で）",
+      "category": "ビジネス",
+      "scene": "料金・割引",
+      "example": "Early renewers qualify for a flat three-percent rate cap."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d59_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What strategy does the speaker recommend when discussing renewal prices with clients?",
+      "choices": [
+        "A) Highlighting recently added software features first.",
+        "B) Sending automated invoices sixty days before expiration.",
+        "C) Waiving all price increases for single-year contracts."
+      ],
+      "answerIndex": 0,
+      "explanation": "lead with the three major AI analytics features we rolled out at no extra cost と一致する A が正解です。"
+    },
+    {
+      "id": "d59_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "During the investor presentation, the CEO _______ the company's record-breaking Asian expansion before addressing domestic supply costs.",
+      "choices": [
+        "A) led with",
+        "B) gave in to",
+        "C) fell behind",
+        "D) turned off"
+      ],
+      "answerIndex": 0,
+      "explanation": "アジア事業拡大の好調さを真っ先に切り出した（led with）が正解です。"
+    },
+    {
+      "id": "d59_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "All commercial leases in the business park are _______ an annual rent review linked to the national consumer price index.",
+      "choices": [
+        "A) subject to",
+        "B) proficient in",
+        "C) adjacent to",
+        "D) representative of"
+      ],
+      "answerIndex": 0,
+      "explanation": "年次賃料見直しの対象となる（subject to）が文脈に適合します。"
+    },
+    {
+      "id": "d59_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, how much will Northern Rail Logistics save annually if it signs a 24-month renewal by May 1, 2027?",
+      "choices": [
+        "A) £1,100.",
+        "B) £1,500.",
+        "C) £2,600.",
+        "D) £51,500."
+      ],
+      "answerIndex": 0,
+      "explanation": "標準更新額 £52,600 - 早期2年切替額 £51,500 = £1,100 の年間節約額を算出する900点計算問題です。"
+    }
+  ]
+}

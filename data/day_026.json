@@ -1,0 +1,170 @@
+{
+  "day": 26,
+  "level": 900,
+  "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+  "partFocus": "Part 2・6・7（データプライバシー規制・GDPRデータ削除要請）",
+  "title": "GDPR Data Erasure Request & Multi-System Purge",
+  "listening": {
+    "title": "Compliance Escalation: Handling a Right-to-Erasure Ticket",
+    "accent": "en-US",
+    "summaryJa": "データ保護責任者（DPO）とエンジニアが、欧州顧客から届いたGDPRの「忘れられる権利（データ削除要請）」に対し、30日の法定期限内に本番DBと分析倉庫から完全消去する手順を確認する会話。",
+    "script": "Hi Priya, we just received a formal GDPR data-erasure request from a former enterprise user in Germany. Under EU privacy law, we have a strict thirty-day statutory window to purge their personal identifiers across all production databases and third-party analytics tools. Have we verified their identity yet? Yes, compliance confirmed the request this morning. The tricky part is that their email address is also embedded in archived support transcripts. Our script can scrub the primary database tonight, but engineering will need to run a separate anonymization job on the cold-storage backups by Friday so we stay fully compliant.",
+    "phoneticNotes": [
+      {
+        "phrase": "statutory window",
+        "note": "statutory（法令で定められた）。"
+      },
+      {
+        "phrase": "embedded in archived",
+        "note": "embedded-in の d が連結し「エンベディディン」と発音されます。"
+      },
+      {
+        "phrase": "scrub the primary database",
+        "note": "scrub（不要・機密データを完全に消去・洗浄する、ITセキュリティ用語）。"
+      },
+      {
+        "phrase": "cold-storage backups",
+        "note": "コールドストレージ（低頻度アクセス用の長期保存バックアップ）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（GDPR削除チケット＋データ保持規定抜粋：Lv.900）",
+    "title": "Privacy Ticket #GDPR-914 & Corporate Data Retention Policy",
+    "text": "[Document 1: Data Protection Escalation Ticket #GDPR-914]\nSubmitted Date: December 2\nRequester: Lukas Weber (Munich, Germany)\nVerification Status: Identity Verified on December 3\nScope: Complete erasure of personal profile, login logs, and support chat transcripts.\nStatutory Deadline: January 1 (30 calendar days from receipt)\n\nEngineering Action Notes:\n- Primary CRM & Billing DB: Automated scrub scheduled for December 4 at 02:00 GMT.\n- Cold-Storage Analytics Archive: Manual anonymization script required by December 12.\n- Exception Check: Requester's employer (Bavaria Motors) had an active paid invoice in 2024.\n\n[Document 2: Corporate Data Retention & Privacy Policy – Section 8.4]\n'When a verified data-erasure request is received, all personal identifiers must be scrubbed within 30 calendar days. However, statutory tax and accounting regulations override deletion requests solely with respect to financial invoices, which must be retained in immutable audit storage for seven (7) years from the fiscal year-end.'",
+    "model3Points": {
+      "p1": "ドイツの元ユーザー（Lukas Weber氏）からのGDPRデータ削除要請（期限1月1日）に関するエンジニア対応チケットと社内保持規定。",
+      "p2": "12月4日にCRM・請求DBを消去し、12月12日までにコールドストレージの匿名化スクリプトを実行すること。",
+      "p3": "ただし、第8.4条により税法・会計法上の義務が優先されるため、2024年の財務請求書記録だけは7年間保持する必要がある。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "scrub",
+      "meaning": "（データや記録から機密・個人情報を）完全消去する・浄化する",
+      "category": "IT・デジタル",
+      "scene": "プライバシー・セキュリティ",
+      "example": "The automated job will scrub personal identifiers tonight."
+    },
+    {
+      "term": "statutory",
+      "meaning": "法令で定められた・法定の",
+      "category": "ビジネス",
+      "scene": "法務・コンプラ",
+      "example": "We must respond within the thirty-day statutory window."
+    },
+    {
+      "term": "override",
+      "meaning": "（他の規定・決定に）優先する・覆す",
+      "category": "ビジネス",
+      "scene": "法務・システム",
+      "example": "Tax retention laws override deletion requests for invoices."
+    },
+    {
+      "term": "anonymize / anonymization",
+      "meaning": "匿名化する / 匿名化処理",
+      "category": "IT・デジタル",
+      "scene": "データ保護",
+      "example": "We run an anonymization script on archived analytics logs."
+    },
+    {
+      "term": "immutable",
+      "meaning": "変更不可能な・改ざんできない",
+      "category": "IT・デジタル",
+      "scene": "監査・ストレージ",
+      "example": "Tax records are stored in immutable audit archives."
+    },
+    {
+      "term": "identifier",
+      "meaning": "識別子（氏名・メール・IDなど個人を特定する情報）",
+      "category": "IT・デジタル",
+      "scene": "プライバシー",
+      "example": "All personal identifiers must be removed from CRM tables."
+    },
+    {
+      "term": "transcript",
+      "meaning": "（会話・チャットの）文字起こし記録・議事録",
+      "category": "ビジネス",
+      "scene": "サポート・会議",
+      "example": "Support chat transcripts are archived for ninety days."
+    },
+    {
+      "term": "erasure",
+      "meaning": "消去・削除（right to erasure＝忘れられる権利）",
+      "category": "ビジネス",
+      "scene": "GDPR・法務",
+      "example": "Compliance logged a formal GDPR data-erasure request."
+    },
+    {
+      "term": "embed",
+      "meaning": "埋め込む・組み込む",
+      "category": "IT・デジタル",
+      "scene": "データ構造",
+      "example": "User emails were embedded inside historical support logs."
+    },
+    {
+      "term": "cold storage",
+      "meaning": "コールドストレージ（長期保管用の低コスト保存領域）",
+      "category": "IT・デジタル",
+      "scene": "インフラ・バックアップ",
+      "example": "Cold-storage backups require a separate cleanup procedure."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d26_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "Why does the speaker mention archived support transcripts?",
+      "choices": [
+        "A) They require a separate cleanup process from the main database.",
+        "B) They are deleted automatically every twenty-four hours.",
+        "C) They were lost during a recent server migration."
+      ],
+      "answerIndex": 0,
+      "explanation": "separate anonymization job on the cold-storage backups と一致する A が正解です。"
+    },
+    {
+      "id": "d26_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Emergency evacuation protocols _______ standard building access rules whenever a fire alarm is triggered.",
+      "choices": [
+        "A) override",
+        "B) subside",
+        "C) reimburse",
+        "D) fluctuate"
+      ],
+      "answerIndex": 0,
+      "explanation": "非常避難手順が通常の入館ルールに優先する（override）が正解です。"
+    },
+    {
+      "id": "d26_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Financial institutions are required by _______ law to verify the identity of all new corporate account holders.",
+      "choices": [
+        "A) statutory",
+        "B) tentative",
+        "C) complimentary",
+        "D) portable"
+      ],
+      "answerIndex": 0,
+      "explanation": "法定の法律（statutory law）により本人確認が義務付けられているというTOEIC高得点帯のコロケーションです。"
+    },
+    {
+      "id": "d26_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, which record related to Mr. Weber must NOT be deleted on December 4?",
+      "choices": [
+        "A) The 2024 financial invoice for Bavaria Motors.",
+        "B) His primary CRM user profile.",
+        "C) His support chat transcripts.",
+        "D) His login timestamps."
+      ],
+      "answerIndex": 0,
+      "explanation": "文書1の「2024年の有効な請求書あり」と文書2の「財務請求書は7年間保持が義務付けられ削除要請に優先する」を照合する900点問題です。"
+    }
+  ]
+}

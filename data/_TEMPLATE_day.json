@@ -1,0 +1,54 @@
+{
+  "day": 7,
+  "level": 800,
+  "stageLabel": "Stage 1: 800点台突破（または 850 / 900 に変更可）",
+  "partFocus": "Part 2・5（テーマ名）",
+  "title": "Lesson Title in English",
+  "listening": {
+    "title": "Listening Title",
+    "accent": "en-GB",
+    "summaryJa": "日本語の要約をここに記述します。",
+    "script": "English listening script text goes here...",
+    "phoneticNotes": [
+      {
+        "phrase": "example phrase",
+        "note": "音の連結や弱音の解説"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "社内メール・通知など",
+    "title": "Reading Title",
+    "text": "From: ...\nTo: ...\nSubject: ...\n\nBody text...",
+    "model3Points": {
+      "p1": "1. 何について書かれているか",
+      "p2": "2. 何を求めているか",
+      "p3": "3. 重要な条件・期限・変更点"
+    }
+  },
+  "vocab": [
+    {
+      "term": "example term",
+      "meaning": "日本語の意味",
+      "category": "IT・デジタル",
+      "scene": "使用場面",
+      "example": "Example sentence in English."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d7_q1",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Question text with _______ blank.",
+      "choices": [
+        "A) option1",
+        "B) option2",
+        "C) option3",
+        "D) option4"
+      ],
+      "answerIndex": 0,
+      "explanation": "解説テキスト"
+    }
+  ]
+}

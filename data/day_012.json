@@ -1,0 +1,170 @@
+{
+  "day": 12,
+  "level": 800,
+  "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+  "partFocus": "Part 4・6（社内設備メンテナンス・事前告知）",
+  "title": "Weekend Building Maintenance & Power Shutdown",
+  "listening": {
+    "title": "Facilities Notice: Saturday Electrical Inspection",
+    "accent": "en-US",
+    "summaryJa": "ビル管理担当者が、土曜日の法定電気点検に伴うビル全館の停電時間と、金曜退社前にPCの電源を完全に切るよう呼びかける館内アナウンス。",
+    "script": "May I have your attention, please. Building management will carry out a mandatory electrical inspection this Saturday from 8:00 a.m. until 2:00 p.m. During this six-hour window, main power and elevator service will be completely shut off throughout the building. Before you leave the office this Friday evening, please save your work and shut down your desktop computers properly rather than leaving them in sleep mode. Our backup generators will keep the server room running, so cloud access from home will not be affected. Thank you for your cooperation.",
+    "phoneticNotes": [
+      {
+        "phrase": "carry out a mandatory",
+        "note": "「実施する」。carry-out-a が滑らかに連結します。"
+      },
+      {
+        "phrase": "shut off",
+        "note": "t がフラップTになり「シャロフ」のように発音されます。"
+      },
+      {
+        "phrase": "shut down your desktop",
+        "note": "shut-down の t が落ち「シャッダウン」と連結します。"
+      },
+      {
+        "phrase": "keep the server room running",
+        "note": "keep + O + doing（Oを〜し続けさせる）の重要構文。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "ビル管理通知メール（Lv.800 標準長）",
+    "title": "Building Advisory: Planned Power Outage This Saturday",
+    "text": "From: Building Operations <building-ops@bishopsgate-tower.co.uk>\nTo: All Tenant Companies\nSubject: Planned Power Outage – Saturday, November 16 (08:00–14:00)\n\nDear Tenants,\n\nPlease be informed that scheduled electrical maintenance will take place in Bishopsgate Tower on Saturday, November 16 between 08:00 and 14:00. All standard electrical outlets, lighting, and passenger lifts will be unavailable during this period.\n\nPreparation Checklist for Friday Evening:\n- Power down all desktop monitors, printers, and coffee machines before departing.\n- Remove perishable items from communal kitchen refrigerators.\n- Note that badge access at the main lobby will remain operational via emergency battery backup, though stairwell access only will be available.\n\nNormal power will be restored promptly at 14:00.",
+    "model3Points": {
+      "p1": "11月16日（土）08:00〜14:00のBishopsgate Tower計画停電（電気設備点検）のお知らせ。",
+      "p2": "金曜退社前にPCモニター・プリンター等の電源を切り、共用冷蔵庫の生鮮食品を取り出すこと。",
+      "p3": "点検中はエレベーター停止（階段のみ利用可）だが、ロビーのIDカード入館システムは非常用電源で稼働する。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "carry out",
+      "meaning": "（計画・点検・調査などを）実施する・遂行する",
+      "category": "ビジネス",
+      "scene": "業務・点検",
+      "example": "Engineers will carry out an electrical inspection on Saturday."
+    },
+    {
+      "term": "shut off",
+      "meaning": "（電気・水道・機械などを）止める・遮断する",
+      "category": "日常会話",
+      "scene": "設備管理",
+      "example": "Main power will be shut off for six hours."
+    },
+    {
+      "term": "power down",
+      "meaning": "（機器の）電源を切る",
+      "category": "IT・デジタル",
+      "scene": "PC・設備操作",
+      "example": "Please power down all desktop computers before leaving."
+    },
+    {
+      "term": "outage",
+      "meaning": "停電・システム停止・サービス中断",
+      "category": "IT・デジタル",
+      "scene": "障害・点検",
+      "example": "A planned power outage will occur this Saturday morning."
+    },
+    {
+      "term": "generator",
+      "meaning": "発電機",
+      "category": "ビジネス",
+      "scene": "設備・BCP",
+      "example": "Backup generators will keep the server room running."
+    },
+    {
+      "term": "perishable",
+      "meaning": "腐りやすい・生鮮の",
+      "category": "日常会話",
+      "scene": "オフィス管理",
+      "example": "Remove all perishable food from the kitchen fridge."
+    },
+    {
+      "term": "operational",
+      "meaning": "稼働中の・利用可能な",
+      "category": "ビジネス",
+      "scene": "システム・施設",
+      "example": "Main lobby badge access will remain operational."
+    },
+    {
+      "term": "tenant",
+      "meaning": "テナント・入居者（企業）",
+      "category": "ビジネス",
+      "scene": "ビル管理",
+      "example": "Building management notified all tenant companies."
+    },
+    {
+      "term": "promptly",
+      "meaning": "時間通りに・迅速に",
+      "category": "ビジネス",
+      "scene": "スケジュール",
+      "example": "Normal electrical service will be restored promptly at 14:00."
+    },
+    {
+      "term": "communal",
+      "meaning": "共用の・共同の",
+      "category": "日常会話",
+      "scene": "オフィス環境",
+      "example": "Please clear the communal refrigerators before the weekend."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d12_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "What are employees instructed to do before leaving on Friday?",
+      "choices": [
+        "A) Turn off their desktop computers completely.",
+        "B) Back up files from the server room.",
+        "C) Unplug the backup generators."
+      ],
+      "answerIndex": 0,
+      "explanation": "shut down your desktop computers properly rather than leaving them in sleep mode と一致する A が正解です。"
+    },
+    {
+      "id": "d12_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "An independent firm was hired to _______ a comprehensive audit of the warehouse safety procedures.",
+      "choices": [
+        "A) carry out",
+        "B) give away",
+        "C) drop by",
+        "D) show off"
+      ],
+      "answerIndex": 0,
+      "explanation": "監査を実施する（carry out an audit）が正解です。"
+    },
+    {
+      "id": "d12_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "All laboratory equipment must be _______ immediately after the final experiment is completed.",
+      "choices": [
+        "A) powered down",
+        "B) filled out",
+        "C) looked after",
+        "D) taken over"
+      ],
+      "answerIndex": 0,
+      "explanation": "機器の電源を切る（powered down）が文脈に合います。"
+    },
+    {
+      "id": "d12_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "How can employees enter the building during Saturday's maintenance window?",
+      "choices": [
+        "A) By scanning their ID badge at the lobby and taking the stairs.",
+        "B) By requesting a temporary key from the security guard.",
+        "C) Through the basement parking garage elevator.",
+        "D) Entry is strictly prohibited until 14:00."
+      ],
+      "answerIndex": 0,
+      "explanation": "badge access at the main lobby will remain operational ... though stairwell access only will be available の言い換え A が正解です。"
+    }
+  ]
+}

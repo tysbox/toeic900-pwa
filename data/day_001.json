@@ -1,0 +1,183 @@
+{
+  "day": 1,
+  "level": 800,
+  "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+  "partFocus": "Part 2・5（現代メール・IT基礎）",
+  "title": "Cloud Migration & Team Sync",
+  "listening": {
+    "title": "Weekly IT Sync: Cloud Workspace Rollout",
+    "accent": "en-GB",
+    "summaryJa": "ロンドン拠点のIT担当者が、来週月曜からの新クラウド導入（roll out）と旧フォルダのバックアップ期限、ヘルプデスクへの連絡方法を簡潔に案内する短いブリーフィング。",
+    "script": "Good morning, everyone. Thanks for joining this quick sync about our new cloud workspace. Starting next Monday, we are going to roll out the updated file-sharing platform across all departments. Before Friday afternoon, please make sure you back up any important spreadsheets on your local drive. The new system is much faster and will help us streamline daily communication with our overseas offices. If you run into any login problems on Monday morning, please reach out to the IT helpdesk directly instead of sending group emails. I will loop in your team managers later today and follow up with a short instruction guide.",
+    "phoneticNotes": [
+      {
+        "phrase": "going to roll out",
+        "note": "going to が gonna に弱化し、roll-out が一続きに連結します。"
+      },
+      {
+        "phrase": "back up",
+        "note": "k と u がつながり「バッカップ」と発音されます。"
+      },
+      {
+        "phrase": "run into",
+        "note": "n と i が連結し「ラニントゥ」のように聞こえます。"
+      },
+      {
+        "phrase": "reach out to",
+        "note": "reach-out-to が滑らかに連結する頻出フレーズです。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "社内案内メール（Lv.800 標準長）",
+    "title": "Action Required: Cloud Workspace Launch on Monday",
+    "text": "From: IT Support <support@thamesglobal.co.uk>\nTo: All Staff\nSubject: Action Required: Cloud Workspace Launch on Monday\n\nDear Team,\n\nWe are pleased to announce that our new Cloud Workspace platform will launch on Monday, October 14 at 9:00 a.m. GMT. This upgrade will replace our current shared network folders and improve file access for remote staff.\n\nWhat You Need to Do:\nPlease review your personal folders on the current shared drive and back up any active files by Friday, October 11 at 5:00 p.m. After Friday evening, the old folders will become read-only.\n\nSupport and Training:\nWe will hold two 20-minute online training sessions on Thursday afternoon. If you cannot attend, a recorded video guide will be posted on the company intranet. Should you run into any technical issues, please submit a support ticket.",
+    "model3Points": {
+      "p1": "10月14日（月）の新クラウドプラットフォーム導入と旧共有フォルダ切り替えのお知らせ。",
+      "p2": "10月11日（金）17時までに必要な個人ファイルをバックアップすること。",
+      "p3": "金曜夜以降、旧フォルダは閲覧専用（read-only）になる。木曜午後に20分の研修あり。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "roll out",
+      "meaning": "（新システム・製品を）展開・導入する",
+      "category": "IT・デジタル",
+      "scene": "IT導入",
+      "example": "We will roll out the new cloud platform next Monday."
+    },
+    {
+      "term": "back up",
+      "meaning": "データのバックアップを取る",
+      "category": "IT・デジタル",
+      "scene": "データ管理",
+      "example": "Please back up your spreadsheets before Friday afternoon."
+    },
+    {
+      "term": "streamline",
+      "meaning": "（業務を）合理化する・効率化する",
+      "category": "ビジネス",
+      "scene": "業務改善",
+      "example": "The new tool will streamline our daily communication."
+    },
+    {
+      "term": "run into",
+      "meaning": "（予期せぬ問題に）直面する",
+      "category": "日常会話",
+      "scene": "トラブル報告",
+      "example": "Let us know if you run into any login problems."
+    },
+    {
+      "term": "reach out",
+      "meaning": "連絡を取る・問い合わせる",
+      "category": "メール",
+      "scene": "社外・社内連絡",
+      "example": "Please reach out to the IT helpdesk if you need assistance."
+    },
+    {
+      "term": "loop in",
+      "meaning": "（情報共有・メールの輪に）〜を加える",
+      "category": "メール",
+      "scene": "社内メール",
+      "example": "I will loop in your team managers later today."
+    },
+    {
+      "term": "follow up",
+      "meaning": "追跡確認する・追って連絡する",
+      "category": "ビジネス",
+      "scene": "業務連絡",
+      "example": "I will follow up with a short instruction guide."
+    },
+    {
+      "term": "sync",
+      "meaning": "短い打ち合わせ・情報共有のすり合わせ",
+      "category": "会議・交渉",
+      "scene": "定例会議",
+      "example": "Thanks for joining this quick sync this morning."
+    },
+    {
+      "term": "regarding",
+      "meaning": "〜に関して（ビジネスメールの定番）",
+      "category": "メール",
+      "scene": "件名・冒頭",
+      "example": "I am writing regarding Monday's system upgrade."
+    },
+    {
+      "term": "submit a ticket",
+      "meaning": "サポート依頼（チケット）を起票する",
+      "category": "IT・デジタル",
+      "scene": "ITサポート",
+      "example": "Please submit a ticket through the helpdesk portal."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d1_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "When are we going to roll out the new file-sharing platform?",
+      "choices": [
+        "A) Starting next Monday morning.",
+        "B) In the third-floor conference room.",
+        "C) Yes, I shared the folder with him."
+      ],
+      "answerIndex": 0,
+      "explanation": "When（いつ）に対する直接的な時期の応答（Starting next Monday morning）を選ぶ基礎固め問題です。"
+    },
+    {
+      "id": "d1_q2",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "Who should I reach out to if I have trouble logging in?",
+      "choices": [
+        "A) Contact the IT helpdesk directly.",
+        "B) Before five o'clock on Friday.",
+        "C) It's a much faster system."
+      ],
+      "answerIndex": 0,
+      "explanation": "Who（誰に）に対して IT helpdesk を案内する自然な応答です。"
+    },
+    {
+      "id": "d1_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "All staff members are asked to _______ their local files before Friday evening.",
+      "choices": [
+        "A) back up",
+        "B) turn down",
+        "C) call off",
+        "D) give away"
+      ],
+      "answerIndex": 0,
+      "explanation": "local files（ローカルファイル）を保護する文脈なので back up（バックアップを取る）が正解です。"
+    },
+    {
+      "id": "d1_q4",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Please _______ the regional director in your reply so she stays informed.",
+      "choices": [
+        "A) loop",
+        "B) wrap",
+        "C) push",
+        "D) weigh"
+      ],
+      "answerIndex": 0,
+      "explanation": "loop [人] in で「（メールや情報共有の輪に）人を入れる」という現代ビジネスの頻出表現です。"
+    },
+    {
+      "id": "d1_q5",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What will happen to the old shared folders after Friday evening?",
+      "choices": [
+        "A) Users will only be able to view them.",
+        "B) They will be deleted immediately.",
+        "C) They will be moved to the intranet.",
+        "D) External clients will gain access to them."
+      ],
+      "answerIndex": 0,
+      "explanation": "本文の 'the old folders will become read-only（閲覧専用になる）' の言い換えである A が正解です。"
+    }
+  ]
+}

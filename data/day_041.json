@@ -1,0 +1,170 @@
+{
+  "day": 41,
+  "level": 850,
+  "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+  "partFocus": "Part 2・5・7（法人営業・価格割引と承認エスカレーション）",
+  "title": "Enterprise Deal Desk: Multi-Year Discount Approval",
+  "listening": {
+    "title": "Sales Deal Desk: Structuring a Three-Year Enterprise Quote",
+    "accent": "en-GB",
+    "summaryJa": "エンタープライズ営業担当者がディールデスク（価格承認部門）と相談し、競合他社からの乗り換え顧客に対して22%割引と無償データ移行を提示して年内に成約させる会話。",
+    "script": "Hi Oliver, I'm working on a three-year enterprise quote for Sterling Logistics, who are looking to switch over from a rival vendor before year-end. To win the deal, they're asking for a twenty-two-percent discount off our list price plus complimentary data migration. Since anything above fifteen percent falls outside standard sales authority, can Deal Desk sign off on that? Given that it's a three-year upfront commitment worth over two hundred thousand pounds, Finance is willing to meet them halfway—we can approve a twenty-percent discount and waive the migration fee if they sign by December 18.",
+    "phoneticNotes": [
+      {
+        "phrase": "switch over from a rival",
+        "note": "switch over（他社・別製品へ乗り換える）。switch-over-from が連結します。"
+      },
+      {
+        "phrase": "falls outside standard",
+        "note": "fall outside（基準・権限の範囲外になる）。"
+      },
+      {
+        "phrase": "meet them halfway",
+        "note": "「相手と歩み寄る・妥協点を見出す」（ビジネス交渉の超重要イディオム）。"
+      },
+      {
+        "phrase": "if they sign by December",
+        "note": "sign-by が連結し「サインバイ」と滑らかに発音されます。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "営業ディールデスク承認通知（Lv.850 中長文）",
+    "title": "Deal Desk Approval #DD-774: Sterling Logistics 3-Year Proposal",
+    "text": "To: Oliver Grant, Senior Account Executive\nFrom: Commercial Deal Desk <dealdesk@thamesglobal.co.uk>\nSubject: Approved Commercial Terms – Sterling Logistics (36-Month Term)\n\nYour non-standard pricing request for Sterling Logistics has been reviewed by Commercial Finance. While a 22% unit discount exceeds our quarterly margin floor, we have approved the following counteroffer to close the agreement before year-end:\n\n- Subscription Discount: 20% off standard list price for a 36-month non-cancelable term (£72,000/year; £216,000 total contract value).\n- Onboarding Concession: Full waiver of the £6,500 legacy data-migration fee.\n- Payment Schedule: Annual invoicing in advance, Net 30 days.\n\nExpiration Clause:\nThis special pricing authorization expires automatically on Friday, December 18 at 17:00 GMT. If the signed order form is not returned by that timestamp, pricing reverts to standard 15% maximum discount tiers.",
+    "model3Points": {
+      "p1": "Sterling Logistics向け3年契約（総額216,000ポンド）に対する特別価格条件（20%割引＋移行費6,500ポンド無料）の承認通知。",
+      "p2": "12月18日（金）17:00 GMTまでに署名済み注文書を回収すること（期限超過時は標準上限15%割引へ戻る）。",
+      "p3": "顧客要求の22%割引は粗利下限を超えるため見送ったが、折衷案として20%割引と初期移行費全額免除を承認した。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "meet someone halfway",
+      "meaning": "（交渉相手と）歩み寄る・妥協する",
+      "category": "会議・交渉",
+      "scene": "条件・価格交渉",
+      "example": "Finance agreed to meet the client halfway with a 20% discount."
+    },
+    {
+      "term": "switch over",
+      "meaning": "（他社製品・新方式へ）乗り換える・切り替える",
+      "category": "ビジネス",
+      "scene": "営業・IT導入",
+      "example": "Sterling Logistics plans to switch over from a rival platform."
+    },
+    {
+      "term": "fall outside",
+      "meaning": "（規定・権限・基準の）範囲外になる",
+      "category": "ビジネス",
+      "scene": "承認・コンプラ",
+      "example": "Discounts over 15% fall outside standard sales authority."
+    },
+    {
+      "term": "revert to",
+      "meaning": "（元の状態・標準価格に）戻る",
+      "category": "ビジネス",
+      "scene": "契約・システム",
+      "example": "After December 18, quotes revert to standard discount tiers."
+    },
+    {
+      "term": "list price",
+      "meaning": "定価・標準価格表の価格",
+      "category": "ビジネス",
+      "scene": "営業・見積もり",
+      "example": "We offered twenty percent off our published list price."
+    },
+    {
+      "term": "concession",
+      "meaning": "譲歩・妥協・特別割引特典",
+      "category": "会議・交渉",
+      "scene": "交渉",
+      "example": "Waiving the setup fee was our final commercial concession."
+    },
+    {
+      "term": "non-cancelable",
+      "meaning": "途中解約不可の",
+      "category": "ビジネス",
+      "scene": "SaaS・リース契約",
+      "example": "The discount requires a 36-month non-cancelable commitment."
+    },
+    {
+      "term": "Net 30",
+      "meaning": "請求書発行後30日以内払い（国際取引の定番支払条件）",
+      "category": "ビジネス",
+      "scene": "経理・契約",
+      "example": "Standard payment terms are annual invoicing, Net 30 days."
+    },
+    {
+      "term": "margin floor",
+      "meaning": "利益率の最低許容ライン（下限）",
+      "category": "ビジネス",
+      "scene": "財務・価格設定",
+      "example": "A 22% discount fell below our quarterly margin floor."
+    },
+    {
+      "term": "rival",
+      "meaning": "競合の・ライバルの（名詞：競合他社）",
+      "category": "ビジネス",
+      "scene": "競争・営業",
+      "example": "The buyer is migrating away from a rival software vendor."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d41_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "Why couldn't Oliver approve the twenty-two-percent discount on his own?",
+      "choices": [
+        "A) It exceeded his standard approval limit.",
+        "B) The client wanted a one-year contract instead.",
+        "C) Data migration was already free for all buyers."
+      ],
+      "answerIndex": 0,
+      "explanation": "anything above fifteen percent falls outside standard sales authority と一致する A が正解です。"
+    },
+    {
+      "id": "d41_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Although the supplier initially refused to lower shipping rates, they eventually _______ by offering free insurance.",
+      "choices": [
+        "A) met us halfway",
+        "B) fell behind schedule",
+        "C) ran out of stock",
+        "D) looked down on us"
+      ],
+      "answerIndex": 0,
+      "explanation": "無料保険を付けることで歩み寄った（met us halfway）が正解です。"
+    },
+    {
+      "id": "d41_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "If promotional terms are not accepted within ten business days, the quote automatically _______ standard pricing.",
+      "choices": [
+        "A) reverts to",
+        "B) accounts for",
+        "C) presides over",
+        "D) dispenses with"
+      ],
+      "answerIndex": 0,
+      "explanation": "標準価格に戻る（reverts to）が文脈に適合します。"
+    },
+    {
+      "id": "d41_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What total amount will Sterling Logistics pay over the full 36-month contract?",
+      "choices": [
+        "A) £216,000.",
+        "B) £72,000.",
+        "C) £222,500.",
+        "D) £6,500."
+      ],
+      "answerIndex": 0,
+      "explanation": "£72,000/year; £216,000 total contract value（移行費 £6,500 は免除）と一致する A が正解です。"
+    }
+  ]
+}

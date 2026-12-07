@@ -1,0 +1,170 @@
+{
+  "day": 48,
+  "level": 850,
+  "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+  "partFocus": "Part 3・4・7（Month 2 Stage 2 まとめ・年間業績評価と目標設定）",
+  "title": "Annual Performance Calibration & Competency Framework",
+  "listening": {
+    "title": "Management Briefing: Conducting Fair Performance Reviews",
+    "accent": "en-US",
+    "summaryJa": "人事ビジネスパートナーが部門マネージャー陣に対し、年次人事評価の目線合わせ（calibration）の目的と、直近の出来事だけに偏らない評価（recency bias回避）のポイントを説明する音声。",
+    "script": "Good afternoon, managers. Next week we begin our annual performance calibration sessions across all divisions. The goal of calibration is to make sure evaluation standards are applied consistently whether an employee sits in London, Tokyo, or New York. As you draft your team assessments this week, please look back across the full twelve-month cycle rather than letting recent Q4 projects overshadow earlier achievements. Also, make sure every rating is backed up by specific, measurable examples before we convene on Tuesday.",
+    "phoneticNotes": [
+      {
+        "phrase": "calibration sessions",
+        "note": "calibration（評価基準の目線合わせ・調整）。"
+      },
+      {
+        "phrase": "look back across the full",
+        "note": "look back across（〜全体を振り返る）。look-back-across が連結します。"
+      },
+      {
+        "phrase": "overshadow earlier achievements",
+        "note": "overshadow（影を薄くする・目立たなくさせる）。"
+      },
+      {
+        "phrase": "backed up by specific",
+        "note": "back up（裏付ける・支持する）。backed-up-by が連結します。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "人事評価ガイドライン（Lv.850 仕上げ長文）",
+    "title": "2026 Annual Performance Review & Calibration Guidelines",
+    "text": "From: People & Talent Partner Team\nTo: All People Managers\nSubject: Preparing for Next Week's Performance Calibration Sessions\n\nThank you for submitting your preliminary self-review summaries. To ensure equitable and objective evaluations across all global hubs, please follow these preparation guidelines ahead of next week's calibration panels:\n\n1. Full-Year Perspective:\nEvaluate contributions across all four quarters of 2026. Review Q1 and Q2 project logs so early-year deliverables are not overshadowed by recent Q4 launches.\n\n2. Evidence-Based Ratings:\nProposed 'Exceeds Expectations' ratings must be backed up by concrete metrics, client commendations, or peer feedback documented in the Talent Portal.\n\n3. Timeline:\n- Friday, Jan 15: Manager draft ratings locked in the HR system.\n- Jan 18 – Jan 21: Regional calibration panels.\n- February 1: Finalized review letters and compensation adjustments shared with employees.",
+    "model3Points": {
+      "p1": "来週実施されるグローバル年次人事評価の目線合わせ（キャリブレーション）に向けたマネージャー向け準備指針。",
+      "p2": "1月15日（金）までにHRシステムへ評価案を確定入力し、上位評価には具体的な数値や顧客称賛の根拠を添えること。",
+      "p3": "直近Q4の成果だけでなくQ1・Q2の貢献も含めた通年評価を行い、最終結果と報酬改定は2月1日に社員へ通知される。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "back up",
+      "meaning": "（主張・評価をデータや証拠で）裏付ける（バックアップする）",
+      "category": "ビジネス",
+      "scene": "評価・プレゼン",
+      "example": "Every performance rating must be backed up by concrete metrics."
+    },
+    {
+      "term": "look back",
+      "meaning": "振り返る・回顧する",
+      "category": "日常会話",
+      "scene": "評価・総括",
+      "example": "Managers should look back across the full twelve-month cycle."
+    },
+    {
+      "term": "overshadow",
+      "meaning": "（他を）かすませる・影を薄くする・重要性を上回る",
+      "category": "ビジネス",
+      "scene": "評価・報道",
+      "example": "Do not let Q4 projects overshadow achievements from Q1."
+    },
+    {
+      "term": "calibration",
+      "meaning": "（評価基準の）目線合わせ・調整・較正",
+      "category": "ビジネス",
+      "scene": "人事評価",
+      "example": "Calibration panels ensure consistent standards across offices."
+    },
+    {
+      "term": "equitable",
+      "meaning": "公平な・公正な",
+      "category": "ビジネス",
+      "scene": "人事・法務",
+      "example": "We are committed to an equitable review process for all staff."
+    },
+    {
+      "term": "commendation",
+      "meaning": "称賛・表彰・褒状",
+      "category": "ビジネス",
+      "scene": "顧客評価・人事",
+      "example": "Include client commendations when nominating staff for awards."
+    },
+    {
+      "term": "convene",
+      "meaning": "招集する・（会議のために）集まる",
+      "category": "会議・交渉",
+      "scene": "委員会・会議",
+      "example": "The regional calibration committee will convene on Tuesday."
+    },
+    {
+      "term": "preliminary",
+      "meaning": "予備の・暫定の・事前の",
+      "category": "ビジネス",
+      "scene": "調査・審査",
+      "example": "Submit preliminary review drafts before the panel meets."
+    },
+    {
+      "term": "competency",
+      "meaning": "職務遂行能力・コンピテンシー",
+      "category": "ビジネス",
+      "scene": "人事・採用",
+      "example": "Leadership is a core competency for senior managers."
+    },
+    {
+      "term": "objective",
+      "meaning": "客観的な（名詞：目標・目的）",
+      "category": "ビジネス",
+      "scene": "評価・分析",
+      "example": "Concrete KPIs help managers write objective assessments."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d48_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "What is the main purpose of the performance calibration sessions?",
+      "choices": [
+        "A) To ensure evaluation criteria are applied uniformly across all locations.",
+        "B) To announce promotions for regional vice presidents.",
+        "C) To replace annual reviews with quarterly peer surveys."
+      ],
+      "answerIndex": 0,
+      "explanation": "make sure evaluation standards are applied consistently whether an employee sits in London, Tokyo, or New York と一致する A が正解です。"
+    },
+    {
+      "id": "d48_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Every claim in the market research report is _______ by survey data from over two thousand consumers.",
+      "choices": [
+        "A) backed up",
+        "B) given in",
+        "C) turned off",
+        "D) dropped out"
+      ],
+      "answerIndex": 0,
+      "explanation": "2,000人以上の消費者調査データによって裏付けられている（backed up）が正解です。"
+    },
+    {
+      "id": "d48_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The international arbitration committee will _______ in Geneva next month to finalize the trade guidelines.",
+      "choices": [
+        "A) convene",
+        "B) fluctuate",
+        "C) reimburse",
+        "D) subside"
+      ],
+      "answerIndex": 0,
+      "explanation": "委員会がジュネーブに招集される・集まる（convene）が文脈に適合します。"
+    },
+    {
+      "id": "d48_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "When will employees learn the final results of their 2026 performance evaluations?",
+      "choices": [
+        "A) On February 1.",
+        "B) On January 15.",
+        "C) Between January 18 and January 21.",
+        "D) At the end of Q4."
+      ],
+      "answerIndex": 0,
+      "explanation": "February 1: Finalized review letters and compensation adjustments shared with employees の言い換え A が正解です。"
+    }
+  ]
+}

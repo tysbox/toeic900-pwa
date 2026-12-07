@@ -1,0 +1,170 @@
+{
+  "day": 24,
+  "level": 900,
+  "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+  "partFocus": "Part 2・5・7（法務契約・不可抗力条項と責任制限）",
+  "title": "Master Services Agreement: Liability Caps & Indemnification",
+  "listening": {
+    "title": "Legal & Sales Sync: Resolving Contract Redlines",
+    "accent": "en-US",
+    "summaryJa": "企業法務担当者と営業責任者が、大口顧客から提示された契約書修正案（redlines）のうち、損害賠償上限（liability cap）とデータ侵害時の免責条項について妥協点を探る900点会話。",
+    "script": "I've reviewed the redlines from Apex Financial's legal counsel on the Master Services Agreement. Most of their edits to the payment schedule are acceptable, but their proposed removal of our standard liability cap is a non-starter. Under no circumstances can we assume unlimited financial liability for indirect damages. However, to keep the deal moving before quarter-end, we can offer a carved-out super-cap equal to twice the annual contract value specifically for data-breach indemnification. Let's jump on a call with their general counsel this afternoon to walk them through that counterproposal.",
+    "phoneticNotes": [
+      {
+        "phrase": "is a non-starter",
+        "note": "non-starter（最初から受け入れられない案・論外な提案）。"
+      },
+      {
+        "phrase": "Under no circumstances can we",
+        "note": "否定語句文頭による倒置構文（絶対〜できない）。900点必須文法。"
+      },
+      {
+        "phrase": "carved-out super-cap",
+        "note": "carve out（例外条項として別枠で切り出す）。"
+      },
+      {
+        "phrase": "walk them through that counterproposal",
+        "note": "「対案を順を追って説明する」。walk-them-through が連結します。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（法務レビューメール＋契約条項対照表：Lv.900）",
+    "title": "Contract Redline Summary & Revised Clause 14.2",
+    "text": "[Document 1: Email from Senior Corporate Counsel]\nFrom: Hannah Sterling, Legal Counsel\nTo: Marcus Vance, Enterprise Sales Director\nSubject: Apex Financial MSA – Final Counterproposal on Clause 14\n\nMarcus,\n\nApex Financial's outside counsel struck our standard limitation-of-liability clause yesterday. As discussed, unlimited liability is strictly off the table per board risk guidelines. Attached is our compromised Clause 14.2, which preserves our general cap while establishing an elevated 'super-cap' solely for third-party data-breach claims. Please note that any super-cap exceeding 200% of annual fees requires written sign-off from our CFO.\n\n[Document 2: Proposed Clause 14.2 – Limitation of Liability]\n'14.2(a) General Cap: Except as provided in 14.2(b), neither party's aggregate liability arising out of this Agreement shall exceed 100% of the fees paid by Client during the preceding twelve (12) months.\n14.2(b) Data-Breach Super-Cap: Solely with respect to Provider's indemnification obligations for unauthorized disclosure of Client Personal Data, Provider's maximum aggregate liability shall be capped at 200% of annual fees paid.'",
+    "model3Points": {
+      "p1": "Apex Financialとの基本契約（MSA）第14.2条（損害賠償責任制限）に関する法務対案の共有メールと条項案。",
+      "p2": "無制限責任は拒否しつつ、一般損害は年間料金の100%、データ侵害補償のみ特別上限（super-cap）200%とする対案を提示する。",
+      "p3": "年間料金の200%を超える特別上限を設定する場合はCFOの書面承認が必要だが、今回の対案（200%ちょうど）はCFO承認不要の範囲内。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "non-starter",
+      "meaning": "最初から検討の余地がない案・受け入れ不可能な提案",
+      "category": "会議・交渉",
+      "scene": "契約・条件交渉",
+      "example": "Removing our liability cap completely is a non-starter."
+    },
+    {
+      "term": "redline",
+      "meaning": "契約書ドラフトの修正履歴・赤入れ修正案",
+      "category": "ビジネス",
+      "scene": "法務・契約",
+      "example": "Legal reviewed the client's redlines on the service agreement."
+    },
+    {
+      "term": "indemnification",
+      "meaning": "損害補償・免責（第三者請求からの保護）",
+      "category": "ビジネス",
+      "scene": "法務・契約",
+      "example": "The clause outlines indemnification obligations for data breaches."
+    },
+    {
+      "term": "carve out",
+      "meaning": "（契約・規定の例外条項を）特別に切り出す・設ける",
+      "category": "ビジネス",
+      "scene": "法務・交渉",
+      "example": "We carved out a separate liability limit for privacy claims."
+    },
+    {
+      "term": "aggregate",
+      "meaning": "総計の・合計の（aggregate liability＝累積賠償総額）",
+      "category": "ビジネス",
+      "scene": "契約・財務",
+      "example": "Aggregate liability shall not exceed annual fees paid."
+    },
+    {
+      "term": "off the table",
+      "meaning": "交渉の対象外である・選択肢から外れている",
+      "category": "会議・交渉",
+      "scene": "条件交渉",
+      "example": "Unlimited financial liability is strictly off the table."
+    },
+    {
+      "term": "general counsel",
+      "meaning": "企業法務部長・顧問弁護士トップ",
+      "category": "ビジネス",
+      "scene": "法務・経営",
+      "example": "Our legal team will speak with their general counsel today."
+    },
+    {
+      "term": "counterproposal",
+      "meaning": "対案・逆提案",
+      "category": "会議・交渉",
+      "scene": "交渉",
+      "example": "The client accepted our revised counterproposal on Friday."
+    },
+    {
+      "term": "solely",
+      "meaning": "単独で・ただ〜のみ",
+      "category": "ビジネス",
+      "scene": "契約文言",
+      "example": "The elevated cap applies solely to data-breach claims."
+    },
+    {
+      "term": "arising out of",
+      "meaning": "〜に起因して生じる（契約書の定型句）",
+      "category": "ビジネス",
+      "scene": "法務文書",
+      "example": "Disputes arising out of this agreement shall be settled in London."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d24_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "How did the client's legal team respond to our standard liability clause?",
+      "choices": [
+        "A) They asked to remove the cap entirely.",
+        "B) They signed the agreement without edits.",
+        "C) They requested a lower annual subscription fee."
+      ],
+      "answerIndex": 0,
+      "explanation": "proposed removal of our standard liability cap と一致する A が正解です。"
+    },
+    {
+      "id": "d24_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Under no circumstances _______ confidential client records be stored on unencrypted personal devices.",
+      "choices": [
+        "A) should",
+        "B) they should",
+        "C) should they to",
+        "D) are they"
+      ],
+      "answerIndex": 0,
+      "explanation": "否定語句 Under no circumstances が文頭に出たため、助動詞 should が主語の前に出る倒置語順（should + 主語 + 原形 be）が正解です。"
+    },
+    {
+      "id": "d24_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The vendor's _______ liability under the maintenance contract is limited to the total amount paid over the past twelve months.",
+      "choices": [
+        "A) aggregate",
+        "B) tentative",
+        "C) consecutive",
+        "D) redundant"
+      ],
+      "answerIndex": 0,
+      "explanation": "契約上の累積賠償責任総額（aggregate liability）が正解です。"
+    },
+    {
+      "id": "d24_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Based on both documents, does Clause 14.2(b) require written approval from the CFO?",
+      "choices": [
+        "A) No, because the cap does not exceed 200% of annual fees.",
+        "B) Yes, because all data-breach clauses require executive sign-off.",
+        "C) Yes, because the client's outside counsel edited the clause.",
+        "D) No, because general liability is capped at 100%."
+      ],
+      "answerIndex": 0,
+      "explanation": "文書1の「200%を超える（exceeding 200%）場合にCFO承認が必要」と文書2の「上限は200%（capped at 200%）」を照合する900点精密読解問題です。"
+    }
+  ]
+}

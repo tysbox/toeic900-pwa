@@ -1,0 +1,170 @@
+{
+  "day": 18,
+  "level": 850,
+  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+  "partFocus": "Part 3・6・7（製品不具合の自主回収・顧客対応）",
+  "title": "Hardware Firmware Bug & Proactive Replacement",
+  "listening": {
+    "title": "Product Quality Call: Issuing a Firmware Patch",
+    "accent": "en-US",
+    "summaryJa": "ハードウェア製品部門のマネージャーが、特定ロットの無線会議スピーカーにバッテリー充電の不具合が見つかった件について、ファームウェア更新と無償交換の対応を決める会話。",
+    "script": "Thanks for jumping on this urgent call. Quality assurance just flagged a firmware issue affecting our SmartConference speaker units manufactured in September. Under certain charging conditions, the battery indicator displays an inaccurate reading and shuts down prematurely. Fortunately, it's not a safety hazard, and our engineers have already rolled out an over-the-air firmware update that resolves the bug. However, about three hundred units sold to enterprise clients require a manual reset first. Let's reach out to those buyers proactively and offer free courier replacements if they prefer not to run the update themselves.",
+    "phoneticNotes": [
+      {
+        "phrase": "flagged a firmware issue",
+        "note": "flag（問題・注意点を指摘する・印をつける）。flagged-a が連結します。"
+      },
+      {
+        "phrase": "manufactured in September",
+        "note": "manufactured-in の d と i が連結します。"
+      },
+      {
+        "phrase": "over-the-air",
+        "note": "OTA（無線通信経由でのソフト更新）を表すIT用語。"
+      },
+      {
+        "phrase": "prefer not to",
+        "note": "「〜しないことを好む」。not の t が飲み込まれます。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "法人顧客向け製品サポート通知（Lv.850 中長文）",
+    "title": "Important Product Advisory: SmartConference S2 Firmware Update",
+    "text": "Dear Valued Enterprise Customer,\n\nAt Thames Global Hardware, product reliability is our highest priority. We are writing to inform you of a minor firmware bug identified in a limited batch of SmartConference S2 speakerphones shipped between September 1 and September 30 (Serial Numbers SC2-0901 through SC2-0995).\n\nIssue Description:\nAffected devices may display an inaccurate battery percentage and power off unexpectedly while unplugged. No physical overheating or safety risk is involved.\n\nTwo Convenient Resolution Options:\n1. Instant Software Update: Connect the speakerphone via USB to your computer and launch the DeviceManager utility to install Firmware v2.4 (takes under three minutes).\n2. Complimentary Swap: If your IT policy restricts USB software updates, simply reply to this email with your shipping address, and we will dispatch a pre-updated replacement unit via next-day courier along with a prepaid return label.",
+    "model3Points": {
+      "p1": "9月出荷のSmartConference S2スピーカー一部ロットにおけるバッテリー表示・電源落ち不具合と対応方法の案内。",
+      "p2": "USB接続でFirmware v2.4へ3分以内で更新するか、返信で無料交換機（返送用着払い伝票付き）を依頼すること。",
+      "p3": "過熱などの安全上の危険はなく、社内IT規定でUSB更新が制限されている企業でも翌日配送の交換機を利用できる。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "flag",
+      "meaning": "（問題点・重要箇所に）印をつける・注意を促す",
+      "category": "ビジネス",
+      "scene": "品質管理・レビュー",
+      "example": "Quality assurance flagged a firmware bug in September units."
+    },
+    {
+      "term": "jump on",
+      "meaning": "（急な電話・会議・作業に）すぐ参加する・取りかかる",
+      "category": "日常会話",
+      "scene": "オンライン会議",
+      "example": "Thanks for jumping on this urgent call at short notice."
+    },
+    {
+      "term": "prematurely",
+      "meaning": "時期尚早に・予定より早く",
+      "category": "ビジネス",
+      "scene": "製品・契約",
+      "example": "Affected speakerphones may shut down prematurely."
+    },
+    {
+      "term": "over-the-air",
+      "meaning": "無線通信経由の（OTA更新）",
+      "category": "IT・デジタル",
+      "scene": "デバイス管理",
+      "example": "Engineers released an over-the-air firmware patch."
+    },
+    {
+      "term": "inaccurate",
+      "meaning": "不正確な・誤った",
+      "category": "ビジネス",
+      "scene": "データ・表示",
+      "example": "The screen showed an inaccurate battery percentage."
+    },
+    {
+      "term": "prepaid",
+      "meaning": "料金前払いの（着払い返送伝票など）",
+      "category": "ビジネス",
+      "scene": "返品・物流",
+      "example": "Every replacement box includes a prepaid return label."
+    },
+    {
+      "term": "hazard",
+      "meaning": "危険・リスク要因",
+      "category": "ビジネス",
+      "scene": "安全管理",
+      "example": "The firmware glitch poses no physical safety hazard."
+    },
+    {
+      "term": "utility",
+      "meaning": "ユーティリティソフト・実用プログラム（公共料金の意味も）",
+      "category": "IT・デジタル",
+      "scene": "ソフト操作",
+      "example": "Launch the DeviceManager utility to install the update."
+    },
+    {
+      "term": "unplugged",
+      "meaning": "電源プラグが抜かれた・バッテリー駆動の",
+      "category": "IT・デジタル",
+      "scene": "機器状態",
+      "example": "The device powers off only while unplugged."
+    },
+    {
+      "term": "serial number",
+      "meaning": "製造番号・シリアルナンバー",
+      "category": "ビジネス",
+      "scene": "製品管理",
+      "example": "Check the serial number printed on the bottom of the unit."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d18_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What does the speaker emphasize about the firmware issue?",
+      "choices": [
+        "A) It does not pose a safety risk to users.",
+        "B) All units sold this year must be recalled.",
+        "C) Engineers are still searching for the cause."
+      ],
+      "answerIndex": 0,
+      "explanation": "Fortunately, it's not a safety hazard と一致する A が正解です。"
+    },
+    {
+      "id": "d18_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The automated accounting system _______ several duplicate expense entries for manual review.",
+      "choices": [
+        "A) flagged",
+        "B) leaned",
+        "C) yielded",
+        "D) subsided"
+      ],
+      "answerIndex": 0,
+      "explanation": "重複した経費項目に注意フラグを立てた（flagged）が正解です。"
+    },
+    {
+      "id": "d18_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Customers wishing to return defective merchandise may download a _______ shipping label from our website.",
+      "choices": [
+        "A) prepaid",
+        "B) prepaying",
+        "C) prepay",
+        "D) prepays"
+      ],
+      "answerIndex": 0,
+      "explanation": "料金前払いの返送用ラベル（prepaid shipping label）が文脈に適合します。"
+    },
+    {
+      "id": "d18_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Why might an enterprise client choose Option 2 instead of Option 1?",
+      "choices": [
+        "A) Their internal security rules prohibit installing updates via USB.",
+        "B) Firmware v2.4 takes more than two hours to download.",
+        "C) Option 1 is only available for units shipped in October.",
+        "D) Option 2 includes a free upgrade to a newer model."
+      ],
+      "answerIndex": 0,
+      "explanation": "If your IT policy restricts USB software updates の言い換え A が正解です。"
+    }
+  ]
+}

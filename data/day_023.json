@@ -1,0 +1,170 @@
+{
+  "day": 23,
+  "level": 900,
+  "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+  "partFocus": "Part 3・4（話者の暗示的意図問題・UK高速発話）",
+  "title": "Board Briefing: Supply Chain Diversification & Tariff Hedging",
+  "listening": {
+    "title": "Executive Strategy Call: Mitigating Cross-Border Tariff Exposure",
+    "accent": "en-GB",
+    "summaryJa": "グローバル調達担当VPが、関税引き上げリスクを回避するため、単一国への製造依存を見直し、東欧および東南アジアの代替サプライヤーと二重調達契約を結ぶ戦略を高速で語る900点音声。",
+    "script": "Good morning, board members. Following last week's regulatory announcement on cross-border industrial tariffs, our procurement committee has stress-tested our component supply chain. Currently, sixty-eight percent of our precision sensors originate from a single assembly hub, leaving our gross margins vulnerable to sudden duty hikes. While shifting the entire volume overnight isn't feasible due to tooling certification requirements, we have already vetted two secondary suppliers in Poland and Malaysia. By onboarding both vendors under dual-sourcing agreements in Q1, we aim to cap single-country exposure at forty percent by year-end. Frankly, waiting for trade negotiations to settle would be wishful thinking.",
+    "phoneticNotes": [
+      {
+        "phrase": "stress-tested our component",
+        "note": "stress-test（負荷・耐久検証する）。高速で一単語のように読まれます。"
+      },
+      {
+        "phrase": "leaving our gross margins vulnerable to",
+        "note": "分詞構文＋leave O C（Oを〜な状態にさらす）の900点レベル構文。"
+      },
+      {
+        "phrase": "vetted two secondary suppliers",
+        "note": "vet（適格性や背景を厳密に審査・調査する・英国ビジネス頻出動詞）。"
+      },
+      {
+        "phrase": "would be wishful thinking",
+        "note": "「希望的観測に過ぎない（＝待っていても解決しない）」という話者の意図を問う重要表現。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（取締役会戦略メモ＋調達進捗表：Lv.900）",
+    "title": "Procurement Strategy Memo & Supplier Qualification Matrix",
+    "text": "[Document 1: Board Strategy Memorandum]\nTo: Board of Directors\nFrom: Alistair Finch, VP of Global Procurement\nSubject: Dual-Sourcing Initiative to Mitigate Tariff Volatility\n\nTo insulate our hardware division from impending import tariffs, Procurement is executing a phased diversification of precision sensor manufacturing. Because specialized ISO tooling certification requires 14 weeks per facility, immediate full-scale relocation is impractical. Instead, we will allocate 25% of Q2 volume to pre-vetted secondary facilities while maintaining primary production during certification.\n\n[Document 2: Secondary Supplier Qualification Status]\n- Vendor A (Gdansk, Poland): Technical audit passed; ISO tooling certification completes March 15; Max Q2 capacity: 15% of total demand.\n- Vendor B (Penang, Malaysia): Technical audit passed; ISO tooling certification completes April 10; Max Q2 capacity: 20% of total demand.\n- Vendor C (Brno, Czechia): Initial financial vetting underway; earliest certification Q3.",
+    "model3Points": {
+      "p1": "輸入関税リスク軽減のため、精密センサー調達をポーランド・マレーシアの代替工場へ段階分散する取締役会戦略メモ。",
+      "p2": "ISO金型認証に14週間かかるため即時全面移転は行わず、Q2は事前審査済みの代替工場へ全体の25%を割り当てる。",
+      "p3": "Q2中に認証が完了し供給可能なのはVendor A（ポーランド・3月15日完了・上限15%）とVendor B（マレーシア・4月10日完了・上限20%）のみ。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "vet",
+      "meaning": "（候補者・企業・計画の適格性を）厳密に審査・調査する",
+      "category": "ビジネス",
+      "scene": "調達・採用",
+      "example": "We have already vetted two secondary suppliers in Poland and Malaysia."
+    },
+    {
+      "term": "insulate",
+      "meaning": "（悪影響やリスクから）保護する・隔離する",
+      "category": "ビジネス",
+      "scene": "リスク管理",
+      "example": "Dual sourcing helps insulate our margins from tariff hikes."
+    },
+    {
+      "term": "volatile / volatility",
+      "meaning": "不安定な・変動の激しい / 変動性",
+      "category": "ビジネス",
+      "scene": "市場・為替",
+      "example": "The plan mitigates exposure to cross-border tariff volatility."
+    },
+    {
+      "term": "impending",
+      "meaning": "差し迫った・目前に迫った",
+      "category": "ビジネス",
+      "scene": "法規制・危機",
+      "example": "We are preparing for impending changes in import regulations."
+    },
+    {
+      "term": "feasible",
+      "meaning": "実行可能な・実現できる",
+      "category": "ビジネス",
+      "scene": "企画・評価",
+      "example": "Shifting all manufacturing overnight is not operationally feasible."
+    },
+    {
+      "term": "cap",
+      "meaning": "（金額・割合に）上限を設ける",
+      "category": "ビジネス",
+      "scene": "財務・契約",
+      "example": "We aim to cap single-country supply exposure at forty percent."
+    },
+    {
+      "term": "gross margin",
+      "meaning": "売上総利益率（粗利率）",
+      "category": "ビジネス",
+      "scene": "財務分析",
+      "example": "Sudden duty increases could erode our hardware gross margins."
+    },
+    {
+      "term": "originate",
+      "meaning": "（製品やデータが）〜を起点とする・由来する",
+      "category": "ビジネス",
+      "scene": "原産地・物流",
+      "example": "Nearly seventy percent of components originate from one hub."
+    },
+    {
+      "term": "wishful thinking",
+      "meaning": "希望的観測・甘い期待",
+      "category": "日常会話",
+      "scene": "議論・意思決定",
+      "example": "Assuming tariffs will be canceled without action is wishful thinking."
+    },
+    {
+      "term": "dual-sourcing",
+      "meaning": "二社購買・複数拠点調達",
+      "category": "ビジネス",
+      "scene": "サプライチェーン",
+      "example": "Dual-sourcing agreements reduce the risk of supply disruption."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d23_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "What does the speaker imply when he says, 'waiting for trade negotiations to settle would be wishful thinking'?",
+      "choices": [
+        "A) The company must act now rather than expect government talks to solve the issue.",
+        "B) Trade negotiations are scheduled to conclude next week.",
+        "C) The procurement committee prefers to delay supplier changes."
+      ],
+      "answerIndex": 0,
+      "explanation": "900点レベルの意図問題。「交渉妥結を待つのは甘い期待だ」＝「政府間交渉に頼らず自社で今すぐ対策を打つべきだ」という A が正解です。"
+    },
+    {
+      "id": "d23_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "All prospective subcontractors must be thoroughly _______ for financial stability and data compliance prior to contract signing.",
+      "choices": [
+        "A) vetted",
+        "B) waived",
+        "C) incurred",
+        "D) elapsed"
+      ],
+      "answerIndex": 0,
+      "explanation": "下請け業者の財務健全性と法令遵守を事前に厳密審査する（vetted）が正解です。"
+    },
+    {
+      "id": "d23_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Long-term fixed-rate energy contracts help _______ manufacturing plants against sudden utility price spikes.",
+      "choices": [
+        "A) insulate",
+        "B) speculate",
+        "C) fluctuate",
+        "D) delegate"
+      ],
+      "answerIndex": 0,
+      "explanation": "insulate [対象] against [悪影響]（〜を急激な価格高騰から守る）が正解です。"
+    },
+    {
+      "id": "d23_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, why can Vendor C NOT receive part of the 25% Q2 production allocation?",
+      "choices": [
+        "A) Its ISO tooling certification will not be finished until Q3.",
+        "B) It failed the initial technical audit.",
+        "C) Its maximum capacity is capped at 15%.",
+        "D) It is located outside Europe and Asia."
+      ],
+      "answerIndex": 0,
+      "explanation": "文書1の「Q2に事前認証済み施設へ25%割り当て」と文書2の「Vendor Cは最短でもQ3認証完了」を照合するクロス問題です。"
+    }
+  ]
+}

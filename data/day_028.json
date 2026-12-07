@@ -1,0 +1,170 @@
+{
+  "day": 28,
+  "level": 900,
+  "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+  "partFocus": "Part 2・5・7（ESG持続可能性報告・外部検証とサプライヤー基準）",
+  "title": "Annual Sustainability Audit & Scope 3 Supplier Disclosures",
+  "listening": {
+    "title": "Sustainability Committee: Scope 3 Emissions Reporting",
+    "accent": "en-US",
+    "summaryJa": "サステナビリティ推進室長が、欧州の新たな環境開示規制に対応するため、自社排出量だけでなく主要サプライヤーの排出データ（Scope 3）の収集と第三者保証（third-party assurance）を進める計画を語る音声。",
+    "script": "Good morning, everyone. With new European sustainability disclosure rules taking effect next fiscal year, our annual environmental report can no longer rely on internal estimates alone. Specifically, regulators now require audited Scope 3 emissions data covering our top fifty hardware and logistics suppliers. So far, thirty-four vendors have submitted verified figures through our ESG portal, while the remaining sixteen are still compiling their numbers. I've asked procurement to follow up with those lagging suppliers before December 18 so our external auditors have ample time to complete third-party assurance in January.",
+    "phoneticNotes": [
+      {
+        "phrase": "can no longer rely on",
+        "note": "「もはや〜に頼ることはできない」。longer-rely-on が滑らかに連結します。"
+      },
+      {
+        "phrase": "lagging suppliers",
+        "note": "lagging（遅れをとっている）。"
+      },
+      {
+        "phrase": "ample time to complete",
+        "note": "ample（十分な・あり余るほどの）。"
+      },
+      {
+        "phrase": "third-party assurance",
+        "note": "第三者保証（監査法人等による非財務データの検証）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（ESG調達通達＋サプライヤー提出状況表：Lv.900）",
+    "title": "Mandatory ESG Data Submission & Vendor Tier Classification",
+    "text": "[Document 1: Supplier ESG Disclosure Directive]\nTo: Tier-1 Manufacturing & Logistics Partners\nSubject: Mandatory 2026 Emissions Data Submission – Final Reminder\n\nTo maintain Tier-1 preferred supplier status with Thames Global, all top-50 partners must upload verified carbon emissions data to our ESG Portal by Thursday, December 18. Data submissions must follow ISO 14064 standards. Partners failing to submit verified figures by the deadline will be reclassified to Tier-2 status and excluded from new Q1 tender invitations until compliance is restored.\n\n[Document 2: Internal Procurement Tracking Log – December 10]\n- Group A (34 Vendors): Verified ISO 14064 data submitted and accepted.\n- Group B (11 Vendors): Draft data uploaded; awaiting third-party ISO verification stamp.\n- Group C (5 Vendors, including Nordic Freight Ltd.): No portal submission recorded to date.",
+    "model3Points": {
+      "p1": "欧州環境開示規制への対応として、上位50社のTier-1サプライヤーに12月18日までのISO 14064準拠排出データ提出を求める通達と進捗ログ。",
+      "p2": "未提出の16社（ドラフト提出済11社・完全未提出5社）に対し、12月18日までに第三者検証済みデータを提出させること。",
+      "p3": "期限までに検証済みデータを提出できない業者はTier-2へ降格され、Q1の新規入札（tender）への招待から除外される。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "lagging",
+      "meaning": "遅れをとっている・低迷している",
+      "category": "ビジネス",
+      "scene": "進捗・業績",
+      "example": "Procurement will contact lagging suppliers before December 18."
+    },
+    {
+      "term": "ample",
+      "meaning": "十分な・たっぷりの",
+      "category": "ビジネス",
+      "scene": "時間・リソース",
+      "example": "Early submission gives auditors ample time for review."
+    },
+    {
+      "term": "assurance",
+      "meaning": "（監査・検証による）保証・確約",
+      "category": "ビジネス",
+      "scene": "監査・ESG",
+      "example": "An external firm will provide third-party assurance in January."
+    },
+    {
+      "term": "tender",
+      "meaning": "入札・見積もり募集（英国・国際ビジネス頻出）",
+      "category": "ビジネス",
+      "scene": "調達・契約",
+      "example": "Non-compliant vendors will be excluded from Q1 tender invitations."
+    },
+    {
+      "term": "compile",
+      "meaning": "（データや資料を）編集する・取りまとめる",
+      "category": "ビジネス",
+      "scene": "報告・分析",
+      "example": "Sixteen vendors are still compiling their annual energy figures."
+    },
+    {
+      "term": "reclassify",
+      "meaning": "再分類する・格付けを変更する",
+      "category": "ビジネス",
+      "scene": "管理・評価",
+      "example": "Late responders will be reclassified to Tier-2 supplier status."
+    },
+    {
+      "term": "to date",
+      "meaning": "今までのところ・現在まで",
+      "category": "ビジネス",
+      "scene": "進捗報告",
+      "example": "Five suppliers have submitted no data to date."
+    },
+    {
+      "term": "regulator",
+      "meaning": "規制当局・監督機関",
+      "category": "ビジネス",
+      "scene": "法規制・金融",
+      "example": "European regulators now mandate audited supply-chain disclosures."
+    },
+    {
+      "term": "verified",
+      "meaning": "検証済みの・事実確認された",
+      "category": "ビジネス",
+      "scene": "監査・データ",
+      "example": "Only verified ISO-compliant submissions will be accepted."
+    },
+    {
+      "term": "emissions",
+      "meaning": "（温室効果ガスなどの）排出量",
+      "category": "ビジネス",
+      "scene": "環境・ESG",
+      "example": "Scope 3 covers indirect emissions across the value chain."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d28_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "How many top suppliers still need to submit verified emissions data?",
+      "choices": [
+        "A) Sixteen suppliers.",
+        "B) Thirty-four suppliers.",
+        "C) Fifty suppliers."
+      ],
+      "answerIndex": 0,
+      "explanation": "全50社のうち34社が提出済みで、残りの16社（the remaining sixteen）が未提出であるため A が正解です。"
+    },
+    {
+      "id": "d28_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Please ensure that all quarterly tax documents are _______ and submitted to the accounting portal before Friday.",
+      "choices": [
+        "A) compiled",
+        "B) elapsed",
+        "C) subsided",
+        "D) vacated"
+      ],
+      "answerIndex": 0,
+      "explanation": "税務書類を取りまとめて提出する（compiled and submitted）が正解です。"
+    },
+    {
+      "id": "d28_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Because the project timeline was finalized in October, contractors have _______ opportunity to order specialized materials.",
+      "choices": [
+        "A) ample",
+        "B) hesitant",
+        "C) obsolete",
+        "D) fragile"
+      ],
+      "answerIndex": 0,
+      "explanation": "資材を発注するための十分な機会（ample opportunity）が文脈に適合します。"
+    },
+    {
+      "id": "d28_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, what will happen to Nordic Freight Ltd. if it takes no action before December 18?",
+      "choices": [
+        "A) It will lose its Tier-1 status and miss Q1 bidding opportunities.",
+        "B) Its existing 2026 logistics contracts will be canceled immediately.",
+        "C) It will be fined 15% of its annual contract value.",
+        "D) Its draft figures will be automatically approved."
+      ],
+      "answerIndex": 0,
+      "explanation": "文書2でNordic Freight Ltd.が未提出のGroup Cに含まれており、文書1の「期限未達ならTier-2へ降格しQ1入札から除外」と結びつく A が正解です。"
+    }
+  ]
+}

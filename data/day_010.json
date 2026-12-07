@@ -1,0 +1,170 @@
+{
+  "day": 10,
+  "level": 800,
+  "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+  "partFocus": "Part 2・5・7（経費精算・領収書アプリ運用）",
+  "title": "Digital Expense Reporting & Reimbursement",
+  "listening": {
+    "title": "Finance Update: Mobile Receipt Scanning App",
+    "accent": "en-US",
+    "summaryJa": "経理担当者が、紙の経費精算書を廃止し、スマートフォンアプリで領収書を撮影して毎月25日までに提出する新手順を説明する音声。",
+    "script": "Hi everyone, this is Mark from Corporate Finance. Starting this billing cycle, we are moving away from paper expense forms. Instead, please download the SpendTrack app onto your work phone and snap a photo of your receipts right after business meals or train journeys. The app automatically extracts the date and tax amount, which cuts down processing time significantly. Just make sure you categorize each expense correctly and submit your monthly claim by the twenty-fifth of each month. Any claims submitted after the cutoff date will roll over into next month's payroll cycle.",
+    "phoneticNotes": [
+      {
+        "phrase": "moving away from",
+        "note": "「〜から移行する・廃止する」。away-from が滑らかに連結します。"
+      },
+      {
+        "phrase": "snap a photo of",
+        "note": "snap-a が連結し「スナッパ」のように聞こえます。"
+      },
+      {
+        "phrase": "cuts down processing",
+        "note": "「削減する・短縮する」。cut down はビジネス頻出句動詞です。"
+      },
+      {
+        "phrase": "roll over into",
+        "note": "「（次回に）繰り越される」。roll-over-into が一続きに連結します。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "経理部ガイドライン（Lv.800 標準長）",
+    "title": "New Procedure: Submitting Travel & Client Expenses via SpendTrack",
+    "text": "From: Corporate Finance <finance@thamesglobal.co.uk>\nTo: All Travelling & Client-Facing Staff\nSubject: New Digital Expense Submission Policy\n\nDear Colleagues,\n\nTo speed up expense reimbursements, all travel and client entertainment claims must now be submitted digitally through the SpendTrack mobile app. Paper receipts taped to printed forms will no longer be accepted after Friday, November 1.\n\nKey Submission Rules:\n1. Upload clear photos of itemized receipts within seven days of the transaction.\n2. For client meals exceeding £75, list the names and companies of all attendees in the notes field.\n3. Submit your completed monthly report by the 25th of each month. Approved reimbursements will be deposited directly into your salary account on the final business day of the month.",
+    "model3Points": {
+      "p1": "経費精算の紙提出を廃止し、モバイルアプリ（SpendTrack）へ完全移行する経理規定の通知。",
+      "p2": "取引から7日以内に明細付き領収書を撮影し、毎月25日までに月次レポートを提出すること（75ポンド超の会食は参加者名記載）。",
+      "p3": "承認された経費は当月の最終営業日に給与口座へ直接振り込まれる。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "cut down",
+      "meaning": "（時間・費用・量を）削減する・減らす",
+      "category": "ビジネス",
+      "scene": "業務効率化",
+      "example": "The mobile app cuts down expense processing time significantly."
+    },
+    {
+      "term": "roll over",
+      "meaning": "（未処理分・残高などを次回に）繰り越す",
+      "category": "ビジネス",
+      "scene": "経理・契約",
+      "example": "Late claims will roll over into next month's payroll cycle."
+    },
+    {
+      "term": "reimbursement",
+      "meaning": "経費の払い戻し・精算",
+      "category": "ビジネス",
+      "scene": "経理・出張",
+      "example": "Approved reimbursements are paid on the final business day."
+    },
+    {
+      "term": "itemized",
+      "meaning": "項目別の・明細が記載された",
+      "category": "ビジネス",
+      "scene": "領収書・請求",
+      "example": "Please upload clear photos of itemized receipts."
+    },
+    {
+      "term": "cutoff date",
+      "meaning": "締切日・最終期限",
+      "category": "ビジネス",
+      "scene": "スケジュール",
+      "example": "Claims received after the cutoff date are processed next month."
+    },
+    {
+      "term": "extract",
+      "meaning": "（データや情報を）抽出する・抜き出す",
+      "category": "IT・デジタル",
+      "scene": "OCR・データ処理",
+      "example": "The software automatically extracts the date and tax amount."
+    },
+    {
+      "term": "payroll",
+      "meaning": "給与支払い・給与台帳",
+      "category": "ビジネス",
+      "scene": "人事・経理",
+      "example": "Reimbursements are included in the monthly payroll transfer."
+    },
+    {
+      "term": "attendee",
+      "meaning": "出席者・参加者",
+      "category": "ビジネス",
+      "scene": "会議・会食",
+      "example": "List the names of all attendees for meals over £75."
+    },
+    {
+      "term": "claim",
+      "meaning": "（経費・保険などの）請求・申請",
+      "category": "ビジネス",
+      "scene": "経理手続き",
+      "example": "Submit your monthly expense claim by the 25th."
+    },
+    {
+      "term": "move away from",
+      "meaning": "（従来のやり方から）離れる・移行する",
+      "category": "ビジネス",
+      "scene": "変革・方針",
+      "example": "We are moving away from paper-based approval forms."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d10_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "When is the monthly deadline for submitting expense claims?",
+      "choices": [
+        "A) By the twenty-fifth of each month.",
+        "B) On the final business day.",
+        "C) Right after your train journey."
+      ],
+      "answerIndex": 0,
+      "explanation": "毎月25日までに提出（by the twenty-fifth of each month）と一致する A が正解です。"
+    },
+    {
+      "id": "d10_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Automating invoice approvals helped the accounting team _______ administrative hours by forty percent.",
+      "choices": [
+        "A) cut down",
+        "B) bring up",
+        "C) take after",
+        "D) fall behind"
+      ],
+      "answerIndex": 0,
+      "explanation": "作業時間を40%削減する（cut down）が文脈に合います。"
+    },
+    {
+      "id": "d10_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Please attach an _______ receipt showing each individual purchase rather than just a credit card slip.",
+      "choices": [
+        "A) itemized",
+        "B) itemizing",
+        "C) itemize",
+        "D) items"
+      ],
+      "answerIndex": 0,
+      "explanation": "名詞 receipt を修飾する「明細付きの（itemized）」が正解です。"
+    },
+    {
+      "id": "d10_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What extra information is required when a business dinner costs £90?",
+      "choices": [
+        "A) Who participated in the meal and where they work.",
+        "B) Written pre-approval from the London director.",
+        "C) The original paper receipt mailed to Finance.",
+        "D) A breakdown of currency exchange rates."
+      ],
+      "answerIndex": 0,
+      "explanation": "75ポンド超の会食では list the names and companies of all attendees が必要という記述の言い換え A が正解です。"
+    }
+  ]
+}

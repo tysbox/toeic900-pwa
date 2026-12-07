@@ -1,0 +1,171 @@
+{
+  "day": 0.01,
+  "dayLabel": "000-1",
+  "level": 800,
+  "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+  "partFocus": "耳鳴らし 1/10 · テック＆エネルギー経済",
+  "title": "AI Data Centers & Next-Generation Power Grids",
+  "listening": {
+    "title": "Tech & Economy Report: How AI Is Reshaping Electricity Demand",
+    "accent": "en-GB",
+    "summaryJa": "生成AIの急速な普及に伴い、巨大データセンターの電力消費量が急増しており、大手テック企業が原子力や再生可能エネルギーの長期電力購入契約を相次いで結んでいる動向を伝えるBBC風の経済・テックニュース。",
+    "script": "Good evening. Across Europe and North America, the rapid expansion of artificial intelligence is triggering an unexpected boom in an older industry: electric utilities. Training and running large AI models requires massive clusters of high-performance chips, which consume far more electricity than traditional cloud servers. According to a new energy report published in London today, data center power demand could more than double by 2030. To avoid bottlenecks on aging national grids, major technology firms are bypassing standard utility tariffs and signing direct long-term power purchase agreements with nuclear and offshore wind operators.",
+    "phoneticNotes": [
+      {
+        "phrase": "triggering an unexpected boom",
+        "note": "triggering の g が弱く、an-unexpected と滑らかに連結します。"
+      },
+      {
+        "phrase": "could more than double by 2030",
+        "note": "more than double（2倍以上に増える）。ニュース頻出の数値変化表現。"
+      },
+      {
+        "phrase": "aging national grids",
+        "note": "grid（送電網）。old ではなく aging（老朽化した）がニュースの定番語。"
+      },
+      {
+        "phrase": "power purchase agreements",
+        "note": "PPA（電力購入契約）。エネルギー・経済ニュースの重要用語。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "テック・経済ニュース記事（耳鳴らし編）",
+    "title": "Tech Giants Turn to Clean Baseload Power to Fuel AI Expansion",
+    "text": "LONDON — As hyperscale cloud operators race to build next-generation AI computing campuses, securing reliable, carbon-free electricity has become the primary constraint on industry growth.\n\nIndustry analysts note that a single AI search query consumes nearly ten times the electricity of a conventional web search. Consequently, utility companies in the UK, Ireland, and northern Europe have warned that grid connection queues for new data centers now stretch up to seven years.\n\nIn response, leading technology groups are investing directly in grid-scale battery storage and signing 15-year power purchase agreements (PPAs) with nuclear and geothermal developers. Economists suggest this surge in private capital could accelerate clean-energy infrastructure upgrades that would otherwise have required decades of public subsidies.",
+    "model3Points": {
+      "p1": "AIデータセンターの電力需要急増により、大手テック企業がクリーン電力の長期購入契約や蓄電投資へ動いている経済ニュース。",
+      "p2": "送電網への新規接続待ちが最大7年に達しているため、15年契約のPPAや大型蓄電池への直接投資で電力確保を急いでいる。",
+      "p3": "民間テック資本の流入により、本来数十年分の公的補助金が必要だったクリーンエネルギー網の刷新が加速する見通し。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "grid",
+      "meaning": "送電網・電力網（national grid）",
+      "category": "ビジネス",
+      "scene": "エネルギー・経済ニュース",
+      "example": "Aging national grids struggle to keep up with AI power demand."
+    },
+    {
+      "term": "utility",
+      "meaning": "公益事業（電力・ガス・水道会社）",
+      "category": "ビジネス",
+      "scene": "経済・インフラ",
+      "example": "Electric utilities are forecasting record demand this decade."
+    },
+    {
+      "term": "baseload",
+      "meaning": "ベースロード電源（昼夜を問わず安定供給される基幹電力）",
+      "category": "ビジネス",
+      "scene": "エネルギー経済",
+      "example": "Nuclear and geothermal plants provide reliable baseload power."
+    },
+    {
+      "term": "constraint",
+      "meaning": "制約・制限要因",
+      "category": "ビジネス",
+      "scene": "経済分析",
+      "example": "Power availability has become the main constraint on expansion."
+    },
+    {
+      "term": "conventional",
+      "meaning": "従来の・従来型の",
+      "category": "ビジネス",
+      "scene": "技術比較",
+      "example": "AI queries use far more energy than conventional web searches."
+    },
+    {
+      "term": "subsidy / subsidies",
+      "meaning": "補助金・助成金",
+      "category": "ビジネス",
+      "scene": "政府・経済政策",
+      "example": "Private investment reduces reliance on public energy subsidies."
+    },
+    {
+      "term": "hyperscale",
+      "meaning": "超大規模な（クラウドデータセンター等）",
+      "category": "IT・デジタル",
+      "scene": "クラウド・IT",
+      "example": "Hyperscale operators are expanding across northern Europe."
+    },
+    {
+      "term": "cluster",
+      "meaning": "（サーバーや企業の）集団・クラスター",
+      "category": "IT・デジタル",
+      "scene": "AIインフラ",
+      "example": "Training advanced models requires massive GPU clusters."
+    },
+    {
+      "term": "aging",
+      "meaning": "老朽化した・高齢化する",
+      "category": "ビジネス",
+      "scene": "インフラ・人口動態",
+      "example": "Governments are upgrading aging transmission infrastructure."
+    },
+    {
+      "term": "fuel",
+      "meaning": "（成長・議論などを）あおる・促進する（名詞：燃料）",
+      "category": "ビジネス",
+      "scene": "経済報道",
+      "example": "Corporate AI spending continues to fuel semiconductor demand."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d001_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "Why are major technology companies signing direct agreements with energy producers?",
+      "choices": [
+        "A) To secure enough electricity without waiting for standard grid upgrades.",
+        "B) To sell surplus cloud computing power to residential households.",
+        "C) To comply with new government taxes on traditional servers."
+      ],
+      "answerIndex": 0,
+      "explanation": "To avoid bottlenecks on aging national grids と一致する A が正解です。"
+    },
+    {
+      "id": "d001_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Limited availability of skilled engineers remains the primary _______ on rapid expansion in the robotics sector.",
+      "choices": [
+        "A) constraint",
+        "B) surplus",
+        "C) refund",
+        "D) parcel"
+      ],
+      "answerIndex": 0,
+      "explanation": "急速な拡大に対する主な制約要因（constraint）が文脈に適合します。"
+    },
+    {
+      "id": "d001_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Rising global demand for electric vehicles continues to _______ investment in lithium refining facilities.",
+      "choices": [
+        "A) fuel",
+        "B) waive",
+        "C) lapse",
+        "D) vacate"
+      ],
+      "answerIndex": 0,
+      "explanation": "リチウム精製施設への投資を促進する・勢いづける（fuel）が正解です。"
+    },
+    {
+      "id": "d001_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "According to the article, what positive side effect might tech industry spending have on clean energy?",
+      "choices": [
+        "A) It could speed up infrastructure modernization without relying solely on tax money.",
+        "B) It will eliminate the need for battery storage across Europe.",
+        "C) It will reduce grid connection wait times to under seven months.",
+        "D) It will replace all conventional search engines by 2030."
+      ],
+      "answerIndex": 0,
+      "explanation": "accelerate clean-energy infrastructure upgrades that would otherwise have required decades of public subsidies の言い換え A が正解です。"
+    }
+  ]
+}

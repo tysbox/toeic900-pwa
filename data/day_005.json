@@ -1,0 +1,170 @@
+{
+  "day": 5,
+  "level": 900,
+  "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+  "partFocus": "Part 3・4（話者の意図問題・UK/US高速発話）",
+  "title": "Legacy System Decommissioning & Compliance Audit",
+  "listening": {
+    "title": "Executive Briefing: Legacy ERP Phase-Out",
+    "accent": "en-GB",
+    "summaryJa": "旧ERPシステムの段階的廃止（phase out）と完全停止（decommission）に伴い、監査要件を満たすためのデータアーカイブと例外申請の期限を高速で伝える900点レベル音声。",
+    "script": "Good afternoon, department heads. As outlined in last week's governance memo, we are accelerating the phase-out of our legacy on-premise ERP system ahead of next quarter's regulatory audit. While the core accounting modules have already been migrated, several regional procurement teams are still relying on custom export scripts. Please be advised that the legacy environment will be permanently decommissioned on November 30, with no further extensions granted. Any team requiring historical transaction records beyond the standard seven-year retention window must submit an archival exception request by November 12. Failure to do so could result in compliance discrepancies during the external audit. Let's prioritize this deliverable.",
+    "phoneticNotes": [
+      {
+        "phrase": "accelerating the phase-out",
+        "note": "イギリス英語の明瞭な r 音と phase-out の連結が高速で流れます。"
+      },
+      {
+        "phrase": "Please be advised that",
+        "note": "公的・社内通知の定番導入句。一気に弱く速く読まれます。"
+      },
+      {
+        "phrase": "Failure to do so",
+        "note": "「そうしない場合」を表す900点レベルのフォーマル表現。"
+      },
+      {
+        "phrase": "result in compliance",
+        "note": "result-in が連結し「リザルティン」と発音されます。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（方針通知＋申請メールの照合：Lv.900）",
+    "title": "Governance Directive & Archival Exception Request",
+    "text": "[Document 1: Corporate IT Governance Notice]\nTo: All Regional Finance & Procurement Leads\nSubject: Mandatory Decommissioning of Legacy ERP System\n\nIn preparation for our Q1 external compliance audit, the legacy on-premise ERP system will be phased out and permanently decommissioned on November 30 at 23:59 GMT. Standard seven-year financial records (2019–2026) will transfer automatically to the new cloud archive. However, records predating 2019 will be purged unless a formal Archival Exception Form is approved by November 12.\n\n[Document 2: Email from Tokyo Procurement Office]\nFrom: Kenji Sato <k.sato@thamesglobal.co.jp>\nTo: IT Governance Desk\nDate: November 10\nSubject: Exception Request – Multi-Year Equipment Leases\n\nWe currently manage 14 long-term industrial equipment leases signed in 2017 and 2018 that remain active until 2028. Because auditors require original amortization schedules from lease inception, we have attached the Archival Exception Form for Folder 'JP-LEASE-2017'.",
+    "model3Points": {
+      "p1": "11月30日の旧ERP完全廃止に伴うデータ保持規定（2019年以前は11月12日までに例外申請が必要）と東京支社の申請。",
+      "p2": "東京調達部は2028年まで有効な2017〜2018年契約のリース償却表を保持するため、期限2日前に例外申請書を提出済み。",
+      "p3": "標準移行対象は2019〜2026年の7年分のみ。申請なしの2018年以前データは11月30日23:59 GMTに完全削除される。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "decommission",
+      "meaning": "（旧システム・設備を）廃止・運用終了する",
+      "category": "IT・デジタル",
+      "scene": "システム廃止",
+      "example": "The legacy ERP system will be decommissioned on November 30."
+    },
+    {
+      "term": "phase out",
+      "meaning": "（旧製品・制度を）段階的に廃止する",
+      "category": "ビジネス",
+      "scene": "移行計画",
+      "example": "We are accelerating the phase-out of on-premise servers."
+    },
+    {
+      "term": "deliverable",
+      "meaning": "プロジェクトの成果物・納品物",
+      "category": "ビジネス",
+      "scene": "案件管理",
+      "example": "Completing the audit migration is our top deliverable."
+    },
+    {
+      "term": "discrepancy",
+      "meaning": "（記録・数値の）食い違い・不一致",
+      "category": "ビジネス",
+      "scene": "監査・経理",
+      "example": "Any missing records could cause compliance discrepancies."
+    },
+    {
+      "term": "retention",
+      "meaning": "（データ・人材の）保持・維持",
+      "category": "IT・デジタル",
+      "scene": "データ規定",
+      "example": "Records beyond the seven-year retention window require approval."
+    },
+    {
+      "term": "predate",
+      "meaning": "〜より前の日付である・先行する",
+      "category": "ビジネス",
+      "scene": "契約・記録",
+      "example": "Financial records predating 2019 will not transfer automatically."
+    },
+    {
+      "term": "purge",
+      "meaning": "（不要・期限切れデータを）完全消去する",
+      "category": "IT・デジタル",
+      "scene": "セキュリティ",
+      "example": "Unclaimed legacy folders will be purged at month-end."
+    },
+    {
+      "term": "stipulate",
+      "meaning": "（契約・規定が）明記する・規定する",
+      "category": "ビジネス",
+      "scene": "法務・契約",
+      "example": "Audit rules stipulate that original schedules must be retained."
+    },
+    {
+      "term": "mitigate",
+      "meaning": "（リスク・被害を）軽減する・和らげる",
+      "category": "ビジネス",
+      "scene": "リスク管理",
+      "example": "Early migration helps mitigate operational disruption."
+    },
+    {
+      "term": "expedite",
+      "meaning": "（手続き・処理を）迅速に進める・促進する",
+      "category": "ビジネス",
+      "scene": "業務推進",
+      "example": "Please submit forms early to expedite governance approval."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d5_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "What does the speaker imply when he says, 'with no further extensions granted'?",
+      "choices": [
+        "A) The deadline has already been postponed at least once.",
+        "B) Regional teams can request extra time until December.",
+        "C) The external audit has been canceled."
+      ],
+      "answerIndex": 0,
+      "explanation": "900点特有の「話者の意図（imply）問題」です。'no further extensions（これ以上の延長はない）' という表現から、過去にすでに延長があったことが読み取れます。"
+    },
+    {
+      "id": "d5_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "All customer records _______ January 2020 must be manually verified before being imported into the new database.",
+      "choices": [
+        "A) predating",
+        "B) postdating",
+        "C) withstanding",
+        "D) overriding"
+      ],
+      "answerIndex": 0,
+      "explanation": "「2020年1月より前の日付の記録（records predating January 2020）」を表す現在分詞 predating が正解です。"
+    },
+    {
+      "id": "d5_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "To prevent billing _______, the accounting software automatically cross-checks invoice numbers against purchase orders.",
+      "choices": [
+        "A) discrepancies",
+        "B) contingencies",
+        "C) testimonials",
+        "D) prerequisites"
+      ],
+      "answerIndex": 0,
+      "explanation": "請求書と発注書の照合によって防ぐ対象なので discrepancies（食い違い・不一致）が正解です。"
+    },
+    {
+      "id": "d5_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, why was Mr. Sato's folder NOT eligible for automatic transfer?",
+      "choices": [
+        "A) It contains records created prior to 2019.",
+        "B) It was submitted after the November 12 deadline.",
+        "C) It belongs to an external auditing firm.",
+        "D) The equipment leases expired in 2026."
+      ],
+      "answerIndex": 0,
+      "explanation": "文書1の「2019年以前の記録は自動移行されない」と文書2の「2017年・2018年締結のリース契約」を照合する900点レベルのクロス問題です。"
+    }
+  ]
+}

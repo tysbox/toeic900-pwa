@@ -1,0 +1,170 @@
+{
+  "day": 36,
+  "level": 800,
+  "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
+  "partFocus": "Part 4・6（社内ニュースレター・社員表彰と研修助成）",
+  "title": "Professional Certification Stipend & Tuition Reimbursement",
+  "listening": {
+    "title": "Talent Development Update: External Certification Funding",
+    "accent": "en-US",
+    "summaryJa": "人材開発担当者が、クラウド技術やプロジェクト管理などの外部資格取得を支援する年間1,200ポンドの学習補助制度と、事前申請ルールを案内する音声。",
+    "script": "Hi everyone, I'm excited to share an update on our Learning and Development budget for 2027. Starting in January, full-time staff can apply for up to twelve hundred pounds per year toward job-related certifications, such as cloud architecture, data analytics, or project management credentials. To qualify, simply get your line manager to sign off on your study plan before you enroll in the course. Once you pass the exam and upload your certificate, Finance will reimburse both the course tuition and exam fee.",
+    "phoneticNotes": [
+      {
+        "phrase": "Learning and Development",
+        "note": "L&D（企業の人材開発・研修部門）。"
+      },
+      {
+        "phrase": "apply for up to",
+        "note": "apply-for-up-to が滑らかに連結します。"
+      },
+      {
+        "phrase": "enroll in the course",
+        "note": "enroll in（コース・講座に受講登録する）。enroll-in が連結します。"
+      },
+      {
+        "phrase": "pass the exam and upload",
+        "note": "exam-and が連結し「イグザマンド」と発音されます。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "人事・研修制度ガイドライン（Lv.800 標準長）",
+    "title": "2027 Professional Certification & Study Leave Policy",
+    "text": "From: Learning & Development <learning@thamesglobal.co.uk>\nTo: All Full-Time Employees\nSubject: Expanded 2027 Certification Funding & Exam Leave\n\nTo support continuous career growth, Thames Global is increasing its annual Professional Development Grant from £800 to £1,200 per employee effective January 2, 2027.\n\nProgram Guidelines:\n- Covered Costs: Accredited exam fees, official study guides, and instructor-led online bootcamps relevant to your current or next career track.\n- Pre-Approval Required: Submit a brief application on the Learning Portal at least 14 days prior to purchasing any course.\n- Paid Study Leave: Employees sitting for an approved industry certification exam are entitled to two paid study days per calendar year.\n\nReimbursements are processed upon submission of a passing score report or completion certificate.",
+    "model3Points": {
+      "p1": "2027年1月2日より社員向け資格取得助成金を年間800ポンドから1,200ポンドへ増額し、年2日の有給試験休暇を付与する案内。",
+      "p2": "コース購入の少なくとも14日前までにLearning Portalで事前承認を申請し、合格後に証明書を提出すること。",
+      "p3": "対象費用には認定試験料・公式テキスト・オンライン集中講座が含まれ、合格スコアまたは修了証の提出後に払い戻される。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "enroll in",
+      "meaning": "（講座・学校・プログラムに）登録する・申し込む",
+      "category": "ビジネス",
+      "scene": "研修・教育",
+      "example": "Get manager approval before you enroll in the training course."
+    },
+    {
+      "term": "sit for",
+      "meaning": "（試験を）受験する（英国ビジネス・教育頻出表現）",
+      "category": "ビジネス",
+      "scene": "資格・試験",
+      "example": "Staff sitting for approved exams receive two paid study days."
+    },
+    {
+      "term": "be entitled to",
+      "meaning": "〜を受ける権利・資格がある",
+      "category": "ビジネス",
+      "scene": "規定・福利厚生",
+      "example": "Full-time staff are entitled to two paid study days per year."
+    },
+    {
+      "term": "tuition",
+      "meaning": "授業料・受講料",
+      "category": "ビジネス",
+      "scene": "研修・教育",
+      "example": "The company reimburses both course tuition and exam fees."
+    },
+    {
+      "term": "grant",
+      "meaning": "助成金・補助金（動詞：授与する・認める）",
+      "category": "ビジネス",
+      "scene": "予算・支援制度",
+      "example": "The annual development grant increased to £1,200."
+    },
+    {
+      "term": "bootcamp",
+      "meaning": "短期集中トレーニング講座",
+      "category": "IT・デジタル",
+      "scene": "IT研修",
+      "example": "Online data-analytics bootcamps qualify for funding."
+    },
+    {
+      "term": "qualify",
+      "meaning": "資格を得る・条件を満たす",
+      "category": "ビジネス",
+      "scene": "規定・審査",
+      "example": "To qualify, submit your study plan two weeks in advance."
+    },
+    {
+      "term": "track",
+      "meaning": "進路・キャリアコース・軌道",
+      "category": "ビジネス",
+      "scene": "キャリア開発",
+      "example": "Choose courses relevant to your current career track."
+    },
+    {
+      "term": "instructor-led",
+      "meaning": "講師指導型の（リアルタイム講義形式）",
+      "category": "ビジネス",
+      "scene": "研修形式",
+      "example": "Funding covers both self-paced and instructor-led classes."
+    },
+    {
+      "term": "continuous",
+      "meaning": "継続的な・絶え間ない",
+      "category": "ビジネス",
+      "scene": "改善・成長",
+      "example": "We encourage continuous professional development."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d36_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "What must employees do before registering for a certification course?",
+      "choices": [
+        "A) Obtain their manager's approval on a study plan.",
+        "B) Pay the exam fee out of pocket without notice.",
+        "C) Complete an internal HR placement test."
+      ],
+      "answerIndex": 0,
+      "explanation": "get your line manager to sign off on your study plan before you enroll と一致する A が正解です。"
+    },
+    {
+      "id": "d36_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Employees with more than five years of service are _______ to an additional week of paid annual vacation.",
+      "choices": [
+        "A) entitled",
+        "B) adjacent",
+        "C) tentative",
+        "D) redundant"
+      ],
+      "answerIndex": 0,
+      "explanation": "be entitled to（〜の権利・資格がある）はTOEIC最頻出表現です。"
+    },
+    {
+      "id": "d36_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Over three hundred junior engineers _______ the cloud security workshop offered by the training department last month.",
+      "choices": [
+        "A) enrolled in",
+        "B) gave in to",
+        "C) ran out of",
+        "D) looked down on"
+      ],
+      "answerIndex": 0,
+      "explanation": "ワークショップに受講登録した（enrolled in）が正解です。"
+    },
+    {
+      "id": "d36_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "How far in advance must an employee request pre-approval for a course?",
+      "choices": [
+        "A) At least two weeks before buying the course.",
+        "B) Within 14 days after passing the exam.",
+        "C) On January 2, 2027.",
+        "D) Immediately after receiving the completion certificate."
+      ],
+      "answerIndex": 0,
+      "explanation": "at least 14 days prior to purchasing any course の言い換え A が正解です。"
+    }
+  ]
+}

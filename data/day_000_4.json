@@ -1,0 +1,171 @@
+{
+  "day": 0.04,
+  "dayLabel": "000-4",
+  "level": 800,
+  "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+  "partFocus": "耳鳴らし 4/10 · 半導体サプライチェーンと先端パッケージング",
+  "title": "Semiconductor Packaging & Resilient Chip Supply Chains",
+  "listening": {
+    "title": "Global Tech Brief: Why Advanced Chip Packaging Matters",
+    "accent": "en-GB",
+    "summaryJa": "半導体業界の競争軸が、回路の微細化だけでなく、複数のチップレット（chiplets）を立体的に組み合わせる「先端パッケージング技術」へと広がっているテック・産業ニュース。",
+    "script": "For decades, progress in the semiconductor industry was measured mainly by shrinking transistors onto smaller silicon wafers. Today, however, chipmakers are hitting physical limits on how small circuits can go, shifting the spotlight to advanced packaging. By stacking specialized chiplets side by side inside a single compact package, engineers can boost processing speed while cutting power consumption. As governments in Europe, Japan, and the United States subsidize domestic assembly facilities, advanced packaging has become a critical battleground for supply-chain resilience.",
+    "phoneticNotes": [
+      {
+        "phrase": "measured mainly by shrinking",
+        "note": "shrink（縮小する・微細化する）。"
+      },
+      {
+        "phrase": "hitting physical limits on",
+        "note": "hit a limit（限界に突き当たる）。"
+      },
+      {
+        "phrase": "stacking specialized chiplets",
+        "note": "stack（積み重ねる・積層する）。"
+      },
+      {
+        "phrase": "supply-chain resilience",
+        "note": "resilience（強靭さ・回復力・途絶への耐性、経済ニュース超頻出語）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "半導体・産業経済ニュース（耳鳴らし編）",
+    "title": "Chipmakers Invest Billions in Advanced Packaging Hubs Across Asia and Europe",
+    "text": "SEOUL & DRESDEN — While cutting-edge wafer fabrication plants often grab the headlines, semiconductor executives say the real bottleneck in AI hardware supply lies in advanced packaging and testing.\n\nModern AI accelerators combine logic processors with high-bandwidth memory (HBM) stacks on a single silicon interposer. Because demand for these complex assemblies has outstripped factory capacity, leading foundries are building dedicated packaging facilities in Japan, Malaysia, and Germany.\n\nIndustry analysts note that geographically diversifying back-end assembly not only shortens shipping routes to automotive and server customers, but also insulates manufacturers against regional natural disasters and trade disruptions.",
+    "model3Points": {
+      "p1": "AI半導体の供給ボトルネック解消に向け、大手半導体メーカーが日本・マレーシア・ドイツで先端パッケージング拠点に巨額投資しているニュース。",
+      "p2": "AIチップはロジックと広帯域メモリ（HBM）の高度な積層実装が必要で、生産能力が需要に追いついていない。",
+      "p3": "後工程（back-end assembly）の地理的分散により、顧客への輸送短縮と自然災害・貿易混乱への耐性向上を図っている。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "resilience",
+      "meaning": "強靭さ・回復力・ショックへの耐性",
+      "category": "ビジネス",
+      "scene": "経済・サプライチェーン",
+      "example": "Diversifying factories strengthens supply-chain resilience."
+    },
+    {
+      "term": "outstrip",
+      "meaning": "（需要や伸びが供給・能力を）上回る・追い抜く",
+      "category": "ビジネス",
+      "scene": "需給・経済報道",
+      "example": "Demand for AI memory chips has outstripped factory capacity."
+    },
+    {
+      "term": "foundry",
+      "meaning": "半導体受託製造企業（ファウンドリ）",
+      "category": "IT・デジタル",
+      "scene": "半導体産業",
+      "example": "Leading foundries are expanding packaging lines in Japan."
+    },
+    {
+      "term": "cutting-edge",
+      "meaning": "最先端の・最新鋭の",
+      "category": "IT・デジタル",
+      "scene": "技術・製品",
+      "example": "Cutting-edge packaging boosts data transfer between chips."
+    },
+    {
+      "term": "stack",
+      "meaning": "積み重ねる・積層する（名詞：山・積層構造）",
+      "category": "IT・デジタル",
+      "scene": "半導体・IT技術",
+      "example": "Engineers stack memory dies vertically to save space."
+    },
+    {
+      "term": "back-end",
+      "meaning": "後工程の（半導体の組立・検査工程、またはシステム裏側処理）",
+      "category": "IT・デジタル",
+      "scene": "製造・開発",
+      "example": "Back-end assembly and testing are critical to chip quality."
+    },
+    {
+      "term": "shrink",
+      "meaning": "縮小する・微細化する・減少する",
+      "category": "ビジネス",
+      "scene": "技術・市場規模",
+      "example": "Chipmakers face physical limits in shrinking transistors further."
+    },
+    {
+      "term": "grab the headlines",
+      "meaning": "メディアの注目を集める・大見出しを飾る",
+      "category": "日常会話",
+      "scene": "報道・広報",
+      "example": "Wafer plants grab the headlines, but packaging is equally vital."
+    },
+    {
+      "term": "diversify",
+      "meaning": "多様化する・分散させる",
+      "category": "ビジネス",
+      "scene": "戦略・投資",
+      "example": "Firms are diversifying assembly hubs across multiple countries."
+    },
+    {
+      "term": "circuit",
+      "meaning": "電子回路・周回",
+      "category": "IT・デジタル",
+      "scene": "エレクトロニクス",
+      "example": "Modern processors contain billions of microscopic circuits."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d004_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "Why has advanced packaging become more important in the semiconductor industry?",
+      "choices": [
+        "A) Making individual circuits smaller is reaching physical limits.",
+        "B) Traditional silicon wafers are no longer available.",
+        "C) Cloud servers require less processing speed than before."
+      ],
+      "answerIndex": 0,
+      "explanation": "chipmakers are hitting physical limits on how small circuits can go, shifting the spotlight to advanced packaging と一致する A が正解です。"
+    },
+    {
+      "id": "d004_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Global demand for renewable energy components has far _______ current manufacturing capacity across Europe.",
+      "choices": [
+        "A) outstripped",
+        "B) waived",
+        "C) subsided",
+        "D) convened"
+      ],
+      "answerIndex": 0,
+      "explanation": "世界の需要が現在の生産能力を大きく上回った（outstripped）が正解です。"
+    },
+    {
+      "id": "d004_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Investigating in backup cloud regions enhances operational _______ against unexpected network outages.",
+      "choices": [
+        "A) resilience",
+        "B) forfeiture",
+        "C) congestion",
+        "D) turnover"
+      ],
+      "answerIndex": 0,
+      "explanation": "ネットワーク障害に対する運用の強靭さ・回復力（resilience）を高めるという文脈が適合します。"
+    },
+    {
+      "id": "d004_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What is one advantage of locating packaging plants in multiple countries?",
+      "choices": [
+        "A) It reduces delivery distances to hardware buyers.",
+        "B) It eliminates the need for high-bandwidth memory.",
+        "C) It lowers import tariffs on raw silicon wafers to zero.",
+        "D) It allows factories to operate without government support."
+      ],
+      "answerIndex": 0,
+      "explanation": "shortens shipping routes to automotive and server customers の言い換え A が正解です。"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "day": 40,
+  "level": 850,
+  "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+  "partFocus": "Part 4・6（社内システム障害の事後振り返り・再発防止策）",
+  "title": "Post-Incident Review (Blameless Postmortem) & Alert Tuning",
+  "listening": {
+    "title": "Engineering Retrospective: Preventing Alert Fatigue",
+    "accent": "en-US",
+    "summaryJa": "サイト信頼性エンジニア（SRE）が、先日のデータベース停止事案の振り返り会議で、過剰な低重要度アラートによる「アラート疲れ」を解消し、自動フェイルオーバーを導入する改善策を語る音声。",
+    "script": "Thanks everyone for joining our post-incident review for Tuesday's reporting outage. To recap, an expired SSL certificate on a secondary analytics node triggered a cascade of timeout errors across the dashboard. While our on-call engineer resolved it within forty minutes, we discovered that the certificate renewal warning got buried under hundreds of low-priority informational alerts. Moving forward, we're automating SSL renewals and filtering out non-critical noise so urgent warnings stand out immediately.",
+    "phoneticNotes": [
+      {
+        "phrase": "To recap",
+        "note": "「要点を振り返ると・まとめると」。"
+      },
+      {
+        "phrase": "triggered a cascade of",
+        "note": "cascade（連鎖・滝のように連続して発生すること）。triggered-a が連結します。"
+      },
+      {
+        "phrase": "got buried under",
+        "note": "get buried under（〜の下に埋もれる・見落とされる）。"
+      },
+      {
+        "phrase": "filtering out non-critical noise",
+        "note": "filter out（不要なものを取り除く・フィルタリングする）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "IT障害事後報告書（Postmortem）（Lv.850 中長文）",
+    "title": "Post-Incident Report #PIR-118: Reporting Dashboard Outage",
+    "text": "Incident Date: Tuesday, December 10 (09:12–09:52 GMT)\nSeverity: Priority 1 (40-minute dashboard unavailability)\nAuthor: Site Reliability Engineering (SRE)\n\n1. Summary & Root Cause:\nAn intermediate SSL certificate expired on reporting-node-02, causing authentication handshakes to fail. Although automated expiration alerts were sent 14 days prior, those notifications got buried under routine system logs in the shared '#ops-alerts' channel.\n\n2. Corrective Action Items:\n- Automated Certificate Lifecycle: Enable zero-touch auto-renewal for all internal and external TLS/SSL certificates by December 20.\n- Alert Noise Reduction: Filter out low-severity informational messages from '#ops-alerts' and route certificate warnings directly to PagerDuty high-urgency escalation.\n- Automated Failover: Configure load balancers to bypass unhealthy reporting nodes within 10 seconds.",
+    "model3Points": {
+      "p1": "12月10日に発生した40分間のダッシュボード停止（SSL証明書期限切れ）に関する原因分析と再発防止策レポート。",
+      "p2": "12月20日までにSSL証明書の自動更新を有効化し、低重要度ログを除外して緊急アラートをPagerDutyへ直結させること。",
+      "p3": "14日前に期限切れ予告は送信されていたが、大量の通常ログに埋もれて見落とされたことが根本要因だった。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "filter out",
+      "meaning": "（不要な情報・ノイズ・不純物を）取り除く・選別して除外する",
+      "category": "IT・デジタル",
+      "scene": "データ・監視設定",
+      "example": "We filtered out low-priority alerts so critical warnings stand out."
+    },
+    {
+      "term": "get buried under",
+      "meaning": "（大量のメールや業務に）埋もれる・見落とされる",
+      "category": "日常会話",
+      "scene": "メール・通知管理",
+      "example": "The renewal warning got buried under hundreds of routine logs."
+    },
+    {
+      "term": "recap",
+      "meaning": "要点を振り返る・要約する（名詞：要約・振り返り）",
+      "category": "会議・交渉",
+      "scene": "会議の進行",
+      "example": "To recap, the outage lasted forty minutes on Tuesday morning."
+    },
+    {
+      "term": "cascade",
+      "meaning": "連鎖（反応）・次々と連続して発生すること",
+      "category": "IT・デジタル",
+      "scene": "障害分析",
+      "example": "One expired certificate triggered a cascade of timeout errors."
+    },
+    {
+      "term": "failover",
+      "meaning": "フェイルオーバー（障害発生時に待機系システムへ自動切替すること）",
+      "category": "IT・デジタル",
+      "scene": "高可用性設計",
+      "example": "We configured automated failover to healthy backup nodes."
+    },
+    {
+      "term": "bypass",
+      "meaning": "（障害箇所や手順を）迂回する・スキップする",
+      "category": "IT・デジタル",
+      "scene": "ネットワーク・業務",
+      "example": "Load balancers now bypass unhealthy servers within ten seconds."
+    },
+    {
+      "term": "on-call",
+      "meaning": "待機当番の・緊急呼び出し対応の",
+      "category": "IT・デジタル",
+      "scene": "運用シフト",
+      "example": "The on-call engineer resolved the issue within forty minutes."
+    },
+    {
+      "term": "intermediate",
+      "meaning": "中間の・中級の",
+      "category": "IT・デジタル",
+      "scene": "ネットワーク・研修",
+      "example": "An intermediate SSL certificate expired unexpectedly."
+    },
+    {
+      "term": "zero-touch",
+      "meaning": "人手を介さない・完全自動の",
+      "category": "IT・デジタル",
+      "scene": "自動化・IT運用",
+      "example": "We are enabling zero-touch certificate renewal next week."
+    },
+    {
+      "term": "severity",
+      "meaning": "重大度・深刻度",
+      "category": "IT・デジタル",
+      "scene": "インシデント管理",
+      "example": "Alerts are categorized by severity level."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d40_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "Why was the certificate expiration warning missed before Tuesday's outage?",
+      "choices": [
+        "A) It was hidden among too many routine notifications.",
+        "B) The monitoring software failed to send any alert.",
+        "C) The on-call engineer was out on vacation."
+      ],
+      "answerIndex": 0,
+      "explanation": "got buried under hundreds of low-priority informational alerts と一致する A が正解です。"
+    },
+    {
+      "id": "d40_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Our new email security gateway automatically _______ spam messages before they reach employee inboxes.",
+      "choices": [
+        "A) filters out",
+        "B) gives away",
+        "C) turns into",
+        "D) drops off"
+      ],
+      "answerIndex": 0,
+      "explanation": "迷惑メールを自動的に除外する（filters out）が正解です。"
+    },
+    {
+      "id": "d40_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "During highway construction, heavy delivery trucks were instructed to _______ the downtown district via the outer ring road.",
+      "choices": [
+        "A) bypass",
+        "B) incur",
+        "C) compile",
+        "D) subsidize"
+      ],
+      "answerIndex": 0,
+      "explanation": "市街地を迂回する（bypass）が文脈に適合します。"
+    },
+    {
+      "id": "d40_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What change will be completed by December 20 according to the report?",
+      "choices": [
+        "A) Automatic renewal for security certificates.",
+        "B) Hiring additional on-call engineers.",
+        "C) Replacing the '#ops-alerts' messaging platform.",
+        "D) Extending dashboard business hours."
+      ],
+      "answerIndex": 0,
+      "explanation": "Enable zero-touch auto-renewal for all internal and external TLS/SSL certificates by December 20 の言い換え A が正解です。"
+    }
+  ]
+}

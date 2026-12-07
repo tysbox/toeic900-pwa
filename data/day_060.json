@@ -1,0 +1,170 @@
+{
+  "day": 60,
+  "level": 900,
+  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+  "partFocus": "Part 2・3・4・5・7（60日達成・2ヶ月目総合実戦パック）",
+  "title": "Day 60 Milestone: Cross-Regional Product Launch & Regulatory Clearance",
+  "listening": {
+    "title": "Global Launch War Room: Final Go/No-Go Decision",
+    "accent": "en-GB",
+    "summaryJa": "グローバル製品統括VPが、日・英・欧3地域同時リリースの最終Go/No-Go会議で、欧州のデータローカライゼーション認証完了と東京・ロンドンサポート体制の最終確認を行い、予定通りローンチを決定する60日目総仕上げ音声。",
+    "script": "Good afternoon, everyone, and thank you for joining our final Go/No-Go readiness call for Thames AI Enterprise 4.0. Over the past sixty days, every workstream has pulled together under tight regulatory deadlines. Legal confirmed this morning that our Frankfurt sovereign-cloud data residency certification has been officially granted, clearing the final hurdle for European enterprise rollouts. Meanwhile, Tokyo and London support hubs have completed load testing at three times projected peak traffic. Everything checks out across engineering, compliance, and field sales—so we are officially a 'Go' for Monday's global launch.",
+    "phoneticNotes": [
+      {
+        "phrase": "every workstream has pulled together",
+        "note": "pull together（全員が力を合わせる・結束して協力する）。"
+      },
+      {
+        "phrase": "sovereign-cloud data residency",
+        "note": "データレジデンシー（データを特定国・地域内のサーバーに保管する法規制要件）。"
+      },
+      {
+        "phrase": "clearing the final hurdle",
+        "note": "clear a hurdle（最後の障壁・ハードルを乗り越える）。"
+      },
+      {
+        "phrase": "Everything checks out across",
+        "note": "check out（調査・点検の結果、問題ないことが確認される）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（グローバル製品ローンチ最終承認書＋地域別展開スケジュール：Lv.900 総合）",
+    "title": "Global Release Sign-Off: Thames AI Enterprise 4.0 (GA Rollout)",
+    "text": "[Document 1: Executive Go/No-Go Approval Memorandum]\nFrom: Victoria Vance, CEO & Global Product Steering Committee\nSubject: Final Launch Authorization – Thames AI Enterprise 4.0\n\nFollowing formal clearance of our EU Sovereign-Cloud Data Residency audit in Frankfurt and 300% stress-testing across London and Tokyo availability zones, Thames AI Enterprise 4.0 is hereby authorized for General Availability (GA) release.\n\nOperational Guardrails:\n- Phased Traffic Ramp: Enable feature flags for 25% of enterprise accounts on Monday, March 1 at 08:00 GMT, scaling to 100% by Wednesday, March 3 at 14:00 GMT provided error rates remain below 0.05%.\n- Hypercare Command Center: Cross-functional engineering and compliance leads will staff the virtual bridge continuously for 72 hours post-launch.\n\n[Document 2: Regional Launch & Press Embargo Timetable]\n- Monday, March 1 (07:30 GMT): Global press embargo lifts; London & Tokyo stock exchange announcements published.\n- Monday, March 1 (08:00 GMT): Wave 1 GA activation (UK, Germany, France, and Japan enterprise clients).\n- Monday, March 8 (08:00 GMT): Wave 2 GA activation (North America & APAC commercial accounts).",
+    "model3Points": {
+      "p1": "Thames AI Enterprise 4.0の一般提供開始（GA）最終承認メモと、日・英・欧・北米の地域別段階リリース時間表。",
+      "p2": "3月1日07:30 GMTに報道解禁後、08:00 GMTにWave 1（日・英・独・仏）で25%から段階展開し、エラー率0.05%未満なら3月3日14:00 GMTに100%へ拡大すること。",
+      "p3": "北米およびその他APAC商用顧客向けのWave 2リリースは1週間後の3月8日08:00 GMTに実施される。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "pull together",
+      "meaning": "（チームや組織が）力を合わせる・協力してやり遂げる",
+      "category": "ビジネス",
+      "scene": "チームワーク・達成",
+      "example": "Every department pulled together to meet the regulatory deadline."
+    },
+    {
+      "term": "check out",
+      "meaning": "（調査・点検の結果）正しい・問題ないと確認される",
+      "category": "日常会話",
+      "scene": "品質確認・監査",
+      "example": "All security logs and load-test figures check out."
+    },
+    {
+      "term": "clear a hurdle",
+      "meaning": "（最後の）難関・障壁を乗り越える",
+      "category": "ビジネス",
+      "scene": "承認・プロジェクト",
+      "example": "Frankfurt certification cleared the final regulatory hurdle."
+    },
+    {
+      "term": "embargo",
+      "meaning": "報道解禁日時指定・情報解禁制限（禁輸措置の意味も）",
+      "category": "ビジネス",
+      "scene": "広報・プレス発表",
+      "example": "The global press embargo lifts at 07:30 GMT on Monday."
+    },
+    {
+      "term": "General Availability (GA)",
+      "meaning": "一般提供開始（製品やソフトの正式版リリース）",
+      "category": "IT・デジタル",
+      "scene": "製品リリース",
+      "example": "Thames AI 4.0 is approved for General Availability next week."
+    },
+    {
+      "term": "data residency",
+      "meaning": "データレジデンシー（データを特定国内・域内に保管する要件）",
+      "category": "IT・デジタル",
+      "scene": "クラウド・GDPR",
+      "example": "European banks require strict EU data residency guarantees."
+    },
+    {
+      "term": "guardrail",
+      "meaning": "（安全運用のための）制限基準・ガードレール規定",
+      "category": "IT・デジタル",
+      "scene": "ガバナンス・運用",
+      "example": "Phased rollout guardrails cap error rates below 0.05%."
+    },
+    {
+      "term": "hereby",
+      "meaning": "これにより・本状をもって（公式承認・契約書の定型副詞）",
+      "category": "ビジネス",
+      "scene": "公式文書・辞令",
+      "example": "The software release is hereby authorized for Monday morning."
+    },
+    {
+      "term": "workstream",
+      "meaning": "（大規模プロジェクト内の）分科会・業務ストリーム",
+      "category": "ビジネス",
+      "scene": "プロジェクト管理",
+      "example": "All six launch workstreams reported green status."
+    },
+    {
+      "term": "ramp",
+      "meaning": "（生産量・アクセス割合を）段階的に引き上げること（ramp up）",
+      "category": "IT・デジタル",
+      "scene": "リリース・製造",
+      "example": "We will execute a phased traffic ramp over forty-eight hours."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d60_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "What final approval was granted earlier this morning?",
+      "choices": [
+        "A) Data residency certification in Frankfurt.",
+        "B) Additional hiring for the Tokyo sales office.",
+        "C) A thirty-million-pound research budget."
+      ],
+      "answerIndex": 0,
+      "explanation": "Frankfurt sovereign-cloud data residency certification has been officially granted と一致する A が正解です。"
+    },
+    {
+      "id": "d60_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "After forensic accountants reviewed the vendor's tax filings and bank statements, every figure _______ without discrepancy.",
+      "choices": [
+        "A) checked out",
+        "B) gave in",
+        "C) fell behind",
+        "D) turned down"
+      ],
+      "answerIndex": 0,
+      "explanation": "すべての数字が食い違いなく問題ないと確認された（checked out）が正解です。"
+    },
+    {
+      "id": "d60_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Journalists receiving advance copies of the annual earnings report must honor the strict 7:00 a.m. media _______.",
+      "choices": [
+        "A) embargo",
+        "B) surcharge",
+        "C) vacancy",
+        "D) forfeiture"
+      ],
+      "answerIndex": 0,
+      "explanation": "午前7時の報道解禁制限（media embargo）を遵守しなければならないというTOEIC高得点帯の語彙です。"
+    },
+    {
+      "id": "d60_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, when will enterprise customers in Japan gain full 100% access to Thames AI Enterprise 4.0?",
+      "choices": [
+        "A) Wednesday, March 3 at 14:00 GMT.",
+        "B) Monday, March 1 at 07:30 GMT.",
+        "C) Monday, March 1 at 08:00 GMT.",
+        "D) Monday, March 8 at 08:00 GMT."
+      ],
+      "answerIndex": 0,
+      "explanation": "文書2で日本はWave 1（3月1日08:00 GMT開始）に含まれ、文書1でWave 1は25%から開始しエラー率0.05%未満なら3月3日14:00 GMTに100%へ拡大する、と照合する60日目総仕上げ問題です。"
+    }
+  ]
+}

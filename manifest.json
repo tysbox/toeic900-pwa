@@ -1,0 +1,18 @@
+{
+  "name": "TOEIC 900 Progressive Studio",
+  "short_name": "TOEIC 900",
+  "description": "800点台から段階的に900点突破を目指す、毎日150分の実戦型英語トレーニングPWA",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f7f5",
+  "theme_color": "#1b4332",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

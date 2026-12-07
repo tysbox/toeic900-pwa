@@ -1,0 +1,171 @@
+{
+  "day": 0.08,
+  "dayLabel": "000-8",
+  "level": 800,
+  "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+  "partFocus": "耳鳴らし 8/10 · 量子コンピューティングと耐量子暗号移行",
+  "title": "Quantum Computing Milestones & Post-Quantum Encryption",
+  "listening": {
+    "title": "Science & Tech Brief: Preparing Banks for the Quantum Era",
+    "accent": "en-GB",
+    "summaryJa": "量子コンピュータのエラー訂正技術の進展を受け、銀行や政府機関が将来現在の暗号が解読されるリスクに備え、「耐量子暗号（post-quantum cryptography）」への移行を前倒しで始めているテック・金融ニュース。",
+    "script": "While practical, large-scale quantum computers remain several years away, cybersecurity chiefs at global banks are already racing to upgrade their encryption standards. Researchers recently demonstrated major improvements in quantum error correction, bringing machines capable of breaking today's public-key encryption closer to reality. Security experts warn of a threat known as 'harvest now, decrypt later,' where attackers intercept encrypted financial or medical data today to unlock it once quantum hardware matures. In response, financial regulators are urging institutions to inventory their cryptographic systems and roll out quantum-resistant algorithms early.",
+    "phoneticNotes": [
+      {
+        "phrase": "remain several years away",
+        "note": "「まだ数年先の話である」。"
+      },
+      {
+        "phrase": "capable of breaking today's",
+        "note": "be capable of ~ing（〜する能力がある）。"
+      },
+      {
+        "phrase": "harvest now, decrypt later",
+        "note": "今データを収集（harvest）し、将来の量子計算機で解読（decrypt）する攻撃手法。"
+      },
+      {
+        "phrase": "urging institutions to inventory",
+        "note": "inventory（動詞：資産やシステムの棚卸し・一覧作成をする）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "サイバーセキュリティ・金融規制ニュース（耳鳴らし編）",
+    "title": "Global Financial Regulators Set Timelines for Post-Quantum Cryptography",
+    "text": "ZURICH & NEW YORK — Banking supervisors in Europe and North America have issued joint guidance advising financial institutions to begin transitioning toward post-quantum cryptography (PQC) well ahead of next-decade hardware milestones.\n\nUpgrading encryption across thousands of legacy mainframe applications, mobile banking APIs, and hardware security modules is a multi-year undertaking. Rather than waiting until quantum machines become commercially widespread, regulators recommend adopting 'crypto-agility'—designing software architectures so encryption algorithms can be swapped out rapidly without rewriting core business code.",
+    "model3Points": {
+      "p1": "欧米の金融監督当局が、銀行・金融機関に対し「耐量子暗号（PQC）」への計画的移行を促す共同指針を発表したニュース。",
+      "p2": "基幹システムやモバイルAPIの暗号刷新には数年かかるため、中核コードを書き換えずに暗号方式を素早く入れ替えられる「暗号俊敏性（crypto-agility）」の設計を推奨している。",
+      "p3": "量子コンピュータが商用普及するのを待ってからでは手遅れになるため、早めのシステム棚卸しと設計変更が求められている。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "swap out",
+      "meaning": "（部品・ソフト・暗号方式などを新しいものへ）入れ替える・交換する",
+      "category": "IT・デジタル",
+      "scene": "システム保守・更新",
+      "example": "Crypto-agility lets engineers swap out algorithms quickly."
+    },
+    {
+      "term": "intercept",
+      "meaning": "（通信・データ・貨物を途中で）傍受する・差し止める",
+      "category": "IT・デジタル",
+      "scene": "セキュリティ・通信",
+      "example": "Attackers may intercept encrypted traffic for future decryption."
+    },
+    {
+      "term": "decrypt",
+      "meaning": "暗号を解読する・復号する（対義語：encrypt＝暗号化する）",
+      "category": "IT・デジタル",
+      "scene": "サイバーセキュリティ",
+      "example": "Quantum machines could eventually decrypt legacy public keys."
+    },
+    {
+      "term": "undertaking",
+      "meaning": "（時間と労力を要する）大事業・取り組み・プロジェクト",
+      "category": "ビジネス",
+      "scene": "計画・経営",
+      "example": "Upgrading core banking encryption is a multi-year undertaking."
+    },
+    {
+      "term": "agility",
+      "meaning": "俊敏性・素早く柔軟に対応する力",
+      "category": "ビジネス",
+      "scene": "経営・IT設計",
+      "example": "Software agility helps firms adapt to new security standards."
+    },
+    {
+      "term": "mature",
+      "meaning": "（技術・市場が）成熟する・完成に近づく",
+      "category": "ビジネス",
+      "scene": "技術開発・投資",
+      "example": "Data stolen today could be unlocked once quantum hardware matures."
+    },
+    {
+      "term": "inventory",
+      "meaning": "（資産・システムの）棚卸しをする・一覧を作成する（名詞：在庫）",
+      "category": "ビジネス",
+      "scene": "IT管理・監査",
+      "example": "Banks must inventory all applications using legacy encryption."
+    },
+    {
+      "term": "demonstrate",
+      "meaning": "実証する・実演して示す",
+      "category": "IT・デジタル",
+      "scene": "研究開発",
+      "example": "Labs demonstrated major gains in quantum error correction."
+    },
+    {
+      "term": "mainframe",
+      "meaning": "メインフレーム（金融機関等の大型汎用コンピュータ）",
+      "category": "IT・デジタル",
+      "scene": "企業インフラ",
+      "example": "Many European banks still run core ledgers on mainframes."
+    },
+    {
+      "term": "joint guidance",
+      "meaning": "共同指針・合同ガイドライン",
+      "category": "ビジネス",
+      "scene": "規制・コンプラ",
+      "example": "Regulators published joint guidance on quantum readiness."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d008_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "What is the 'harvest now, decrypt later' security risk?",
+      "choices": [
+        "A) Stealing encrypted data today to unlock it with future quantum computers.",
+        "B) Shutting down banking networks during error-correction tests.",
+        "C) Selling public-key encryption software to medical clinics."
+      ],
+      "answerIndex": 0,
+      "explanation": "attackers intercept encrypted financial or medical data today to unlock it once quantum hardware matures と一致する A が正解です。"
+    },
+    {
+      "id": "d008_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Migrating twenty years of customer records to a unified cloud platform was a massive _______ for the IT department.",
+      "choices": [
+        "A) undertaking",
+        "B) surcharge",
+        "C) vacancy",
+        "D) parcel"
+      ],
+      "answerIndex": 0,
+      "explanation": "IT部門にとって大規模な取り組み・大事業（undertaking）であったという文脈が適合します。"
+    },
+    {
+      "id": "d008_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Modular server racks allow technicians to _______ faulty power supplies in under two minutes without shutting down the system.",
+      "choices": [
+        "A) swap out",
+        "B) give in",
+        "C) fall behind",
+        "D) look down on"
+      ],
+      "answerIndex": 0,
+      "explanation": "故障した電源ユニットを2分以内で交換する（swap out）が正解です。"
+    },
+    {
+      "id": "d008_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What is the goal of designing software with 'crypto-agility'?",
+      "choices": [
+        "A) To replace encryption methods easily without rebuilding core programs.",
+        "B) To eliminate the need for hardware security modules.",
+        "C) To delay encryption upgrades for at least ten years.",
+        "D) To allow customers to choose their own banking passwords."
+      ],
+      "answerIndex": 0,
+      "explanation": "so encryption algorithms can be swapped out rapidly without rewriting core business code の言い換え A が正解です。"
+    }
+  ]
+}

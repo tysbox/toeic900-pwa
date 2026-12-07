@@ -1,0 +1,170 @@
+{
+  "day": 11,
+  "level": 800,
+  "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+  "partFocus": "Part 3・7（顧客ウェビナー・参加登録案内）",
+  "title": "Online Webinar Hosting & Technical Rehearsal",
+  "listening": {
+    "title": "Marketing Sync: Preparing for Thursday's Webinar",
+    "accent": "en-GB",
+    "summaryJa": "マーケティング担当者とスピーカーが、木曜開催のオンラインセミナー（webinar）の参加者数、Q&A進行役、事前の音声テスト時間を確認する会話。",
+    "script": "Hi Claire, how are sign-ups looking for Thursday's product webinar? Pretty strong—we've had over four hundred people register so far, and we usually get a last-minute surge on the morning of the event. That's great news. Have we lined up someone to moderate the live Q&A chat while I'm presenting? Yes, Tom from product engineering agreed to step in and answer technical questions in the chat box. Perfect. Let's log into the webinar room thirty minutes early on Thursday to run a quick sound check and test screen sharing.",
+    "phoneticNotes": [
+      {
+        "phrase": "sign-ups looking",
+        "note": "sign-up（申込・登録）は現代ビジネス・ITの超頻出名詞です。"
+      },
+      {
+        "phrase": "lined up someone",
+        "note": "line up（人員・予定を手配する）。lined-up の d がつながります。"
+      },
+      {
+        "phrase": "step in",
+        "note": "「（助けとして）加わる・代役を務める」。step-in が連結します。"
+      },
+      {
+        "phrase": "run a quick sound check",
+        "note": "run-a が連結し「ラナ・クイック」と発音されます。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "イベント招待・登録確認メール（Lv.800 標準長）",
+    "title": "You're Registered: Cloud Security Best Practices Webinar",
+    "text": "From: Thames Global Events <events@thamesglobal.co.uk>\nTo: Registered Attendees\nSubject: Confirmation & Access Link: Cloud Security Webinar (Nov 14)\n\nThank you for registering for our live webinar, 'Cloud Security Best Practices for Distributed Teams', taking place on Thursday, November 14 from 14:00 to 15:00 GMT.\n\nHow to Join:\nClick your personalized access link below five minutes before the session begins. No software download is required—the stream runs directly in any modern web browser.\n\nInteractive Q&A & Recording:\nDuring the presentation, you may submit questions at any time using the Q&A panel. Our lead engineers will answer selected questions live during the final 15 minutes. If you are unable to attend the entire session, an on-demand recording and slide deck will be emailed to all registrants within 24 hours.",
+    "model3Points": {
+      "p1": "11月14日14:00〜15:00 GMT開催のクラウドセキュリティ・ウェビナーの参加登録完了と視聴方法の案内。",
+      "p2": "開始5分前に専用リンクをクリックしてブラウザから直接視聴すること（ソフトのダウンロード不要）。",
+      "p3": "欠席・途中退席の場合でも、登録者全員に24時間以内に録画とスライド資料がメール送付される。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "line up",
+      "meaning": "（人員・講師・予定などを）手配する・確保する",
+      "category": "ビジネス",
+      "scene": "イベント準備",
+      "example": "We lined up a senior engineer to moderate the Q&A session."
+    },
+    {
+      "term": "step in",
+      "meaning": "（支援・代役として）加わる・介入する",
+      "category": "ビジネス",
+      "scene": "チーム協力",
+      "example": "Tom agreed to step in and answer technical questions."
+    },
+    {
+      "term": "sign-up",
+      "meaning": "参加登録・申し込み（動詞：sign up）",
+      "category": "ビジネス",
+      "scene": "イベント・サービス",
+      "example": "Sign-ups for Thursday's webinar exceeded four hundred."
+    },
+    {
+      "term": "surge",
+      "meaning": "急増・殺到",
+      "category": "ビジネス",
+      "scene": "データ・申込動向",
+      "example": "We usually see a surge in registrations on event morning."
+    },
+    {
+      "term": "moderate",
+      "meaning": "（議論・Q&Aの）司会・進行役を務める",
+      "category": "会議・交渉",
+      "scene": "セミナー・会議",
+      "example": "Claire will moderate the live Q&A chat."
+    },
+    {
+      "term": "on-demand",
+      "meaning": "オンデマンドの（好きな時に視聴・利用できる）",
+      "category": "IT・デジタル",
+      "scene": "動画・配信",
+      "example": "An on-demand recording will be sent within 24 hours."
+    },
+    {
+      "term": "registrant",
+      "meaning": "登録者・申込者",
+      "category": "ビジネス",
+      "scene": "イベント運営",
+      "example": "Slide decks are emailed to all registrants after the event."
+    },
+    {
+      "term": "distributed",
+      "meaning": "分散した（各地に拠点・社員がいる）",
+      "category": "IT・デジタル",
+      "scene": "リモート組織",
+      "example": "The talk focuses on security for distributed teams."
+    },
+    {
+      "term": "personalized",
+      "meaning": "個人専用の・個別最適化された",
+      "category": "IT・デジタル",
+      "scene": "招待リンク",
+      "example": "Do not share your personalized access link with others."
+    },
+    {
+      "term": "slide deck",
+      "meaning": "プレゼンテーション資料一式",
+      "category": "ビジネス",
+      "scene": "会議・講演",
+      "example": "The presenter shared the slide deck after the call."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d11_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What will Tom do during Thursday's webinar?",
+      "choices": [
+        "A) Respond to technical questions in the chat.",
+        "B) Deliver the main product presentation.",
+        "C) Send out calendar invitations."
+      ],
+      "answerIndex": 0,
+      "explanation": "step in and answer technical questions in the chat box と一致する A が正解です。"
+    },
+    {
+      "id": "d11_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The conference organizers have _______ three keynote speakers for next month's technology summit.",
+      "choices": [
+        "A) lined up",
+        "B) worn out",
+        "C) broken into",
+        "D) turned off"
+      ],
+      "answerIndex": 0,
+      "explanation": "基調講演者3名を手配・確保した（lined up）が正解です。"
+    },
+    {
+      "id": "d11_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Due to a sudden _______ in customer orders, the warehouse extended its weekend operating hours.",
+      "choices": [
+        "A) surge",
+        "B) lapse",
+        "C) drought",
+        "D) margin"
+      ],
+      "answerIndex": 0,
+      "explanation": "注文の急増（surge）を表す名詞が文脈に適合します。"
+    },
+    {
+      "id": "d11_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What is true about attending the November 14 webinar?",
+      "choices": [
+        "A) Participants can watch it without installing an application.",
+        "B) Only live attendees will receive the presentation slides.",
+        "C) Questions can only be submitted before the event starts.",
+        "D) The session lasts for ninety minutes."
+      ],
+      "answerIndex": 0,
+      "explanation": "No software download is required—the stream runs directly in any modern web browser の言い換え A が正解です。"
+    }
+  ]
+}

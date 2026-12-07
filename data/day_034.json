@@ -1,0 +1,170 @@
+{
+  "day": 34,
+  "level": 800,
+  "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
+  "partFocus": "Part 2・5・7（社内文書管理・クラウドフォルダ権限整理）",
+  "title": "Shared Drive Permissions & Folder Archiving Cleanup",
+  "listening": {
+    "title": "Operations Sync: Tidying Up Project Folders",
+    "accent": "en-US",
+    "summaryJa": "プロジェクトマネージャーが、共有クラウドドライブの権限設定を見直し、完了済み案件のフォルダをアーカイブ領域へ移動する作業をチームに依頼する会話。",
+    "script": "Hi everyone, before we kick off next quarter's projects, IT asked us to tidy up our shared team drive. Right now, we have dozens of folders from 2024 and 2025 cluttering up the main directory, and several external contractors still have edit permissions on old files. Could each project lead go through their completed folders this week, switch external access to view-only, and move inactive projects into the 'Archive' subfolder? That way, everyone can find active documents right away without digging through outdated drafts.",
+    "phoneticNotes": [
+      {
+        "phrase": "tidy up our shared",
+        "note": "tidy up（整理整頓する・きれいにする）。tidy-up-our が連結します。"
+      },
+      {
+        "phrase": "cluttering up",
+        "note": "clutter up（散らかす・ごちゃごちゃにする）。"
+      },
+      {
+        "phrase": "go through their completed",
+        "note": "go through（一通り調べる・目を通す）。"
+      },
+      {
+        "phrase": "digging through outdated",
+        "note": "dig through（かき分けて探す・徹底的に調べる）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "社内情報管理ポリシー（Lv.800 標準長）",
+    "title": "Action Required: Annual Shared Drive Permission & Archive Audit",
+    "text": "From: Information Governance <infogov@thamesglobal.co.uk>\nTo: All Department Folder Owners\nSubject: Q4 Cloud Drive Cleanup & External Access Review\n\nDear Folder Owners,\n\nAs part of our year-end data hygiene initiative, all department leads are requested to audit their CloudWorkspace directories by Friday, December 13.\n\nRequired Cleanup Steps:\n1. Archive Closed Projects: Move any project folders inactive for more than six months into your department's '_ARCHIVE' directory.\n2. Revoke Outdated External Access: Review the 'Shared Externally' tab and remove edit permissions for vendors or freelancers whose contracts have concluded.\n3. Standardize Naming: Ensure active folders follow the 'YYYY-ProjectName-Client' convention.\n\nFolders left unreviewed after December 13 will automatically have external editing disabled by IT Security.",
+    "model3Points": {
+      "p1": "12月13日（金）期限の共有クラウドドライブ整理および外部共有権限の棚卸し依頼。",
+      "p2": "6ヶ月以上非稼働のフォルダを'_ARCHIVE'へ移動し、契約終了済み外部業者の編集権限を削除すること。",
+      "p3": "12月13日までに未確認のフォルダは、ITセキュリティ部門により外部編集権限が自動的に無効化される。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "tidy up",
+      "meaning": "整理整頓する・きれいに片付ける",
+      "category": "日常会話",
+      "scene": "データ・オフィス整理",
+      "example": "IT asked all teams to tidy up their shared cloud folders."
+    },
+    {
+      "term": "go through",
+      "meaning": "（書類・データ・一覧に）一通り目を通す・精査する",
+      "category": "ビジネス",
+      "scene": "確認作業",
+      "example": "Please go through your completed folders this week."
+    },
+    {
+      "term": "dig through",
+      "meaning": "（大量の資料やデータを）かき分けて探す・精査する",
+      "category": "日常会話",
+      "scene": "調査・検索",
+      "example": "Archiving old files saves time digging through outdated drafts."
+    },
+    {
+      "term": "clutter up",
+      "meaning": "（場所や画面を）散らかす・ごちゃごちゃにする",
+      "category": "日常会話",
+      "scene": "整理・UI",
+      "example": "Dozens of inactive folders are cluttering up the main drive."
+    },
+    {
+      "term": "outdated",
+      "meaning": "時代遅れの・古くなった・期限切れの",
+      "category": "ビジネス",
+      "scene": "情報・システム",
+      "example": "Remove edit permissions for outdated vendor accounts."
+    },
+    {
+      "term": "convention",
+      "meaning": "慣例・命名規則・大会（naming convention＝命名ルール）",
+      "category": "IT・デジタル",
+      "scene": "データ管理",
+      "example": "Follow the standard file naming convention."
+    },
+    {
+      "term": "hygiene",
+      "meaning": "衛生管理（data hygiene＝データの健全性・整理維持）",
+      "category": "IT・デジタル",
+      "scene": "セキュリティ・DB",
+      "example": "Annual folder audits are part of our data hygiene program."
+    },
+    {
+      "term": "conclude",
+      "meaning": "終了する・結論を下す",
+      "category": "ビジネス",
+      "scene": "契約・会議",
+      "example": "Revoke access for contractors whose agreements have concluded."
+    },
+    {
+      "term": "view-only",
+      "meaning": "閲覧専用の（編集不可）",
+      "category": "IT・デジタル",
+      "scene": "権限設定",
+      "example": "Switch external contractor access from edit to view-only."
+    },
+    {
+      "term": "subfolder",
+      "meaning": "サブフォルダ（階層下のフォルダ）",
+      "category": "IT・デジタル",
+      "scene": "ファイル管理",
+      "example": "Move completed projects into the Archive subfolder."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d34_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "What should project leads do with external contractors' file permissions?",
+      "choices": [
+        "A) Change their access level to view-only.",
+        "B) Delete all contractor accounts immediately.",
+        "C) Grant them administrator rights for 2026."
+      ],
+      "answerIndex": 0,
+      "explanation": "switch external access to view-only と一致する A が正解です。"
+    },
+    {
+      "id": "d34_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Before submitting the quarterly audit report, the senior accountant _______ every receipt to verify tax calculations.",
+      "choices": [
+        "A) went through",
+        "B) gave away",
+        "C) ran out",
+        "D) turned down"
+      ],
+      "answerIndex": 0,
+      "explanation": "すべての領収書に目を通し精査した（went through）が正解です。"
+    },
+    {
+      "id": "d34_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Employees should replace _______ product brochures in the lobby with the newly printed spring catalog.",
+      "choices": [
+        "A) outdated",
+        "B) adjacent",
+        "C) unanimous",
+        "D) complimentary"
+      ],
+      "answerIndex": 0,
+      "explanation": "古くなった製品パンフレット（outdated product brochures）が文脈に適合します。"
+    },
+    {
+      "id": "d34_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What will occur if a department lead does not review their folders by December 13?",
+      "choices": [
+        "A) Outside users will automatically lose permission to edit files.",
+        "B) All files inactive for six months will be permanently deleted.",
+        "C) The folder owner will be locked out of CloudWorkspace.",
+        "D) IT Security will rename every file in the directory."
+      ],
+      "answerIndex": 0,
+      "explanation": "automatically have external editing disabled by IT Security の言い換え A が正解です。"
+    }
+  ]
+}

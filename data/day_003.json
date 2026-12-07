@@ -1,0 +1,170 @@
+{
+  "day": 3,
+  "level": 850,
+  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+  "partFocus": "Part 4・6（障害報告・文脈挿入）",
+  "title": "Server Outage & Temporary Workaround",
+  "listening": {
+    "title": "Operations Briefing: Payment Gateway Delay",
+    "accent": "en-GB",
+    "summaryJa": "決済サーバーの遅延障害に対し、一時的な回避策（workaround）を配備し、上位チームへエスカレーション中であること、リリース日程を後ろ倒し（push back）する判断を伝える音声。",
+    "script": "Attention all regional support leads. Earlier this morning, we detected a latency bottleneck affecting our European payment gateway. While our tier-two engineers are troubleshooting the root cause, we have deployed a temporary workaround that routes transactions through our Frankfurt backup server. Transactions are now processing normally, though slightly slower than usual. Because our engineering team has limited bandwidth today, we have decided to push back tonight's scheduled interface update until Thursday. Please escalate any unresolved customer refund tickets directly to the Frankfurt desk, and let's circle back at 3 p.m. to verify system stability.",
+    "phoneticNotes": [
+      {
+        "phrase": "detected a latency",
+        "note": "detected-a が連結し、t が弱く発音されます。"
+      },
+      {
+        "phrase": "deployed a temporary",
+        "note": "deployed-a が一続きに発音されます。"
+      },
+      {
+        "phrase": "push back tonight's",
+        "note": "push-back の子音連結と tonight's の語尾脱落に注意。"
+      },
+      {
+        "phrase": "circle back at",
+        "note": "back-at が連結し「バッカット」のように聞こえます。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "ITインシデント報告＋顧客対応ガイド（Lv.850 中長文）",
+    "title": "Incident Update #402: Payment Gateway Workaround & Schedule Change",
+    "text": "From: Site Reliability Engineering <sre@thamesglobal.co.uk>\nTo: EMEA Customer Support & Account Managers\nSubject: Incident Update #402: Payment Gateway Workaround\n\nFollowing this morning's latency bottleneck on the primary London payment server, our engineering team has deployed a temporary workaround using our secondary Frankfurt node. All incoming client transactions are currently being processed without data loss.\n\nImpact on Scheduled Releases:\nTo ensure engineering bandwidth remains focused on resolving the root cause, tonight's planned dashboard update has been pushed back to Thursday, October 24 at 22:00 GMT. Please inform any clients who were expecting the new reporting features tomorrow.\n\nEscalation Procedure:\nIf a client reports a duplicate charge or timeout error from earlier today, do not attempt manual adjustments. Instead, escalate the ticket immediately to the Tier-2 Billing Queue with the tag 'INC-402'. We will circle back with a full post-incident summary by 17:00 GMT.",
+    "model3Points": {
+      "p1": "ロンドン決済サーバーの遅延に対するフランクフルト経由の一時回避策（workaround）配備とリリース延期の通知。",
+      "p2": "予定されていたダッシュボード更新が10月24日（木）22時に延期されたことを顧客へ案内すること。",
+      "p3": "重複課金やタイムアウトの問い合わせは手動修正せず、'INC-402'タグを付けてTier-2請求チームへ即座にエスカレーションする。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "workaround",
+      "meaning": "一時的な回避策・応急処置",
+      "category": "IT・デジタル",
+      "scene": "障害対応",
+      "example": "We deployed a temporary workaround using our backup server."
+    },
+    {
+      "term": "deploy",
+      "meaning": "（ソフト・修正を）本番環境に配備する",
+      "category": "IT・デジタル",
+      "scene": "システム運用",
+      "example": "Engineers deployed a patch to stabilize the gateway."
+    },
+    {
+      "term": "bottleneck",
+      "meaning": "（業務やシステムの）停滞要因・ボトルネック",
+      "category": "IT・デジタル",
+      "scene": "性能改善",
+      "example": "We detected a latency bottleneck affecting European payments."
+    },
+    {
+      "term": "troubleshoot",
+      "meaning": "（障害の原因を）突き止めて解決する",
+      "category": "IT・デジタル",
+      "scene": "障害調査",
+      "example": "Tier-two engineers are troubleshooting the root cause."
+    },
+    {
+      "term": "bandwidth",
+      "meaning": "（比喩的に）業務の余力・対応キャパシティ",
+      "category": "会議・交渉",
+      "scene": "リソース調整",
+      "example": "Our team has limited bandwidth to handle extra requests today."
+    },
+    {
+      "term": "push back",
+      "meaning": "（期限を）後ろ倒しする／（提案に）異議を唱える",
+      "category": "会議・交渉",
+      "scene": "日程変更",
+      "example": "We decided to push back tonight's update until Thursday."
+    },
+    {
+      "term": "escalate",
+      "meaning": "（重要案件・障害を）上位者・専門部署へ引き継ぐ",
+      "category": "IT・デジタル",
+      "scene": "サポート対応",
+      "example": "Please escalate unresolved tickets to the Tier-2 queue."
+    },
+    {
+      "term": "circle back",
+      "meaning": "（後ほど）改めて議題に戻る・再確認する",
+      "category": "会議・交渉",
+      "scene": "進捗確認",
+      "example": "Let's circle back at 3 p.m. to verify system stability."
+    },
+    {
+      "term": "latency",
+      "meaning": "通信や処理の遅延時間",
+      "category": "IT・デジタル",
+      "scene": "システム監視",
+      "example": "The routing change reduced network latency significantly."
+    },
+    {
+      "term": "root cause",
+      "meaning": "根本原因",
+      "category": "ビジネス",
+      "scene": "問題分析",
+      "example": "We are conducting an analysis to identify the root cause."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d3_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "Why has tonight's interface update been postponed?",
+      "choices": [
+        "A) Engineers need to focus on fixing a server issue.",
+        "B) The Frankfurt backup server is offline.",
+        "C) Clients requested additional reporting features."
+      ],
+      "answerIndex": 0,
+      "explanation": "engineering team has limited bandwidth と、根本原因の解決に集中するためという理由が正解です。"
+    },
+    {
+      "id": "d3_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Because several team members are out sick, we had to _______ the product launch by ten days.",
+      "choices": [
+        "A) push back",
+        "B) bring about",
+        "C) carry out",
+        "D) look into"
+      ],
+      "answerIndex": 0,
+      "explanation": "人員不足のため発売を10日後ろ倒し（push back）にするという850点レベルの頻出句動詞です。"
+    },
+    {
+      "id": "d3_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "I would love to assist with the proposal, but I simply do not have the _______ this week.",
+      "choices": [
+        "A) bandwidth",
+        "B) turnover",
+        "C) outbreak",
+        "D) premise"
+      ],
+      "answerIndex": 0,
+      "explanation": "現代ビジネス英語で「時間的・業務的な余力（キャパシティ）」を表す bandwidth が正解です。"
+    },
+    {
+      "id": "d3_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "According to the notice, how should staff handle a client reporting a duplicate charge?",
+      "choices": [
+        "A) Forward the tagged ticket to a specialized billing team.",
+        "B) Issue a manual refund through the London server.",
+        "C) Ask the client to resubmit their payment after 17:00 GMT.",
+        "D) Wait until Thursday's dashboard update is complete."
+      ],
+      "answerIndex": 0,
+      "explanation": "escalate the ticket immediately to the Tier-2 Billing Queue with the tag 'INC-402' の言い換えである A が正解です。"
+    }
+  ]
+}

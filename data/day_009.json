@@ -1,0 +1,170 @@
+{
+  "day": 9,
+  "level": 800,
+  "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+  "partFocus": "Part 4・6（社内研修案内・文脈接続）",
+  "title": "Cybersecurity & Phishing Awareness Training",
+  "listening": {
+    "title": "IT Security Announcement: Mandatory Phishing Drill",
+    "accent": "en-GB",
+    "summaryJa": "情報セキュリティ担当者が、巧妙化するフィッシングメール対策として、全社員対象のオンライン受講と不審メール報告ボタンの使い方を周知するアナウンス。",
+    "script": "Good afternoon, everyone. This is a quick reminder from the Information Security team. Over the past few weeks, several firms in our sector have been targeted by realistic phishing emails pretending to be invoice requests. To keep our network secure, all employees must complete a thirty-minute online security module by next Friday. You can access the training directly from the Learning Hub on our intranet. In addition, we have added a new 'Report Phishing' button to your email toolbar. If you ever come across a suspicious attachment or urgent payment link, please do not click it—simply use that button to alert our security desk immediately.",
+    "phoneticNotes": [
+      {
+        "phrase": "Over the past few weeks",
+        "note": "現在完了形とセットで使われる時間表現。一気に滑らかに発音されます。"
+      },
+      {
+        "phrase": "pretending to be",
+        "note": "「〜のふりをする」。to が弱く発音されます。"
+      },
+      {
+        "phrase": "come across",
+        "note": "「（偶然）出くわす・見つける」。come-across が連結します。"
+      },
+      {
+        "phrase": "alert our security desk",
+        "note": "alert-our が連結し「アラータウア」と発音されます。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "ITセキュリティ通達（Lv.800 標準長）",
+    "title": "Mandatory Action: Annual Cybersecurity Training & New Toolbar Feature",
+    "text": "From: Information Security <infosec@thamesglobal.co.uk>\nTo: All Global Employees\nSubject: Mandatory Action: Cybersecurity Training Due November 15\n\nDear Team,\n\nProtecting client and corporate data is a shared responsibility. As part of our annual security program, all staff members are required to complete the 'Phishing & Data Hygiene' training module on the Learning Hub by Friday, November 15.\n\nNew Email Reporting Tool:\nStarting today, you will notice a shield-shaped 'Report Suspicious Email' icon in the top-right corner of your email client. Whenever you receive an unexpected message asking for login credentials or urgent wire transfers, click this icon instead of forwarding the email to colleagues.\n\nPlease note that staff who have not completed the module by November 15 will have their external remote access temporarily restricted until the course is finished.",
+    "model3Points": {
+      "p1": "11月15日締切のサイバーセキュリティ必須研修と、メール画面右上の「不審メール報告」ボタン追加の通知。",
+      "p2": "Learning Hubで研修を完了し、怪しいメールは同僚に転送せず新アイコンから報告すること。",
+      "p3": "11月15日までに未受講の場合、完了するまで外部からのリモートアクセスが一時制限される。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "come across",
+      "meaning": "（偶然）見つける・出くわす",
+      "category": "日常会話",
+      "scene": "メール・調査",
+      "example": "Alert IT immediately if you come across a suspicious link."
+    },
+    {
+      "term": "credentials",
+      "meaning": "ログイン認証情報（ID・パスワード等）・資格",
+      "category": "IT・デジタル",
+      "scene": "セキュリティ",
+      "example": "Never share your login credentials via email."
+    },
+    {
+      "term": "mandatory",
+      "meaning": "義務的な・必須の",
+      "category": "ビジネス",
+      "scene": "社内研修・規定",
+      "example": "All employees must complete the mandatory training module."
+    },
+    {
+      "term": "suspicious",
+      "meaning": "不審な・疑わしい",
+      "category": "IT・デジタル",
+      "scene": "セキュリティ",
+      "example": "Do not open attachments from suspicious senders."
+    },
+    {
+      "term": "alert",
+      "meaning": "（危険や異常を）知らせる・警告する",
+      "category": "IT・デジタル",
+      "scene": "緊急連絡",
+      "example": "Click the shield icon to alert our security desk."
+    },
+    {
+      "term": "restrict",
+      "meaning": "制限する・限定する",
+      "category": "IT・デジタル",
+      "scene": "アクセス管理",
+      "example": "Remote access will be restricted for overdue accounts."
+    },
+    {
+      "term": "wire transfer",
+      "meaning": "電信送金・銀行振込",
+      "category": "ビジネス",
+      "scene": "経理・詐欺対策",
+      "example": "Be cautious of urgent emails requesting wire transfers."
+    },
+    {
+      "term": "intranet",
+      "meaning": "社内ネットワーク・イントラネット",
+      "category": "IT・デジタル",
+      "scene": "社内ポータル",
+      "example": "The training video is available on the company intranet."
+    },
+    {
+      "term": "sector",
+      "meaning": "（産業・経済の）分野・業界",
+      "category": "ビジネス",
+      "scene": "業界動向",
+      "example": "Several firms in our sector reported similar incidents."
+    },
+    {
+      "term": "pretend",
+      "meaning": "〜のふりをする・装う",
+      "category": "日常会話",
+      "scene": "注意喚起",
+      "example": "Fraudulent emails often pretend to be official invoices."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d9_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "What new feature has been added to employees' email software?",
+      "choices": [
+        "A) A button to report suspicious messages.",
+        "B) An automatic invoice payment tool.",
+        "C) A calendar reminder for training."
+      ],
+      "answerIndex": 0,
+      "explanation": "added a new 'Report Phishing' button to your email toolbar と一致する A が正解です。"
+    },
+    {
+      "id": "d9_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "If you _______ any formatting errors in the draft report, please highlight them in yellow.",
+      "choices": [
+        "A) come across",
+        "B) put up with",
+        "C) look forward",
+        "D) drop out"
+      ],
+      "answerIndex": 0,
+      "explanation": "「（エラーなどを）見つける・出くわす」を表す come across が正解です。"
+    },
+    {
+      "id": "d9_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Attendance at Friday's compliance briefing is _______ for all newly hired managers.",
+      "choices": [
+        "A) mandatory",
+        "B) hesitant",
+        "C) portable",
+        "D) vacant"
+      ],
+      "answerIndex": 0,
+      "explanation": "新任マネージャー全員にとって出席が必須（mandatory）であるというTOEIC頻出形容詞です。"
+    },
+    {
+      "id": "d9_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What consequence will employees face if they miss the November 15 deadline?",
+      "choices": [
+        "A) Their ability to connect remotely will be paused.",
+        "B) Their email accounts will be permanently deleted.",
+        "C) They must attend an in-person seminar in London.",
+        "D) Their line managers will have to take the test."
+      ],
+      "answerIndex": 0,
+      "explanation": "have their external remote access temporarily restricted の言い換えである A が正解です。"
+    }
+  ]
+}

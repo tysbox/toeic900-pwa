@@ -1,0 +1,1636 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1b4332" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>TOEIC 900 Progressive Studio</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <style>
+    :root {
+      --bg: #f6f7f5;
+      --surface: #ffffff;
+      --surface-alt: #eef2ef;
+      --primary: #1b4332;
+      --primary-mid: #2d6a4f;
+      --primary-light: #d8f3dc;
+      --accent: #b45309;
+      --accent-bg: #fef3c7;
+      --text: #1c2420;
+      --text-muted: #526058;
+      --border: #d8e0db;
+      --danger: #b91c1c;
+      --danger-bg: #fee2e2;
+      --success: #15803d;
+      --success-bg: #dcfce7;
+      --star: #d97706;
+      --font-scale: 1;
+      --nav-h: 68px;
+      --bar-h: 56px;
+    }
+    body.font-lg { --font-scale: 1.14; }
+    body.font-xl { --font-scale: 1.28; }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: calc(16px * var(--font-scale));
+      line-height: 1.65;
+      padding-top: calc(var(--bar-h) + env(safe-area-inset-top, 0px));
+      padding-bottom: calc(var(--nav-h) + env(safe-area-inset-bottom, 0px) + 28px);
+    }
+
+    .topbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+      height: calc(var(--bar-h) + env(safe-area-inset-top, 0px));
+      padding-top: env(safe-area-inset-top, 0px);
+      background: var(--primary); color: #fff;
+      display: flex; align-items: center; justify-content: space-between;
+      padding-left: 14px; padding-right: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.14);
+    }
+    .topbar-title { font-weight: 800; font-size: 1rem; display: flex; align-items: center; gap: 8px; }
+    .topbar-actions { display: flex; align-items: center; gap: 6px; }
+    .pill-btn {
+      border: 1px solid rgba(255,255,255,0.3);
+      background: rgba(255,255,255,0.12);
+      color: #fff; border-radius: 999px;
+      padding: 5px 10px; font-size: 0.78rem; font-weight: 700;
+      cursor: pointer; white-space: nowrap;
+    }
+    .pill-btn.synced { background: #2d6a4f; border-color: #74c69d; }
+    .pill-btn.unsynced { background: #92400e; border-color: #fcd34d; }
+
+    .container { max-width: 760px; margin: 0 auto; padding: 14px; }
+    .view { display: none; }
+    .view.active { display: block; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 14px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .card-header {
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 8px;
+      margin-bottom: 10px;
+    }
+    h2 { margin: 0 0 8px; font-size: 1.15em; color: var(--primary); }
+    h3 { margin: 0 0 6px; font-size: 1.02em; }
+    .muted { color: var(--text-muted); font-size: 0.88em; }
+
+    .badge {
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 3px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 800;
+    }
+    .lv-0 { background: #dcfce7; color: #166534; }
+    .lv-800 { background: #e0f2fe; color: #0369a1; }
+    .lv-850 { background: #fef3c7; color: #b45309; }
+    .lv-900 { background: #fce7f3; color: #be185d; }
+
+    .level-tabs {
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px;
+      margin-bottom: 12px;
+    }
+    .lv-tab {
+      border: 1px solid var(--border); background: var(--surface);
+      border-radius: 12px; padding: 8px 3px; text-align: center;
+      font-weight: 700; font-size: 0.76rem; cursor: pointer; color: var(--text);
+    }
+    .lv-tab.active {
+      background: var(--primary); color: #fff; border-color: var(--primary);
+    }
+
+    .lesson-strip {
+      display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 10px;
+      scrollbar-width: thin;
+    }
+    .lesson-chip {
+      flex: 0 0 auto; min-width: 124px; max-width: 155px;
+      border: 1.5px solid var(--border); background: var(--surface);
+      border-radius: 12px; padding: 8px 10px; cursor: pointer; text-align: left;
+    }
+    .lesson-chip.active { border-color: var(--primary); background: var(--primary-light); }
+    .lesson-chip.done { border-color: var(--success); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      min-height: 44px; padding: 9px 14px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--surface); color: var(--text);
+      font-weight: 700; font-size: 0.92em; cursor: pointer;
+    }
+    .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .btn-secondary { background: var(--surface-alt); color: var(--primary); border-color: #c5d3ca; }
+    .btn-accent { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .btn-sm { min-height: 36px; padding: 6px 11px; font-size: 0.82rem; border-radius: 10px; }
+    .btn-active-pill { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+    .task-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 12px; border: 1px solid var(--border); border-radius: 12px;
+      margin-bottom: 8px; background: var(--surface);
+    }
+    .task-row.checked { background: var(--success-bg); border-color: #86efac; }
+    .task-left { display: flex; align-items: center; gap: 10px; flex: 1; cursor: pointer; }
+    .task-left input[type="checkbox"] { width: 22px; height: 22px; accent-color: var(--primary); }
+
+    .audio-dock {
+      position: fixed; left: 0; right: 0;
+      bottom: calc(var(--nav-h) + env(safe-area-inset-bottom, 0px));
+      background: #143628; color: #fff; padding: 10px 14px;
+      display: none; align-items: center; justify-content: space-between; gap: 8px;
+      z-index: 45; box-shadow: 0 -2px 10px rgba(0,0,0,0.18);
+    }
+    .audio-dock.visible { display: flex; }
+    .audio-dock button {
+      min-height: 40px; padding: 6px 12px; border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.28); background: rgba(255,255,255,0.14);
+      color: #fff; font-weight: 700; font-size: 0.85rem; cursor: pointer;
+    }
+    .audio-dock button.play-main { background: #52b788; color: #0b2419; border: none; }
+
+    .english-box {
+      background: #fbfcfa; border: 1px solid var(--border); border-radius: 12px;
+      padding: 14px; font-size: 1.04em; line-height: 1.85; white-space: pre-line;
+    }
+    .blur-script { filter: blur(6px); user-select: none; transition: filter 0.2s; }
+
+    /* Highlighted Idioms inside Script & Reading */
+    .idiom-hl {
+      background: #fef3c7;
+      border-bottom: 2px solid #d97706;
+      color: #78350f;
+      font-weight: 700;
+      padding: 1px 4px;
+      border-radius: 5px;
+      cursor: pointer;
+      display: inline;
+    }
+    .idiom-hl:active { background: #fde68a; }
+
+    /* Ear-Training Player Card */
+    .ear-player {
+      background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 100%);
+      color: #fff;
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 14px;
+      box-shadow: 0 4px 12px rgba(27,67,50,0.18);
+    }
+    .ear-player .muted-light { color: #b7e4c7; font-size: 0.84rem; }
+    .ear-now-card {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.22);
+      border-radius: 12px;
+      padding: 12px;
+      margin: 10px 0;
+    }
+    .ear-controls {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 8px;
+    }
+    .ear-btn {
+      min-height: 42px; border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.3);
+      background: rgba(255,255,255,0.14);
+      color: #fff; font-weight: 700; font-size: 0.84rem; cursor: pointer;
+    }
+    .ear-btn.main { background: #74c69d; color: #081c15; border: none; }
+    .ear-btn.loop-on { background: #fcd34d; color: #451a03; border: none; }
+
+    /* Instant Recall Hidden Meaning Box */
+    .meaning-box {
+      margin: 6px 0;
+      padding: 6px 10px;
+      border-radius: 8px;
+      background: var(--surface-alt);
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .meaning-box.concealed {
+      background: #e2e8f0;
+      color: transparent;
+      user-select: none;
+      position: relative;
+    }
+    .meaning-box.concealed::after {
+      content: "👁 タップして日本語訳を表示";
+      position: absolute; left: 10px; top: 50%; transform: translateY(-50%);
+      color: #334155; font-size: 0.84rem; font-weight: 700;
+    }
+
+    .star-btn {
+      border: 1px solid var(--border); background: #fff;
+      border-radius: 10px; padding: 4px 9px; font-size: 1rem;
+      cursor: pointer; color: #94a3b8; line-height: 1.2;
+    }
+    .star-btn.starred {
+      color: var(--star); background: #fef3c7; border-color: #f59e0b;
+    }
+
+    /* Idiom Popup Drawer */
+    .idiom-drawer {
+      position: fixed; left: 12px; right: 12px;
+      bottom: calc(var(--nav-h) + env(safe-area-inset-bottom, 0px) + 56px);
+      max-width: 736px; margin: 0 auto;
+      background: #ffffff; border: 2px solid var(--primary);
+      border-radius: 16px; padding: 14px 16px;
+      box-shadow: 0 8px 28px rgba(0,0,0,0.24);
+      z-index: 80; display: none;
+    }
+    .idiom-drawer.open { display: block; }
+
+    .choice-btn {
+      width: 100%; text-align: left; padding: 12px 14px; margin-bottom: 8px;
+      border: 1.5px solid var(--border); border-radius: 12px; background: var(--surface);
+      font-size: 0.96em; font-weight: 600; cursor: pointer; color: var(--text);
+    }
+    .choice-btn.correct { background: var(--success-bg); border-color: var(--success); color: #14532d; }
+    .choice-btn.wrong { background: var(--danger-bg); border-color: var(--danger); color: #7f1d1d; }
+
+    input[type="text"], input[type="url"], textarea, select {
+      width: 100%; padding: 11px 12px; border: 1.5px solid var(--border);
+      border-radius: 10px; font-size: 1rem; font-family: inherit;
+      background: #fff; color: var(--text);
+    }
+    textarea { min-height: 82px; resize: vertical; }
+
+    .bottom-nav {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      height: calc(var(--nav-h) + env(safe-area-inset-bottom, 0px));
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+      background: var(--surface); border-top: 1px solid var(--border);
+      display: grid; grid-template-columns: repeat(5, 1fr);
+    }
+    .nav-btn {
+      border: none; background: none; color: var(--text-muted);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 2px; font-size: 0.72rem; font-weight: 700; cursor: pointer; padding: 4px 2px;
+    }
+    .nav-btn .ico { font-size: 1.25rem; line-height: 1.1; }
+    .nav-btn.active { color: var(--primary); }
+
+    .toast {
+      position: fixed; top: 68px; left: 50%; transform: translateX(-50%);
+      background: #1c2420; color: #fff; padding: 10px 18px; border-radius: 999px;
+      font-size: 0.86rem; font-weight: 700; z-index: 100;
+      opacity: 0; pointer-events: none; transition: opacity 0.25s;
+      max-width: 92vw; text-align: center;
+    }
+    .toast.show { opacity: 1; }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .stat-box {
+      background: var(--surface-alt); border-radius: 12px; padding: 10px; text-align: center;
+    }
+    .stat-num { font-size: 1.35em; font-weight: 800; color: var(--primary); }
+  </style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-title">
+    <span>TOEIC 900</span>
+    <span id="topLevelBadge" class="badge lv-0">耳鳴らし</span>
+  </div>
+  <div class="topbar-actions">
+    <button class="pill-btn" onclick="cycleFontSize()" title="文字サイズ切替">Aa</button>
+    <button id="syncStatusBtn" class="pill-btn unsynced" onclick="switchView('data')">同期・データ</button>
+  </div>
+</header>
+
+<div id="toast" class="toast"></div>
+
+<!-- TAPPABLE IDIOM POPUP DRAWER -->
+<div id="idiomDrawer" class="idiom-drawer">
+  <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px;">
+    <div>
+      <strong id="drawerTerm" style="font-size:1.15em; color:var(--primary);">term</strong>
+      <span id="drawerMeta" class="muted" style="margin-left:6px;"></span>
+    </div>
+    <button class="btn btn-sm btn-secondary" onclick="closeIdiomDrawer()">✕ 閉じる</button>
+  </div>
+  <div id="drawerMeaning" style="font-weight:700; margin:6px 0;"></div>
+  <div id="drawerExample" class="muted" style="font-style:italic; margin-bottom:10px;"></div>
+  <div class="grid-2">
+    <button class="btn btn-primary btn-sm" onclick="speakDrawerIdiom()">🔊 UK音声で反復再生</button>
+    <button id="drawerStarBtn" class="btn btn-secondary btn-sm" onclick="toggleDrawerStar()">★ 重点リストに追加</button>
+  </div>
+</div>
+
+<main class="container">
+  <!-- VIEW 1: TODAY / PROGRESSIVE ROADMAP -->
+  <section id="view-today" class="view active">
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h2>段階的レベルアップ計画（耳鳴らし → 900）</h2>
+          <div class="muted"><code>data/</code> フォルダ内の教材を自動読込中（全 <strong id="totalLessonsCount">0</strong> パック）</div>
+        </div>
+        <button class="btn btn-sm btn-secondary" onclick="reloadDataFolder()">再読込</button>
+      </div>
+
+      <div class="level-tabs">
+        <button class="lv-tab active" data-lv="all" onclick="setLevelFilter('all')">すべて</button>
+        <button class="lv-tab" data-lv="warmup" onclick="setLevelFilter('warmup')">耳鳴らし</button>
+        <button class="lv-tab" data-lv="800" onclick="setLevelFilter(800)">Lv.800</button>
+        <button class="lv-tab" data-lv="850" onclick="setLevelFilter(850)">Lv.850</button>
+        <button class="lv-tab" data-lv="900" onclick="setLevelFilter(900)">Lv.900</button>
+      </div>
+
+      <div id="lessonStrip" class="lesson-strip"></div>
+
+      <div id="currentLessonHeader" style="background:var(--surface-alt); padding:12px; border-radius:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
+          <span id="lessonStageText" class="badge lv-0">Stage 0</span>
+          <span id="lessonPartFocus" class="muted">耳鳴らし</span>
+        </div>
+        <h3 id="lessonTitleText" style="margin-top:6px;">Loading...</h3>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h2>本日の150分実戦メニュー</h2>
+          <div class="muted">完了した項目をタップして記録</div>
+        </div>
+        <div id="dayTimerDisplay" style="font-weight:800; color:var(--primary); font-variant-numeric:tabular-nums;">00:00</div>
+      </div>
+
+      <div id="dailyChecklist"></div>
+
+      <div class="grid-2" style="margin-top:10px;">
+        <button id="timerToggleBtn" class="btn btn-secondary" onclick="toggleStudyTimer()">タイマー開始</button>
+        <button class="btn btn-primary" onclick="markDayComplete()">本日の学習を完了</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>学習サマリー</h3>
+      <div class="grid-2" style="margin-top:8px;">
+        <div class="stat-box">
+          <div class="stat-num" id="statCompletedDays">0</div>
+          <div class="muted">完了パック数</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="statVocabCount">0</div>
+          <div class="muted">習得語彙・重点★数</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 2: LISTENING STUDIO -->
+  <section id="view-listen" class="view">
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <span id="listenLevelBadge" class="badge lv-0">耳鳴らし</span>
+          <h2 id="listenTitle" style="margin-top:4px;">Listening Training</h2>
+        </div>
+        <button class="btn btn-sm btn-secondary" onclick="toggleScriptBlur()" id="scriptBlurBtn">スクリプト隠す</button>
+      </div>
+      <p id="listenSummary" class="muted" style="margin-top:0;"></p>
+      <div class="muted" style="margin-bottom:8px;">💡 黄色ハイライトの重要イディオムをタップすると、その場で意味確認・UK音声再生・★登録ができます。</div>
+
+      <div id="listenScriptBox" class="english-box"></div>
+    </div>
+
+    <div class="card">
+      <h3>音の連結・弱音ポイント</h3>
+      <div id="phoneticNotesList"></div>
+    </div>
+
+    <div class="card">
+      <h3>聞き取れなかった原因の4分類ログ</h3>
+      <div class="muted" style="margin-bottom:8px;">毎日記録して弱点の傾向を可視化します</div>
+      <div class="grid-2">
+        <button class="btn btn-secondary" onclick="logListenCause('linking')">音の連結 (<span id="cause-linking">0</span>)</button>
+        <button class="btn btn-secondary" onclick="logListenCause('weak')">弱音・脱落 (<span id="cause-weak">0</span>)</button>
+        <button class="btn btn-secondary" onclick="logListenCause('vocab')">語彙・慣用句 (<span id="cause-vocab">0</span>)</button>
+        <button class="btn btn-secondary" onclick="logListenCause('speed')">処理速度不足 (<span id="cause-speed">0</span>)</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 3: READING & TOEIC DRILLS -->
+  <section id="view-read" class="view">
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <span id="readDocType" class="badge lv-0">ニュース読解</span>
+          <h2 id="readTitle" style="margin-top:4px;">Reading Passage</h2>
+        </div>
+        <button class="btn btn-sm btn-secondary" id="wpmBtn" onclick="toggleWpmTimer()">WPM計測開始</button>
+      </div>
+      <div id="wpmResult" class="muted" style="margin-bottom:8px;">目安：800点=140 WPM / 900点=175 WPM以上（ハイライト語句はタップ可能）</div>
+      <div id="readTextBox" class="english-box"></div>
+
+      <div style="margin-top:14px;">
+        <h3>3ポイント要約チェック（全訳しない訓練）</h3>
+        <div class="muted" style="margin-bottom:6px;">1. 何について？ / 2. 何を求めている・動きがある？ / 3. 重要な条件・結論は？</div>
+        <textarea id="user3Points" placeholder="英語または日本語で3点をメモ..."></textarea>
+        <div style="display:flex; gap:8px; margin-top:8px;">
+          <button class="btn btn-secondary btn-sm" onclick="toggleModel3Points()">模範3ポイント表示</button>
+        </div>
+        <div id="model3PointsBox" style="display:none; margin-top:10px; background:var(--primary-light); padding:12px; border-radius:10px;"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2>TOEIC形式 演習問題</h2>
+        <span id="quizScoreBadge" class="badge lv-850">0 / 0 正解</span>
+      </div>
+      <div id="quizContainer"></div>
+    </div>
+  </section>
+
+  <!-- VIEW 4: VOCABULARY & EAR-TRAINING PLAYER -->
+  <section id="view-vocab" class="view">
+    <!-- 1. EAR-TRAINING IDIOM LOOP PLAYER -->
+    <div class="ear-player">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+        <div>
+          <strong style="font-size:1.05rem;">🎧 耳勉・イディオム連続プレイヤー</strong>
+          <div class="muted-light">UK英語イディオム → 2秒間（想起）→ 日本語訳 → UK実例</div>
+        </div>
+        <select id="earScopeSelect" onchange="resetEarPlayer()" style="width:auto; padding:6px 10px; font-size:0.84rem; border-radius:10px;">
+          <option value="day">現在のDay（10語）</option>
+          <option value="starred">★ 重点プレイリスト</option>
+          <option value="due">本日の復習対象</option>
+          <option value="all">全登録語彙</option>
+        </select>
+      </div>
+
+      <div class="ear-now-card">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span id="earProgressText" class="muted-light">待機中 (0 / 0)</span>
+          <span id="earStepBadge" class="badge" style="background:rgba(255,255,255,0.2); color:#fff;">3拍子ループ</span>
+        </div>
+        <div id="earCurrentTerm" style="font-size:1.25rem; font-weight:800; margin:4px 0;">▶ 再生を押して耳鳴らし開始</div>
+        <div id="earCurrentMeaning" class="muted-light">画面を見ずにイヤホンで聞き流せます</div>
+      </div>
+
+      <div class="ear-controls">
+        <button class="ear-btn main" id="earPlayBtn" onclick="toggleEarPlayer()">▶ 連続再生</button>
+        <button class="ear-btn" onclick="stepEarPlayer(-1)">⏮ 前へ</button>
+        <button class="ear-btn" onclick="stepEarPlayer(1)">⏭ 次へ</button>
+        <button class="ear-btn loop-on" id="earLoopBtn" onclick="toggleEarLoop()">🔁 ループON</button>
+      </div>
+    </div>
+
+    <!-- 2. INSTANT RECALL & STARRED FILTER CONTROLS -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h2>現代英語・時事・IT語彙帳</h2>
+          <div class="muted">復習対象: <strong id="dueVocabCount">0</strong>語 / 重点★: <strong id="starredVocabCount">0</strong>語 / 総数: <strong id="totalVocabCount">0</strong>語</div>
+        </div>
+      </div>
+
+      <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:12px;">
+        <button class="btn btn-sm btn-secondary" id="recallToggleBtn" onclick="toggleRecallMode()">👁 意味隠し：瞬間リコール</button>
+        <button class="btn btn-sm btn-secondary" id="starFilterBtn" onclick="toggleStarFilter()">★ 重点のみ表示</button>
+        <button class="btn btn-sm btn-secondary" id="vocabModeBtn" onclick="toggleVocabMode()">復習対象のみ</button>
+        <button class="btn btn-sm btn-secondary" id="dayOnlyVocabBtn" onclick="toggleDayOnlyVocab()">現在のDayのみ</button>
+      </div>
+
+      <div id="vocabList"></div>
+    </div>
+  </section>
+
+  <!-- VIEW 5: DATA FOLDER MANAGER & MULTI-DEVICE SYNC -->
+  <section id="view-data" class="view">
+    <div class="card">
+      <h2>1. 学習データフォルダ管理（<code>data/</code>）</h2>
+      <p class="muted">
+        Cloudflare Pages の <code>data/</code> フォルダに <code>day_000_1.json</code>〜<code>day_000_10.json</code>（耳鳴らしニュース編）や <code>day_001.json</code>〜<code>day_060.json</code> を入れてデプロイすると自動読込されます。
+      </p>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
+        <button class="btn btn-primary btn-sm" onclick="copyAiDataPrompt(800)">Lv.800 生成プロンプトコピー</button>
+        <button class="btn btn-secondary btn-sm" onclick="copyAiDataPrompt(850)">Lv.850 生成プロンプトコピー</button>
+        <button class="btn btn-accent btn-sm" onclick="copyAiDataPrompt(900)">Lv.900 生成プロンプトコピー</button>
+      </div>
+      <div class="muted" style="margin-bottom:8px;">
+        ※ デプロイ前に端末内へ複数JSONファイルをまとめて一括仮追加することも可能です：
+      </div>
+      <input type="file" id="importLessonFile" accept=".json" multiple onchange="importMultipleLessonFiles(event)" />
+    </div>
+
+    <div class="card">
+      <h2>2. 複数デバイス進捗同期（Android ⇄ Mac）</h2>
+      <p class="muted">
+        Google Apps Script のウェブアプリURL（末尾 <code>/exec</code>）を登録すると、入力と同時に自動保存され、AndroidとMacで進捗をワンタップ同期できます（★重点リストも同期されます）。
+      </p>
+      <label class="muted" for="gasUrlInput">Google Apps Script URL</label>
+      <input type="url" id="gasUrlInput" placeholder="https://script.google.com/macros/s/.../exec" oninput="onGasUrlInput(this.value)" />
+      <div id="gasStatusText" class="muted" style="margin:6px 0 10px;">ステータス: 未設定</div>
+      <div class="grid-2">
+        <button class="btn btn-primary" onclick="pushToCloud()">登録（Driveへ保存）</button>
+        <button class="btn btn-secondary" onclick="pullFromCloud()">読込（Driveから復元）</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>バックアップ書き出し・復元</h3>
+      <div class="grid-2">
+        <button class="btn btn-secondary btn-sm" onclick="exportProgressJson()">JSONバックアップ保存</button>
+        <label class="btn btn-secondary btn-sm" style="margin:0;">
+          バックアップ読込
+          <input type="file" accept=".json" style="display:none;" onchange="importProgressJson(event)" />
+        </label>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- STICKY AUDIO BAR FOR LISTENING -->
+<div id="audioDock" class="audio-dock">
+  <button class="play-main" id="playPauseBtn" onclick="toggleSpeak()">▶ 再生</button>
+  <button onclick="stopSpeak()">■ 停止</button>
+  <button id="accentBtn" onclick="toggleAccent()">UK英語</button>
+  <button id="rateBtn" onclick="cycleRate()">1.0x</button>
+</div>
+
+<!-- BOTTOM NAVIGATION -->
+<nav class="bottom-nav">
+  <button class="nav-btn active" data-view="today" onclick="switchView('today')">
+    <span class="ico">📅</span><span>今日</span>
+  </button>
+  <button class="nav-btn" data-view="listen" onclick="switchView('listen')">
+    <span class="ico">🎧</span><span>聞く</span>
+  </button>
+  <button class="nav-btn" data-view="read" onclick="switchView('read')">
+    <span class="ico">📖</span><span>読解・演習</span>
+  </button>
+  <button class="nav-btn" data-view="vocab" onclick="switchView('vocab')">
+    <span class="ico">🗂️</span><span>語彙・耳勉</span>
+  </button>
+  <button class="nav-btn" data-view="data" onclick="switchView('data')">
+    <span class="ico">☁️</span><span>データ・同期</span>
+  </button>
+</nav>
+
+<script>
+  const STORAGE_KEY = 'toeic900_pwa_state_v1';
+  const GAS_URL_KEY = 'toeic900_pwa_gas_url_v1';
+  const CUSTOM_LESSONS_KEY = 'toeic900_pwa_custom_lessons_v1';
+
+  const DEFAULT_TASKS = [
+    '① リスニング集中訓練（45分：初見→照合→集中→シャドーイング→再テスト）',
+    '② リーディング実務・ニュース読解（35分：3ポイント要約・WPM計測）',
+    '③ 現代英語・時事・IT語彙＆耳勉ループ（25分：10表現＋★重点反復）',
+    '④ TOEIC形式の問題演習（30分：Part 2/5/6/7）',
+    '⑤ 復習・音読（15分：間違えた表現の再確認）'
+  ];
+
+  let allLessons = [];
+  let levelFilter = 'all';
+  let state = {
+    currentDay: 0.01,
+    fontSize: 'md',
+    dayProgress: {},
+    vocabState: {},
+    listenCauses: { linking: 0, weak: 0, vocab: 0, speed: 0 },
+    lastUpdated: null
+  };
+
+  let studyTimerSec = 0;
+  let studyTimerInterval = null;
+  let wpmStartTime = null;
+  let scriptBlurred = false;
+  let currentAccent = 'en-GB';
+  let currentRate = 1.0;
+
+  // Vocab & Recall filters
+  let recallHideMode = false;
+  let starOnlyFilter = false;
+  let vocabDueOnly = false;
+  let dayOnlyVocabFilter = false;
+  let activeDrawerKey = null;
+
+  // Ear-Training Player State
+  let earPlaying = false;
+  let earLoop = true;
+  let earIndex = 0;
+  let earTimerId = null;
+  let earRunToken = 0;
+
+  function formatDayTitle(pack) {
+    if (pack.dayLabel) return `Day ${pack.dayLabel}`;
+    if (pack.day < 1) {
+      const n = Math.round(pack.day * 100);
+      return `Day 000-${n}`;
+    }
+    return `Day ${pack.day}`;
+  }
+
+  function isWarmupPack(pack) {
+    return Number(pack.day) < 1;
+  }
+
+  function escapeHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function showToast(msg) {
+    const el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(el._t);
+    el._t = setTimeout(() => el.classList.remove('show'), 2600);
+  }
+
+  function loadLocalState() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+      if (saved) state = { ...state, ...saved };
+    } catch (e) {}
+    applyFontSize();
+
+    const savedUrl = localStorage.getItem(GAS_URL_KEY) || '';
+    const input = document.getElementById('gasUrlInput');
+    if (input) input.value = savedUrl;
+    updateGasStatusBadge(savedUrl);
+  }
+
+  function saveLocalState(autoPush = true) {
+    state.lastUpdated = new Date().toISOString();
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    if (autoPush && isValidGasUrl(localStorage.getItem(GAS_URL_KEY))) {
+      pushToCloud(true);
+    }
+  }
+
+  function applyFontSize() {
+    document.body.classList.remove('font-lg', 'font-xl');
+    if (state.fontSize === 'lg') document.body.classList.add('font-lg');
+    if (state.fontSize === 'xl') document.body.classList.add('font-xl');
+  }
+
+  function cycleFontSize() {
+    const order = ['md', 'lg', 'xl'];
+    const labels = { md: '標準', lg: '大', xl: '特大' };
+    state.fontSize = order[(order.indexOf(state.fontSize) + 1) % order.length];
+    applyFontSize();
+    saveLocalState(false);
+    showToast(`文字サイズ: ${labels[state.fontSize]}`);
+  }
+
+  async function loadDataFolder() {
+    const loadedMap = new Map();
+
+    try {
+      const res = await fetch('./data/catalog.json', { cache: 'no-store' });
+      if (res.ok) {
+        const catalog = await res.json();
+        for (const item of (catalog.lessons || [])) {
+          try {
+            const lRes = await fetch(`./data/${item.file}`, { cache: 'no-store' });
+            if (lRes.ok) {
+              const pack = await lRes.json();
+              loadedMap.set(Number(pack.day), pack);
+            }
+          } catch (e) {}
+        }
+      }
+    } catch (e) {}
+
+    for (let w = 1; w <= 20; w++) {
+      const wDay = Number((w / 100).toFixed(2));
+      if (loadedMap.has(wDay)) continue;
+      try {
+        const res = await fetch(`./data/day_000_${w}.json`, { cache: 'no-store' });
+        if (res.ok) {
+          const pack = await res.json();
+          loadedMap.set(Number(pack.day || wDay), pack);
+        } else {
+          break;
+        }
+      } catch (e) {
+        break;
+      }
+    }
+
+    let probeDay = 1;
+    let consecutiveMisses = 0;
+    while (probeDay <= 120 && consecutiveMisses < 2) {
+      if (loadedMap.has(probeDay)) {
+        probeDay++;
+        consecutiveMisses = 0;
+        continue;
+      }
+      const fname = `day_${String(probeDay).padStart(3, '0')}.json`;
+      try {
+        const res = await fetch(`./data/${fname}`, { cache: 'no-store' });
+        if (res.ok) {
+          const pack = await res.json();
+          loadedMap.set(Number(pack.day || probeDay), pack);
+          consecutiveMisses = 0;
+        } else {
+          consecutiveMisses++;
+        }
+      } catch (e) {
+        consecutiveMisses++;
+      }
+      probeDay++;
+    }
+
+    try {
+      const custom = JSON.parse(localStorage.getItem(CUSTOM_LESSONS_KEY) || '[]');
+      for (const pack of custom) {
+        loadedMap.set(Number(pack.day), pack);
+      }
+    } catch (e) {}
+
+    allLessons = Array.from(loadedMap.values()).sort((a, b) => Number(a.day) - Number(b.day));
+    document.getElementById('totalLessonsCount').textContent = allLessons.length;
+
+    if (allLessons.length > 0 && !loadedMap.has(Number(state.currentDay))) {
+      state.currentDay = allLessons[0].day;
+    }
+    syncVocabFromLessons();
+    renderAll();
+  }
+
+  function reloadDataFolder() {
+    loadDataFolder().then(() => showToast(`dataフォルダを再読込しました（全${allLessons.length}パック）`));
+  }
+
+  function syncVocabFromLessons() {
+    const todayStr = new Date().toISOString().slice(0, 10);
+    for (const pack of allLessons) {
+      for (const v of (pack.vocab || [])) {
+        const key = v.term.toLowerCase();
+        if (!state.vocabState[key]) {
+          state.vocabState[key] = {
+            ...v,
+            day: pack.day,
+            dayLabel: formatDayTitle(pack),
+            level: pack.level,
+            stage: 0,
+            starred: false,
+            nextReview: todayStr
+          };
+        } else {
+          state.vocabState[key].day = pack.day;
+          state.vocabState[key].dayLabel = formatDayTitle(pack);
+          state.vocabState[key].level = pack.level;
+        }
+      }
+    }
+  }
+
+  function setLevelFilter(lv) {
+    levelFilter = lv;
+    document.querySelectorAll('.lv-tab').forEach(btn => {
+      btn.classList.toggle('active', String(btn.dataset.lv) === String(lv));
+    });
+    const filtered = getFilteredLessons();
+    if (filtered.length > 0 && !filtered.some(l => Number(l.day) === Number(state.currentDay))) {
+      state.currentDay = filtered[0].day;
+    }
+    renderAll();
+  }
+
+  function getFilteredLessons() {
+    if (levelFilter === 'all') return allLessons;
+    if (levelFilter === 'warmup') return allLessons.filter(l => isWarmupPack(l));
+    return allLessons.filter(l => !isWarmupPack(l) && Number(l.level) === Number(levelFilter));
+  }
+
+  function getCurrentPack() {
+    return allLessons.find(l => Number(l.day) === Number(state.currentDay)) || allLessons[0] || null;
+  }
+
+  function selectDay(day) {
+    stopSpeak();
+    stopEarPlayer();
+    closeIdiomDrawer();
+    state.currentDay = Number(day);
+    saveLocalState(false);
+    renderAll();
+  }
+
+  // Highlight idioms in English text (both current pack vocab and global vocab)
+  function buildHighlightedHtml(rawText, pack) {
+    const safe = escapeHtml(rawText);
+    const candidateMap = new Map();
+    Object.values(state.vocabState).forEach(v => {
+      candidateMap.set(v.term.toLowerCase(), v);
+    });
+    (pack?.vocab || []).forEach(v => {
+      candidateMap.set(v.term.toLowerCase(), state.vocabState[v.term.toLowerCase()] || v);
+    });
+
+    // Sort longest phrases first so multi-word idioms match before single words
+    const entries = Array.from(candidateMap.values())
+      .filter(v => v.term && v.term.length >= 3 && !v.term.includes('('))
+      .sort((a, b) => b.term.length - a.term.length);
+
+    if (!entries.length) return safe;
+
+    // Build regex matching exact term or simple verb/noun inflection on first/last word
+    const patternParts = entries.map(v => {
+      const escaped = v.term.replace(/[.*+?^${}()|[\]\]/g, '\$&');
+      return escaped.replace(/\s+/g, '\s+');
+    });
+
+    const regex = new RegExp(`\b(${patternParts.join('|')})(?:s|es|ed|ing)?\b`, 'gi');
+    return safe.replace(regex, (match) => {
+      const lower = match.toLowerCase();
+      // Find best matching vocab entry
+      let matched = candidateMap.get(lower);
+      if (!matched) {
+        matched = entries.find(v => lower.startsWith(v.term.toLowerCase()));
+      }
+      if (!matched) return match;
+      const key = matched.term.toLowerCase().replace(/'/g, "\'");
+      return `<span class="idiom-hl" onclick="openIdiomDrawer('${key}')">${match}</span>`;
+    });
+  }
+
+  function openIdiomDrawer(key) {
+    const v = state.vocabState[key.toLowerCase()];
+    if (!v) return;
+    activeDrawerKey = key.toLowerCase();
+    document.getElementById('drawerTerm').textContent = v.term;
+    document.getElementById('drawerMeta').textContent = `${v.category || ''} · ${v.scene || ''}`;
+    document.getElementById('drawerMeaning').textContent = v.meaning;
+    document.getElementById('drawerExample').textContent = `"${v.example}"`;
+    updateDrawerStarBtn();
+    document.getElementById('idiomDrawer').classList.add('open');
+    speakSinglePhrase(v.term);
+  }
+
+  function closeIdiomDrawer() {
+    document.getElementById('idiomDrawer').classList.remove('open');
+    activeDrawerKey = null;
+  }
+
+  function updateDrawerStarBtn() {
+    if (!activeDrawerKey) return;
+    const v = state.vocabState[activeDrawerKey];
+    const btn = document.getElementById('drawerStarBtn');
+    if (v?.starred) {
+      btn.textContent = '★ 重点リスト登録済';
+      btn.className = 'btn btn-accent btn-sm';
+    } else {
+      btn.textContent = '☆ 重点リストに追加';
+      btn.className = 'btn btn-secondary btn-sm';
+    }
+  }
+
+  function toggleDrawerStar() {
+    if (!activeDrawerKey) return;
+    toggleVocabStar(activeDrawerKey);
+    updateDrawerStarBtn();
+  }
+
+  function speakDrawerIdiom() {
+    if (!activeDrawerKey) return;
+    const v = state.vocabState[activeDrawerKey];
+    if (!v) return;
+    stopEarPlayer();
+    speechSynthesis.cancel();
+    const u1 = new SpeechSynthesisUtterance(v.term);
+    u1.lang = 'en-GB';
+    u1.rate = 0.9;
+    const u2 = new SpeechSynthesisUtterance(v.example);
+    u2.lang = 'en-GB';
+    u2.rate = currentRate;
+    speechSynthesis.speak(u1);
+    speechSynthesis.speak(u2);
+  }
+
+  function speakSinglePhrase(text) {
+    if (earPlaying) return;
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'en-GB';
+    u.rate = 0.92;
+    speechSynthesis.speak(u);
+  }
+
+  function renderAll() {
+    renderLessonStrip();
+    const pack = getCurrentPack();
+    if (!pack) return;
+
+    const dTitle = formatDayTitle(pack);
+    const badgeCls = isWarmupPack(pack) ? 'lv-0' : `lv-${pack.level}`;
+    const badgeTxt = isWarmupPack(pack) ? `${dTitle} · 耳鳴らし` : `${dTitle} · Lv.${pack.level}`;
+
+    const topBadge = document.getElementById('topLevelBadge');
+    topBadge.textContent = badgeTxt;
+    topBadge.className = `badge ${badgeCls}`;
+
+    const stageEl = document.getElementById('lessonStageText');
+    stageEl.textContent = pack.stageLabel || `Lv.${pack.level}`;
+    stageEl.className = `badge ${badgeCls}`;
+    document.getElementById('lessonPartFocus').textContent = pack.partFocus || '';
+    document.getElementById('lessonTitleText').textContent = `${dTitle}: ${pack.title}`;
+
+    const pKey = String(pack.day);
+    const dp = state.dayProgress[pKey] || { checks: [false, false, false, false, false], completed: false, answers: {} };
+    const listEl = document.getElementById('dailyChecklist');
+    listEl.innerHTML = DEFAULT_TASKS.map((label, idx) => `
+      <div class="task-row ${dp.checks[idx] ? 'checked' : ''}">
+        <label class="task-left">
+          <input type="checkbox" ${dp.checks[idx] ? 'checked' : ''} onchange="toggleTaskCheck(${idx})" />
+          <span>${label}</span>
+        </label>
+      </div>
+    `).join('');
+
+    const completedCount = Object.values(state.dayProgress).filter(x => x.completed).length;
+    const starredCount = Object.values(state.vocabState).filter(x => x.starred).length;
+    document.getElementById('statCompletedDays').textContent = `${completedCount} / ${allLessons.length}`;
+    document.getElementById('statVocabCount').textContent = `${Object.keys(state.vocabState).length}（★${starredCount}）`;
+
+    const lBadge = document.getElementById('listenLevelBadge');
+    lBadge.textContent = `${isWarmupPack(pack) ? '耳鳴らし' : 'Lv.' + pack.level} · ${pack.listening.accent === 'en-GB' ? 'UK英語' : 'US英語'}`;
+    lBadge.className = `badge ${badgeCls}`;
+    document.getElementById('listenTitle').textContent = pack.listening.title;
+    document.getElementById('listenSummary').textContent = pack.listening.summaryJa;
+    const scriptBox = document.getElementById('listenScriptBox');
+    scriptBox.innerHTML = buildHighlightedHtml(pack.listening.script, pack);
+    scriptBox.classList.toggle('blur-script', scriptBlurred);
+
+    currentAccent = pack.listening.accent || 'en-GB';
+    document.getElementById('accentBtn').textContent = currentAccent === 'en-GB' ? 'UK英語' : 'US英語';
+
+    document.getElementById('phoneticNotesList').innerHTML = (pack.listening.phoneticNotes || []).map(n => `
+      <div style="padding:8px 0; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; gap:8px;">
+        <div><strong>${escapeHtml(n.phrase)}</strong><br><span class="muted">${escapeHtml(n.note)}</span></div>
+        <button class="btn btn-sm btn-secondary" onclick="speakSinglePhrase('${n.phrase.replace(/'/g, "\'")}')">🔊</button>
+      </div>
+    `).join('');
+
+    ['linking', 'weak', 'vocab', 'speed'].forEach(k => {
+      document.getElementById(`cause-${k}`).textContent = state.listenCauses[k] || 0;
+    });
+
+    const rBadge = document.getElementById('readDocType');
+    rBadge.textContent = `${isWarmupPack(pack) ? '耳鳴らし' : 'Lv.' + pack.level} · ${pack.reading.docType}`;
+    rBadge.className = `badge ${badgeCls}`;
+    document.getElementById('readTitle').textContent = pack.reading.title;
+    document.getElementById('readTextBox').innerHTML = buildHighlightedHtml(pack.reading.text, pack);
+    const m3 = pack.reading.model3Points;
+    document.getElementById('model3PointsBox').innerHTML = `
+      <div><strong>1. 概要:</strong> ${escapeHtml(m3.p1)}</div>
+      <div><strong>2. 要点・動き:</strong> ${escapeHtml(m3.p2)}</div>
+      <div><strong>3. 条件・結論:</strong> ${escapeHtml(m3.p3)}</div>
+    `;
+
+    renderQuiz(pack, dp);
+    renderVocab();
+    updateEarHeader();
+  }
+
+  function renderLessonStrip() {
+    const strip = document.getElementById('lessonStrip');
+    const filtered = getFilteredLessons();
+    strip.innerHTML = filtered.map(pack => {
+      const done = state.dayProgress[String(pack.day)]?.completed;
+      const dTitle = formatDayTitle(pack);
+      const pillCls = isWarmupPack(pack) ? 'lv-0' : `lv-${pack.level}`;
+      const pillTxt = isWarmupPack(pack) ? '時事' : pack.level;
+      return `
+        <button class="lesson-chip ${Number(pack.day) === Number(state.currentDay) ? 'active' : ''} ${done ? 'done' : ''}" onclick="selectDay(${pack.day})">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:4px;">
+            <strong style="font-size:0.86rem;">${dTitle}</strong>
+            <span class="badge ${pillCls}" style="padding:1px 6px; font-size:0.68rem;">${pillTxt}</span>
+          </div>
+          <div class="muted" style="font-size:0.74rem; margin-top:3px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
+            ${done ? '✅ 完了' : escapeHtml(pack.title)}
+          </div>
+        </button>
+      `;
+    }).join('');
+  }
+
+  function toggleTaskCheck(idx) {
+    const pack = getCurrentPack();
+    if (!pack) return;
+    const pKey = String(pack.day);
+    if (!state.dayProgress[pKey]) {
+      state.dayProgress[pKey] = { checks: [false, false, false, false, false], completed: false, answers: {} };
+    }
+    state.dayProgress[pKey].checks[idx] = !state.dayProgress[pKey].checks[idx];
+    saveLocalState(true);
+    renderAll();
+  }
+
+  function markDayComplete() {
+    const pack = getCurrentPack();
+    if (!pack) return;
+    const pKey = String(pack.day);
+    if (!state.dayProgress[pKey]) {
+      state.dayProgress[pKey] = { checks: [true, true, true, true, true], completed: true, answers: {} };
+    } else {
+      state.dayProgress[pKey].checks = [true, true, true, true, true];
+      state.dayProgress[pKey].completed = true;
+    }
+    saveLocalState(true);
+    renderAll();
+    showToast(`${formatDayTitle(pack)} を完了しました！`);
+  }
+
+  function toggleStudyTimer() {
+    const btn = document.getElementById('timerToggleBtn');
+    if (studyTimerInterval) {
+      clearInterval(studyTimerInterval);
+      studyTimerInterval = null;
+      btn.textContent = 'タイマー再開';
+    } else {
+      studyTimerInterval = setInterval(() => {
+        studyTimerSec++;
+        const m = String(Math.floor(studyTimerSec / 60)).padStart(2, '0');
+        const s = String(studyTimerSec % 60).padStart(2, '0');
+        document.getElementById('dayTimerDisplay').textContent = `${m}:${s}`;
+      }, 1000);
+      btn.textContent = '一時停止';
+    }
+  }
+
+  function toggleSpeak() {
+    const pack = getCurrentPack();
+    if (!pack) return;
+    stopEarPlayer();
+    if (speechSynthesis.speaking && !speechSynthesis.paused) {
+      speechSynthesis.pause();
+      document.getElementById('playPauseBtn').textContent = '▶ 再開';
+      return;
+    }
+    if (speechSynthesis.paused) {
+      speechSynthesis.resume();
+      document.getElementById('playPauseBtn').textContent = '⏸ 一時停止';
+      return;
+    }
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(pack.listening.script);
+    u.lang = currentAccent;
+    u.rate = currentRate;
+    u.onend = () => { document.getElementById('playPauseBtn').textContent = '▶ 再生'; };
+    speechSynthesis.speak(u);
+    document.getElementById('playPauseBtn').textContent = '⏸ 一時停止';
+  }
+
+  function stopSpeak() {
+    speechSynthesis.cancel();
+    const btn = document.getElementById('playPauseBtn');
+    if (btn) btn.textContent = '▶ 再生';
+  }
+
+  function toggleAccent() {
+    currentAccent = currentAccent === 'en-GB' ? 'en-US' : 'en-GB';
+    document.getElementById('accentBtn').textContent = currentAccent === 'en-GB' ? 'UK英語' : 'US英語';
+    if (speechSynthesis.speaking) { stopSpeak(); toggleSpeak(); }
+  }
+
+  function cycleRate() {
+    const rates = [0.85, 1.0, 1.15, 1.25];
+    currentRate = rates[(rates.indexOf(currentRate) + 1) % rates.length];
+    document.getElementById('rateBtn').textContent = `${currentRate}x`;
+    if (speechSynthesis.speaking) { stopSpeak(); toggleSpeak(); }
+  }
+
+  function toggleScriptBlur() {
+    scriptBlurred = !scriptBlurred;
+    document.getElementById('listenScriptBox').classList.toggle('blur-script', scriptBlurred);
+    document.getElementById('scriptBlurBtn').textContent = scriptBlurred ? 'スクリプト表示' : 'スクリプト隠す';
+  }
+
+  function logListenCause(key) {
+    state.listenCauses[key] = (state.listenCauses[key] || 0) + 1;
+    saveLocalState(true);
+    renderAll();
+    showToast('聞き取り原因を記録しました');
+  }
+
+  function toggleWpmTimer() {
+    const pack = getCurrentPack();
+    if (!pack) return;
+    const btn = document.getElementById('wpmBtn');
+    if (!wpmStartTime) {
+      wpmStartTime = Date.now();
+      btn.textContent = '読了（WPM計算）';
+      showToast('計測中... 読み終えたらもう一度タップ');
+    } else {
+      const sec = Math.max(1, (Date.now() - wpmStartTime) / 1000);
+      const words = pack.reading.text.trim().split(/\s+/).length;
+      const wpm = Math.round((words / sec) * 60);
+      wpmStartTime = null;
+      btn.textContent = 'WPM再計測';
+      document.getElementById('wpmResult').innerHTML = `結果: <strong>${wpm} WPM</strong>（${words}語 / ${Math.round(sec)}秒）`;
+    }
+  }
+
+  function toggleModel3Points() {
+    const box = document.getElementById('model3PointsBox');
+    box.style.display = box.style.display === 'none' ? 'block' : 'none';
+  }
+
+  function renderQuiz(pack, dp) {
+    const qs = pack.questions || [];
+    let correctCount = 0;
+    qs.forEach(q => {
+      if (dp.answers && dp.answers[q.id] === q.answerIndex) correctCount++;
+    });
+    document.getElementById('quizScoreBadge').textContent = `${correctCount} / ${qs.length} 正解`;
+
+    const badgeCls = isWarmupPack(pack) ? 'lv-0' : `lv-${pack.level}`;
+    document.getElementById('quizContainer').innerHTML = qs.map((q, idx) => {
+      const userAns = dp.answers ? dp.answers[q.id] : undefined;
+      const answered = userAns !== undefined;
+      return `
+        <div style="padding:12px 0; border-bottom:1px solid var(--border);">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+            <span class="badge ${badgeCls}">Q${idx + 1} · ${q.part}</span>
+            ${q.isAudio ? `<button class="btn btn-sm btn-secondary" onclick="speakPrompt('${q.prompt.replace(/'/g, "\'")}')">🔊 設問音声</button>` : ''}
+          </div>
+          <p style="font-weight:700; margin:6px 0 10px;">${q.isAudio && !answered ? '（音声を聞いて応答を選んでください）' : escapeHtml(q.prompt)}</p>
+          ${q.choices.map((c, cIdx) => {
+            let cls = 'choice-btn';
+            if (answered) {
+              if (cIdx === q.answerIndex) cls += ' correct';
+              else if (cIdx === userAns) cls += ' wrong';
+            }
+            return `<button class="${cls}" onclick="answerQuiz('${q.id}', ${cIdx})">${escapeHtml(c)}</button>`;
+          }).join('')}
+          ${answered ? `<div style="background:var(--surface-alt); padding:10px; border-radius:10px; font-size:0.9em; margin-top:6px;"><strong>解説:</strong> ${escapeHtml(q.explanation)}</div>` : ''}
+        </div>
+      `;
+    }).join('');
+  }
+
+  function speakPrompt(text) {
+    stopEarPlayer();
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = currentAccent;
+    speechSynthesis.speak(u);
+  }
+
+  function answerQuiz(qId, cIdx) {
+    const pack = getCurrentPack();
+    if (!pack) return;
+    const pKey = String(pack.day);
+    if (!state.dayProgress[pKey]) {
+      state.dayProgress[pKey] = { checks: [false, false, false, false, false], completed: false, answers: {} };
+    }
+    if (!state.dayProgress[pKey].answers) state.dayProgress[pKey].answers = {};
+    state.dayProgress[pKey].answers[qId] = cIdx;
+    saveLocalState(true);
+    renderAll();
+  }
+
+  // --- EAR-TRAINING 3-BEAT LOOP PLAYER ---
+  function getEarPlaylist() {
+    const scope = document.getElementById('earScopeSelect')?.value || 'day';
+    const todayStr = new Date().toISOString().slice(0, 10);
+    const items = Object.values(state.vocabState);
+    if (scope === 'day') {
+      const pack = getCurrentPack();
+      if (!pack) return [];
+      return (pack.vocab || []).map(v => state.vocabState[v.term.toLowerCase()] || v);
+    }
+    if (scope === 'starred') {
+      return items.filter(v => v.starred);
+    }
+    if (scope === 'due') {
+      return items.filter(v => (v.nextReview || todayStr) <= todayStr);
+    }
+    return items;
+  }
+
+  function updateEarHeader() {
+    const list = getEarPlaylist();
+    if (!list.length) {
+      document.getElementById('earProgressText').textContent = '対象語彙 0 語';
+      document.getElementById('earCurrentTerm').textContent = '対象の表現がありません';
+      document.getElementById('earCurrentMeaning').textContent = '★ボタンで重点表現を追加するか範囲を変更してください';
+      return;
+    }
+    if (earIndex >= list.length) earIndex = 0;
+    const cur = list[earIndex];
+    document.getElementById('earProgressText').textContent = `${earIndex + 1} / ${list.length} 語目`;
+    if (!earPlaying) {
+      document.getElementById('earCurrentTerm').textContent = cur.term;
+      document.getElementById('earCurrentMeaning').textContent = recallHideMode ? '（瞬間リコール中：再生すると意味を読み上げます）' : cur.meaning;
+    }
+  }
+
+  function resetEarPlayer() {
+    stopEarPlayer();
+    earIndex = 0;
+    updateEarHeader();
+  }
+
+  function toggleEarLoop() {
+    earLoop = !earLoop;
+    const btn = document.getElementById('earLoopBtn');
+    btn.textContent = earLoop ? '🔁 ループON' : '➡️ 1周のみ';
+    btn.classList.toggle('loop-on', earLoop);
+  }
+
+  function toggleEarPlayer() {
+    if (earPlaying) {
+      stopEarPlayer();
+    } else {
+      startEarPlayer();
+    }
+  }
+
+  function stopEarPlayer() {
+    earPlaying = false;
+    earRunToken++;
+    clearTimeout(earTimerId);
+    speechSynthesis.cancel();
+    const btn = document.getElementById('earPlayBtn');
+    if (btn) btn.textContent = '▶ 連続再生';
+    const badge = document.getElementById('earStepBadge');
+    if (badge) badge.textContent = '待機中';
+  }
+
+  function stepEarPlayer(delta) {
+    const list = getEarPlaylist();
+    if (!list.length) return;
+    earIndex = (earIndex + delta + list.length) % list.length;
+    if (earPlaying) {
+      earRunToken++;
+      clearTimeout(earTimerId);
+      speechSynthesis.cancel();
+      playEarItem(earRunToken);
+    } else {
+      updateEarHeader();
+    }
+  }
+
+  function startEarPlayer() {
+    const list = getEarPlaylist();
+    if (!list.length) {
+      showToast('再生対象の語彙がありません（★重点リストに表現を追加してください）');
+      return;
+    }
+    stopSpeak();
+    earPlaying = true;
+    earRunToken++;
+    document.getElementById('earPlayBtn').textContent = '⏸ 停止';
+    playEarItem(earRunToken);
+  }
+
+  function speakAsync(text, lang, rate, token) {
+    return new Promise(resolve => {
+      if (!earPlaying || token !== earRunToken) return resolve(false);
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = lang;
+      u.rate = rate;
+      u.onend = () => resolve(earPlaying && token === earRunToken);
+      u.onerror = () => resolve(earPlaying && token === earRunToken);
+      speechSynthesis.speak(u);
+    });
+  }
+
+  function waitAsync(ms, token) {
+    return new Promise(resolve => {
+      if (!earPlaying || token !== earRunToken) return resolve(false);
+      earTimerId = setTimeout(() => resolve(earPlaying && token === earRunToken), ms);
+    });
+  }
+
+  async function playEarItem(token) {
+    const list = getEarPlaylist();
+    if (!list.length || !earPlaying || token !== earRunToken) return;
+    if (earIndex >= list.length) earIndex = 0;
+
+    const item = list[earIndex];
+    document.getElementById('earProgressText').textContent = `${earIndex + 1} / ${list.length} 語目`;
+    document.getElementById('earCurrentTerm').textContent = item.term;
+
+    // Beat 1: UK English Idiom
+    document.getElementById('earStepBadge').textContent = '① UK英語発音';
+    document.getElementById('earCurrentMeaning').textContent = '意味を頭の中で思い浮かべてください...';
+    if (!(await speakAsync(item.term, 'en-GB', 0.9, token))) return;
+
+    // 2-second recall pause
+    document.getElementById('earStepBadge').textContent = '② 2秒想起ポーズ';
+    if (!(await waitAsync(2000, token))) return;
+
+    // Beat 2: Japanese Meaning
+    document.getElementById('earStepBadge').textContent = '③ 日本語訳';
+    document.getElementById('earCurrentMeaning').textContent = item.meaning;
+    const cleanJa = item.meaning.replace(/（.*?）/g, '');
+    if (!(await speakAsync(cleanJa, 'ja-JP', 1.05, token))) return;
+
+    if (!(await waitAsync(700, token))) return;
+
+    // Beat 3: UK English Example Sentence
+    document.getElementById('earStepBadge').textContent = '④ UK実例フレーズ';
+    document.getElementById('earCurrentMeaning').textContent = `${item.meaning} — "${item.example}"`;
+    if (!(await speakAsync(item.example, 'en-GB', currentRate, token))) return;
+
+    if (!(await waitAsync(1300, token))) return;
+
+    // Advance to next
+    if (earIndex + 1 < list.length) {
+      earIndex++;
+      playEarItem(token);
+    } else if (earLoop) {
+      earIndex = 0;
+      playEarItem(token);
+    } else {
+      stopEarPlayer();
+      showToast('耳勉プレイリスト1周完了しました！');
+    }
+  }
+
+  // --- VOCABULARY LIST, INSTANT RECALL & STARRED LIST ---
+  function toggleRecallMode() {
+    recallHideMode = !recallHideMode;
+    const btn = document.getElementById('recallToggleBtn');
+    btn.classList.toggle('btn-active-pill', recallHideMode);
+    btn.textContent = recallHideMode ? '👁 意味隠しON（タップで表示）' : '👁 意味隠し：瞬間リコール';
+    renderVocab();
+    updateEarHeader();
+  }
+
+  function toggleStarFilter() {
+    starOnlyFilter = !starOnlyFilter;
+    const btn = document.getElementById('starFilterBtn');
+    btn.classList.toggle('btn-active-pill', starOnlyFilter);
+    renderVocab();
+  }
+
+  function toggleVocabMode() {
+    vocabDueOnly = !vocabDueOnly;
+    const btn = document.getElementById('vocabModeBtn');
+    btn.classList.toggle('btn-active-pill', vocabDueOnly);
+    renderVocab();
+  }
+
+  function toggleDayOnlyVocab() {
+    dayOnlyVocabFilter = !dayOnlyVocabFilter;
+    const btn = document.getElementById('dayOnlyVocabBtn');
+    btn.classList.toggle('btn-active-pill', dayOnlyVocabFilter);
+    renderVocab();
+  }
+
+  function toggleVocabStar(key) {
+    const v = state.vocabState[key];
+    if (!v) return;
+    v.starred = !v.starred;
+    saveLocalState(true);
+    renderVocab();
+    const starredCount = Object.values(state.vocabState).filter(x => x.starred).length;
+    document.getElementById('statVocabCount').textContent = `${Object.keys(state.vocabState).length}（★${starredCount}）`;
+    showToast(v.starred ? `★「${v.term}」を重点リストに追加しました` : `「${v.term}」の★を解除しました`);
+  }
+
+  function revealSingleMeaning(el) {
+    el.classList.remove('concealed');
+  }
+
+  function renderVocab() {
+    const todayStr = new Date().toISOString().slice(0, 10);
+    const items = Object.values(state.vocabState);
+    const dueItems = items.filter(v => (v.nextReview || todayStr) <= todayStr);
+    const starredItems = items.filter(v => v.starred);
+
+    document.getElementById('dueVocabCount').textContent = dueItems.length;
+    document.getElementById('starredVocabCount').textContent = starredItems.length;
+    document.getElementById('totalVocabCount').textContent = items.length;
+
+    let list = items;
+    if (dayOnlyVocabFilter) {
+      const pack = getCurrentPack();
+      const dayTerms = new Set((pack?.vocab || []).map(x => x.term.toLowerCase()));
+      list = list.filter(v => dayTerms.has(v.term.toLowerCase()));
+    }
+    if (starOnlyFilter) {
+      list = list.filter(v => v.starred);
+    }
+    if (vocabDueOnly) {
+      list = list.filter(v => (v.nextReview || todayStr) <= todayStr);
+    }
+
+    if (!list.length) {
+      document.getElementById('vocabList').innerHTML = `<div class="muted" style="padding:16px 0;">該当する語彙がありません。フィルター条件を切り替えてください。</div>`;
+      return;
+    }
+
+    document.getElementById('vocabList').innerHTML = list.map(v => {
+      const key = v.term.toLowerCase();
+      const safeKey = key.replace(/'/g, "\'");
+      const isWu = Number(v.day) < 1;
+      return `
+        <div style="padding:12px 0; border-bottom:1px solid var(--border);">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap;">
+            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+              <button class="star-btn ${v.starred ? 'starred' : ''}" onclick="toggleVocabStar('${safeKey}')" title="重点リスト登録">${v.starred ? '★' : '☆'}</button>
+              <strong style="font-size:1.1em; color:var(--primary);">${escapeHtml(v.term)}</strong>
+              <button class="btn btn-sm btn-secondary" style="min-height:30px; padding:2px 8px;" onclick="speakSinglePhrase('${safeKey}')">🔊</button>
+              <span class="badge ${isWu ? 'lv-0' : 'lv-' + (v.level || 800)}">${isWu ? '時事' : 'Lv.' + (v.level || 800)}</span>
+            </div>
+            <button class="btn btn-sm btn-secondary" onclick="advanceVocab('${safeKey}')">復習済 (+${[1,3,7,14][Math.min(v.stage||0,3)]}日)</button>
+          </div>
+          <div class="meaning-box ${recallHideMode ? 'concealed' : ''}" onclick="revealSingleMeaning(this)">
+            ${escapeHtml(v.meaning)} <span class="muted">（${escapeHtml(v.category)} / ${escapeHtml(v.scene)}）</span>
+          </div>
+          <div class="muted" style="font-style:italic; display:flex; justify-content:space-between; align-items:center; gap:8px;">
+            <span>"${escapeHtml(v.example)}"</span>
+            <button class="btn btn-sm btn-secondary" style="min-height:28px; padding:2px 8px; flex-shrink:0;" onclick="speakSinglePhrase('${v.example.replace(/'/g, "\'")}')">🔊例文</button>
+          </div>
+        </div>
+      `;
+    }).join('');
+  }
+
+  function advanceVocab(key) {
+    const v = state.vocabState[key];
+    if (!v) return;
+    const intervals = [1, 3, 7, 14, 30];
+    const nextStage = Math.min((v.stage || 0) + 1, intervals.length - 1);
+    const d = new Date();
+    d.setDate(d.getDate() + intervals[nextStage]);
+    v.stage = nextStage;
+    v.nextReview = d.toISOString().slice(0, 10);
+    saveLocalState(true);
+    renderVocab();
+    showToast(`「${v.term}」の次回確認を${intervals[nextStage]}日後に設定しました`);
+  }
+
+  function switchView(viewName) {
+    document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+    document.getElementById(`view-${viewName}`).classList.add('active');
+    document.querySelectorAll('.nav-btn').forEach(b => {
+      b.classList.toggle('active', b.dataset.view === viewName);
+    });
+    document.getElementById('audioDock').classList.toggle('visible', viewName === 'listen');
+    closeIdiomDrawer();
+    window.scrollTo(0, 0);
+  }
+
+  function copyAiDataPrompt(targetLevel) {
+    const mainCount = allLessons.filter(l => !isWarmupPack(l)).length;
+    const nextDay = mainCount + 1;
+    const fname = `day_${String(nextDay).padStart(3, '0')}.json`;
+    const prompt = `あなたはTOEIC 900点突破専属トレーナーです。Cloudflare Pagesの data/ フォルダに保存する「${fname}」用のJSONデータのみを出力してください（コードブロックの中身だけ出力）。
+条件:
+- day: ${nextDay}
+- level: ${targetLevel}
+- テックニュース・経済ニュース・国際ビジネスの興味深い題材を使用
+- vocab配列には現代英語・時事・IT表現を10個含める
+- questions配列にはPart 4/5/7形式の問題を4問含める`;
+    navigator.clipboard.writeText(prompt).then(() => {
+      showToast(`Day ${nextDay}（Lv.${targetLevel}）生成プロンプトをコピーしました`);
+    });
+  }
+
+  async function importMultipleLessonFiles(event) {
+    const files = Array.from(event.target.files || []);
+    if (!files.length) return;
+    const custom = JSON.parse(localStorage.getItem(CUSTOM_LESSONS_KEY) || '[]');
+    let added = 0;
+    for (const file of files) {
+      try {
+        const text = await file.text();
+        const pack = JSON.parse(text);
+        if (pack.day !== undefined && pack.listening && pack.reading) {
+          const idx = custom.findIndex(x => Number(x.day) === Number(pack.day));
+          if (idx >= 0) custom[idx] = pack; else custom.push(pack);
+          added++;
+        }
+      } catch (err) {}
+    }
+    if (added > 0) {
+      localStorage.setItem(CUSTOM_LESSONS_KEY, JSON.stringify(custom));
+      await loadDataFolder();
+      showToast(`${added} ファイルの教材を一括追加しました`);
+    } else {
+      showToast('有効な教材JSONが見つかりませんでした');
+    }
+  }
+
+  function isValidGasUrl(url) {
+    return typeof url === 'string' && url.trim().startsWith('https://script.google.com/') && url.trim().endsWith('/exec');
+  }
+
+  function updateGasStatusBadge(url) {
+    const badge = document.getElementById('syncStatusBtn');
+    const statusText = document.getElementById('gasStatusText');
+    if (isValidGasUrl(url)) {
+      badge.textContent = 'Drive同期済';
+      badge.className = 'pill-btn synced';
+      if (statusText) statusText.textContent = 'ステータス: URL登録済み（自動同期有効）';
+    } else {
+      badge.textContent = '同期・データ';
+      badge.className = 'pill-btn unsynced';
+      if (statusText) statusText.textContent = url ? 'ステータス: 末尾が /exec のウェブアプリURLを入力してください' : 'ステータス: 未設定';
+    }
+  }
+
+  function onGasUrlInput(val) {
+    const trimmed = val.trim();
+    localStorage.setItem(GAS_URL_KEY, trimmed);
+    updateGasStatusBadge(trimmed);
+  }
+
+  async function pushToCloud(silent = false) {
+    const url = (localStorage.getItem(GAS_URL_KEY) || '').trim();
+    if (!isValidGasUrl(url)) {
+      if (!silent) showToast('先に末尾が /exec のGAS URLを入力してください');
+      return;
+    }
+    try {
+      const payload = JSON.stringify({ lastUpdated: state.lastUpdated || new Date().toISOString(), state });
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: payload
+      });
+      if (res.ok && !silent) showToast('Google Driveへ進捗を登録しました');
+    } catch (e) {
+      if (!silent) showToast('通信エラー：GASのアクセス権限（全員）を確認してください');
+    }
+  }
+
+  async function pullFromCloud() {
+    const url = (localStorage.getItem(GAS_URL_KEY) || '').trim();
+    if (!isValidGasUrl(url)) {
+      showToast('先に末尾が /exec のGAS URLを入力してください');
+      return;
+    }
+    try {
+      const res = await fetch(url);
+      const data = await res.json();
+      if (data.status === 'empty') {
+        showToast('Drive上にまだ保存データがありません');
+        return;
+      }
+      if (data.state) {
+        state = { ...state, ...data.state };
+        saveLocalState(false);
+        renderAll();
+        showToast('Google Driveから最新進捗を読み込みました');
+      }
+    } catch (e) {
+      showToast('読込エラー：URLとネットワークを確認してください');
+    }
+  }
+
+  function exportProgressJson() {
+    const blob = new Blob([JSON.stringify({ lastUpdated: new Date().toISOString(), state }, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `toeic900_progress_${new Date().toISOString().slice(0,10)}.json`;
+    a.click();
+  }
+
+  function importProgressJson(event) {
+    const file = event.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = (e) => {
+      try {
+        const parsed = JSON.parse(e.target.result);
+        if (parsed.state) {
+          state = { ...state, ...parsed.state };
+          saveLocalState(false);
+          renderAll();
+          showToast('バックアップから復元しました');
+        }
+      } catch (err) {
+        showToast('復元ファイルの形式が正しくありません');
+      }
+    };
+    reader.readAsText(file);
+  }
+
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    });
+  }
+
+  loadLocalState();
+  loadDataFolder();
+</script>
+</body>
+</html>

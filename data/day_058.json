@@ -1,0 +1,170 @@
+{
+  "day": 58,
+  "level": 900,
+  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+  "partFocus": "Part 2・6・7（雇用契約・競業避止義務と知的財産帰属）",
+  "title": "Executive Employment Agreement: Garden Leave & Non-Solicitation",
+  "listening": {
+    "title": "HR & Legal Sync: Handling a Senior Engineer's Resignation",
+    "accent": "en-GB",
+    "summaryJa": "人事部長と企業法務が、競合他社への転職を申し出たシニアAIアーキテクトの退職手続きについて、英国実務特有のガーデンリーブ（自宅待機有給期間）と顧客・社員引き抜き禁止条項の適用を確認する会話。",
+    "script": "Hi Hannah, our Principal AI Architect handed in his notice this morning and mentioned he's joining a rival cloud firm in London. Under his senior employment contract, he has a three-month notice period. Given his access to our upcoming Q3 product roadmap, Legal recommends placing him on garden leave effective Monday. That means we'll continue paying his full salary and benefits through May, while revoking system access immediately so he can't work for the competitor or solicit our staff during those ninety days.",
+    "phoneticNotes": [
+      {
+        "phrase": "handed in his notice",
+        "note": "hand in one's notice（退職届を提出する、英国ビジネス超頻出表現）。"
+      },
+      {
+        "phrase": "placing him on garden leave",
+        "note": "garden leave（ガーデンリーブ＝給与は全額支払いつつ出社・業務を停止させ競合への情報流出を防ぐ英国の退職実務）。"
+      },
+      {
+        "phrase": "revoking system access immediately",
+        "note": "社内システムへのアクセス権を即時剥奪する。"
+      },
+      {
+        "phrase": "solicit our staff",
+        "note": "solicit（引き抜く・勧誘する。non-solicitation＝引き抜き禁止条項）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（シニア雇用契約抜粋＋退職確認レター：Lv.900）",
+    "title": "Senior Employment Contract Clause 18 & Garden Leave Notice",
+    "text": "[Document 1: Senior Executive Employment Agreement – Clause 18]\n'18.1 Notice & Garden Leave: Either party may terminate employment upon three (3) months' written notice. During all or part of such notice period, the Company may place Employee on Garden Leave, during which Employee shall remain on full base salary and contractual benefits, shall not attend Company premises or access IT systems, and shall remain bound by duties of confidentiality and fidelity.\n18.2 Post-Termination Non-Solicitation: For a period of six (6) months following the Termination Date, Employee shall not directly or indirectly solicit any senior engineer or enterprise client with whom Employee had material dealings during the preceding twelve (12) months.'\n\n[Document 2: HR Resignation Acknowledgment Letter]\nTo: Dr. Arthur Pendelton, Principal AI Architect\nDate: February 15, 2027\nWe acknowledge receipt of your written resignation today. Your three-month notice period will run through May 15, 2027 (your official Termination Date). Effective Monday, February 17 at 09:00 GMT, you will be placed on Garden Leave for the remainder of your notice period.",
+    "model3Points": {
+      "p1": "退職届を提出したプリンシパルAIアーキテクトに対する3ヶ月間のガーデンリーブ適用と退職後引き抜き禁止条項の文書。",
+      "p2": "2月17日09:00 GMTよりITアクセス権を停止して5月15日の正式退職日まで有給自宅待機とし、その後6ヶ月間は引き抜き禁止義務を課すこと。",
+      "p3": "顧客・社員の引き抜き禁止期間（6ヶ月間）は退職通知日ではなく正式退職日（2027年5月15日）から起算される。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "hand in one's notice",
+      "meaning": "退職届を提出する（米国では give notice）",
+      "category": "ビジネス",
+      "scene": "英国人事・退職",
+      "example": "The senior architect handed in his notice this morning."
+    },
+    {
+      "term": "garden leave",
+      "meaning": "ガーデンリーブ（退職通知期間中に給与を支払いつつ出社・業務を停止させる制度）",
+      "category": "ビジネス",
+      "scene": "英国雇用実務",
+      "example": "Departing executives are typically placed on garden leave."
+    },
+    {
+      "term": "solicit",
+      "meaning": "（顧客・社員を）勧誘する・引き抜く",
+      "category": "ビジネス",
+      "scene": "雇用契約・営業",
+      "example": "The contract bars former staff from soliciting key clients."
+    },
+    {
+      "term": "premises",
+      "meaning": "（企業の）敷地・建物・事業所（常に複数形扱い）",
+      "category": "ビジネス",
+      "scene": "施設・法務",
+      "example": "Employees on garden leave may not enter company premises."
+    },
+    {
+      "term": "fidelity",
+      "meaning": "誠実義務・忠実さ（duty of fidelity＝雇用契約上の誠実義務）",
+      "category": "ビジネス",
+      "scene": "英国労働法",
+      "example": "Duties of confidentiality and fidelity continue during garden leave."
+    },
+    {
+      "term": "dealings",
+      "meaning": "取引・交渉・関わり（material dealings＝実質的な取引関係）",
+      "category": "ビジネス",
+      "scene": "法務・営業",
+      "example": "Restrictions apply to clients with whom you had material dealings."
+    },
+    {
+      "term": "acknowledgment",
+      "meaning": "受領確認・承認",
+      "category": "ビジネス",
+      "scene": "人事・事務",
+      "example": "HR issued a formal acknowledgment of his resignation letter."
+    },
+    {
+      "term": "remainder",
+      "meaning": "残り・残余期間",
+      "category": "ビジネス",
+      "scene": "スケジュール・契約",
+      "example": "He will remain on full pay for the remainder of the notice period."
+    },
+    {
+      "term": "principal",
+      "meaning": "首席の・主要な（Principal Architect＝首席アーキテクト）",
+      "category": "IT・デジタル",
+      "scene": "役職・技術職",
+      "example": "Our Principal AI Architect designed the core inference engine."
+    },
+    {
+      "term": "post-termination",
+      "meaning": "契約終了後の・退職後の",
+      "category": "ビジネス",
+      "scene": "法務・人事",
+      "example": "Post-termination covenants protect trade secrets."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d58_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "What happens while the departing architect is on garden leave?",
+      "choices": [
+        "A) He receives his regular pay but cannot access company systems.",
+        "B) He trains his replacement at the London office.",
+        "C) He begins working part-time for the rival cloud firm."
+      ],
+      "answerIndex": 0,
+      "explanation": "continue paying his full salary and benefits through May, while revoking system access immediately と一致する A が正解です。"
+    },
+    {
+      "id": "d58_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "All visitors must sign in at the reception desk and wear an identification badge while on company _______.",
+      "choices": [
+        "A) premises",
+        "B) margins",
+        "C) remedies",
+        "D) tariffs"
+      ],
+      "answerIndex": 0,
+      "explanation": "会社の敷地・建物内（on company premises）にいる間という定番コロケーションです。"
+    },
+    {
+      "id": "d58_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "After twenty years with the publishing house, the senior editor _______ her notice last Friday to pursue independent writing.",
+      "choices": [
+        "A) handed in",
+        "B) gave away",
+        "C) broke out",
+        "D) fell behind"
+      ],
+      "answerIndex": 0,
+      "explanation": "先週金曜に退職届を提出した（handed in her notice）が正解です。"
+    },
+    {
+      "id": "d58_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, until when is Dr. Pendelton prohibited from recruiting Thames Global engineers?",
+      "choices": [
+        "A) November 15, 2027.",
+        "B) August 15, 2027.",
+        "C) May 15, 2027.",
+        "D) February 17, 2027."
+      ],
+      "answerIndex": 0,
+      "explanation": "文書2の正式退職日（2027年5月15日）＋文書1の退職後6ヶ月間の引き抜き禁止期間 ＝ 2027年11月15日 を導く900点問題です。"
+    }
+  ]
+}

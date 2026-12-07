@@ -1,0 +1,171 @@
+{
+  "day": 0.1,
+  "dayLabel": "000-10",
+  "level": 800,
+  "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+  "partFocus": "耳鳴らし 10/10 · バイオテックAI創薬と医療生産性",
+  "title": "AI-Driven Drug Discovery & Pharmaceutical R&D Productivity",
+  "listening": {
+    "title": "Health & Economy Report: How AI Speeds Up Early Drug Screening",
+    "accent": "en-US",
+    "summaryJa": "製薬大手とAIバイオスタートアップの提携により、従来数年かかっていた新薬候補分子の探索（preclinical screening）が数ヶ月に短縮され、R&D投資効率が改善しつつあるテック・経済ニュース。",
+    "script": "Bringing a new prescription medicine to market has historically taken more than a decade and cost over two billion dollars, with nearly ninety percent of candidates failing in clinical trials. Now, pharmaceutical companies are teaming up with AI biotech startups to screen billions of molecular structures in weeks rather than years. By predicting how proteins fold and bind before synthesis even begins, AI models help researchers weed out toxic or ineffective compounds early. While human clinical trials remain strictly regulated and time-consuming, analysts say faster preclinical discovery could dramatically boost pharmaceutical R&D returns.",
+    "phoneticNotes": [
+      {
+        "phrase": "teaming up with AI biotech startups",
+        "note": "team up with（〜と提携する・タッグを組む）。"
+      },
+      {
+        "phrase": "weed out toxic or ineffective compounds",
+        "note": "weed out（不要・不良なものを初期段階で取り除く・淘汰する）。"
+      },
+      {
+        "phrase": "strictly regulated and time-consuming",
+        "note": "time-consuming（時間がかかる）。"
+      },
+      {
+        "phrase": "pharmaceutical R&D returns",
+        "note": "製薬業界の研究開発投資収益率。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "バイオテック・医療経済ニュース（耳鳴らし総仕上げ）",
+    "title": "Pharmaceutical Giants Expand AI Research Partnerships in London and Boston",
+    "text": "CAMBRIDGE, UK — Major pharmaceutical groups are expanding research hubs near leading university AI clusters in Cambridge, London, and Boston as machine-learning tools reshape early-stage drug discovery.\n\nInstead of relying solely on trial-and-error laboratory testing, computational biologists now use generative models to design targeted antibodies and small-molecule therapies tailored to specific genetic markers. Several AI-designed drug candidates have already entered Phase II human clinical trials.\n\nHealthcare economists note that even a 15% improvement in clinical trial success rates could save billions in wasted development spend and accelerate treatments for chronic age-related conditions.",
+    "model3Points": {
+      "p1": "大手製薬企業がケンブリッジ・ロンドン・ボストンのAI研究拠点と提携し、AI創薬の導入を拡大しているテック・経済ニュース。",
+      "p2": "従来の試行錯誤型実験だけでなく、生成AIで特定の遺伝子マーカーに適合する抗体や低分子治療薬を設計し、すでに第2相臨床試験に進む候補も出ている。",
+      "p3": "臨床試験の成功率が15%改善するだけでも数十億ドルの開発費無駄が省け、加齢性慢性疾患の治療薬実用化が早まる見通し。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "team up with",
+      "meaning": "〜と提携する・協力して取り組む",
+      "category": "ビジネス",
+      "scene": "アライアンス・事業開発",
+      "example": "Global drugmakers are teaming up with AI biotech firms."
+    },
+    {
+      "term": "weed out",
+      "meaning": "（不良品・不適格な候補を）取り除く・選別して排除する",
+      "category": "ビジネス",
+      "scene": "品質・採用・R&D",
+      "example": "AI simulations weed out toxic compounds before lab synthesis."
+    },
+    {
+      "term": "clinical trial",
+      "meaning": "臨床試験・治験",
+      "category": "ビジネス",
+      "scene": "製薬・医療経済",
+      "example": "Several AI-designed therapies have entered Phase II clinical trials."
+    },
+    {
+      "term": "preclinical",
+      "meaning": "前臨床の（動物・細胞・コンピュータ検証段階の）",
+      "category": "IT・デジタル",
+      "scene": "バイオ・創薬",
+      "example": "Machine learning compresses preclinical screening timelines."
+    },
+    {
+      "term": "compound",
+      "meaning": "化合物（動詞：悪化させる・複利で増やす）",
+      "category": "ビジネス",
+      "scene": "化学・製薬",
+      "example": "Researchers screened millions of candidate chemical compounds."
+    },
+    {
+      "term": "trial and error",
+      "meaning": "試行錯誤",
+      "category": "日常会話",
+      "scene": "開発・問題解決",
+      "example": "Computational modeling reduces costly laboratory trial and error."
+    },
+    {
+      "term": "chronic",
+      "meaning": "慢性の・長期にわたる",
+      "category": "ビジネス",
+      "scene": "医療・社会保障",
+      "example": "New therapies target chronic age-related medical conditions."
+    },
+    {
+      "term": "time-consuming",
+      "meaning": "時間のかかる・手間のかかる",
+      "category": "日常会話",
+      "scene": "業務評価",
+      "example": "Multi-year human trials remain rigorous and time-consuming."
+    },
+    {
+      "term": "biotech",
+      "meaning": "バイオテクノロジー（企業）",
+      "category": "IT・デジタル",
+      "scene": "産業・投資",
+      "example": "Cambridge is Europe's premier hub for AI and biotech startups."
+    },
+    {
+      "term": "protein",
+      "meaning": "タンパク質",
+      "category": "ビジネス",
+      "scene": "科学・ヘルスケア",
+      "example": "AI accurately predicts three-dimensional protein structures."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d010_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "How does AI help researchers in the early stages of drug development?",
+      "choices": [
+        "A) By identifying harmful or ineffective molecules before lab synthesis.",
+        "B) By replacing human clinical trials with computer simulations.",
+        "C) By lowering government regulatory standards for new medicines."
+      ],
+      "answerIndex": 0,
+      "explanation": "help researchers weed out toxic or ineffective compounds early と一致する A が正解です。"
+    },
+    {
+      "id": "d010_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The regional railway operator _______ a European ticketing software firm to modernize mobile seat reservations.",
+      "choices": [
+        "A) teamed up with",
+        "B) gave in to",
+        "C) fell behind",
+        "D) looked down on"
+      ],
+      "answerIndex": 0,
+      "explanation": "欧州のチケットソフト会社と提携した（teamed up with）が正解です。"
+    },
+    {
+      "id": "d010_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Automated quality sensors on the bottling line immediately _______ any containers with damaged seals.",
+      "choices": [
+        "A) weed out",
+        "B) carry over",
+        "C) sign off",
+        "D) bring forward"
+      ],
+      "answerIndex": 0,
+      "explanation": "密閉不良の容器を即座に取り除く（weed out）が文脈に適合します。"
+    },
+    {
+      "id": "d010_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "According to healthcare economists, what would result from a 15% increase in clinical trial success rates?",
+      "choices": [
+        "A) Billions of dollars in research spending would be saved.",
+        "B) All pharmaceutical R&D hubs would relocate to Boston.",
+        "C) Phase II human testing would no longer be necessary.",
+        "D) Drug development timelines would extend beyond a decade."
+      ],
+      "answerIndex": 0,
+      "explanation": "even a 15% improvement in clinical trial success rates could save billions in wasted development spend の言い換え A が正解です。"
+    }
+  ]
+}

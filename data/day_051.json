@@ -1,0 +1,170 @@
+{
+  "day": 51,
+  "level": 900,
+  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+  "partFocus": "Part 3・4（意図問題・株主総会および取締役会ガバナンス）",
+  "title": "Corporate Governance: Proxy Voting & Audit Committee Charter",
+  "listening": {
+    "title": "Company Secretary Briefing: Preparing for the Annual General Meeting",
+    "accent": "en-GB",
+    "summaryJa": "カンパニーセクレタリー（会社秘書役）が、年次株主総会（AGM）の招集通知発送期限と、議決権行使書（proxy forms）の集計手順について取締役会事務局へ指示する英国ビジネス音声。",
+    "script": "Good morning, everyone. Under our articles of association, notice of our Annual General Meeting must be dispatched to all registered shareholders at least twenty-one clear days prior to the meeting date. That means our printed proxy forms and annual report packets must go out no later than February 3. Please double-check that the registrar's digital voting portal is live on the same morning so institutional investors can cast their ballots electronically. As for the executive remuneration resolution, let's make sure the Audit Committee chair is prepared to field questions from the floor.",
+    "phoneticNotes": [
+      {
+        "phrase": "articles of association",
+        "note": "定款（英国会社法における定款。米国では bylaws）。"
+      },
+      {
+        "phrase": "twenty-one clear days",
+        "note": "clear days（発送日と当日を除いた丸21日間・法務用語）。"
+      },
+      {
+        "phrase": "cast their ballots electronically",
+        "note": "cast a ballot（投票する・議決権を行使する）。"
+      },
+      {
+        "phrase": "field questions from the floor",
+        "note": "field questions（質問をさばく・的確に答える）。the floor（会場の出席者）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（AGM準備タイムライン＋機関投資家からの質問状：Lv.900）",
+    "title": "Annual General Meeting (AGM) Schedule & Shareholder Inquiry",
+    "text": "[Document 1: Office of the Company Secretary – AGM Statutory Timetable]\nAGM Date: Thursday, February 25, 2027 at 11:00 GMT (Guildhall, London)\n- February 3: Latest date to dispatch Notice of AGM and Proxy Forms (21 clear days' statutory notice).\n- February 23 (11:00 GMT): Proxy voting deadline (48 hours prior to AGM start time).\n- February 25: Live AGM; Resolutions 1–6 voted by poll; Resolution 7 (Special Resolution on Share Buyback Authority) requires a 75% supermajority to pass.\n\n[Document 2: Inquiry from Albion Institutional Asset Management]\nFrom: Eleanor Vance, Stewardship Director\nTo: Company Secretary <cosec@thamesglobal.co.uk>\nDate: February 22\nSubject: AGM Proxy Submission & Resolution 7\n\nWe hold 4.2% of Thames Global's ordinary shares and intend to submit our electronic proxy votes tomorrow morning at 09:30 GMT. Could you confirm whether Resolution 7 passes with a simple 50% majority or requires a higher threshold?",
+    "model3Points": {
+      "p1": "2月25日開催の年次株主総会（AGM）法定スケジュールと、機関投資家（持株比率4.2%）からの議決権行使・第7号議案に関する照会。",
+      "p2": "2月23日11:00 GMTの締切までに電子投票を完了させ、第7号議案（自社株買い権限の特別決議）は75%以上の賛成が必要である旨回答すること。",
+      "p3": "投資家の投票予定時刻（2月23日09:30 GMT）は締切（11:00 GMT）の1時間半前であり期限内に有効受理される。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "field questions",
+      "meaning": "（会場や記者からの質問を）さばく・的確に応答する",
+      "category": "会議・交渉",
+      "scene": "株主総会・会見",
+      "example": "The committee chair will field questions from shareholders."
+    },
+    {
+      "term": "proxy",
+      "meaning": "代理人・議決権行使書（proxy vote＝委任状投票）",
+      "category": "ビジネス",
+      "scene": "株主総会・法務",
+      "example": "Institutional investors submitted electronic proxy votes."
+    },
+    {
+      "term": "remuneration",
+      "meaning": "報酬・役員報酬（英国ビジネス・コーポレートガバナンス頻出語）",
+      "category": "ビジネス",
+      "scene": "経営・人事",
+      "example": "Shareholders voted on the executive remuneration report."
+    },
+    {
+      "term": "resolution",
+      "meaning": "（総会・会議の）決議・議案（問題解決の意味も）",
+      "category": "ビジネス",
+      "scene": "取締役会・総会",
+      "example": "Special resolutions require a 75% supermajority to pass."
+    },
+    {
+      "term": "cast a ballot",
+      "meaning": "投票する・議決権を行使する",
+      "category": "ビジネス",
+      "scene": "選挙・総会",
+      "example": "Shareholders can cast their ballots via the online portal."
+    },
+    {
+      "term": "supermajority",
+      "meaning": "特別多数（過半数ではなく3分の2や75%以上の賛成）",
+      "category": "ビジネス",
+      "scene": "会社法・ガバナンス",
+      "example": "Amending the articles requires a 75% supermajority."
+    },
+    {
+      "term": "registrar",
+      "meaning": "株主名簿管理人・登録官",
+      "category": "ビジネス",
+      "scene": "株式・法務",
+      "example": "The share registrar manages the digital voting platform."
+    },
+    {
+      "term": "articles of association",
+      "meaning": "定款（英国会社法における基本定款）",
+      "category": "ビジネス",
+      "scene": "英国法務",
+      "example": "Notice periods are defined in our articles of association."
+    },
+    {
+      "term": "stewardship",
+      "meaning": "スチュワードシップ（機関投資家の受託者責任・企業との対話）",
+      "category": "ビジネス",
+      "scene": "金融・ESG",
+      "example": "The stewardship director reviewed all governance resolutions."
+    },
+    {
+      "term": "poll",
+      "meaning": "（総会での持株数に応じた）正式投票・世論調査",
+      "category": "ビジネス",
+      "scene": "総会・調査",
+      "example": "All AGM resolutions are decided by a formal poll."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d51_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "What does the speaker say the Audit Committee chair should be ready to do?",
+      "choices": [
+        "A) Answer inquiries from attendees during the meeting.",
+        "B) Mail printed annual reports to institutional investors.",
+        "C) Certify the company's articles of association."
+      ],
+      "answerIndex": 0,
+      "explanation": "prepared to field questions from the floor と一致する A が正解です。"
+    },
+    {
+      "id": "d51_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "During the press briefing, the chief financial officer smoothly _______ several complex questions regarding overseas tax credits.",
+      "choices": [
+        "A) fielded",
+        "B) waived",
+        "C) elapsed",
+        "D) incurred"
+      ],
+      "answerIndex": 0,
+      "explanation": "複雑な質問を巧みにさばいた・応答した（fielded）が正解です。"
+    },
+    {
+      "id": "d51_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Shareholders unable to attend the annual meeting in person may appoint a _______ to vote on their behalf.",
+      "choices": [
+        "A) proxy",
+        "B) tenure",
+        "C) surcharge",
+        "D) backlog"
+      ],
+      "answerIndex": 0,
+      "explanation": "代わりに投票する代理人（proxy）を指名できるという文脈に適合します。"
+    },
+    {
+      "id": "d51_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, what percentage of votes is required to approve Resolution 7?",
+      "choices": [
+        "A) At least 75%.",
+        "B) Over 50%.",
+        "C) Exactly 48%.",
+        "D) 100% unanimous approval."
+      ],
+      "answerIndex": 0,
+      "explanation": "文書1の 'Resolution 7 (Special Resolution on Share Buyback Authority) requires a 75% supermajority to pass' と一致する A が正解です。"
+    }
+  ]
+}

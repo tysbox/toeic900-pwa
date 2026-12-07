@@ -1,0 +1,170 @@
+{
+  "day": 47,
+  "level": 850,
+  "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+  "partFocus": "Part 2・5・7（国際カンファレンス出展・展示ブース運営）",
+  "title": "European Tech Expo Booth Logistics & Lead Capture",
+  "listening": {
+    "title": "Events Briefing: Preparing for the Berlin Cloud Expo",
+    "accent": "en-GB",
+    "summaryJa": "イベント運営マネージャーが、来月ベルリンで開催されるIT展示会（Cloud Expo）のブース設営搬入時間、バッジスキャナーの使い方、デモ端末のオフライン準備を確認する会話。",
+    "script": "Hi everyone, with the Berlin Cloud Expo just two weeks away, let's run through our booth logistics. Our display backdrop and demo kiosks are being shipped out from London this Friday so they clear customs well ahead of setup day. On Tuesday afternoon, Sarah and I will check in at the exhibition hall to oversee stand assembly and test the badge-scanning app. Remember that convention center Wi-Fi can be patchy during peak hours, so make sure all product demo videos are downloaded locally onto the tablets beforehand.",
+    "phoneticNotes": [
+      {
+        "phrase": "let's run through our booth",
+        "note": "run through（手順やリストをざっと確認する・リハーサルする）。"
+      },
+      {
+        "phrase": "well ahead of setup day",
+        "note": "well ahead of（〜よりずっと前に）。well-ahead-of が連結します。"
+      },
+      {
+        "phrase": "Wi-Fi can be patchy",
+        "note": "patchy（通信や品質がムラのある・途切れがちな、英国頻出形容詞）。"
+      },
+      {
+        "phrase": "downloaded locally onto",
+        "note": "downloaded-locally の d が重なり滑らかに発音されます。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "展示会スタッフ運営マニュアル（Lv.850 中長文）",
+    "title": "Berlin Cloud Expo (Booth #B-214) – Staff Shift & Lead Capture Guide",
+    "text": "To: Berlin Expo Booth Team\nFrom: Chloe Bennett, Field Marketing Manager\nSubject: Final Booth Briefing & Shift Roster – Berlin Cloud Expo (Jan 20–21)\n\nThank you for representing Thames Global at next week's Berlin Cloud Expo. Please review the operational details below:\n\n1. Setup & Badge Collection:\nExhibitor passes can be collected at the Messe Berlin South Entrance on Sunday, Jan 19 from 14:00 to 18:00. Booth assembly finishes at 17:00.\n\n2. Lead Scanning & Offline Readiness:\nInstall the 'ExpoLead Pro' scanner app on your company phone prior to departure. Because exhibition hall Wi-Fi is notoriously patchy, all interactive product demos on our booth tablets have been configured in local offline mode.\n\n3. Shift Handovers:\nBooth shifts run in 3-hour blocks. Please arrive 10 minutes early for your shift and tag every scanned visitor badge as 'Hot', 'Warm', or 'Partner' before syncing.",
+    "model3Points": {
+      "p1": "1月20〜21日開催のベルリン・クラウドエキスポ（ブースB-214）におけるスタッフシフト・来場者スキャン運営マニュアル。",
+      "p2": "出発前にスマホへExpoLead Proを入れ、シフト開始10分前に到着してスキャンしたバッジに3段階のタグ付けを行うこと。",
+      "p3": "会場Wi-Fiが不安定なため、ブース内タブレットのデモ動画はすべてローカルのオフラインモードで動作するよう設定済み。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "run through",
+      "meaning": "（計画・リスト・リハーサルを）ざっと確認する・通し練習する",
+      "category": "会議・交渉",
+      "scene": "準備・確認",
+      "example": "Let's run through the booth checklist before flying to Berlin."
+    },
+    {
+      "term": "patchy",
+      "meaning": "（通信・品質・成果が）ムラのある・途切れがちな",
+      "category": "IT・デジタル",
+      "scene": "ネットワーク・評価",
+      "example": "Conference hall Wi-Fi is notoriously patchy during peak hours."
+    },
+    {
+      "term": "well ahead of",
+      "meaning": "〜よりずっと前に・十分に余裕を持って",
+      "category": "ビジネス",
+      "scene": "スケジュール",
+      "example": "Display crates ship Friday, well ahead of setup day."
+    },
+    {
+      "term": "beforehand",
+      "meaning": "あらかじめ・事前に",
+      "category": "日常会話",
+      "scene": "準備",
+      "example": "Download all demo videos onto the tablets beforehand."
+    },
+    {
+      "term": "exhibitor",
+      "meaning": "出展者・展示企業",
+      "category": "ビジネス",
+      "scene": "展示会・イベント",
+      "example": "Exhibitor badges can be collected at the South Entrance."
+    },
+    {
+      "term": "stand / booth",
+      "meaning": "展示ブース（英国では exhibition stand とも言う）",
+      "category": "ビジネス",
+      "scene": "展示会",
+      "example": "Stand assembly will be completed by Sunday at 17:00."
+    },
+    {
+      "term": "notoriously",
+      "meaning": "悪名高く・よく知られている通り（ネガティブな文脈で頻出）",
+      "category": "ビジネス",
+      "scene": "状況説明",
+      "example": "Convention center internet connections are notoriously slow."
+    },
+    {
+      "term": "kiosk",
+      "meaning": "情報端末・小型展示ブース",
+      "category": "IT・デジタル",
+      "scene": "展示・店舗",
+      "example": "Two interactive demo kiosks were shipped from London."
+    },
+    {
+      "term": "backdrop",
+      "meaning": "背景幕・展示パネル（背景事情の意味も）",
+      "category": "ビジネス",
+      "scene": "イベント設営",
+      "example": "Our branded display backdrop arrives on Sunday morning."
+    },
+    {
+      "term": "clear customs",
+      "meaning": "通関手続きを完了する",
+      "category": "ビジネス",
+      "scene": "国際輸送",
+      "example": "Ship equipment early so it clears customs without delay."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d47_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "Why should demo videos be saved directly onto the tablets before the event?",
+      "choices": [
+        "A) Wireless internet at the venue can be unreliable.",
+        "B) Video streaming is prohibited by expo organizers.",
+        "C) The tablets do not have cellular data plans."
+      ],
+      "answerIndex": 0,
+      "explanation": "convention center Wi-Fi can be patchy during peak hours と一致する A が正解です。"
+    },
+    {
+      "id": "d47_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Before the keynote presentation begins, the moderator will _______ the event schedule with all panelists.",
+      "choices": [
+        "A) run through",
+        "B) give in to",
+        "C) break away from",
+        "D) look down on"
+      ],
+      "answerIndex": 0,
+      "explanation": "パネリスト全員とイベント進行表をざっと確認する（run through）が正解です。"
+    },
+    {
+      "id": "d47_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Because mobile reception in the underground tunnel is _______, drivers rely on offline GPS maps.",
+      "choices": [
+        "A) patchy",
+        "B) unanimous",
+        "C) complimentary",
+        "D) statutory"
+      ],
+      "answerIndex": 0,
+      "explanation": "携帯電波が途切れがち（patchy）であるという文脈に適合します。"
+    },
+    {
+      "id": "d47_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What are booth staff instructed to do after scanning a visitor's badge?",
+      "choices": [
+        "A) Categorize the lead using one of three priority labels.",
+        "B) Email the product brochure manually from their personal phone.",
+        "C) Escort the visitor immediately to the South Entrance.",
+        "D) Reset the tablet to online mode."
+      ],
+      "answerIndex": 0,
+      "explanation": "tag every scanned visitor badge as 'Hot', 'Warm', or 'Partner' before syncing の言い換え A が正解です。"
+    }
+  ]
+}

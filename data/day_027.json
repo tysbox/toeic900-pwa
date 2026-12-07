@@ -1,0 +1,170 @@
+{
+  "day": 27,
+  "level": 900,
+  "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+  "partFocus": "Part 3・4（国際会議・イベント中止と不可抗力交渉）",
+  "title": "Conference Venue Force Majeure & Deposit Rollover",
+  "listening": {
+    "title": "Events Negotiation: Rescheduling an Annual Summit",
+    "accent": "en-GB",
+    "summaryJa": "イベント責任者が、大規模な鉄道ストライキ予告を受けてロンドン開催の年次サミットを春へ延期し、会場ホテル側と違約金なしでデポジットを次回へ充当する交渉経過を報告する音声。",
+    "script": "Hi everyone, I've just come out of a negotiation with the events director at the Kensington Grand Hotel regarding next week's user summit. Given the nationwide rail strike announced for Thursday and Friday, nearly forty percent of our out-of-town speakers and attendees won't be able to reach central London. While the hotel initially cited their fourteen-day cancellation penalty, we invoked the transit-disruption clause in our venue contract. After some back-and-forth, they agreed to waive the cancellation fee and roll over our entire £25,000 deposit toward a rescheduled date in March, provided we lock in the new dates by this Friday.",
+    "phoneticNotes": [
+      {
+        "phrase": "come out of a negotiation",
+        "note": "「交渉を終えて出てきたところ」。come-out-of-a が連結します。"
+      },
+      {
+        "phrase": "out-of-town speakers",
+        "note": "out-of-town（地方・遠方から来る）。t がフラップTになります。"
+      },
+      {
+        "phrase": "invoked the transit-disruption clause",
+        "note": "invoke（契約条項や権利を行使・援用する）。"
+      },
+      {
+        "phrase": "After some back-and-forth",
+        "note": "back-and-forth（やり取り・押し問答・交渉）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（ホテル会場修正合意書＋社内告知ドラフト：Lv.900）",
+    "title": "Venue Addendum & Attendee Postponement Notice",
+    "text": "[Document 1: Kensington Grand Hotel – Event Date Modification Addendum]\nOriginal Event Date: December 12–13\nNew Confirmed Date: March 19–20\nDeposit Status: £25,000 initial deposit transferred in full without forfeiture, contingent upon signed addendum receipt by December 6 at 17:00 GMT.\nRevised Minimum F&B Spend: £18,000 (unchanged from original agreement; complimentary morning coffee station added for March 19).\n\n[Document 2: Draft Attendee Notification Email]\nSubject: Important Date Change: Thames Global Annual User Summit Moved to March 19–20\n\nDue to announced national rail disruptions affecting travel into London next week, we have made the proactive decision to postpone our Annual User Summit to March 19–20 at the Kensington Grand Hotel. Your existing registration automatically transfers to the March dates. If you are unable to attend in March, you may transfer your pass to a colleague at no cost or request a full ticket refund through December 20.",
+    "model3Points": {
+      "p1": "英国鉄道ストライキ予報に伴い、年次ユーザーサミットを12月12〜13日から3月19〜20日へ延期する会場合意書と参加者案内。",
+      "p2": "12月6日17時までに修正合意書へ署名返送すれば25,000ポンドのデポジットが全額繰り越され、参加者には12月20日まで全額返金または代理出席を認める。",
+      "p3": "会場側の飲食最低保証額（18,000ポンド）は据え置きで、3月19日朝の無料コーヒーステーションが追加特典として付与される。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "invoke",
+      "meaning": "（契約条項・法律・権利などを）発動する・援用する",
+      "category": "ビジネス",
+      "scene": "法務・交渉",
+      "example": "We invoked the transit-disruption clause in our venue contract."
+    },
+    {
+      "term": "back-and-forth",
+      "meaning": "（意見・交渉の）やり取り・応酬",
+      "category": "会議・交渉",
+      "scene": "交渉経過",
+      "example": "After some back-and-forth, the hotel waived the penalty."
+    },
+    {
+      "term": "forfeiture",
+      "meaning": "（デポジット・権利などの）没収・喪失",
+      "category": "ビジネス",
+      "scene": "契約・キャンセル",
+      "example": "The £25,000 deposit was transferred without forfeiture."
+    },
+    {
+      "term": "contingent upon",
+      "meaning": "〜を条件として・〜次第で",
+      "category": "ビジネス",
+      "scene": "契約条件",
+      "example": "The rollover is contingent upon signing the addendum by Friday."
+    },
+    {
+      "term": "addendum",
+      "meaning": "（契約書の）追加条項・付属書・補遺",
+      "category": "ビジネス",
+      "scene": "法務・契約",
+      "example": "Both parties signed the event date modification addendum."
+    },
+    {
+      "term": "waive",
+      "meaning": "（手数料・罰則・権利を）免除する・放棄する",
+      "category": "ビジネス",
+      "scene": "交渉・請求",
+      "example": "The venue agreed to waive the standard cancellation fee."
+    },
+    {
+      "term": "cite",
+      "meaning": "（根拠・条項・事例を）引き合いに出す・引用する",
+      "category": "ビジネス",
+      "scene": "議論・法務",
+      "example": "The hotel initially cited its fourteen-day cancellation policy."
+    },
+    {
+      "term": "nationwide",
+      "meaning": "全国的な・国全体の",
+      "category": "ビジネス",
+      "scene": "ニュース・物流",
+      "example": "A nationwide rail strike is scheduled for Thursday and Friday."
+    },
+    {
+      "term": "lock in",
+      "meaning": "（日程・価格・条件を）確定する・固定する",
+      "category": "ビジネス",
+      "scene": "契約・予約",
+      "example": "We must lock in the new March dates by Friday afternoon."
+    },
+    {
+      "term": "out-of-town",
+      "meaning": "市外・遠方から来る",
+      "category": "日常会話",
+      "scene": "イベント・出張",
+      "example": "Forty percent of out-of-town attendees faced train cancellations."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d27_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "How did Thames Global avoid paying a cancellation penalty to the hotel?",
+      "choices": [
+        "A) By applying a specific clause covering transportation delays.",
+        "B) By booking twice as many guest rooms for March.",
+        "C) By paying an extra £25,000 deposit."
+      ],
+      "answerIndex": 0,
+      "explanation": "invoked the transit-disruption clause in our venue contract と一致する A が正解です。"
+    },
+    {
+      "id": "d27_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Final approval of the international joint venture is _______ upon clearance from European competition regulators.",
+      "choices": [
+        "A) contingent",
+        "B) adjacent",
+        "C) proficient",
+        "D) redundant"
+      ],
+      "answerIndex": 0,
+      "explanation": "be contingent upon（〜を条件としている）は900点レベルの重要熟語です。"
+    },
+    {
+      "id": "d27_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Because the shipping delay was caused by severe weather, the buyer agreed to _______ the late-delivery penalty.",
+      "choices": [
+        "A) waive",
+        "B) incur",
+        "C) purge",
+        "D) vet"
+      ],
+      "answerIndex": 0,
+      "explanation": "遅延違約金を免除する（waive the penalty）が文脈に適合します。"
+    },
+    {
+      "id": "d27_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What new benefit did the Kensington Grand Hotel offer as part of the March rescheduling?",
+      "choices": [
+        "A) Free morning coffee service on the first day of the event.",
+        "B) A reduction in the minimum food and beverage requirement.",
+        "C) Full ticket refunds for speakers who cancel after December 20.",
+        "D) Complimentary airport transfers for out-of-town guests."
+      ],
+      "answerIndex": 0,
+      "explanation": "complimentary morning coffee station added for March 19 の言い換え A が正解です。"
+    }
+  ]
+}

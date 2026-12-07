@@ -1,0 +1,170 @@
+{
+  "day": 37,
+  "level": 800,
+  "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
+  "partFocus": "Part 2・5・7（顧客フィードバック収集・NPS調査メール）",
+  "title": "Post-Support Survey & Customer Experience Metrics",
+  "listening": {
+    "title": "Customer Success Sync: Improving Survey Response Rates",
+    "accent": "en-GB",
+    "summaryJa": "カスタマーエクスペリエンス担当者が、サポート完了後に送る満足度アンケートの回答率を上げるため、設問数を3問に絞りモバイル表示を最適化する改善案を話す会話。",
+    "script": "Let's take a quick look at our customer satisfaction survey metrics for November. Although our overall support rating stayed strong at four-point-seven out of five, the response rate dropped to twelve percent. When we looked into why, we noticed the survey link opened a ten-question form that took nearly five minutes to fill out on a mobile phone. Starting next week, we're trimming the survey down to three quick questions right inside the email body, which should make it much easier for busy clients to chime in.",
+    "phoneticNotes": [
+      {
+        "phrase": "looked into why",
+        "note": "look into（原因を調査する）。looked-into の t がつながります。"
+      },
+      {
+        "phrase": "trimming the survey down to",
+        "note": "trim down to（不要部分を削って〜まで減らす）。"
+      },
+      {
+        "phrase": "right inside the email body",
+        "note": "「まさにメール本文の中で」。"
+      },
+      {
+        "phrase": "chime in",
+        "note": "（会話や意見募集に）気軽に意見を加える・参加する。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "社内CX改善レポート（Lv.800 標準長）",
+    "title": "Customer Feedback Redesign: One-Click In-Email Ratings",
+    "text": "To: Customer Operations & Support Leads\nFrom: Maya Lin, Customer Experience Manager\nSubject: Launching Streamlined Post-Ticket Surveys Next Monday\n\nTo capture more representative feedback from our enterprise clients, we are replacing our legacy external survey form with a streamlined one-click rating widget embedded directly in ticket-closure emails.\n\nKey Changes:\n- Shorter Format: Reduced from 10 multiple-choice pages to 3 concise questions (Overall Satisfaction, Resolution Speed, and Optional Comment).\n- Higher Mobile Completion: Clients can tap a 1-to-5 star icon directly on their smartphone without opening a separate browser tab.\n- Automatic Alerting: Any rating of 2 stars or below immediately triggers a follow-up alert to the regional support team lead within 15 minutes.",
+    "model3Points": {
+      "p1": "サポート完了後の顧客アンケート回答率向上のため、外部フォームを廃止しメール内ワンクリック評価へ移行する案内。",
+      "p2": "設問を10問から3問へ短縮し、星2つ以下の低評価が付いた場合は15分以内に地域リーダーへ自動通知してフォローすること。",
+      "p3": "別ブラウザを開かずスマホメール画面から直接タップできるため、外出中の顧客でも回答しやすくなる。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "look into",
+      "meaning": "（原因・問題・事実を）調査する・調べる",
+      "category": "ビジネス",
+      "scene": "問題分析",
+      "example": "We looked into why the survey response rate dropped."
+    },
+    {
+      "term": "trim down",
+      "meaning": "（長さ・費用・人数を）削って減らす・簡素化する",
+      "category": "ビジネス",
+      "scene": "効率化・編集",
+      "example": "We trimmed the questionnaire down to three quick questions."
+    },
+    {
+      "term": "chime in",
+      "meaning": "（意見募集や議論に）気軽に意見を加える・口を挟む",
+      "category": "日常会話",
+      "scene": "会議・チャット",
+      "example": "Short forms encourage busy clients to chime in."
+    },
+    {
+      "term": "trigger",
+      "meaning": "（反応・通知・処理などを）引き起こす・作動させる",
+      "category": "IT・デジタル",
+      "scene": "自動化・アラート",
+      "example": "A low rating immediately triggers an alert to the team lead."
+    },
+    {
+      "term": "concise",
+      "meaning": "簡潔な・要領を得た",
+      "category": "ビジネス",
+      "scene": "文書・プレゼン",
+      "example": "Keep follow-up emails concise and easy to scan."
+    },
+    {
+      "term": "representative",
+      "meaning": "代表的な・全体を反映した（名詞：担当者）",
+      "category": "ビジネス",
+      "scene": "調査・営業",
+      "example": "Higher participation gives us more representative feedback."
+    },
+    {
+      "term": "ticket-closure",
+      "meaning": "問い合わせ対応完了・チケットクローズ時の",
+      "category": "IT・デジタル",
+      "scene": "カスタマーサポート",
+      "example": "The rating widget appears in ticket-closure emails."
+    },
+    {
+      "term": "optional",
+      "meaning": "任意の・必須ではない",
+      "category": "ビジネス",
+      "scene": "フォーム・契約",
+      "example": "The third question is an optional comment box."
+    },
+    {
+      "term": "rating",
+      "meaning": "評価・格付け・スコア",
+      "category": "ビジネス",
+      "scene": "顧客満足度",
+      "example": "Our support team maintained a 4.7 out of 5 rating."
+    },
+    {
+      "term": "capture",
+      "meaning": "（データ・意見・市場シェアを）捉える・取得する",
+      "category": "ビジネス",
+      "scene": "分析・マーケ",
+      "example": "In-email surveys capture real-time customer sentiment."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d37_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "Why did the survey response rate fall in November?",
+      "choices": [
+        "A) The form was too long to complete easily on mobile devices.",
+        "B) The survey link was broken for two weeks.",
+        "C) Clients were dissatisfied with support quality."
+      ],
+      "answerIndex": 0,
+      "explanation": "ten-question form that took nearly five minutes to fill out on a mobile phone と一致する A が正解です。"
+    },
+    {
+      "id": "d37_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Engineering is currently _______ the cause of the intermittent connection drop reported by Tokyo users.",
+      "choices": [
+        "A) looking into",
+        "B) giving up",
+        "C) turning out",
+        "D) putting away"
+      ],
+      "answerIndex": 0,
+      "explanation": "接続切断の原因を調査中（looking into）が正解です。"
+    },
+    {
+      "id": "d37_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Any unauthorized attempt to access the payroll server automatically _______ a security lockdown.",
+      "choices": [
+        "A) triggers",
+        "B) waives",
+        "C) compiles",
+        "D) subsides"
+      ],
+      "answerIndex": 0,
+      "explanation": "セキュリティロックダウンを作動させる・引き起こす（triggers）が文脈に適合します。"
+    },
+    {
+      "id": "d37_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What happens when a customer submits a 1-star or 2-star rating?",
+      "choices": [
+        "A) A regional team leader is notified within fifteen minutes.",
+        "B) The support ticket is permanently deleted.",
+        "C) The customer receives an automatic refund.",
+        "D) A ten-question follow-up form is mailed to their office."
+      ],
+      "answerIndex": 0,
+      "explanation": "Any rating of 2 stars or below immediately triggers a follow-up alert to the regional support team lead within 15 minutes の言い換え A が正解です。"
+    }
+  ]
+}

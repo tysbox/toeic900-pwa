@@ -1,0 +1,170 @@
+{
+  "day": 15,
+  "level": 850,
+  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+  "partFocus": "Part 3・7（顧客クレーム対応・SLA違反補償）",
+  "title": "Enterprise Client SLA Credit & Retention Call",
+  "listening": {
+    "title": "Account Review: Addressing Service Latency with a Key Client",
+    "accent": "en-GB",
+    "summaryJa": "アカウントマネージャーが重要顧客に対し、先月のAPI応答遅延について陳謝し、契約上のサービスクレジット（利用料減額）と専任技術サポートの割り当てを提案する会話。",
+    "script": "Thank you for making time for this call, Mr. Henderson. I want to address the API latency spikes your team experienced last Tuesday. First, please accept our sincere apologies for the disruption to your order-processing workflow. Although our engineers rolled out a permanent fix within four hours, the incident briefly dipped below our ninety-nine-point-nine-percent uptime guarantee. Accordingly, we are applying an automatic fifteen-percent service credit to your December invoice. In addition, we've assigned a dedicated solutions architect to review your integration setup next week at no charge, just to ensure everything runs seamlessly going forward.",
+    "phoneticNotes": [
+      {
+        "phrase": "making time for this call",
+        "note": "「お時間を割いていただく」。for が弱く短く発音されます。"
+      },
+      {
+        "phrase": "dipped below our",
+        "note": "「（基準を）下回った」。dipped-below の d が飲み込まれます。"
+      },
+      {
+        "phrase": "ninety-nine-point-nine-percent",
+        "note": "数値・パーセンテージの高速読み上げに耳を慣らすポイント。"
+      },
+      {
+        "phrase": "going forward",
+        "note": "「今後は・これから先」（現代ビジネス英語の定番句）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "顧客向け正式謝罪＋補償通知（Lv.850 中長文）",
+    "title": "Service Level Review & December Billing Credit – Account #TH-309",
+    "text": "Dear Mr. Henderson,\n\nFollowing our telephone discussion earlier today, I am writing to formally confirm the remedial measures Thames Global is taking regarding the API latency incident on November 19.\n\nRoot Cause & Resolution:\nAn unexpected surge in database queries caused response times to exceed 1,200 milliseconds between 10:15 and 13:45 GMT. Our infrastructure team isolated the bottleneck and deployed an automated load-balancing patch, fully restoring normal performance.\n\nAccount Compensation:\n1. SLA Service Credit: Because monthly availability fell to 99.78%—below our contractual 99.9% threshold—a 15% credit (£1,350) has been applied to your upcoming December invoice.\n2. Complimentary Architecture Review: Senior Solutions Architect Priya Nair will conduct a two-hour optimization session with your developers on November 28.\n\nWe value our partnership and remain committed to delivering reliable infrastructure going forward.",
+    "model3Points": {
+      "p1": "11月19日のAPI応答遅延（稼働率99.78%でSLA基準99.9%を下回った件）に対する原因報告と補償通知。",
+      "p2": "12月請求書への15%（1,350ポンド）クレジット適用と、11月28日の無料技術最適化セッションの実施。",
+      "p3": "遅延原因はデータベースクエリ急増だったが、負荷分散パッチ配備により既に完全復旧済み。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "going forward",
+      "meaning": "今後は・これから先は",
+      "category": "ビジネス",
+      "scene": "方針・挨拶",
+      "example": "We will monitor your API throughput closely going forward."
+    },
+    {
+      "term": "dip below",
+      "meaning": "（基準・水準を）わずかに下回る",
+      "category": "ビジネス",
+      "scene": "業績・SLA",
+      "example": "Monthly uptime briefly dipped below our 99.9% guarantee."
+    },
+    {
+      "term": "remedial",
+      "meaning": "是正の・改善のための・救済の",
+      "category": "ビジネス",
+      "scene": "障害・監査対応",
+      "example": "The letter outlines our remedial measures after the outage."
+    },
+    {
+      "term": "uptime",
+      "meaning": "（サーバーやシステムの）正常稼働時間・稼働率",
+      "category": "IT・デジタル",
+      "scene": "SLA・インフラ",
+      "example": "Our enterprise contract guarantees 99.9% monthly uptime."
+    },
+    {
+      "term": "isolate",
+      "meaning": "（原因・問題箇所を）特定して切り離す",
+      "category": "IT・デジタル",
+      "scene": "障害調査",
+      "example": "Engineers quickly isolated the database bottleneck."
+    },
+    {
+      "term": "load-balancing",
+      "meaning": "負荷分散（アクセスを複数サーバーに振り分けること）",
+      "category": "IT・デジタル",
+      "scene": "システム設計",
+      "example": "We deployed an automated load-balancing patch."
+    },
+    {
+      "term": "accordingly",
+      "meaning": "それに応じて・したがって",
+      "category": "ビジネス",
+      "scene": "論理接続",
+      "example": "Accordingly, a 15% credit has been applied to your bill."
+    },
+    {
+      "term": "seamlessly",
+      "meaning": "滞りなく・継ぎ目なくスムーズに",
+      "category": "IT・デジタル",
+      "scene": "システム連携",
+      "example": "We want to ensure your integration runs seamlessly."
+    },
+    {
+      "term": "dedicated",
+      "meaning": "専任の・専用の",
+      "category": "ビジネス",
+      "scene": "顧客サポート",
+      "example": "We assigned a dedicated solutions architect to your account."
+    },
+    {
+      "term": "disruption",
+      "meaning": "混乱・中断・支障",
+      "category": "ビジネス",
+      "scene": "障害・物流",
+      "example": "Please accept our apologies for the workflow disruption."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d15_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What are the speakers mainly discussing?",
+      "choices": [
+        "A) Compensation for a recent system slowdown.",
+        "B) Upgrading to a higher-tier subscription plan.",
+        "C) Canceling a software contract in December."
+      ],
+      "answerIndex": 0,
+      "explanation": "API遅延への謝罪と15%クレジット・無料技術レビューの提案を話しているため A が正解です。"
+    },
+    {
+      "id": "d15_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Customer satisfaction scores _______ slightly in August before rebounding strongly in the fourth quarter.",
+      "choices": [
+        "A) dipped",
+        "B) soared",
+        "C) merged",
+        "D) complied"
+      ],
+      "answerIndex": 0,
+      "explanation": "8月にわずかに低下した（dipped）が第4四半期に回復したという文脈に適合します。"
+    },
+    {
+      "id": "d15_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "To prevent future shipping delays, we will require dual supplier verification _______.",
+      "choices": [
+        "A) going forward",
+        "B) behind schedule",
+        "C) out of order",
+        "D) on the contrary"
+      ],
+      "answerIndex": 0,
+      "explanation": "「今後は（going forward）」二重のサプライヤー確認を義務付けるという現代ビジネス英語の定番表現です。"
+    },
+    {
+      "id": "d15_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Why did Mr. Henderson's company qualify for a £1,350 invoice reduction?",
+      "choices": [
+        "A) System availability fell short of the promised standard.",
+        "B) They agreed to extend their contract by two years.",
+        "C) Engineers took more than 24 hours to fix the issue.",
+        "D) They referred a new enterprise client to Thames Global."
+      ],
+      "answerIndex": 0,
+      "explanation": "availability fell to 99.78%—below our contractual 99.9% threshold の言い換え A が正解です。"
+    }
+  ]
+}

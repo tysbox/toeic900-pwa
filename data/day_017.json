@@ -1,0 +1,170 @@
+{
+  "day": 17,
+  "level": 850,
+  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+  "partFocus": "Part 2・5・7（予算超過対策・コスト見直し会議）",
+  "title": "Q4 Budget Review & Cloud Cost Optimization",
+  "listening": {
+    "title": "Finance Meeting: Trimming Cloud Storage Expenses",
+    "accent": "en-GB",
+    "summaryJa": "ITと財務の責任者が、クラウド利用料が予算を12%超過している原因を分析し、未使用テスト環境を閉鎖（wind down）してコストを削減する会話。",
+    "script": "Looking at our Q4 software spend, cloud infrastructure costs came in twelve percent over budget last month. Do we know what's driving that increase? Yes, we spun up several temporary test servers during the autumn migration, and a few departments forgot to shut them down afterward. On top of that, we're paying for fifty unused enterprise licenses. If we wind down those test environments this week and reassign the idle licenses, we can bring spending back in line before year-end. Let's put together a list of inactive accounts and share it with department heads by Thursday.",
+    "phoneticNotes": [
+      {
+        "phrase": "came in twelve percent over budget",
+        "note": "come in [数値]（結果として〜の数字になる）。came-in が連結します。"
+      },
+      {
+        "phrase": "spun up",
+        "note": "spin up（サーバーや仮想環境を素早く立ち上げる・現代IT頻出句動詞）。"
+      },
+      {
+        "phrase": "On top of that",
+        "note": "「それに加えて」。on-top-of が一息で読まれます。"
+      },
+      {
+        "phrase": "back in line",
+        "note": "「（予算や基準の）範囲内に戻す」。back-in-line が連結します。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "財務・IT合同コスト削減メモ（Lv.850 中長文）",
+    "title": "Action Plan: Q4 Cloud Infrastructure & License Audit",
+    "text": "To: All Department Heads\nFrom: Finance & Cloud Operations\nSubject: Q4 Software Spend Audit – Action Required by November 29\n\nDuring our monthly financial review, cloud hosting and SaaS subscription costs were found to be 12% above Q4 projections. To bring operating expenses back in line before the fiscal year closes, we are initiating a two-step optimization audit:\n\n1. Deactivating Idle Test Servers:\nAll temporary staging servers created prior to October 31 will be automatically wound down on Friday, November 29 at 18:00 GMT unless an extension tag ('KEEP-ACTIVE') is applied by the owning team.\n\n2. Reclaiming Unused SaaS Licenses:\nUser accounts showing zero login activity over the past 60 days will have their paid seats revoked and returned to the central license pool.\n\nPlease review the attached usage breakdown for your department and submit any exemption requests by Thursday afternoon.",
+    "model3Points": {
+      "p1": "Q4のクラウド・SaaS費用が予算を12%超過しているため、未使用サーバー停止と休眠ライセンス回収を行う通知。",
+      "p2": "11月28日（木）午後までに利用明細を確認し、継続利用が必要なサーバーには'KEEP-ACTIVE'タグを付けること。",
+      "p3": "10月31日以前作成のテストサーバーは11月29日18時に自動停止され、60日間未ログインの有料アカウントは回収される。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "wind down",
+      "meaning": "（事業・システム・活動を）段階的に縮小・終了する",
+      "category": "ビジネス",
+      "scene": "プロジェクト終了",
+      "example": "We will wind down unused test servers this Friday evening."
+    },
+    {
+      "term": "spin up",
+      "meaning": "（サーバー・クラウド環境を）素早く立ち上げる",
+      "category": "IT・デジタル",
+      "scene": "クラウド運用",
+      "example": "Engineers spun up temporary servers for autumn testing."
+    },
+    {
+      "term": "in line with",
+      "meaning": "〜と一致して・〜の範囲内に収まって",
+      "category": "ビジネス",
+      "scene": "予算・方針",
+      "example": "These cuts will bring spending back in line with our budget."
+    },
+    {
+      "term": "put together",
+      "meaning": "（資料・リスト・計画を）まとめる・作成する",
+      "category": "ビジネス",
+      "scene": "資料作成",
+      "example": "Let's put together a list of inactive user accounts."
+    },
+    {
+      "term": "idle",
+      "meaning": "稼働していない・未使用の・遊休の",
+      "category": "IT・デジタル",
+      "scene": "リソース管理",
+      "example": "We can reassign fifty idle software licenses."
+    },
+    {
+      "term": "revoke",
+      "meaning": "（権限・免許・ライセンスを）取り消す・回収する",
+      "category": "IT・デジタル",
+      "scene": "セキュリティ・管理",
+      "example": "Inactive accounts will have their paid seats revoked."
+    },
+    {
+      "term": "projection",
+      "meaning": "予測・見通し（特に財務・売上予測）",
+      "category": "ビジネス",
+      "scene": "財務・計画",
+      "example": "Hosting costs came in 12% above Q4 projections."
+    },
+    {
+      "term": "exemption",
+      "meaning": "免除・例外適用",
+      "category": "ビジネス",
+      "scene": "規定・申請",
+      "example": "Submit any exemption requests by Thursday afternoon."
+    },
+    {
+      "term": "staging",
+      "meaning": "（本番公開前の）検証環境・ステージング",
+      "category": "IT・デジタル",
+      "scene": "システム開発",
+      "example": "Temporary staging servers will be deactivated on Friday."
+    },
+    {
+      "term": "overhead",
+      "meaning": "（事業運営上の）間接費・諸経費",
+      "category": "ビジネス",
+      "scene": "経理・財務",
+      "example": "Reclaiming unused licenses reduces monthly IT overhead."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d17_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "Why did cloud infrastructure costs exceed last month's budget?",
+      "choices": [
+        "A) Temporary test servers were left running.",
+        "B) The vendor raised subscription prices by twelve percent.",
+        "C) Fifty new employees joined the company."
+      ],
+      "answerIndex": 0,
+      "explanation": "forgot to shut them down afterward（テストサーバーを消し忘れた）が原因であるため A が正解です。"
+    },
+    {
+      "id": "d17_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "After completing the pilot phase, the engineering team began to _______ operations at the temporary facility.",
+      "choices": [
+        "A) wind down",
+        "B) catch up",
+        "C) break out",
+        "D) look into"
+      ],
+      "answerIndex": 0,
+      "explanation": "一時施設の運用を終了・縮小する（wind down）が正解です。"
+    },
+    {
+      "id": "d17_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Access privileges for former contractors are automatically _______ on the final day of their agreement.",
+      "choices": [
+        "A) revoked",
+        "B) enclosed",
+        "C) compiled",
+        "D) endured"
+      ],
+      "answerIndex": 0,
+      "explanation": "アクセス権限が自動的に取り消される（revoked）が文脈に適合します。"
+    },
+    {
+      "id": "d17_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "How can a department prevent its staging server from being turned off on November 29?",
+      "choices": [
+        "A) By labeling the server with a specific retention tag.",
+        "B) By logging into the server at least once every 60 days.",
+        "C) By transferring the server to the Finance department.",
+        "D) By paying an additional hosting fee."
+      ],
+      "answerIndex": 0,
+      "explanation": "unless an extension tag ('KEEP-ACTIVE') is applied の言い換え A が正解です。"
+    }
+  ]
+}

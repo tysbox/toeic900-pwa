@@ -1,0 +1,170 @@
+{
+  "day": 39,
+  "level": 850,
+  "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+  "partFocus": "Part 3・7（パートナー企業との共同販促・予算折半交渉）",
+  "title": "Co-Marketing Campaign & Shared Lead Attribution",
+  "listening": {
+    "title": "Partner Sync: Splitting Costs for a Joint Executive Roundtable",
+    "accent": "en-GB",
+    "summaryJa": "アライアンス担当者とパートナー企業のマーケティング責任者が、ロンドンで開催する経営層向けラウンドテーブルの費用折半と、獲得見込み客（leads）の共有ルールを交渉する会話。",
+    "script": "Thanks for meeting to finalize our Q1 co-marketing plan, Sophie. We'd love to co-host an executive dinner roundtable in central London next February. Based on venue quotes, total costs should come out to around sixteen thousand pounds. If we split the bill fifty-fifty, we can invite twenty-five enterprise prospects each and share the full registration list afterward. That sounds fair, provided we agree upfront on how joint leads are routed to our sales teams so our reps don't step on each other's toes.",
+    "phoneticNotes": [
+      {
+        "phrase": "come out to around",
+        "note": "come out to（合計で〜の金額になる）。come-out-to が連結します。"
+      },
+      {
+        "phrase": "split the bill fifty-fifty",
+        "note": "「費用を折半する」。"
+      },
+      {
+        "phrase": "agree upfront on",
+        "note": "upfront（前もって・最初に）。"
+      },
+      {
+        "phrase": "step on each other's toes",
+        "note": "「お互いの縄張り・領分を侵す（営業担当が同じ顧客に重複アプローチする）」。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "共同マーケティング覚書（Lv.850 中長文）",
+    "title": "Joint Event Memorandum: London Executive Roundtable (Feb 18)",
+    "text": "Between: Thames Global Ltd. & CloudShield Security Inc.\nEvent Date: Thursday, February 18, 2027 (18:30–21:30 GMT)\nVenue: The Savoy Private Dining Suite, London\n\n1. Cost-Sharing Arrangement:\nTotal estimated event expenditure (£16,000, covering venue hire, catering, and audiovisual equipment) shall be split equally (50% / £8,000 per party). CloudShield will settle the venue invoice directly and bill Thames Global for its £8,000 share within 15 days of the event.\n\n2. Lead Routing & Conflict Prevention:\nEach partner may nominate up to 25 target accounts. To ensure sales representatives do not step on each other's toes during post-event follow-up, existing customers of either party remain exclusive to that vendor, while net-new prospects will be jointly worked by paired account executives.",
+    "model3Points": {
+      "p1": "2月18日ロンドン開催の共同エグゼクティブ・ラウンドテーブル（総予算16,000ポンドを折半）に関する覚書。",
+      "p2": "CloudShieldが会場費を一括支払い後15日以内にThames Globalへ半額（8,000ポンド）を請求し、各社最大25社を招待すること。",
+      "p3": "営業重複を防ぐため、既存顧客は各社専属とし、双方にとっての新規見込み客のみ両社担当者が共同でフォローする。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "step on someone's toes",
+      "meaning": "（人の）領分・権限を侵す・邪魔をする",
+      "category": "日常会話",
+      "scene": "部門間・営業調整",
+      "example": "Clear lead rules ensure sales reps don't step on each other's toes."
+    },
+    {
+      "term": "come out to",
+      "meaning": "（合計・計算結果が）〜になる",
+      "category": "ビジネス",
+      "scene": "見積もり・精算",
+      "example": "Total venue and catering costs come out to £16,000."
+    },
+    {
+      "term": "upfront",
+      "meaning": "前もって・最初に（形容詞：前払いの・率直な）",
+      "category": "ビジネス",
+      "scene": "交渉・契約",
+      "example": "Let's agree upfront on how leads will be distributed."
+    },
+    {
+      "term": "co-host",
+      "meaning": "共催する・共同で主催する",
+      "category": "ビジネス",
+      "scene": "イベント・連携",
+      "example": "Both firms will co-host an executive dinner in London."
+    },
+    {
+      "term": "prospect",
+      "meaning": "見込み客・有望な顧客候補（展望の意味も）",
+      "category": "ビジネス",
+      "scene": "営業・マーケ",
+      "example": "Each partner can invite twenty-five enterprise prospects."
+    },
+    {
+      "term": "nominate",
+      "meaning": "推薦する・指名する・候補に挙げる",
+      "category": "ビジネス",
+      "scene": "招待・人事",
+      "example": "Sales managers may nominate up to 25 target accounts."
+    },
+    {
+      "term": "settle",
+      "meaning": "（請求書・勘定を）精算する・支払う（紛争を解決する）",
+      "category": "ビジネス",
+      "scene": "経理・契約",
+      "example": "CloudShield will settle the hotel invoice directly."
+    },
+    {
+      "term": "expenditure",
+      "meaning": "支出・経費",
+      "category": "ビジネス",
+      "scene": "財務・予算",
+      "example": "Total event expenditure is capped at £16,000."
+    },
+    {
+      "term": "exclusive",
+      "meaning": "独占的な・専属の",
+      "category": "ビジネス",
+      "scene": "契約・営業",
+      "example": "Existing accounts remain exclusive to the incumbent vendor."
+    },
+    {
+      "term": "route",
+      "meaning": "（情報・問い合わせ・見込み客を適切な担当者へ）振り分ける・送る",
+      "category": "IT・デジタル",
+      "scene": "CRM・サポート",
+      "example": "New leads are automatically routed to regional reps."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d39_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What concern does Sophie raise about sharing the attendee list?",
+      "choices": [
+        "A) Sales representatives might contact the same prospects twice.",
+        "B) The venue cannot accommodate fifty guests.",
+        "C) Catering costs could exceed sixteen thousand pounds."
+      ],
+      "answerIndex": 0,
+      "explanation": "so our reps don't step on each other's toes（営業担当がお互いの領分を侵さないように）と一致する A が正解です。"
+    },
+    {
+      "id": "d39_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "When all shipping fees and import duties were included, the final invoice _______ slightly over four thousand euros.",
+      "choices": [
+        "A) came out to",
+        "B) gave in to",
+        "C) broke away from",
+        "D) looked up to"
+      ],
+      "answerIndex": 0,
+      "explanation": "最終請求額が合計4,000ユーロ強になった（came out to）が正解です。"
+    },
+    {
+      "id": "d39_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "All outstanding supplier invoices must be _______ prior to closing the quarterly accounting ledger.",
+      "choices": [
+        "A) settled",
+        "B) waived",
+        "C) elapsed",
+        "D) vacated"
+      ],
+      "answerIndex": 0,
+      "explanation": "未払いの仕入先請求書を精算・支払い完了する（settled）が文脈に適合します。"
+    },
+    {
+      "id": "d39_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "How will net-new prospects attending the February 18 dinner be handled afterward?",
+      "choices": [
+        "A) Representatives from both companies will collaborate on follow-up.",
+        "B) CloudShield will exclusively manage all new accounts.",
+        "C) Prospects will be assigned randomly by the hotel staff.",
+        "D) Neither company may contact them for thirty days."
+      ],
+      "answerIndex": 0,
+      "explanation": "net-new prospects will be jointly worked by paired account executives の言い換え A が正解です。"
+    }
+  ]
+}

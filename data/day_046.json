@@ -1,0 +1,170 @@
+{
+  "day": 46,
+  "level": 850,
+  "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+  "partFocus": "Part 3・6・7（社内データ分析・顧客解約率の要因特定）",
+  "title": "Customer Churn Analysis & Proactive Retention Outreach",
+  "listening": {
+    "title": "Analytics Review: Why Mid-Market Accounts Churn",
+    "accent": "en-US",
+    "summaryJa": "データアナリストとカスタマーサクセス責任者が、中堅顧客（mid-market）の解約率上昇データを分析し、契約後60日以内に主要機能を使わなかった顧客へ早期支援を行う施策を決める会話。",
+    "script": "I dug into our Q4 subscription renewal numbers, and one pattern jumped out immediately. Enterprise retention is sitting at ninety-six percent, but churn among mid-market accounts ticked up by three points last quarter. When we correlated usage logs with cancellations, we found that accounts failing to connect at least two data integrations within their first sixty days were four times more likely to cancel. Let's set up an automated health-score alert at day thirty so our specialists can reach out and help them configure those integrations early.",
+    "phoneticNotes": [
+      {
+        "phrase": "dug into our Q4",
+        "note": "dig into（徹底的に調査・掘り下げる）。dug-into-our が連結します。"
+      },
+      {
+        "phrase": "jumped out immediately",
+        "note": "jump out（すぐ目に飛び込んでくる・明白である）。"
+      },
+      {
+        "phrase": "ticked up by three points",
+        "note": "tick up（数値がわずかに上昇する）。ticked-up の t がフラップTになります。"
+      },
+      {
+        "phrase": "four times more likely to",
+        "note": "倍数比較表現（4倍〜しやすい）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "カスタマーサクセス分析レポート（Lv.850 中長文）",
+    "title": "Retention Initiative: Early Adoption Triggers for Mid-Market Clients",
+    "text": "To: Customer Success & Product Onboarding Teams\nFrom: Daniel Mercer, Senior Data Analyst\nSubject: Q1 Churn Reduction Playbook – 30-Day Integration Milestone\n\nCohort analysis of 2026 subscription renewals reveals a strong link between early product integration and long-term customer retention:\n\nKey Findings:\n- Accounts connecting 2 or more automated data connectors within 60 days achieved a 95.4% annual renewal rate.\n- Accounts with zero active connectors at Day 60 experienced a 28% cancellation rate.\n\nNew Retention Workflow:\n1. Day-30 Health Check: Automated CRM alert triggers whenever a new account still has fewer than two active connectors 30 days post-kickoff.\n2. Guided Configuration Call: Assigned Customer Success Managers (CSMs) must schedule a 30-minute technical setup call within 5 business days of the alert.\n3. Executive Check-In: Accounts remaining unintegrated at Day 45 will be escalated to Regional CS Leads.",
+    "model3Points": {
+      "p1": "コホート分析に基づく中堅顧客の解約率低減プレイブック（契約後30日・45日時点での早期データ連携支援ルール）。",
+      "p2": "契約30日時点でデータ連携が2件未満の顧客にアラートが出たら、CSMが5営業日以内に30分の技術設定支援を設定すること。",
+      "p3": "60日以内に2件以上連携した顧客の更新率は95.4%であるのに対し、連携ゼロの顧客は28%が解約に至っている。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "dig into",
+      "meaning": "（データ・問題・調査に）深く入り込む・徹底的に調べる",
+      "category": "ビジネス",
+      "scene": "データ分析",
+      "example": "Daniel dug into Q4 renewal figures to identify churn drivers."
+    },
+    {
+      "term": "jump out",
+      "meaning": "（データや特徴が）すぐ目に飛び込んでくる・際立つ",
+      "category": "日常会話",
+      "scene": "分析・レビュー",
+      "example": "One correlation jumped out immediately from the cohort chart."
+    },
+    {
+      "term": "tick up",
+      "meaning": "（数値・率・価格が）わずかに上昇する",
+      "category": "ビジネス",
+      "scene": "業績・指標",
+      "example": "Mid-market churn ticked up by three percentage points."
+    },
+    {
+      "term": "churn",
+      "meaning": "顧客離れ・解約率（churn rate）",
+      "category": "ビジネス",
+      "scene": "SaaS・サブスク",
+      "example": "Early onboarding support significantly reduces customer churn."
+    },
+    {
+      "term": "cohort",
+      "meaning": "コホート（同時期契約や共通属性を持つ分析グループ）",
+      "category": "IT・デジタル",
+      "scene": "データ分析",
+      "example": "Cohort analysis tracks user retention over twelve months."
+    },
+    {
+      "term": "correlate",
+      "meaning": "相関関係を示す・関連付ける",
+      "category": "ビジネス",
+      "scene": "統計・分析",
+      "example": "Usage logs strongly correlate with annual renewal rates."
+    },
+    {
+      "term": "playbook",
+      "meaning": "標準対応手順書・戦略マニュアル",
+      "category": "ビジネス",
+      "scene": "営業・カスタマーサクセス",
+      "example": "Follow the new churn-reduction playbook for at-risk accounts."
+    },
+    {
+      "term": "health score",
+      "meaning": "顧客健全度スコア（利用頻度から継続見込みを測る指標）",
+      "category": "IT・デジタル",
+      "scene": "CRM・顧客管理",
+      "example": "A drop in health score triggers a proactive outreach task."
+    },
+    {
+      "term": "mid-market",
+      "meaning": "中堅企業向けの（中小と大企業の中間層）",
+      "category": "ビジネス",
+      "scene": "市場区分",
+      "example": "Mid-market accounts represent our fastest-growing segment."
+    },
+    {
+      "term": "connector",
+      "meaning": "データ連携コネクタ・接続プラグイン",
+      "category": "IT・デジタル",
+      "scene": "システム統合",
+      "example": "Clients can enable pre-built ERP connectors in minutes."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d46_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What did the data analysis reveal about customers who canceled their subscriptions?",
+      "choices": [
+        "A) They had not connected enough data integrations early on.",
+        "B) They were dissatisfied with annual price increases.",
+        "C) They preferred working with enterprise account managers."
+      ],
+      "answerIndex": 0,
+      "explanation": "failing to connect at least two data integrations within their first sixty days were four times more likely to cancel と一致する A が正解です。"
+    },
+    {
+      "id": "d46_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Before proposing budget cuts, the finance committee _______ three years of departmental expense logs.",
+      "choices": [
+        "A) dug into",
+        "B) gave away",
+        "C) turned off",
+        "D) fell behind"
+      ],
+      "answerIndex": 0,
+      "explanation": "3年分の経費ログを徹底的に調査した（dug into）が正解です。"
+    },
+    {
+      "id": "d46_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Higher employee engagement scores strongly _______ with lower staff turnover across regional branches.",
+      "choices": [
+        "A) correlate",
+        "B) reimburse",
+        "C) stipulate",
+        "D) vacate"
+      ],
+      "answerIndex": 0,
+      "explanation": "離職率の低さと強く相関している（correlate）が文脈に適合します。"
+    },
+    {
+      "id": "d46_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What happens if an account still has zero active connectors 45 days after kickoff?",
+      "choices": [
+        "A) The issue is escalated to Regional Customer Success Leads.",
+        "B) The subscription is automatically canceled.",
+        "C) The client receives a 28% discount on renewal.",
+        "D) Engineering manually builds a custom connector."
+      ],
+      "answerIndex": 0,
+      "explanation": "Accounts remaining unintegrated at Day 45 will be escalated to Regional CS Leads の言い換え A が正解です。"
+    }
+  ]
+}

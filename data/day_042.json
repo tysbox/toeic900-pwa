@@ -1,0 +1,170 @@
+{
+  "day": 42,
+  "level": 850,
+  "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+  "partFocus": "Part 3・6・7（社内広報・サステナビリティ認証取得とプレス対応）",
+  "title": "ISO 27001 Recertification & Press Release Coordination",
+  "listening": {
+    "title": "PR & InfoSec Sync: Announcing ISO 27001 Recertification",
+    "accent": "en-US",
+    "summaryJa": "広報担当者と情報セキュリティ責任者が、外部監査機関によるISO 27001情報セキュリティ認証の更新完了を受け、プレスリリース公開と営業資料の更新タイミングを合わせる会話。",
+    "script": "Great news, everyone—our external auditors just wrapped up their annual surveillance review, and Thames Global has officially passed ISO 27001 recertification with zero non-conformities. Marketing wants to put out a press release on Thursday morning to highlight our security standards for enterprise buyers. Before we send the draft to the wire, could InfoSec double-check the technical wording around our encryption standards? Once you give the green light, we'll also update the security badge on our website footer and sales decks.",
+    "phoneticNotes": [
+      {
+        "phrase": "put out a press release",
+        "note": "put out（発表する・公開する）。put-out-a が連結します。"
+      },
+      {
+        "phrase": "send the draft to the wire",
+        "note": "the wire（通信社・プレスリリース配信網）。"
+      },
+      {
+        "phrase": "give the green light",
+        "note": "「ゴーサイン・承認を出す」（ビジネス頻出イディオム）。"
+      },
+      {
+        "phrase": "zero non-conformities",
+        "note": "不適合ゼロ（監査での満点合格を表す専門表現）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "社内広報・営業展開連絡メール（Lv.850 中長文）",
+    "title": "Security Milestone: ISO 27001 Recertification & Updated Sales Assets",
+    "text": "From: Corporate Communications & InfoSec\nTo: All Sales, Marketing & Customer Success Staff\nSubject: Press Release & Updated Security Pack – ISO 27001 Recertification\n\nWe are proud to announce that Thames Global has successfully completed its annual ISO/IEC 27001:2022 surveillance audit with zero non-conformities, reaffirming our commitment to enterprise data protection.\n\nRollout of Updated Materials:\n- Thursday, Dec 12 (08:00 GMT): Official press release distributed via BusinessWire and posted to our corporate newsroom.\n- Updated Security Fact Sheet: Available now in the Sales Enablement Portal, detailing our AES-256 encryption and multi-region backup architecture.\n- Client RFP Responses: Please replace all 2025 compliance certificates in active tender proposals with the newly issued 2027 certificate PDF.\n\nIf a prospective client requests a copy of the full audit summary under NDA, please submit a request through the Legal Portal.",
+    "model3Points": {
+      "p1": "ISO/IEC 27001:2022外部監査を不適合ゼロで通過した報告と、12月12日のプレスリリース配信・営業資料更新の案内。",
+      "p2": "進行中の入札提案書（RFP）に含まれる旧証明書を新しい2027年版PDFへ差し替えること。",
+      "p3": "見込み客から監査サマリー全文を求められた場合は、秘密保持契約（NDA）締結のうえ法務ポータル経由で請求する。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "give the green light",
+      "meaning": "許可・ゴーサインを出す",
+      "category": "会議・交渉",
+      "scene": "承認・プロジェクト",
+      "example": "Once InfoSec gives the green light, we will publish the release."
+    },
+    {
+      "term": "put out",
+      "meaning": "（声明・プレスリリース・製品を）発表する・世に出す",
+      "category": "ビジネス",
+      "scene": "広報・マーケ",
+      "example": "Marketing plans to put out a press release on Thursday."
+    },
+    {
+      "term": "non-conformity",
+      "meaning": "（監査・規格における）不適合・違反事項",
+      "category": "ビジネス",
+      "scene": "ISO・品質監査",
+      "example": "The London data center passed the audit with zero non-conformities."
+    },
+    {
+      "term": "surveillance audit",
+      "meaning": "維持審査・定期監査（認証継続のための外部審査）",
+      "category": "ビジネス",
+      "scene": "認証・コンプラ",
+      "example": "External auditors completed our annual surveillance audit."
+    },
+    {
+      "term": "reaffirm",
+      "meaning": "再確認する・改めて表明する",
+      "category": "ビジネス",
+      "scene": "公式声明",
+      "example": "The certification reaffirms our commitment to data security."
+    },
+    {
+      "term": "RFP (Request for Proposal)",
+      "meaning": "提案依頼書（法人導入時のコンペ・入札書類）",
+      "category": "ビジネス",
+      "scene": "法人営業",
+      "example": "Attach the updated certificate to all active RFP responses."
+    },
+    {
+      "term": "encryption",
+      "meaning": "暗号化",
+      "category": "IT・デジタル",
+      "scene": "セキュリティ",
+      "example": "All customer databases use AES-256 encryption."
+    },
+    {
+      "term": "enablement",
+      "meaning": "営業支援・業務遂行力の強化（sales enablement）",
+      "category": "ビジネス",
+      "scene": "営業企画",
+      "example": "Download the new slides from the Sales Enablement Portal."
+    },
+    {
+      "term": "footer",
+      "meaning": "フッター（ウェブページや文書の下部領域）",
+      "category": "IT・デジタル",
+      "scene": "デザイン・Web",
+      "example": "We updated the security badge in our website footer."
+    },
+    {
+      "term": "NDA (Non-Disclosure Agreement)",
+      "meaning": "秘密保持契約",
+      "category": "ビジネス",
+      "scene": "法務・営業",
+      "example": "Full audit summaries are shared only under a signed NDA."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d42_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What does the speaker ask the Information Security team to do?",
+      "choices": [
+        "A) Review the technical accuracy of a draft announcement.",
+        "B) Contact external auditors to schedule a follow-up visit.",
+        "C) Remove the security badge from the company website."
+      ],
+      "answerIndex": 0,
+      "explanation": "could InfoSec double-check the technical wording around our encryption standards と一致する A が正解です。"
+    },
+    {
+      "id": "d42_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Once the board of directors _______ on the capital budget, construction on the new research wing can begin.",
+      "choices": [
+        "A) gives the green light",
+        "B) falls behind schedule",
+        "C) runs out of time",
+        "D) turns a blind eye"
+      ],
+      "answerIndex": 0,
+      "explanation": "取締役会がゴーサインを出す（gives the green light）が正解です。"
+    },
+    {
+      "id": "d42_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "All sensitive financial documents transmitted over public networks must be protected with strong _______.",
+      "choices": [
+        "A) encryption",
+        "B) congestion",
+        "C) forfeiture",
+        "D) turnover"
+      ],
+      "answerIndex": 0,
+      "explanation": "強力な暗号化（encryption）で保護されるべきという文脈に適合します。"
+    },
+    {
+      "id": "d42_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "How can a prospective customer obtain the complete audit summary?",
+      "choices": [
+        "A) By signing a confidentiality agreement and requesting it via Legal.",
+        "B) By downloading it directly from the corporate newsroom.",
+        "C) By subscribing to BusinessWire press alerts.",
+        "D) By asking any account executive during a demo."
+      ],
+      "answerIndex": 0,
+      "explanation": "requests a copy of the full audit summary under NDA, please submit a request through the Legal Portal の言い換え A が正解です。"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "day": 29,
+  "level": 900,
+  "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+  "partFocus": "Part 3・4・6（AI導入ガバナンス・社内利用ポリシー）",
+  "title": "Enterprise AI Governance & Proprietary Data Safeguards",
+  "listening": {
+    "title": "CTO Briefing: Approved Generative AI Workflow",
+    "accent": "en-GB",
+    "summaryJa": "CTOが、社員によるAIツール利用に関する新しい社内ガバナンス規定を発表し、公開版AIへの機密・顧客データ入力を厳禁する一方、社内専用サンドボックス環境の提供開始を伝える音声。",
+    "script": "Good afternoon, everyone. Over the past few months, many teams have been experimenting with generative AI tools to summarize meeting notes and draft code. While we strongly encourage productivity innovation, pasting proprietary source code or client financial records into public web tools poses an unacceptable intellectual-property risk. Effective immediately, all staff must transition to our private enterprise AI gateway, which guarantees zero external data retention. Before using AI-generated outputs in client deliverables, team leads are still accountable for fact-checking every figure and citation. Full usage guidelines are now live on the intranet.",
+    "phoneticNotes": [
+      {
+        "phrase": "pasting proprietary source code",
+        "note": "proprietary（自社独自の・専有の・機密の）。"
+      },
+      {
+        "phrase": "poses an unacceptable",
+        "note": "pose a risk（リスクをもたらす）。poses-an が連結します。"
+      },
+      {
+        "phrase": "zero external data retention",
+        "note": "外部でのデータ保持ゼロ（学習利用されない保証）。"
+      },
+      {
+        "phrase": "accountable for fact-checking",
+        "note": "be accountable for（〜に対して最終責任を負う）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（CTOポリシー通知＋利用許可マトリクス：Lv.900）",
+    "title": "Corporate Generative AI Policy & Data Classification Matrix",
+    "text": "[Document 1: Executive Policy Directive – Generative AI Usage]\nFrom: Office of the Chief Technology Officer\nSubject: Mandatory Transition to Thames Enterprise AI Gateway\n\nTo harness AI productivity while safeguarding client confidentiality, public consumer AI websites are now blocked on corporate networks. All employees must access approved language models exclusively through the Thames Enterprise AI Gateway (ai.thamesglobal.internal), which operates under a strict zero-data-retention enterprise agreement.\n\nHuman-in-the-Loop Requirement:\nEmployees remain fully accountable for the accuracy of any AI-assisted work product. AI-drafted client proposals or financial summaries must undergo manual verification prior to external distribution.\n\n[Document 2: Data Classification & Permitted AI Usage]\n- Level 1 (Public Marketing Copy): Permitted on Enterprise Gateway; standard peer review required.\n- Level 2 (Internal Operational Memos): Permitted on Enterprise Gateway; department lead review required.\n- Level 3 (Client PII, M&A Financials & Source Code): Permitted ONLY within isolated sandbox instances with explicit CISO authorization; strictly prohibited on standard gateway.",
+    "model3Points": {
+      "p1": "公開AIサイトを社内ネットワークで遮断し、データ保持ゼロの社内専用AIゲートウェイへ完全移行するCTO通達とデータ分類表。",
+      "p2": "AI生成物を社外へ出す前には必ず人間によるファクトチェックを行い、機密データ（Level 3）はCISO承認済みの隔離環境でのみ扱うこと。",
+      "p3": "顧客個人情報・M&A財務・ソースコード（Level 3）は、社内標準ゲートウェイであっても入力が厳しく禁止されている。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "proprietary",
+      "meaning": "自社独自の・専有の・著作権や営業秘密で保護された",
+      "category": "IT・デジタル",
+      "scene": "知財・セキュリティ",
+      "example": "Never paste proprietary source code into public AI tools."
+    },
+    {
+      "term": "accountable",
+      "meaning": "説明責任がある・最終的な責任を負う",
+      "category": "ビジネス",
+      "scene": "マネジメント・ガバナンス",
+      "example": "Team leads remain accountable for verifying AI-drafted figures."
+    },
+    {
+      "term": "harness",
+      "meaning": "（技術・力・資源を）うまく活用する・制御して利用する",
+      "category": "ビジネス",
+      "scene": "技術導入・戦略",
+      "example": "Our policy helps teams harness AI safely and effectively."
+    },
+    {
+      "term": "safeguard",
+      "meaning": "保護する・守る（名詞：安全策・保護措置）",
+      "category": "IT・デジタル",
+      "scene": "セキュリティ",
+      "example": "Strict access controls safeguard client confidentiality."
+    },
+    {
+      "term": "confidentiality",
+      "meaning": "機密性・守秘義務",
+      "category": "ビジネス",
+      "scene": "法務・契約",
+      "example": "All contractors must sign a confidentiality agreement."
+    },
+    {
+      "term": "exclusively",
+      "meaning": "独占的に・〜だけに限って",
+      "category": "ビジネス",
+      "scene": "規定・契約",
+      "example": "Approved models must be accessed exclusively via the gateway."
+    },
+    {
+      "term": "explicit",
+      "meaning": "明示的な・はっきりとした",
+      "category": "ビジネス",
+      "scene": "承認・契約",
+      "example": "Level 3 data requires explicit CISO authorization."
+    },
+    {
+      "term": "intellectual property",
+      "meaning": "知的財産（略称：IP）",
+      "category": "ビジネス",
+      "scene": "法務・開発",
+      "example": "Uncontrolled uploads create intellectual-property risks."
+    },
+    {
+      "term": "sandbox",
+      "meaning": "サンドボックス（外部から隔離された安全な検証・実行環境）",
+      "category": "IT・デジタル",
+      "scene": "セキュリティ・開発",
+      "example": "Sensitive code is tested inside an isolated sandbox instance."
+    },
+    {
+      "term": "pose",
+      "meaning": "（問題・危険・質問を）もたらす・提起する",
+      "category": "ビジネス",
+      "scene": "リスク分析",
+      "example": "Outdated software poses a major security risk to the network."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d29_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "What is required before AI-generated content is included in client materials?",
+      "choices": [
+        "A) A team leader must verify all numbers and references.",
+        "B) The client must sign a separate waiver form.",
+        "C) The text must be uploaded to a public web tool."
+      ],
+      "answerIndex": 0,
+      "explanation": "team leads are still accountable for fact-checking every figure and citation と一致する A が正解です。"
+    },
+    {
+      "id": "d29_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Department directors are held directly _______ for ensuring their teams comply with updated data-privacy guidelines.",
+      "choices": [
+        "A) accountable",
+        "B) hesitant",
+        "C) portable",
+        "D) consecutive"
+      ],
+      "answerIndex": 0,
+      "explanation": "be held accountable for（〜に対して責任を問われる・負う）は900点必須の語法です。"
+    },
+    {
+      "id": "d29_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The software firm filed a lawsuit to protect its _______ algorithms from unauthorized duplication.",
+      "choices": [
+        "A) proprietary",
+        "B) complimentary",
+        "C) perishable",
+        "D) tentative"
+      ],
+      "answerIndex": 0,
+      "explanation": "自社独自のアルゴリズム（proprietary algorithms）が文脈に適合します。"
+    },
+    {
+      "id": "d29_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, where may an engineer analyze proprietary source code using AI?",
+      "choices": [
+        "A) Only in a CISO-approved isolated sandbox environment.",
+        "B) Anywhere on the standard Thames Enterprise AI Gateway.",
+        "C) On public consumer AI websites after peer review.",
+        "D) Source code cannot be analyzed with AI under any conditions."
+      ],
+      "answerIndex": 0,
+      "explanation": "文書2のLevel 3（Source Code）の欄「isolated sandbox instances with explicit CISO authorization」と一致する A が正解です。"
+    }
+  ]
+}

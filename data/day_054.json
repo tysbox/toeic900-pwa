@@ -1,0 +1,170 @@
+{
+  "day": 54,
+  "level": 900,
+  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+  "partFocus": "Part 2・6・7（サプライヤー倫理規定・内部通報と監査是正措置）",
+  "title": "Supplier Code of Conduct Audit & Corrective Action Plan (CAP)",
+  "listening": {
+    "title": "Procurement Ethics Call: Addressing Factory Overtime Findings",
+    "accent": "en-US",
+    "summaryJa": "サステナブル調達責任者が、アジアの委託製造工場の定期社会監査で発見された時間外労働の上限超過について、即座の取引停止ではなく90日間の是正措置計画（CAP）と再監査で改善を促す方針を話す会話。",
+    "script": "We just received the independent social-compliance audit report for our electronics assembly partner in Penang. While workplace safety and wage records were spotless, the auditors flagged excessive overtime hours during peak October production. Rather than cutting ties immediately—which would leave workers without livelihoods—our Supplier Code of Conduct calls for a ninety-day Corrective Action Plan. We've instructed the factory management to cap weekly shifts at sixty hours and hire twenty additional technicians, and we'll send auditors back in April to verify compliance.",
+    "phoneticNotes": [
+      {
+        "phrase": "wage records were spotless",
+        "note": "spotless（一点の曇りもない・完璧な）。"
+      },
+      {
+        "phrase": "Rather than cutting ties immediately",
+        "note": "cut ties（関係を断つ・取引を打ち切る）。"
+      },
+      {
+        "phrase": "calls for a ninety-day",
+        "note": "call for（〜を要求する・必要とする）。calls-for-a が連結します。"
+      },
+      {
+        "phrase": "to verify compliance",
+        "note": "法令・規定の遵守を検証する。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（サプライヤー監査報告書＋是正計画承諾書：Lv.900）",
+    "title": "Social Audit #SA-882 & Penang Facility Corrective Action Plan",
+    "text": "[Document 1: Independent Social Compliance Audit – Finding Summary]\nFacility: Penang Precision Assembly Sdn. Bhd. (Malaysia)\nAudit Date: January 15, 2027\n- Health & Fire Safety: Fully Compliant (Zero findings)\n- Living Wage & Benefits: Fully Compliant (Zero findings)\n- Working Hours (Finding #WH-01 – Major Non-Conformance): Payroll logs from October 2026 showed 18 assembly staff worked 68–72 hours/week, exceeding Thames Global's 60-hour maximum threshold.\nRequired Action: Submit a binding Corrective Action Plan (CAP) within 14 days and pass an unannounced follow-up audit within 90 days.\n\n[Document 2: Factory Management CAP Commitment Letter]\nFrom: Dato' Lim Wei Jie, Managing Director, Penang Precision Assembly\nDate: January 24, 2027\nWe acknowledge Finding #WH-01 and have already onboarded 22 additional assembly operators this week to eliminate peak-season overtime spikes. Biometric shift-clock locks have been programmed to prevent any employee from logging more than 60 hours per week.",
+    "model3Points": {
+      "p1": "ペナン委託工場の社会監査で判明した10月繁忙期の労働時間超過（週68〜72時間、上限60時間超）に関する監査報告と是正承諾書。",
+      "p2": "14日以内のCAP提出と90日以内の抜き打ち再監査合格により取引を継続すること。",
+      "p3": "工場側は既に22名の作業員を追加採用し、生体認証タイムカードで週60時間超の打刻を自動ロックする対策を実施済み。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "cut ties",
+      "meaning": "（企業・人物との）関係を断つ・取引を打ち切る",
+      "category": "ビジネス",
+      "scene": "調達・パートナー関係",
+      "example": "We prefer helping suppliers improve rather than cutting ties immediately."
+    },
+    {
+      "term": "call for",
+      "meaning": "（規定・状況が〜を）要求する・必要とする",
+      "category": "ビジネス",
+      "scene": "規定・提言",
+      "example": "Our ethics policy calls for a 90-day corrective action plan."
+    },
+    {
+      "term": "spotless",
+      "meaning": "一点の曇りもない・完璧な・清潔な",
+      "category": "日常会話",
+      "scene": "監査・評価",
+      "example": "The factory's fire safety and wage records were spotless."
+    },
+    {
+      "term": "unannounced",
+      "meaning": "予告なしの・抜き打ちの",
+      "category": "ビジネス",
+      "scene": "監査・視察",
+      "example": "Auditors will conduct an unannounced follow-up inspection."
+    },
+    {
+      "term": "non-conformance",
+      "meaning": "不適合・規定違反（non-conformityと同義）",
+      "category": "ビジネス",
+      "scene": "品質・社会監査",
+      "example": "Excessive overtime was logged as a major non-conformance."
+    },
+    {
+      "term": "binding",
+      "meaning": "法的拘束力のある・義務を伴う",
+      "category": "ビジネス",
+      "scene": "契約・合意",
+      "example": "Suppliers must sign a binding Corrective Action Plan."
+    },
+    {
+      "term": "biometric",
+      "meaning": "生体認証の（指紋・顔認証など）",
+      "category": "IT・デジタル",
+      "scene": "セキュリティ・勤怠",
+      "example": "Biometric time clocks enforce weekly shift limits."
+    },
+    {
+      "term": "acknowledge",
+      "meaning": "（事実・受領・指摘を）認める・受領通知する",
+      "category": "ビジネス",
+      "scene": "公式文書・謝罪",
+      "example": "Factory management formally acknowledged the audit finding."
+    },
+    {
+      "term": "livelihood",
+      "meaning": "生計・暮らしの糧",
+      "category": "ビジネス",
+      "scene": "ESG・社会影響",
+      "example": "Sudden contract termination can harm local workers' livelihoods."
+    },
+    {
+      "term": "Code of Conduct",
+      "meaning": "行動規範・倫理規定",
+      "category": "ビジネス",
+      "scene": "コンプラ・調達",
+      "example": "All tier-one vendors must sign our Supplier Code of Conduct."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d54_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "Why did Thames Global decide not to cancel its contract with the Penang factory right away?",
+      "choices": [
+        "A) Doing so would negatively affect the factory workers' income.",
+        "B) No other suppliers in Asia manufacture precision sensors.",
+        "C) The audit found zero issues with working hours."
+      ],
+      "answerIndex": 0,
+      "explanation": "which would leave workers without livelihoods と一致する A が正解です。"
+    },
+    {
+      "id": "d54_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Following the data breach investigation, the retail chain _______ all ties with the third-party payment processor.",
+      "choices": [
+        "A) cut",
+        "B) drew",
+        "C) held",
+        "D) met"
+      ],
+      "answerIndex": 0,
+      "explanation": "cut ties with（〜との関係を断つ）が正解です。"
+    },
+    {
+      "id": "d54_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "To ensure objective quality verification, government health inspectors conduct _______ visits to food processing facilities.",
+      "choices": [
+        "A) unannounced",
+        "B) retroactive",
+        "C) complimentary",
+        "D) portable"
+      ],
+      "answerIndex": 0,
+      "explanation": "抜き打ちの・予告なしの訪問（unannounced visits）が文脈に適合します。"
+    },
+    {
+      "id": "d54_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, how is the Penang factory enforcing the 60-hour weekly work limit?",
+      "choices": [
+        "A) By programming automated restrictions into its shift-clock system.",
+        "B) By closing the assembly floor every Friday afternoon.",
+        "C) By reducing base hourly wages for overtime shifts.",
+        "D) By outsourcing peak orders to a facility in London."
+      ],
+      "answerIndex": 0,
+      "explanation": "文書2の 'Biometric shift-clock locks have been programmed to prevent any employee from logging more than 60 hours per week' と一致する A が正解です。"
+    }
+  ]
+}

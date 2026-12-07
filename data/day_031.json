@@ -1,0 +1,170 @@
+{
+  "day": 31,
+  "level": 800,
+  "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
+  "partFocus": "Part 2・5・7（社内チケット管理・ITヘルプデスク運用）",
+  "title": "IT Helpdesk Queue & Priority Triage Workflow",
+  "listening": {
+    "title": "Support Team Huddle: Clearing the Monday Ticket Backlog",
+    "accent": "en-GB",
+    "summaryJa": "ロンドンITサポートのチームリーダーが、月曜朝に溜まった問い合わせチケット（backlog）の優先順位付け（triage）と担当割り振りを指示する朝会音声。",
+    "script": "Morning, team. Over the weekend, our automated monitoring system logged about forty low-priority tickets along with five urgent VPN lockouts. Before we tackle routine software requests, let's clear out those urgent lockouts first so field sales reps can log in before nine o'clock. Sarah, could you take the London and Dublin queues while Liam handles the Manchester requests? Once we catch up on the morning backlog, we'll hold a quick ten-minute sync at eleven to review any recurring login bugs.",
+    "phoneticNotes": [
+      {
+        "phrase": "tackle routine software",
+        "note": "tackle（課題・仕事に取り組む）。"
+      },
+      {
+        "phrase": "clear out those urgent",
+        "note": "clear out（一掃する・片付ける）。clear-out が連結します。"
+      },
+      {
+        "phrase": "catch up on the morning",
+        "note": "catch up on（遅れを取り戻す・溜まった仕事を片付ける）。"
+      },
+      {
+        "phrase": "recurring login bugs",
+        "note": "recurring（繰り返し発生する）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "社内IT運用ガイド（Lv.800 標準長）",
+    "title": "Updated IT Support Response Targets & Escalation Tiers",
+    "text": "From: IT Service Desk <servicedesk@thamesglobal.co.uk>\nTo: All European Offices\nSubject: Revised Helpdesk Response Times Effective Monday\n\nDear Colleagues,\n\nTo ensure faster resolution for business-critical issues, we have updated our ticket priority classification on the Internal Support Portal:\n\n- Priority 1 (System Outage / Account Lockout): Target response within 30 minutes during business hours (07:30–19:00 GMT).\n- Priority 2 (Application Error / Hardware Malfunction): Target response within 4 business hours.\n- Priority 3 (New Software License / Equipment Request): Fulfilled within 2 business days.\n\nWhen submitting a request, please attach a screenshot of any error code so our engineers can diagnose the issue without back-and-forth emails.",
+    "model3Points": {
+      "p1": "月曜施行のITヘルプデスク優先度別レスポンス目標時間の改定案内。",
+      "p2": "チケット起票時には往復メールを省くためエラーコードのスクリーンショットを添付すること。",
+      "p3": "システム停止・アカウントロック（P1）は営業時間内30分以内、新規ライセンス申請（P3）は2営業日以内に対応。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "clear out",
+      "meaning": "（溜まった仕事・不要物などを）一掃する・片付ける",
+      "category": "ビジネス",
+      "scene": "業務処理",
+      "example": "Let's clear out urgent lockouts before nine o'clock."
+    },
+    {
+      "term": "catch up on",
+      "meaning": "（遅れていた仕事・情報などの）遅れを取り戻す",
+      "category": "ビジネス",
+      "scene": "タスク管理",
+      "example": "I spent Monday morning catching up on weekend emails."
+    },
+    {
+      "term": "backlog",
+      "meaning": "未処理の業務・受注残・溜まった課題",
+      "category": "ビジネス",
+      "scene": "サポート・製造",
+      "example": "The team cleared the entire Monday ticket backlog by noon."
+    },
+    {
+      "term": "tackle",
+      "meaning": "（難しい問題や課題に）取り組む・対処する",
+      "category": "ビジネス",
+      "scene": "問題解決",
+      "example": "We need to tackle high-priority security requests first."
+    },
+    {
+      "term": "lockout",
+      "meaning": "（パスワード誤入力等による）アカウント利用停止・締め出し",
+      "category": "IT・デジタル",
+      "scene": "認証トラブル",
+      "example": "Five sales reps reported VPN lockouts this morning."
+    },
+    {
+      "term": "malfunction",
+      "meaning": "誤作動・故障・機能不全",
+      "category": "IT・デジタル",
+      "scene": "機器・システム",
+      "example": "Report any printer malfunction through the support portal."
+    },
+    {
+      "term": "diagnose",
+      "meaning": "（故障や問題の原因を）診断する・特定する",
+      "category": "IT・デジタル",
+      "scene": "トラブル対応",
+      "example": "Screenshots help engineers diagnose errors much faster."
+    },
+    {
+      "term": "huddle",
+      "meaning": "短時間の立ち話ミーティング・打ち合わせ",
+      "category": "会議・交渉",
+      "scene": "チーム連絡",
+      "example": "We hold a ten-minute support huddle every morning."
+    },
+    {
+      "term": "recurring",
+      "meaning": "繰り返し発生する・再発する",
+      "category": "IT・デジタル",
+      "scene": "バグ・経費",
+      "example": "IT is investigating a recurring video-call audio bug."
+    },
+    {
+      "term": "fulfill",
+      "meaning": "（注文・要望・条件を）満たす・完了する",
+      "category": "ビジネス",
+      "scene": "受注・社内申請",
+      "example": "New hardware requests are fulfilled within two business days."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d31_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "Which support requests will the team handle first this morning?",
+      "choices": [
+        "A) The urgent VPN lockouts.",
+        "B) The forty low-priority tickets.",
+        "C) New software license installations."
+      ],
+      "answerIndex": 0,
+      "explanation": "let's clear out those urgent lockouts first と一致する A が正解です。"
+    },
+    {
+      "id": "d31_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "After returning from a week-long business trip, Mr. Patel spent Tuesday morning _______ unanswered emails.",
+      "choices": [
+        "A) catching up on",
+        "B) giving away to",
+        "C) dropping out of",
+        "D) looking down on"
+      ],
+      "answerIndex": 0,
+      "explanation": "未返信メールの遅れを取り戻す（catching up on）が正解です。"
+    },
+    {
+      "id": "d31_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Please include your device serial number so technicians can _______ the hardware malfunction quickly.",
+      "choices": [
+        "A) diagnose",
+        "B) postpone",
+        "C) reimburse",
+        "D) fluctuate"
+      ],
+      "answerIndex": 0,
+      "explanation": "故障原因を診断・特定する（diagnose）が文脈に適合します。"
+    },
+    {
+      "id": "d31_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "How long should an employee expect to wait for a response to a Priority 2 application error?",
+      "choices": [
+        "A) No more than four business hours.",
+        "B) Within thirty minutes.",
+        "C) Up to two business days.",
+        "D) By the following Monday morning."
+      ],
+      "answerIndex": 0,
+      "explanation": "Priority 2 (Application Error): Target response within 4 business hours の言い換え A が正解です。"
+    }
+  ]
+}

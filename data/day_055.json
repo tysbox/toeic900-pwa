@@ -1,0 +1,170 @@
+{
+  "day": 55,
+  "level": 900,
+  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+  "partFocus": "Part 3・4（意図問題・国際税務・移転価格と源泉徴収税）",
+  "title": "Cross-Border SaaS Licensing & Withholding Tax Treaties",
+  "listening": {
+    "title": "Tax & Treasury Sync: Avoiding Double Withholding Tax",
+    "accent": "en-GB",
+    "summaryJa": "国際税務マネージャーと財務担当者が、日本およびシンガポール子会社からのソフトウェアロイヤリティ送金にあたり、租税条約に基づく免税届出書を事前提出して二重課税を防ぐ会話。",
+    "script": "Hi David, before our Tokyo subsidiary wires its Q1 intercompany software royalty payment to London next month, we need to make sure our UK tax-residency certificate is on file with the Japanese tax authorities. Without an approved double-taxation treaty relief form, Tokyo would be required to withhold twenty percent at source, which ties up working capital for months while we file for a foreign tax credit. PwC confirmed our certificate was renewed last week, so let's get the relief application lodged before February 10.",
+    "phoneticNotes": [
+      {
+        "phrase": "intercompany software royalty",
+        "note": "intercompany（グループ会社間の・親子会社間の）。"
+      },
+      {
+        "phrase": "withhold twenty percent at source",
+        "note": "withhold at source（源泉徴収する）。"
+      },
+      {
+        "phrase": "ties up working capital",
+        "note": "tie up（資金やリソースを拘束する・寝かせる）。ties-up が連結します。"
+      },
+      {
+        "phrase": "get the relief application lodged",
+        "note": "lodge an application（申請書を正式に提出・受理させる、英国法務・税務頻出）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（グループ間税務メモ＋子会社送金スケジュール：Lv.900）",
+    "title": "Intercompany Royalty Settlement & UK-Japan Tax Treaty Relief",
+    "text": "[Document 1: Group Tax Advisory – Intercompany Software Royalties]\nFrom: Corporate Tax & Treasury (London HQ)\nTo: APAC Regional Finance Controllers\nSubject: Q1 Intercompany Royalty Remittances & Treaty Relief Filings\n\nUnder the UK-Japan Double Taxation Convention, cross-border software royalty payments from Thames Global Japan K.K. to Thames Global Ltd. (UK) qualify for a 0% withholding tax rate (reduced from the 20.42% statutory domestic rate), provided Form 3 (Application Form for Income Tax Convention) and a current UK Certificate of Residency are lodged with the Tokyo Regional Taxation Bureau at least one day prior to remittance.\n\n[Document 2: Tokyo Subsidiary Q1 Remittance Schedule]\n- Gross Q1 Software License Fee Payable to London HQ: ¥45,000,000\n- Scheduled Wire Execution Date: February 26, 2027\n- Compliance Milestone: Tax Treaty Relief Form 3 submitted to Tokyo tax office on February 12, 2027 (stamped receipt confirmed).",
+    "model3Points": {
+      "p1": "日英租税条約に基づくグループ間ソフトウェアロイヤリティ（4,500万円）の源泉徴収税免除（20.42%→0%）に関する税務通達と東京子会社スケジュール。",
+      "p2": "送金日の少なくとも1日前までに租税条約届出書（様式3）と英国居住者証明書を東京国税局へ提出すること。",
+      "p3": "東京子会社は2月26日の送金予定に対し2月12日に届出書を提出・受領印取得済みのため、源泉徴収なし（0%）で満額送金できる。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "tie up",
+      "meaning": "（資金・時間・人員を）拘束する・寝かせる・ふさぐ",
+      "category": "ビジネス",
+      "scene": "財務・キャッシュフロー",
+      "example": "Withholding taxes tie up working capital for several months."
+    },
+    {
+      "term": "lodge",
+      "meaning": "（申請書・異議・苦情を正式に）提出する・受理させる",
+      "category": "ビジネス",
+      "scene": "英国税務・法務",
+      "example": "We lodged the tax-treaty relief application before February 10."
+    },
+    {
+      "term": "withholding tax",
+      "meaning": "源泉徴収税",
+      "category": "ビジネス",
+      "scene": "国際税務・経理",
+      "example": "The treaty reduces royalty withholding tax from 20% to zero."
+    },
+    {
+      "term": "intercompany",
+      "meaning": "グループ会社間の・関係会社間の",
+      "category": "ビジネス",
+      "scene": "連結会計・税務",
+      "example": "Intercompany license fees are settled every quarter."
+    },
+    {
+      "term": "remittance",
+      "meaning": "送金・為替送金・支払額",
+      "category": "ビジネス",
+      "scene": "国際決済・銀行",
+      "example": "Treaty forms must be filed prior to the Q1 remittance."
+    },
+    {
+      "term": "subsidiary",
+      "meaning": "子会社",
+      "category": "ビジネス",
+      "scene": "企業グループ",
+      "example": "Our Tokyo subsidiary wires license fees to London HQ."
+    },
+    {
+      "term": "working capital",
+      "meaning": "運転資金",
+      "category": "ビジネス",
+      "scene": "財務管理",
+      "example": "Faster invoice collection improves corporate working capital."
+    },
+    {
+      "term": "at source",
+      "meaning": "源泉で（支払い元で天引きして）",
+      "category": "ビジネス",
+      "scene": "税務",
+      "example": "Dividends are taxed at source unless an exemption applies."
+    },
+    {
+      "term": "double taxation",
+      "meaning": "二重課税",
+      "category": "ビジネス",
+      "scene": "国際税務",
+      "example": "Bilateral treaties prevent double taxation on cross-border income."
+    },
+    {
+      "term": "controller",
+      "meaning": "経理部長・財務管理責任者（financial controller）",
+      "category": "ビジネス",
+      "scene": "役職・経理",
+      "example": "Regional finance controllers approved the settlement schedule."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d55_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What happens if the tax-treaty relief form is NOT submitted before the Tokyo payment is sent?",
+      "choices": [
+        "A) Twenty percent of the payment will be deducted as tax.",
+        "B) The bank will reject the international wire transfer.",
+        "C) The London office will be fined by PwC."
+      ],
+      "answerIndex": 0,
+      "explanation": "Tokyo would be required to withhold twenty percent at source と一致する A が正解です。"
+    },
+    {
+      "id": "d55_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Holding excessive slow-moving inventory _______ valuable warehouse space and working capital.",
+      "choices": [
+        "A) ties up",
+        "B) gives away",
+        "C) turns into",
+        "D) drops off"
+      ],
+      "answerIndex": 0,
+      "explanation": "貴重な倉庫スペースと運転資金を拘束する（ties up）が正解です。"
+    },
+    {
+      "id": "d55_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "All formal appeals regarding property tax assessments must be _______ with the municipal revenue office within thirty days.",
+      "choices": [
+        "A) lodged",
+        "B) waived",
+        "C) elapsed",
+        "D) subsided"
+      ],
+      "answerIndex": 0,
+      "explanation": "正式な不服申立てを税務当局へ提出する（lodged）が文脈に適合します。"
+    },
+    {
+      "id": "d55_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, how much will Thames Global Japan K.K. wire to London on February 26?",
+      "choices": [
+        "A) ¥45,000,000.",
+        "B) ¥36,000,000.",
+        "C) ¥35,811,000.",
+        "D) ¥9,000,000."
+      ],
+      "answerIndex": 0,
+      "explanation": "文書2で2月12日に届出書提出・受領印確認済みであり、文書1により送金1日前までの提出で源泉税0%が適用されるため、満額の ¥45,000,000 が正解です。"
+    }
+  ]
+}

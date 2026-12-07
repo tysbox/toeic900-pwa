@@ -1,0 +1,170 @@
+{
+  "day": 16,
+  "level": 850,
+  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+  "partFocus": "Part 4・6（組織再編・人事異動の公式発表）",
+  "title": "Departmental Restructuring & Leadership Transition",
+  "listening": {
+    "title": "Town Hall Excerpt: Merging EMEA & APAC Operations",
+    "accent": "en-US",
+    "summaryJa": "COOが全社ミーティングで、EMEAとAPACの顧客サポート部門を統合して24時間体制（follow-the-sun）を構築する組織再編と新責任者を発表するスピーチ。",
+    "script": "Good morning, everyone. As our global client base expands, we need our support structure to keep pace. Effective January 1, we are bringing together our EMEA and APAC customer operations under a single Global Support division. By aligning handoffs across London, Singapore, and Tokyo, we'll be able to offer true twenty-four-hour coverage without requiring night shifts at any single hub. I'm pleased to announce that Kenji Takahashi, who has led our Tokyo operations for the past five years, will step up as Vice President of Global Support. Existing reporting lines will remain unchanged through December while Kenji works with regional leads to map out the transition.",
+    "phoneticNotes": [
+      {
+        "phrase": "keep pace",
+        "note": "「歩調を合わせる・遅れずについていく」。"
+      },
+      {
+        "phrase": "bringing together",
+        "note": "「統合する・まとめる」。bringing の g が弱化します。"
+      },
+      {
+        "phrase": "step up as",
+        "note": "「（より重い役職・責任に）昇格する・名乗り出る」。step-up-as が連結します。"
+      },
+      {
+        "phrase": "map out the transition",
+        "note": "「移行計画を詳しく立てる」。map-out が連結します。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "経営陣からの組織変更通達（Lv.850 中長文）",
+    "title": "Organizational Announcement: Formation of Global Support Division",
+    "text": "From: Office of the Chief Operating Officer\nTo: All Global Employees\nSubject: Organizational Update – Global Customer Support Integration\n\nDear Team,\n\nTo deliver faster response times across time zones, we are consolidating our EMEA and APAC support teams into a unified Global Support division, effective January 1.\n\nKey Benefits & Leadership:\n- Follow-the-Sun Coverage: Tickets opened in London at the end of the business day will seamlessly hand off to Singapore and Tokyo engineers, eliminating overnight resolution delays.\n- Leadership Appointment: Kenji Takahashi has been promoted to Vice President of Global Support. He will relocate to our London headquarters in mid-January while maintaining regular oversight of APAC hubs.\n\nTransition Timeline:\nThroughout December, regional managers will map out updated escalation workflows. All current team structures and reporting lines remain unchanged until December 31. Please join me in congratulating Kenji on his expanded role.",
+    "model3Points": {
+      "p1": "1月1日付でEMEAとAPACのサポート部門を統合し、高橋健司氏がグローバルサポート担当VPに就任する発表。",
+      "p2": "12月中は現行体制を維持しつつ新しいエスカレーション手順を策定し、1月中旬に高橋氏がロンドン本社へ赴任する。",
+      "p3": "ロンドン・シンガポール・東京の連携により、夜勤なしで24時間途切れない顧客対応を実現する。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "step up",
+      "meaning": "（より高い役職・責任ある立場に）昇進する・立ち上がる",
+      "category": "ビジネス",
+      "scene": "人事・昇進",
+      "example": "Kenji Takahashi will step up as Vice President of Global Support."
+    },
+    {
+      "term": "map out",
+      "meaning": "（計画・戦略を）詳細に立てる・設計する",
+      "category": "ビジネス",
+      "scene": "企画・計画",
+      "example": "Regional leads will map out the transition plan in December."
+    },
+    {
+      "term": "keep pace",
+      "meaning": "（変化や成長に）遅れずについていく・歩調を合わせる",
+      "category": "ビジネス",
+      "scene": "事業成長",
+      "example": "Our support structure must keep pace with global demand."
+    },
+    {
+      "term": "consolidate",
+      "meaning": "統合する・集約する・強化する",
+      "category": "ビジネス",
+      "scene": "組織再編",
+      "example": "We are consolidating two regional teams into one division."
+    },
+    {
+      "term": "hand off",
+      "meaning": "（業務・案件を次の担当者へ）引き継ぐ",
+      "category": "ビジネス",
+      "scene": "シフト・連携",
+      "example": "Open tickets will hand off smoothly between London and Tokyo."
+    },
+    {
+      "term": "reporting line",
+      "meaning": "指揮命令系統・直属の上司関係",
+      "category": "ビジネス",
+      "scene": "組織図",
+      "example": "Current reporting lines remain unchanged until December 31."
+    },
+    {
+      "term": "oversight",
+      "meaning": "監督・管理・統括",
+      "category": "ビジネス",
+      "scene": "マネジメント",
+      "example": "He will maintain oversight of all regional support hubs."
+    },
+    {
+      "term": "unified",
+      "meaning": "統一された・一本化された",
+      "category": "ビジネス",
+      "scene": "組織・システム",
+      "example": "The merger creates a unified global support organization."
+    },
+    {
+      "term": "eliminate",
+      "meaning": "排除する・なくす",
+      "category": "ビジネス",
+      "scene": "業務改善",
+      "example": "The new schedule eliminates overnight response delays."
+    },
+    {
+      "term": "relocate",
+      "meaning": "（勤務地・拠点を）移転する・転勤する",
+      "category": "ビジネス",
+      "scene": "人事異動",
+      "example": "He will relocate to the London office in mid-January."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d16_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "How will the company achieve 24-hour support coverage?",
+      "choices": [
+        "A) By coordinating handoffs across offices in different time zones.",
+        "B) By hiring additional overnight staff in London.",
+        "C) By automating all customer inquiries."
+      ],
+      "answerIndex": 0,
+      "explanation": "aligning handoffs across London, Singapore, and Tokyo と一致する A が正解です。"
+    },
+    {
+      "id": "d16_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The project committee met on Monday to _______ a detailed schedule for the factory relocation.",
+      "choices": [
+        "A) map out",
+        "B) drop off",
+        "C) give in",
+        "D) turn away"
+      ],
+      "answerIndex": 0,
+      "explanation": "詳細なスケジュールを策定する（map out）が正解です。"
+    },
+    {
+      "id": "d16_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "To reduce administrative overhead, the firm decided to _______ its three regional purchasing offices.",
+      "choices": [
+        "A) consolidate",
+        "B) hesitate",
+        "C) fluctuate",
+        "D) reimburse"
+      ],
+      "answerIndex": 0,
+      "explanation": "3つの購買拠点を統合・集約する（consolidate）が文脈に適合します。"
+    },
+    {
+      "id": "d16_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What is stated about Mr. Takahashi's new position?",
+      "choices": [
+        "A) He will move to the United Kingdom in January.",
+        "B) He will begin overseeing global teams immediately.",
+        "C) He is stepping down from his role in Tokyo this week.",
+        "D) He will report directly to the EMEA sales manager."
+      ],
+      "answerIndex": 0,
+      "explanation": "relocate to our London headquarters in mid-January の言い換え A が正解です。"
+    }
+  ]
+}

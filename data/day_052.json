@@ -1,0 +1,170 @@
+{
+  "day": 52,
+  "level": 900,
+  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+  "partFocus": "Part 2・5・7（知的財産・特許ライセンスとロイヤリティ監査）",
+  "title": "Patent Cross-Licensing & Royalty Audit Reconciliation",
+  "listening": {
+    "title": "IP & Finance Sync: Reconciling Q4 Royalty Statements",
+    "accent": "en-US",
+    "summaryJa": "知財ライセンス担当者と経理担当者が、パートナー企業から提出されたQ4ロイヤリティ報告書において、バンドル販売製品の売上算定方法が契約解釈と食い違っている点を協議する会話。",
+    "script": "I finished reviewing the Q4 royalty statement submitted by OmniTech under our sensor patent license. On standalone hardware units, their numbers tie out to the penny. However, they excluded revenue from bundled cloud-and-hardware packages, claiming the patent applies only to physical sensors. That's a narrow reading of Section 4.1, which clearly stipulates a four-percent royalty on net bundled sales whenever the sensor is a core component. Let's send a formal reconciliation notice and request their itemized bundle breakdown before issuing our Q4 invoice.",
+    "phoneticNotes": [
+      {
+        "phrase": "tie out to the penny",
+        "note": "tie out（帳簿・数値がピタリと一致する・突合する、経理・監査の超頻出句動詞）。"
+      },
+      {
+        "phrase": "narrow reading of Section",
+        "note": "narrow reading（条文の狭い解釈・都合の良い限定解釈）。"
+      },
+      {
+        "phrase": "stipulates a four-percent royalty",
+        "note": "stipulate（契約書が〜と明記・規定する）。"
+      },
+      {
+        "phrase": "itemized bundle breakdown",
+        "note": "バンドル販売の項目別内訳。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（特許ライセンス契約抜粋＋ロイヤリティ報告書：Lv.900）",
+    "title": "Patent License Agreement Clause 4.1 & OmniTech Q4 Royalty Filing",
+    "text": "[Document 1: Patent License Agreement – Section 4.1 (Royalty Calculation)]\n'Licensee shall pay Licensor a quarterly earned royalty equal to: (a) 6.0% of Net Sales for Standalone Licensed Sensors, and (b) 4.0% of Total Net Bundle Revenue for any integrated system sold as a single package incorporating a Licensed Sensor, provided the sensor accounts for more than 20% of the bundle's bill-of-materials cost.'\n\n[Document 2: OmniTech Q4 Royalty Statement – Submitted January 12]\n- Standalone Licensed Sensor Net Sales: $1,500,000 → Royalty @ 6.0% = $90,000\n- Integrated Cloud-Sensor Bundles Net Sales: $2,000,000 (Sensor BOM share: 28%) → Reported Royalty = $0 (Excluded pending legal interpretation)\n- Total Reported Q4 Royalty Payable: $90,000",
+    "model3Points": {
+      "p1": "OmniTech社のQ4ロイヤリティ報告書（単独販売分9万ドルのみ計上、バンドル販売200万ドル分を除外）とライセンス契約第4.1条の照合。",
+      "p2": "バンドル製品の部品原価比率が28%（契約基準の20%超）であるため、4.0%（8万ドル）を追加計上した合計17万ドルの請求書を発行すること。",
+      "p3": "契約第4.1条(b)によりセンサー原価比率が20%を超える場合はバンドル純売上全体に4.0%のロイヤリティが適用される。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "tie out",
+      "meaning": "（数値・帳簿・計算結果が）ピタリと一致する・突合する",
+      "category": "ビジネス",
+      "scene": "経理・監査",
+      "example": "Their standalone sales figures tie out to the penny."
+    },
+    {
+      "term": "bill of materials (BOM)",
+      "meaning": "部品表・製造原価構成明細",
+      "category": "ビジネス",
+      "scene": "製造・調達",
+      "example": "The sensor accounts for 28% of the bundle's bill of materials."
+    },
+    {
+      "term": "narrow reading",
+      "meaning": "（契約・法律条文の）狭義の解釈・限定的な読み方",
+      "category": "ビジネス",
+      "scene": "法務・交渉",
+      "example": "Legal rejected the licensee's narrow reading of Clause 4.1."
+    },
+    {
+      "term": "reconciliation",
+      "meaning": "（帳簿・数値・意見の）照合・調整・和解",
+      "category": "ビジネス",
+      "scene": "経理・監査",
+      "example": "We issued a formal royalty reconciliation notice today."
+    },
+    {
+      "term": "licensee / licensor",
+      "meaning": "実施権者（借り手） / 実施許諾者（貸し手）",
+      "category": "ビジネス",
+      "scene": "知財・契約",
+      "example": "The licensee must submit quarterly royalty statements."
+    },
+    {
+      "term": "standalone",
+      "meaning": "単独の・単体で動作する（バンドルの対義語）",
+      "category": "IT・デジタル",
+      "scene": "製品構成",
+      "example": "Standalone sensors carry a six-percent royalty rate."
+    },
+    {
+      "term": "stipulate",
+      "meaning": "（契約・規定が）明記する・条件として定める",
+      "category": "ビジネス",
+      "scene": "法務・契約",
+      "example": "The contract stipulates a four-percent fee on bundled sales."
+    },
+    {
+      "term": "pending",
+      "meaning": "〜を待って・未決定の・懸案中の",
+      "category": "ビジネス",
+      "scene": "手続き・保留",
+      "example": "Payment was withheld pending legal interpretation."
+    },
+    {
+      "term": "to the penny",
+      "meaning": "1ペニー（1円）の狂いもなく・完全に一致して",
+      "category": "日常会話",
+      "scene": "経理・精算",
+      "example": "The quarterly audit reconciled every account to the penny."
+    },
+    {
+      "term": "earned royalty",
+      "meaning": "実績ロイヤリティ（売上高に応じて発生する実施料）",
+      "category": "ビジネス",
+      "scene": "知財・財務",
+      "example": "Earned royalties are payable within thirty days of quarter-end."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d52_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "Why is the speaker disputing OmniTech's Q4 royalty report?",
+      "choices": [
+        "A) They left out revenue from bundled product packages.",
+        "B) Their standalone hardware numbers contained math errors.",
+        "C) They submitted the report two months past the deadline."
+      ],
+      "answerIndex": 0,
+      "explanation": "excluded revenue from bundled cloud-and-hardware packages と一致する A が正解です。"
+    },
+    {
+      "id": "d52_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "After the auditors corrected a minor currency conversion error, all regional ledgers _______ with the consolidated balance sheet.",
+      "choices": [
+        "A) tied out",
+        "B) gave in",
+        "C) broke off",
+        "D) fell behind"
+      ],
+      "answerIndex": 0,
+      "explanation": "地域元帳が連結貸借対照表とピタリと一致した（tied out）が正解です。"
+    },
+    {
+      "id": "d52_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The distribution agreement explicitly _______ that all promotional materials must be approved in writing prior to publication.",
+      "choices": [
+        "A) stipulates",
+        "B) subsides",
+        "C) fluctuates",
+        "D) vacates"
+      ],
+      "answerIndex": 0,
+      "explanation": "事前書面承認を明確に規定している（stipulates）が文脈に適合します。"
+    },
+    {
+      "id": "d52_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, what is the correct total Q4 royalty OmniTech owes Thames Global?",
+      "choices": [
+        "A) $170,000.",
+        "B) $90,000.",
+        "C) $80,000.",
+        "D) $210,000."
+      ],
+      "answerIndex": 0,
+      "explanation": "単独分 $90,000 + バンドル分（原価比率28% > 20%基準を満たすため $2,000,000 × 4.0% = $80,000）＝合計 $170,000 を算出する900点計算クロス問題です。"
+    }
+  ]
+}

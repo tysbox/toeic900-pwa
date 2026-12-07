@@ -1,0 +1,170 @@
+{
+  "day": 7,
+  "level": 800,
+  "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+  "partFocus": "Part 2・5（リモートワーク・社内ツール運用）",
+  "title": "Hybrid Work Policy & Calendar Syncing",
+  "listening": {
+    "title": "HR Briefing: Updated Hybrid Work Guidelines",
+    "accent": "en-GB",
+    "summaryJa": "人事担当者が、来月から始まるハイブリッド勤務の新しい出社ルールと、共有カレンダーのステータス更新方法を説明する案内音声。",
+    "script": "Hello everyone. Starting next month, we are updating our hybrid work guidelines across all UK offices. Team members will be expected to work on-site at least three days a week, including Tuesdays for our department sync. To make scheduling easier, please update your shared calendar every Friday afternoon to show which days you plan to be in the office. If you need to swap your office days due to a client visit or travel, just give your line manager a heads-up in advance. Also, make sure your video conferencing software is updated before Monday so we don't run into audio glitches during hybrid meetings.",
+    "phoneticNotes": [
+      {
+        "phrase": "expected to work",
+        "note": "expected-to の t が重なり「エクスペクティッドゥ」のように滑らかにつながります。"
+      },
+      {
+        "phrase": "plan to be",
+        "note": "plan-to が連結し、to が弱く短く発音されます。"
+      },
+      {
+        "phrase": "give your line manager a heads-up",
+        "note": "heads-up（事前連絡）は s と u が連結して「ヘッズアップ」と発音されます。"
+      },
+      {
+        "phrase": "don't run into",
+        "note": "don't の語尾 t が落ち、run-into が一続きに連結します。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "社内人事通知（Lv.800 標準長）",
+    "title": "Notice: Updated Hybrid Attendance & Desk Booking System",
+    "text": "From: People & Workplace Team <workplace@thamesglobal.co.uk>\nTo: All London & Manchester Staff\nSubject: Updated Hybrid Attendance & Desk Booking System\n\nDear Colleagues,\n\nTo improve cross-team collaboration, our revised hybrid work policy will take effect on Monday, November 4. Under the updated framework, all full-time employees are asked to work from their assigned office three days per week, with Tuesday designated as our core anchor day.\n\nDesk Reservation Procedure:\nBecause our London floor has transitioned to hot-desking, please reserve your workstation through the Workplace Portal at least 24 hours in advance. Unclaimed desk bookings will be automatically released at 10:30 a.m. each morning.\n\nIf an external client meeting prevents you from attending on a Tuesday, please notify your line manager by the preceding Friday.",
+    "model3Points": {
+      "p1": "11月4日施行の新しいハイブリッド勤務規定（週3日出社・火曜コアデー）と座席予約システムの案内。",
+      "p2": "出社24時間前までにWorkplace Portalで座席を予約し、火曜欠席時は前週金曜までに上司へ連絡すること。",
+      "p3": "予約済みの座席でも、当日午前10時30分までに利用開始しない場合は自動キャンセルされる。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "give a heads-up",
+      "meaning": "事前に知らせる・予告する",
+      "category": "日常会話",
+      "scene": "社内連絡",
+      "example": "Please give me a heads-up if you will be working remotely tomorrow."
+    },
+    {
+      "term": "take effect",
+      "meaning": "（規則・制度が）施行される・有効になる",
+      "category": "ビジネス",
+      "scene": "規定通知",
+      "example": "The revised hybrid work policy will take effect on November 4."
+    },
+    {
+      "term": "on-site",
+      "meaning": "職場・現地での（リモートの対義語）",
+      "category": "ビジネス",
+      "scene": "勤務形態",
+      "example": "Staff are expected to work on-site three days a week."
+    },
+    {
+      "term": "hot-desking",
+      "meaning": "フリーアドレス制（固定席を持たない方式）",
+      "category": "ビジネス",
+      "scene": "オフィス運用",
+      "example": "Our London floor has transitioned to hot-desking."
+    },
+    {
+      "term": "in advance",
+      "meaning": "あらかじめ・事前に",
+      "category": "ビジネス",
+      "scene": "予約・手配",
+      "example": "Please book your workstation at least 24 hours in advance."
+    },
+    {
+      "term": "unclaimed",
+      "meaning": "引き取り手のない・未利用の",
+      "category": "ビジネス",
+      "scene": "予約管理",
+      "example": "Unclaimed desk bookings are automatically released at 10:30 a.m."
+    },
+    {
+      "term": "line manager",
+      "meaning": "直属の上司（英国ビジネス頻出表現）",
+      "category": "ビジネス",
+      "scene": "報告・相談",
+      "example": "Notify your line manager before changing your schedule."
+    },
+    {
+      "term": "swap",
+      "meaning": "（日程・座席などを）交換する・入れ替える",
+      "category": "日常会話",
+      "scene": "日程調整",
+      "example": "Can we swap our Tuesday and Thursday office shifts?"
+    },
+    {
+      "term": "glitch",
+      "meaning": "（システムや音声の）一時的な不具合",
+      "category": "IT・デジタル",
+      "scene": "オンライン会議",
+      "example": "We updated the app to prevent audio glitches."
+    },
+    {
+      "term": "preceding",
+      "meaning": "前の・先立つ",
+      "category": "ビジネス",
+      "scene": "期限表記",
+      "example": "Submit travel requests by the preceding Friday."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d7_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "How many days a week are staff expected to work in the office?",
+      "choices": [
+        "A) At least three days.",
+        "B) Every Friday afternoon.",
+        "C) Only when clients visit."
+      ],
+      "answerIndex": 0,
+      "explanation": "頻度・日数を尋ねる How many days に対し、At least three days が直接答えています。"
+    },
+    {
+      "id": "d7_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The new security guidelines will _______ effect at the beginning of next month.",
+      "choices": [
+        "A) take",
+        "B) make",
+        "C) hold",
+        "D) bring"
+      ],
+      "answerIndex": 0,
+      "explanation": "take effect で「（規則などが）施行される・効力を発する」というTOEIC定番コロケーションです。"
+    },
+    {
+      "id": "d7_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Could you give the catering team a _______ so they know how many lunches to prepare?",
+      "choices": [
+        "A) heads-up",
+        "B) takeaway",
+        "C) breakdown",
+        "D) fallback"
+      ],
+      "answerIndex": 0,
+      "explanation": "give [人] a heads-up で「事前に知らせる」という意味になります。"
+    },
+    {
+      "id": "d7_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What happens if an employee reserves a desk but does not arrive by 10:30 a.m.?",
+      "choices": [
+        "A) The reservation is canceled for others to use.",
+        "B) The employee must work from home that day.",
+        "C) The line manager receives an automatic alert.",
+        "D) The workstation is locked until noon."
+      ],
+      "answerIndex": 0,
+      "explanation": "Unclaimed desk bookings will be automatically released at 10:30 a.m. の言い換えである A が正解です。"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "day": 0.07,
+  "dayLabel": "000-7",
+  "level": 800,
+  "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+  "partFocus": "耳鳴らし 7/10 · 倉庫自動化・ロボティクスと労働市場経済",
+  "title": "Warehouse Robotics & Logistics Labor Shortages",
+  "listening": {
+    "title": "Industry & Labor Report: How Cobots Are Reshaping Fulfillment Centers",
+    "accent": "en-US",
+    "summaryJa": "慢性的な人手不足と高い離職率に悩む物流倉庫業界で、人間と協働する自律移動ロボット（AMR・コボット）の導入が進み、ピッキング効率が向上している産業経済ニュース。",
+    "script": "Facing persistent labor shortages and high worker turnover, global logistics operators are turning to autonomous mobile robots to keep e-commerce orders moving. Rather than replacing entire warehouses overnight, most firms are deploying collaborative robots—or cobots—that carry heavy bins directly to human packers. This approach cuts down miles of daily walking for warehouse staff while doubling order-fulfillment speed. Labor economists note that while routine transport tasks are being automated, demand for technicians who can maintain and program robotic fleets is surging.",
+    "phoneticNotes": [
+      {
+        "phrase": "persistent labor shortages",
+        "note": "persistent（慢性的な・持続する）。"
+      },
+      {
+        "phrase": "turning to autonomous mobile robots",
+        "note": "turn to（〜に頼る・目を向ける）。"
+      },
+      {
+        "phrase": "collaborative robots—or cobots",
+        "note": "cobot（協働ロボット＝人間と同じ空間で安全に作業するロボット）。"
+      },
+      {
+        "phrase": "doubling order-fulfillment speed",
+        "note": "order fulfillment（受注からピッキング・梱包・発送までの業務全体）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "産業・労働経済ニュース（耳鳴らし編）",
+    "title": "Logistics Operators Adopt 'Robotics-as-a-Service' to Ease Peak Bottlenecks",
+    "text": "ROTTERDAM — To handle sharp seasonal spikes in online retail without overcommitting capital, European third-party logistics (3PL) providers are increasingly leasing warehouse robots under subscription models.\n\nKnown as 'Robotics-as-a-Service' (RaaS), the arrangement allows fulfillment centers to bring in extra autonomous shelf-movers during November and December peak shopping periods and scale back fleets in January.\n\nWarehouse managers report that pairing human packers with mobile robots reduces physical fatigue, lowers injury rates, and allows existing staff to transition into higher-paid fleet supervision roles.",
+    "model3Points": {
+      "p1": "欧州の物流企業が巨額の初期投資を避けるため、サブスク型で倉庫ロボットを借りる「RaaS（Robotics-as-a-Service）」を導入しているニュース。",
+      "p2": "11〜12月の繁忙期だけ自律ロボットを追加導入し、1月の閑散期には台数を縮小することで季節変動に柔軟対応している。",
+      "p3": "作業員の歩行疲労や怪我を減らしつつ、既存スタッフをより高賃金なロボット監視・管理職へ配置転換する効果が出ている。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "turn to",
+      "meaning": "（解決策として〜に）頼る・目を向ける",
+      "category": "ビジネス",
+      "scene": "経営判断・報道",
+      "example": "Logistics firms are turning to robotics to offset labor shortages."
+    },
+    {
+      "term": "scale back",
+      "meaning": "（規模・台数・計画を）縮小する・減らす",
+      "category": "ビジネス",
+      "scene": "生産・予算調整",
+      "example": "Warehouses can scale back leased robot fleets after the holidays."
+    },
+    {
+      "term": "persistent",
+      "meaning": "慢性的な・持続する・粘り強い",
+      "category": "ビジネス",
+      "scene": "経済・課題分析",
+      "example": "Persistent labor shortages have pushed up warehouse wages."
+    },
+    {
+      "term": "autonomous",
+      "meaning": "自律型の・自動運転の",
+      "category": "IT・デジタル",
+      "scene": "ロボティクス・AI",
+      "example": "Autonomous mobile robots navigate warehouse aisles safely."
+    },
+    {
+      "term": "turnover",
+      "meaning": "離職率（または売上高・回転率）",
+      "category": "ビジネス",
+      "scene": "人事・財務",
+      "example": "Ergonomic workflows help reduce high worker turnover."
+    },
+    {
+      "term": "fatigue",
+      "meaning": "疲労・倦怠（alert fatigue＝アラート疲れ）",
+      "category": "ビジネス",
+      "scene": "労働環境・安全",
+      "example": "Mobile shelf carriers significantly reduce worker fatigue."
+    },
+    {
+      "term": "overcommit",
+      "meaning": "（資金や人員を）過剰に投入する・約束しすぎる",
+      "category": "ビジネス",
+      "scene": "財務・リスク",
+      "example": "Leasing lets firms scale without overcommitting capital."
+    },
+    {
+      "term": "supervision",
+      "meaning": "監督・管理・指揮",
+      "category": "ビジネス",
+      "scene": "現場管理・人事",
+      "example": "Staff transitioned into higher-paid fleet supervision roles."
+    },
+    {
+      "term": "pair with",
+      "meaning": "〜と組み合わせる・ペアにする",
+      "category": "ビジネス",
+      "scene": "業務設計・製品",
+      "example": "Pairing human packers with cobots doubles throughput."
+    },
+    {
+      "term": "3PL (Third-Party Logistics)",
+      "meaning": "サードパーティ・ロジスティクス（物流業務の包括受託事業者）",
+      "category": "ビジネス",
+      "scene": "国際物流・SCM",
+      "example": "Major 3PL providers operate hubs across northern Europe."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d007_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "How do collaborative robots assist human workers in warehouses?",
+      "choices": [
+        "A) By bringing storage bins directly to packing stations.",
+        "B) By programming software for delivery trucks.",
+        "C) By replacing all human technicians overnight."
+      ],
+      "answerIndex": 0,
+      "explanation": "carry heavy bins directly to human packers と一致する A が正解です。"
+    },
+    {
+      "id": "d007_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Due to _______ inflation in raw materials, several construction firms renegotiated fixed-price supplier contracts.",
+      "choices": [
+        "A) persistent",
+        "B) complimentary",
+        "C) tentative",
+        "D) adjacent"
+      ],
+      "answerIndex": 0,
+      "explanation": "原材料の慢性的な・持続的な（persistent）インフレのため、という文脈が適合します。"
+    },
+    {
+      "id": "d007_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Following weaker winter demand, the airline decided to _______ its regional flight schedule until April.",
+      "choices": [
+        "A) scale back",
+        "B) catch up on",
+        "C) give rise to",
+        "D) look up to"
+      ],
+      "answerIndex": 0,
+      "explanation": "冬季需要の減少に伴い地域便の運航規模を縮小する（scale back）が正解です。"
+    },
+    {
+      "id": "d007_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What advantage does the 'Robotics-as-a-Service' subscription model offer warehouses?",
+      "choices": [
+        "A) They can adjust the number of robots based on seasonal order volume.",
+        "B) They receive permanent ownership of all robots after two months.",
+        "C) They no longer need human workers to supervise packing.",
+        "D) They avoid paying electricity fees during November and December."
+      ],
+      "answerIndex": 0,
+      "explanation": "bring in extra autonomous shelf-movers during November and December ... and scale back fleets in January の言い換え A が正解です。"
+    }
+  ]
+}

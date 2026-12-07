@@ -1,0 +1,170 @@
+{
+  "day": 30,
+  "level": 900,
+  "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+  "partFocus": "Part 2・3・4・5・7（30日達成・総合模擬実戦パック）",
+  "title": "Day 30 Capstone: Global Annual Strategic Offsite & Budget Sign-Off",
+  "listening": {
+    "title": "Executive Closing Remarks: FY2027 Strategic Priorities",
+    "accent": "en-GB",
+    "summaryJa": "CEOが年次経営戦略会議の締めくくりとして、3年間のクラウド転換完了を総括し、次年度の重点投資（AI自動化・欧州拠点拡大・顧客維持率向上）を高速で宣言する30日目総仕上げ音声。",
+    "script": "Thank you all for a remarkably productive three-day strategy offsite here in London. Over the past thirty days of operational reviews, one thing has become unmistakably clear: the groundwork we laid during our cloud transformation is now paying off across every region. As we finalize our FY2027 operating plan, we are reallocating fifteen percent of legacy maintenance savings directly into automated client onboarding and European enterprise sales. However, rapid expansion means nothing if we lose sight of service quality. Every regional VP will be measured equally on net revenue retention and SLA reliability. Let's carry this momentum back to our teams and hit the ground running in January.",
+    "phoneticNotes": [
+      {
+        "phrase": "is now paying off",
+        "note": "pay off（努力や投資が実を結ぶ・報われる）。"
+      },
+      {
+        "phrase": "lose sight of",
+        "note": "「〜を見失う・軽視する」。lose-sight-of が一息で読まれます。"
+      },
+      {
+        "phrase": "measured equally on",
+        "note": "「〜によって平等に評価される」。measured-equally-on が連結します。"
+      },
+      {
+        "phrase": "hit the ground running",
+        "note": "「最初から全速力でスタートを切る・即戦力として動き出す」（ビジネス超定番イディオム）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（CEO戦略総括メモ＋FY2027予算配分表：Lv.900 総合）",
+    "title": "FY2027 Strategic Plan Sign-Off & Capital Allocation Summary",
+    "text": "[Document 1: CEO Post-Offsite Memorandum]\nTo: Global Leadership Team\nFrom: Victoria Vance, Chief Executive Officer\nSubject: FY2027 Operating Plan & Q1 Execution Priorities\n\nFollowing unanimous board endorsement of our FY2027 Operating Plan, departments may now initiate Q1 hiring and vendor procurement within approved budget envelopes. By decommissioning legacy servers ahead of schedule, IT Operations unlocked £4.2M in annual run-rate savings—15% of which (£630,000) has been ring-fenced for automated client onboarding tools.\n\nExecutive Scorecard Weighting:\nTo ensure balanced growth, regional leadership bonuses in FY2027 will be weighted 50% on Net New ARR and 50% on Net Dollar Retention & SLA Uptime Compliance.\n\n[Document 2: FY2027 Ring-Fenced Strategic Initiative Budgets]\n- Automated Client Onboarding Suite: £630,000 (Owner: Digital Product; Target Go-Live: Q2)\n- Frankfurt & Amsterdam Enterprise Sales Expansion: £1,150,000 (Owner: EMEA Sales; Target: 12 new account directors)\n- Zero-Trust Security & ISO Audit Automation: £480,000 (Owner: InfoSec; Target Go-Live: Q1)",
+    "model3Points": {
+      "p1": "FY2027経営計画の取締役会承認に伴うQ1予算執行開始と、旧サーバー廃止で生み出した年間420万ポンド削減額の再配分通知。",
+      "p2": "削減額の15%（63万ポンド）を顧客オンボーディング自動化へ充当し、各部門は承認予算枠内でQ1採用・調達を開始すること。",
+      "p3": "地域責任者の賞与評価は新規ARR（50%）と既存顧客維持率・SLA遵守率（50%）の均等配分で決定される。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "pay off",
+      "meaning": "（努力・投資・改革が）実を結ぶ・成果を上げる",
+      "category": "ビジネス",
+      "scene": "成果報告",
+      "example": "Our three-year cloud investment is finally paying off."
+    },
+    {
+      "term": "hit the ground running",
+      "meaning": "最初から全速力でスタートする・即座に活躍する",
+      "category": "日常会話",
+      "scene": "新年度・着任",
+      "example": "With budgets approved, teams can hit the ground running in January."
+    },
+    {
+      "term": "lose sight of",
+      "meaning": "（重要な目的や原則を）見失う・忘れる",
+      "category": "ビジネス",
+      "scene": "経営・品質管理",
+      "example": "We must never lose sight of client service quality during expansion."
+    },
+    {
+      "term": "ring-fence",
+      "meaning": "（特定目的のために予算・資金を）別枠で確保する・保護する",
+      "category": "ビジネス",
+      "scene": "英国財務・予算",
+      "example": "£630,000 has been ring-fenced for onboarding automation."
+    },
+    {
+      "term": "groundwork",
+      "meaning": "基礎工事・土台・下準備",
+      "category": "ビジネス",
+      "scene": "戦略・企画",
+      "example": "The groundwork laid last year enabled rapid international growth."
+    },
+    {
+      "term": "endorsement",
+      "meaning": "承認・支持・裏書き",
+      "category": "ビジネス",
+      "scene": "取締役会・推薦",
+      "example": "The operating plan received unanimous board endorsement."
+    },
+    {
+      "term": "run-rate",
+      "meaning": "（現在のペースを年換算した）年間換算実績・推計値",
+      "category": "ビジネス",
+      "scene": "財務・SaaS",
+      "example": "Decommissioning old systems unlocked £4.2M in run-rate savings."
+    },
+    {
+      "term": "offsite",
+      "meaning": "（社外のホテルや施設で行う）合宿会議・オフサイトミーティング",
+      "category": "ビジネス",
+      "scene": "経営会議",
+      "example": "Executive leaders held a three-day strategy offsite in London."
+    },
+    {
+      "term": "reallocate",
+      "meaning": "再配分する・振り向ける",
+      "category": "ビジネス",
+      "scene": "予算・人員管理",
+      "example": "Management reallocated fifteen percent of savings into automation."
+    },
+    {
+      "term": "momentum",
+      "meaning": "勢い・弾み・推進力",
+      "category": "ビジネス",
+      "scene": "組織・業績",
+      "example": "Let's carry this strong Q4 momentum into the new fiscal year."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d30_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "What will regional vice presidents be evaluated on next fiscal year?",
+      "choices": [
+        "A) Both customer retention and service reliability.",
+        "B) Only the number of legacy servers retired.",
+        "C) Reducing travel expenses by fifteen percent."
+      ],
+      "answerIndex": 0,
+      "explanation": "measured equally on net revenue retention and SLA reliability と一致する A が正解です。"
+    },
+    {
+      "id": "d30_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Years of intensive research and customer testing finally _______ when the new medical device received regulatory approval.",
+      "choices": [
+        "A) paid off",
+        "B) gave in",
+        "C) fell through",
+        "D) wore out"
+      ],
+      "answerIndex": 0,
+      "explanation": "長年の研究とテストがついに実を結んだ（paid off）が正解です。"
+    },
+    {
+      "id": "d30_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The board voted to _______ two million pounds specifically for renewable energy upgrades across European factories.",
+      "choices": [
+        "A) ring-fence",
+        "B) fluctuate",
+        "C) reimburse",
+        "D) subside"
+      ],
+      "answerIndex": 0,
+      "explanation": "特定目的のために200万ポンドを別枠確保する（ring-fence）が文脈に適合します。"
+    },
+    {
+      "id": "d30_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, what percentage of the £4.2M IT savings was allocated to the Automated Client Onboarding Suite?",
+      "choices": [
+        "A) Fifteen percent.",
+        "B) Fifty percent.",
+        "C) Twenty-five percent.",
+        "D) Twelve percent."
+      ],
+      "answerIndex": 0,
+      "explanation": "文書1の「£4.2Mの15%（£630,000）を別枠確保」と文書2の「Automated Client Onboarding Suite: £630,000」が完全に一致する A が正解です。"
+    }
+  ]
+}

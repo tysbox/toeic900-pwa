@@ -1,0 +1,170 @@
+{
+  "day": 22,
+  "level": 850,
+  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+  "partFocus": "Part 3・4・7（Stage 2 総仕上げ・企業買収後のシステム統合）",
+  "title": "Stage 2 Milestone: Post-Merger IT & Billing Integration",
+  "listening": {
+    "title": "Integration Briefing: Unifying Client Billing Portals",
+    "accent": "en-US",
+    "summaryJa": "企業統合プロジェクトの責任者が、買収した子会社の顧客請求ポータルを親会社のシステムへ統合する際のデータ移行と、顧客向け事前周知のポイントを説明する音声。",
+    "script": "Welcome to our weekly integration sync. Over the past month, our engineering and finance teams have been working side by side to merge NorthStar's client billing portal into Thames Global's unified platform. Data validation is ninety-five percent complete, and we haven't run into any major schema conflicts. Starting next Monday, NorthStar clients will receive automated invitations to activate their new single-sign-on credentials. To prevent confusion during the switchover, we've set up a dedicated migration hotline and extended support hours through the end of January. Let's make sure all account managers are briefed before those invitations go out.",
+    "phoneticNotes": [
+      {
+        "phrase": "working side by side",
+        "note": "「協力して・並んで作業して」。side-by-side が滑らかに連結します。"
+      },
+      {
+        "phrase": "single-sign-on",
+        "note": "SSO（1つのID/PWで複数サービスにログインする仕組み）。"
+      },
+      {
+        "phrase": "during the switchover",
+        "note": "switchover（システムや体制の切り替え）。"
+      },
+      {
+        "phrase": "go out",
+        "note": "（案内やメールなどが）発送される・送信される。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "統合プロジェクト計画書＋顧客案内概要（Lv.850 仕上げ長文）",
+    "title": "Integration Update: NorthStar Billing Portal Cutover Plan",
+    "text": "To: All Account Management & Billing Operations Staff\nFrom: Integration Management Office (IMO)\nSubject: NorthStar Client Portal Cutover – Key Dates & Support Protocol\n\nAs the final phase of our NorthStar acquisition integration, all NorthStar enterprise accounts will transition to the Thames Global Unified Billing Portal on Monday, December 16.\n\nCutover Timeline:\n- December 9: Automated onboarding emails sent to all active NorthStar billing contacts with single-sign-on (SSO) activation links.\n- December 13 (17:00 GMT): Legacy NorthStar portal enters read-only mode; historical invoices remain downloadable for 90 days.\n- December 16 (08:00 GMT): Unified portal goes live for all new invoice payments and subscription updates.\n\nDedicated Support:\nA specialized Migration Support Desk will operate extended hours (07:00–21:00 GMT) from December 9 through January 31. Account managers should review the attached FAQ sheet before Monday so they can walk their clients through the first-time login process.",
+    "model3Points": {
+      "p1": "買収したNorthStar社の顧客請求ポータルを12月16日にThames Global統合ポータルへ切り替える移行計画の通知。",
+      "p2": "12月9日にSSO有効化メールを送信し、担当者は事前にFAQを確認して初回ログイン手順を顧客へ案内できるよう備えること。",
+      "p3": "旧ポータルは12月13日17時に閲覧専用となり過去請求書は90日間ダウンロード可能。専用サポート窓口は1月31日まで延長稼働する。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "cutover",
+      "meaning": "（新システム・新体制への）切り替え・移行",
+      "category": "IT・デジタル",
+      "scene": "システム移行",
+      "example": "The billing portal cutover is scheduled for December 16."
+    },
+    {
+      "term": "switchover",
+      "meaning": "転換・切り替え（cutoverの類義語）",
+      "category": "ビジネス",
+      "scene": "運用変更",
+      "example": "We set up a hotline to assist clients during the switchover."
+    },
+    {
+      "term": "onboarding",
+      "meaning": "（新規顧客・新入社員の）導入支援・受け入れ手続き",
+      "category": "ビジネス",
+      "scene": "顧客導入・人事",
+      "example": "Onboarding emails with SSO links will be sent on Monday."
+    },
+    {
+      "term": "single-sign-on",
+      "meaning": "シングルサインオン（一度の認証で複数システムを利用する機能）",
+      "category": "IT・デジタル",
+      "scene": "認証・セキュリティ",
+      "example": "Clients will activate their new single-sign-on credentials."
+    },
+    {
+      "term": "side by side",
+      "meaning": "協力して・肩を並べて",
+      "category": "ビジネス",
+      "scene": "チームワーク",
+      "example": "Finance and IT worked side by side to validate the records."
+    },
+    {
+      "term": "go out",
+      "meaning": "（通知・招待状・メールが）発送される・発信される",
+      "category": "メール",
+      "scene": "一斉送信",
+      "example": "Brief all account managers before the invitations go out."
+    },
+    {
+      "term": "acquisition",
+      "meaning": "企業買収・取得",
+      "category": "ビジネス",
+      "scene": "M&A・経営",
+      "example": "Portal integration marks the final stage of the acquisition."
+    },
+    {
+      "term": "validation",
+      "meaning": "妥当性確認・データの検証",
+      "category": "IT・デジタル",
+      "scene": "データ移行",
+      "example": "Customer data validation is ninety-five percent complete."
+    },
+    {
+      "term": "brief",
+      "meaning": "（事前に）要点を説明する・状況報告する",
+      "category": "ビジネス",
+      "scene": "会議・準備",
+      "example": "Please brief your team on the new support protocol."
+    },
+    {
+      "term": "go live",
+      "meaning": "（システムやサービスが）本番稼働を開始する",
+      "category": "IT・デジタル",
+      "scene": "リリース",
+      "example": "The unified billing portal goes live on December 16."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d22_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What will happen next Monday according to the speaker?",
+      "choices": [
+        "A) NorthStar clients will receive login activation emails.",
+        "B) Data validation will begin for finance records.",
+        "C) The dedicated migration hotline will close."
+      ],
+      "answerIndex": 0,
+      "explanation": "Starting next Monday, NorthStar clients will receive automated invitations と一致する A が正解です。"
+    },
+    {
+      "id": "d22_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "All account executives were _______ on the revised pricing tiers prior to the annual client summit.",
+      "choices": [
+        "A) briefed",
+        "B) incurred",
+        "C) surpassed",
+        "D) purged"
+      ],
+      "answerIndex": 0,
+      "explanation": "年次顧客サミット前に新価格体系について説明を受けた（briefed）が正解です。"
+    },
+    {
+      "id": "d22_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "To ensure a smooth _______ to the new accounting software, weekend training workshops will be offered.",
+      "choices": [
+        "A) switchover",
+        "B) discrepancy",
+        "C) congestion",
+        "D) threshold"
+      ],
+      "answerIndex": 0,
+      "explanation": "新会計ソフトへのスムーズな切り替え（switchover）が文脈に適合します。"
+    },
+    {
+      "id": "d22_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Until when can NorthStar clients download their past invoices from the old system?",
+      "choices": [
+        "A) For three months after December 13.",
+        "B) Only until December 9 at 17:00 GMT.",
+        "C) Until the end of January.",
+        "D) Past invoices will be deleted on December 16."
+      ],
+      "answerIndex": 0,
+      "explanation": "December 13 ... historical invoices remain downloadable for 90 days（90日間＝約3ヶ月）の言い換え A が正解です。"
+    }
+  ]
+}

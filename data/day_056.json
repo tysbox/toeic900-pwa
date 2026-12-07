@@ -1,0 +1,170 @@
+{
+  "day": 56,
+  "level": 900,
+  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+  "partFocus": "Part 2・5・7（新規市場参入・現地パートナー販売代理店契約）",
+  "title": "APAC Channel Partner Agreement & Minimum Quota Clauses",
+  "listening": {
+    "title": "Channel Sales Call: Evaluating Exclusive Territory Requests",
+    "accent": "en-US",
+    "summaryJa": "チャネル営業ディレクターとアジア太平洋地域責任者が、韓国のIT販売代理店から求められた「独占販売権（exclusivity）」に対し、高い年間最低販売ノルマと専任エンジニア育成を条件に付与する交渉を話す会話。",
+    "script": "I just wrapped up our second round of talks with Hanbit Systems in Seoul regarding a channel distribution partnership. They have deep relationships with Korean manufacturing conglomerates, so they could accelerate our enterprise footprint significantly. However, they're pushing hard for a two-year exclusive territory clause. Normally we steer clear of exclusivity in new markets, but if they commit to a one-point-five-million-dollar annual sales quota and certify at least six dedicated solutions engineers by Q2, granting conditional exclusivity makes strategic sense.",
+    "phoneticNotes": [
+      {
+        "phrase": "deep relationships with Korean manufacturing conglomerates",
+        "note": "conglomerate（複合企業・財閥系大企業）。"
+      },
+      {
+        "phrase": "accelerate our enterprise footprint",
+        "note": "footprint（事業拠点・市場プレゼンス・足跡）。"
+      },
+      {
+        "phrase": "steer clear of exclusivity",
+        "note": "steer clear of（〜を避ける・敬遠する）。"
+      },
+      {
+        "phrase": "makes strategic sense",
+        "note": "make sense（理にかなっている・妥当である）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（販売代理店契約ドラフト＋四半期達成目標表：Lv.900）",
+    "title": "Channel Distribution Agreement – Schedule B (Exclusivity & Quotas)",
+    "text": "[Document 1: Channel Partner Agreement – Clause 3.2 (Conditional Exclusivity)]\n'Thames Global appoints Hanbit Systems Co., Ltd. as its exclusive commercial reseller in the Republic of Korea for an initial term of 24 months. Notwithstanding the foregoing, Thames Global reserves the right to convert Partner's appointment to non-exclusive status upon 30 days' written notice if Partner fails to: (i) achieve at least 85% of its cumulative semi-annual net bookings quota, or (ii) maintain a minimum of six (6) Thames-certified engineers on staff.'\n\n[Document 2: Schedule B – Year 1 Minimum Net Bookings Quotas]\n- Q1 Target: $250,000 | Q2 Target: $350,000 (Cumulative H1 Quota = $600,000)\n- Q3 Target: $400,000 | Q4 Target: $500,000 (Full-Year Quota = $1,500,000)",
+    "model3Points": {
+      "p1": "韓国Hanbit Systems社との24ヶ月間の条件付き独占販売代理店契約（第3.2条）と年間150万ドル販売ノルマ表。",
+      "p2": "独占権を維持するため、半期累計ノルマの85%以上達成と認定エンジニア6名以上の常時在籍を満たすこと。",
+      "p3": "上半期（H1）累計ノルマは60万ドルであるため、その85%にあたる51万ドルを下回ると30日前の通知で非独占契約へ変更される。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "steer clear of",
+      "meaning": "（危険・トラブル・不都合な条件を）避ける・敬遠する",
+      "category": "日常会話",
+      "scene": "交渉・リスク管理",
+      "example": "We usually steer clear of granting exclusivity in new territories."
+    },
+    {
+      "term": "footprint",
+      "meaning": "（企業の）事業展開範囲・拠点網・プレゼンス",
+      "category": "ビジネス",
+      "scene": "海外展開・戦略",
+      "example": "The partnership will expand our enterprise footprint in Korea."
+    },
+    {
+      "term": "notwithstanding",
+      "meaning": "〜にもかかわらず（契約書の超頻出前置詞・接続副詞）",
+      "category": "ビジネス",
+      "scene": "法務文書",
+      "example": "Notwithstanding the foregoing, Licensor retains audit rights."
+    },
+    {
+      "term": "the foregoing",
+      "meaning": "前述の事項・上記の規定（契約書定型表現）",
+      "category": "ビジネス",
+      "scene": "法務・公式文書",
+      "example": "Subject to the foregoing, the agreement takes effect immediately."
+    },
+    {
+      "term": "conglomerate",
+      "meaning": "複合企業・コングロマリット・大手企業グループ",
+      "category": "ビジネス",
+      "scene": "国際ビジネス",
+      "example": "Hanbit supplies software to major industrial conglomerates."
+    },
+    {
+      "term": "reseller",
+      "meaning": "販売代理店・リセラー",
+      "category": "ビジネス",
+      "scene": "チャネル営業",
+      "example": "Authorized resellers receive dedicated partner discounts."
+    },
+    {
+      "term": "cumulative",
+      "meaning": "累計の・累積的な",
+      "category": "ビジネス",
+      "scene": "売上・目標管理",
+      "example": "Bonuses are calculated based on cumulative semi-annual sales."
+    },
+    {
+      "term": "net bookings",
+      "meaning": "純受注高（キャンセル等を除いた新規契約受注額）",
+      "category": "ビジネス",
+      "scene": "SaaS・営業指標",
+      "example": "The partner exceeded its Q1 net bookings target by 12%."
+    },
+    {
+      "term": "semi-annual",
+      "meaning": "半期ごとの・年2回の",
+      "category": "ビジネス",
+      "scene": "報告・評価",
+      "example": "Channel partners undergo semi-annual performance reviews."
+    },
+    {
+      "term": "conditional",
+      "meaning": "条件付きの",
+      "category": "ビジネス",
+      "scene": "契約・承認",
+      "example": "Management approved conditional exclusivity for 24 months."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d56_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "What are Hanbit Systems asking for in the partnership negotiations?",
+      "choices": [
+        "A) Sole rights to sell the software in South Korea for two years.",
+        "B) A fifty-percent reduction in wholesale software prices.",
+        "C) Funding to open a new office in London."
+      ],
+      "answerIndex": 0,
+      "explanation": "pushing hard for a two-year exclusive territory clause と一致する A が正解です。"
+    },
+    {
+      "id": "d56_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Experienced contract negotiators generally _______ open-ended liability clauses that expose the firm to unpredictable losses.",
+      "choices": [
+        "A) steer clear of",
+        "B) give rise to",
+        "C) catch up on",
+        "D) look up to"
+      ],
+      "answerIndex": 0,
+      "explanation": "無期限の賠償責任条項を一般的に避ける（steer clear of）が正解です。"
+    },
+    {
+      "id": "d56_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "_______ any minor delays in customs clearance, the vendor guarantees final installation by the end of the fiscal quarter.",
+      "choices": [
+        "A) Notwithstanding",
+        "B) Nevertheless",
+        "C) Consequently",
+        "D) Provided"
+      ],
+      "answerIndex": 0,
+      "explanation": "前置詞として名詞句 any minor delays を目的語に取れる「〜にもかかわらず（Notwithstanding）」が正解です（Nevertheless は副詞、Provided は接続詞）。"
+    },
+    {
+      "id": "d56_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, what minimum net bookings must Hanbit Systems achieve during the first half of Year 1 to keep exclusivity?",
+      "choices": [
+        "A) $510,000.",
+        "B) $600,000.",
+        "C) $1,275,000.",
+        "D) $250,000."
+      ],
+      "answerIndex": 0,
+      "explanation": "文書2のH1累計目標（$250,000 + $350,000 = $600,000）× 文書1の85%基準 ＝ $510,000 を計算する900点問題です。"
+    }
+  ]
+}

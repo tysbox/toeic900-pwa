@@ -1,0 +1,170 @@
+{
+  "day": 14,
+  "level": 800,
+  "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+  "partFocus": "Part 3・4・7（Stage 1 総仕上げ・プロジェクト進捗確認）",
+  "title": "Stage 1 Milestone: Website Redesign Launch Check",
+  "listening": {
+    "title": "Team Stand-Up: Website Redesign Readiness",
+    "accent": "en-US",
+    "summaryJa": "ウェブサイト刷新プロジェクトの公開直前ミーティング。品質テスト（QA）の完了状況、残課題の切り分け、公開後のアクセス監視体制を確認する音声。",
+    "script": "Morning team, thanks for hopping on our final stand-up before tonight's website launch. Let's do a quick round-robin check. Design and content teams signed off on all landing pages last night. How are things looking on the engineering side? We finished running automated quality checks an hour ago, and all checkout links are working smoothly. The only minor item left is optimizing image load speed on older mobile browsers, which won't hold up tonight's release. Great. Let's go ahead with the launch at 9:00 p.m. as planned, and I'll stay online for an hour afterward to monitor live traffic.",
+    "phoneticNotes": [
+      {
+        "phrase": "signed off on",
+        "note": "「最終承認する」。signed-off-on がすべて連結します。"
+      },
+      {
+        "phrase": "running automated",
+        "note": "running の語尾 g が弱く、automated と滑らかにつながります。"
+      },
+      {
+        "phrase": "hold up tonight's release",
+        "note": "hold up（遅らせる・足止めする）。hold-up が連結します。"
+      },
+      {
+        "phrase": "go ahead with",
+        "note": "「計画通り進める」。go-ahead-with が一息で読まれます。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "プロジェクト完了報告書（Lv.800 仕上げ長文）",
+    "title": "Launch Readiness Summary: Corporate Website v3.0",
+    "text": "To: Executive Steering Committee\nFrom: Digital Product Team\nDate: Friday, November 22\nSubject: Go-Live Approval – Corporate Website v3.0\n\nWe are pleased to report that all pre-launch milestones for our redesigned corporate website have been achieved. Both the Marketing and Legal departments have formally signed off on all product pages and updated privacy disclosures.\n\nLaunch Schedule & Post-Release Support:\n- Deployment Window: Tonight, November 22 at 21:00 GMT (zero expected downtime).\n- Hypercare Monitoring: Our lead developers will monitor server response times and checkout conversions continuously for 48 hours post-launch.\n- Phase 2 Enhancement: Minor image compression tweaks for legacy mobile browsers have been scheduled for next Tuesday's routine maintenance patch so as not to hold up tonight's rollout.\n\nPlease direct any post-launch feedback to the '#web-launch-support' channel.",
+    "model3Points": {
+      "p1": "刷新版コーポレートサイトv3.0の公開準備完了報告（今夜21:00 GMTにダウンタイムなしでリリース）。",
+      "p2": "公開後48時間は開発リードがサーバー応答と決済動線を継続監視し、フィードバックは専用チャンネルへ集約する。",
+      "p3": "旧型モバイルブラウザ向けの画像圧縮改善は、今夜の公開を遅らせないよう来週火曜の定期パッチで対応する。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "sign off on",
+      "meaning": "（計画・書類・成果物を）最終承認する",
+      "category": "ビジネス",
+      "scene": "承認プロセス",
+      "example": "Marketing and Legal formally signed off on all landing pages."
+    },
+    {
+      "term": "hold up",
+      "meaning": "（進行を）遅らせる・足止めする",
+      "category": "ビジネス",
+      "scene": "スケジュール管理",
+      "example": "The minor browser tweak will not hold up tonight's release."
+    },
+    {
+      "term": "go ahead with",
+      "meaning": "（計画・提案を）進める・着手する",
+      "category": "会議・交渉",
+      "scene": "意思決定",
+      "example": "We decided to go ahead with the launch at 9:00 p.m."
+    },
+    {
+      "term": "stand-up",
+      "meaning": "短時間の定例進捗確認ミーティング（朝会など）",
+      "category": "IT・デジタル",
+      "scene": "アジャイル開発",
+      "example": "Thanks for joining our final stand-up before the launch."
+    },
+    {
+      "term": "downtime",
+      "meaning": "（システムや機械の）稼働停止時間",
+      "category": "IT・デジタル",
+      "scene": "システム運用",
+      "example": "The website upgrade will occur with zero expected downtime."
+    },
+    {
+      "term": "milestone",
+      "meaning": "（プロジェクトの）重要な節目・達成目標",
+      "category": "ビジネス",
+      "scene": "案件管理",
+      "example": "All pre-launch milestones have been achieved on schedule."
+    },
+    {
+      "term": "disclosure",
+      "meaning": "情報開示・公表事項",
+      "category": "ビジネス",
+      "scene": "法務・コンプラ",
+      "example": "Legal reviewed all updated privacy disclosures."
+    },
+    {
+      "term": "tweak",
+      "meaning": "微調整・小さな修正",
+      "category": "IT・デジタル",
+      "scene": "開発・デザイン",
+      "example": "Minor image compression tweaks will be deployed next Tuesday."
+    },
+    {
+      "term": "conversion",
+      "meaning": "（ウェブサイト訪問者の）購入・成約への転換",
+      "category": "ビジネス",
+      "scene": "デジタルマーケ",
+      "example": "Developers will monitor checkout conversions after launch."
+    },
+    {
+      "term": "steering committee",
+      "meaning": "運営委員会・推進委員会",
+      "category": "ビジネス",
+      "scene": "経営・プロジェクト",
+      "example": "The report was sent to the Executive Steering Committee."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d14_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What do the speakers say about mobile browser optimization?",
+      "choices": [
+        "A) It will not delay tonight's scheduled launch.",
+        "B) It caused the automated checks to fail.",
+        "C) It was completed by the design team last night."
+      ],
+      "answerIndex": 0,
+      "explanation": "which won't hold up tonight's release と一致する A が正解です。"
+    },
+    {
+      "id": "d14_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The finance director must _______ all departmental budgets before funds are released.",
+      "choices": [
+        "A) sign off on",
+        "B) look up to",
+        "C) run out of",
+        "D) put up with"
+      ],
+      "answerIndex": 0,
+      "explanation": "予算を最終承認する（sign off on）が正解です。"
+    },
+    {
+      "id": "d14_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Unexpected customs inspections _______ the delivery of raw materials by three days.",
+      "choices": [
+        "A) held up",
+        "B) turned out",
+        "C) gave in",
+        "D) took off"
+      ],
+      "answerIndex": 0,
+      "explanation": "配送を3日遅らせた（held up）が文脈に適合します。"
+    },
+    {
+      "id": "d14_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "How long will developers closely track server performance after the website goes live?",
+      "choices": [
+        "A) For two full days.",
+        "B) For one hour.",
+        "C) Until next Tuesday's maintenance.",
+        "D) Throughout the entire month."
+      ],
+      "answerIndex": 0,
+      "explanation": "continuously for 48 hours post-launch（48時間＝丸2日間）の言い換え A が正解です。"
+    }
+  ]
+}

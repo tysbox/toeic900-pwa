@@ -1,0 +1,171 @@
+{
+  "day": 0.09,
+  "dayLabel": "000-9",
+  "level": 800,
+  "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+  "partFocus": "耳鳴らし 9/10 · 持続可能な航空燃料（SAF）と脱炭素経済",
+  "title": "Sustainable Aviation Fuel (SAF) Mandates & Airline Economics",
+  "listening": {
+    "title": "Transport & Climate Report: Airlines Race to Secure Green Fuel",
+    "accent": "en-GB",
+    "summaryJa": "欧州の航空会社に持続可能な航空燃料（SAF）の混合義務が課される中、供給不足による高コストを克服するため、航空会社と法人顧客が共同でSAF購入資金を分担する仕組みが広がっている経済・環境テックニュース。",
+    "script": "European airlines are stepping up investments in sustainable aviation fuel—or SAF—as mandatory blending targets take effect across the UK and European Union. Produced from used cooking oil, agricultural waste, and synthetic capture technologies, SAF can cut lifecycle carbon emissions by up to eighty percent compared with conventional jet kerosene. However, because green fuel currently costs roughly three times as much as standard jet fuel, carriers are partnering with major corporate clients through 'book-and-claim' programs, allowing businesses to fund SAF purchases to offset their executive travel footprints.",
+    "phoneticNotes": [
+      {
+        "phrase": "stepping up investments in",
+        "note": "step up（投資・努力・対策を強化する・増やす）。"
+      },
+      {
+        "phrase": "mandatory blending targets",
+        "note": "blending target（従来燃料へのバイオ・合成燃料の混合義務比率）。"
+      },
+      {
+        "phrase": "costs roughly three times as much as",
+        "note": "倍数比較表現（約3倍の費用がかかる）。"
+      },
+      {
+        "phrase": "book-and-claim programs",
+        "note": "環境価値証書方式（物理的な燃料供給地と切り離して環境削減効果を購入・計上する仕組み）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "航空・環境経済ニュース記事（耳鳴らし編）",
+    "title": "Corporate Travel Buyers Co-Fund Sustainable Aviation Fuel Offtake Deals",
+    "text": "LONDON — Facing stricter Scope 3 emissions reporting rules, multinational consulting firms, banks, and technology companies are signing multi-year SAF co-funding agreements with major European airlines.\n\nBecause commercial refineries currently produce less than 1% of global jet fuel demand from sustainable feedstocks, fuel producers have struggled to secure bank financing for new plants without guaranteed buyers. By signing long-term 'offtake' commitments alongside airlines, corporate travel buyers provide the revenue certainty needed to build commercial-scale synthetic fuel facilities—while receiving verified carbon-reduction certificates for their annual sustainability audits.",
+    "model3Points": {
+      "p1": "Scope 3排出削減義務に直面する多国籍企業が、航空会社と共同で持続可能な航空燃料（SAF）の長期購入（offtake）契約を結んでいる経済ニュース。",
+      "p2": "現在SAFは世界のジェット燃料需要の1%未満しか生産されておらず、新規工場建設への銀行融資を引き出すには確実な買い手保証が不可欠となっている。",
+      "p3": "企業が航空会社と共同出資することで商業規模の燃料工場建設を後押しし、企業側は年次ESG監査用の検証済み排出削減証書を得られる。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "step up",
+      "meaning": "（投資・取り組み・生産などを）強化する・増やす",
+      "category": "ビジネス",
+      "scene": "経営・投資報道",
+      "example": "Airlines are stepping up investments in sustainable aviation fuel."
+    },
+    {
+      "term": "offtake",
+      "meaning": "長期引取契約・生産物購入保証（offtake agreement）",
+      "category": "ビジネス",
+      "scene": "エネルギー・プロジェクト金融",
+      "example": "Long-term offtake deals help refineries secure bank loans."
+    },
+    {
+      "term": "feedstock",
+      "meaning": "（燃料・化学製品の）原料・原材料",
+      "category": "ビジネス",
+      "scene": "エネルギー・製造",
+      "example": "Used cooking oil and forestry waste serve as SAF feedstocks."
+    },
+    {
+      "term": "synthetic",
+      "meaning": "合成の・人工の（synthetic fuel＝合成燃料 e-fuel）",
+      "category": "IT・デジタル",
+      "scene": "クリーンエネルギー",
+      "example": "Synthetic fuels combine captured carbon with green hydrogen."
+    },
+    {
+      "term": "refinery",
+      "meaning": "精製所・製油所",
+      "category": "ビジネス",
+      "scene": "エネルギー・資源",
+      "example": "New biorefineries are under construction near Rotterdam."
+    },
+    {
+      "term": "co-fund",
+      "meaning": "共同出資する・資金を分担する",
+      "category": "ビジネス",
+      "scene": "パートナーシップ",
+      "example": "Global banks co-fund green fuel purchases for business flights."
+    },
+    {
+      "term": "kerosene",
+      "meaning": "ケロシン（航空ジェット燃料・灯油）",
+      "category": "ビジネス",
+      "scene": "航空・エネルギー",
+      "example": "SAF blends seamlessly with conventional jet kerosene."
+    },
+    {
+      "term": "blend / blending",
+      "meaning": "混合する / 混合（blending mandate＝混合義務）",
+      "category": "ビジネス",
+      "scene": "環境規制・燃料",
+      "example": "UK regulations require a two-percent SAF blend starting this year."
+    },
+    {
+      "term": "lifecycle",
+      "meaning": "ライフサイクル（原料調達から製造・使用・廃棄までの全工程）",
+      "category": "ビジネス",
+      "scene": "ESG・製品管理",
+      "example": "Lifecycle carbon emissions drop by up to eighty percent."
+    },
+    {
+      "term": "multinational",
+      "meaning": "多国籍の（名詞：多国籍企業）",
+      "category": "ビジネス",
+      "scene": "グローバル経済",
+      "example": "Multinational firms track employee air travel emissions."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d009_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "Why are airlines partnering with corporate customers to buy sustainable aviation fuel?",
+      "choices": [
+        "A) Because green fuel is currently about three times pricier than standard jet fuel.",
+        "B) Because conventional jet fuel is banned across the European Union.",
+        "C) Because corporate clients operate their own oil refineries."
+      ],
+      "answerIndex": 0,
+      "explanation": "because green fuel currently costs roughly three times as much as standard jet fuel, carriers are partnering with major corporate clients と一致する A が正解です。"
+    },
+    {
+      "id": "d009_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Regional hospitals have _______ recruitment efforts to attract specialized nurses ahead of the winter season.",
+      "choices": [
+        "A) stepped up",
+        "B) given away",
+        "C) fallen behind",
+        "D) turned off"
+      ],
+      "answerIndex": 0,
+      "explanation": "冬期に向けて専門看護師の採用活動を強化した（stepped up）が正解です。"
+    },
+    {
+      "id": "d009_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Securing ten-year _______ agreements from industrial buyers allowed the solar developer to obtain project financing.",
+      "choices": [
+        "A) offtake",
+        "B) turnover",
+        "C) forfeiture",
+        "D) backlog"
+      ],
+      "answerIndex": 0,
+      "explanation": "産業向け買い手からの10年間の長期引取契約（offtake agreements）が文脈に適合します。"
+    },
+    {
+      "id": "d009_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What do corporate travel buyers receive in return for co-funding SAF purchases?",
+      "choices": [
+        "A) Audited carbon-reduction certificates for sustainability reporting.",
+        "B) Free first-class seat upgrades on all European flights.",
+        "C) Direct ownership shares in commercial biorefineries.",
+        "D) Exemption from corporate income taxes in the UK."
+      ],
+      "answerIndex": 0,
+      "explanation": "receiving verified carbon-reduction certificates for their annual sustainability audits の言い換え A が正解です。"
+    }
+  ]
+}

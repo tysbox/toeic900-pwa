@@ -1,0 +1,170 @@
+{
+  "day": 43,
+  "level": 850,
+  "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+  "partFocus": "Part 2・5・7（物流クレーム・輸送破損時の保険請求手続き）",
+  "title": "Freight Damage Claim & Replacement Dispatch Protocol",
+  "listening": {
+    "title": "Supply Chain Call: Filing a Carrier Damage Claim",
+    "accent": "en-GB",
+    "summaryJa": "物流コーディネーターが、顧客先へ届いたサーバーラックの梱包破損について、配送業者の受領書への注記確認と保険請求・代替品即日発送の手順を確認する会話。",
+    "script": "Hi Liam, I just heard from our client in Amsterdam that two of the four server racks delivered this morning arrived with dented side panels. Did their receiving clerk note the damage on the carrier's delivery receipt before signing? Yes, they took photos on the loading dock and noted 'damaged packaging' on the waybill, which is crucial for our freight insurance claim. Good. Let's get a replacement shipment sent out from Rotterdam today so their installation isn't held up, and I'll file the reimbursement claim with the carrier this afternoon.",
+    "phoneticNotes": [
+      {
+        "phrase": "arrived with dented side panels",
+        "note": "dented（へこんだ）。"
+      },
+      {
+        "phrase": "noted 'damaged packaging' on the waybill",
+        "note": "waybill（貨物運送状・送り状）。"
+      },
+      {
+        "phrase": "get a replacement shipment sent out",
+        "note": "get + O + 過去分詞（Oを〜してもらう・手配する）。"
+      },
+      {
+        "phrase": "file the reimbursement claim",
+        "note": "file a claim（保険金・補償請求を提出する）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "物流損害対応ガイド＋顧客連絡メール（Lv.850 中長文）",
+    "title": "Replacement Dispatch & Carrier Claim #CLM-509 – Amsterdam Delivery",
+    "text": "From: EMEA Logistics Desk <logistics@thamesglobal.co.uk>\nTo: Jan Van Der Berg <j.vanderberg@hollandsys.nl>\nSubject: Priority Replacement Shipment & Freight Claim #CLM-509\n\nDear Jan,\n\nThank you for promptly notifying us of the transit damage to two server racks delivered under Waybill #WB-77412 this morning. Because your receiving team documented the exterior dents on the driver's manifest and provided timestamped dock photos, we have already initiated a carrier insurance claim.\n\nImmediate Replacement Plan:\n- Two inspected replacement racks will dispatch from our Rotterdam hub today at 16:00 CET via dedicated express van.\n- Scheduled Arrival: Tomorrow, December 12 between 09:00 and 11:00 CET.\n- Return Collection: The same driver will collect the two damaged units upon arrival—please keep them on their original wooden pallets.\n\nNo additional invoice will be issued for this priority replacement.",
+    "model3Points": {
+      "p1": "アムステルダム顧客先へ納品されたサーバーラック2台の輸送破損に対する代替品即日発送と運送保険請求の案内。",
+      "p2": "明日9:00〜11:00 CETに届く代替品を受け取り、同じドライバーに破損品2台を元の木製パレットに載せたまま引き渡すこと。",
+      "p3": "顧客側が受領証に破損を明記し写真を撮影していたため保険適用となり、顧客への追加請求は一切発生しない。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "send out",
+      "meaning": "（荷物・通知・請求書を）発送する・送り出す",
+      "category": "ビジネス",
+      "scene": "物流・事務",
+      "example": "We will send out replacement racks from Rotterdam today."
+    },
+    {
+      "term": "file a claim",
+      "meaning": "（保険・損害補償・経費の）請求を正式に提出する",
+      "category": "ビジネス",
+      "scene": "保険・物流",
+      "example": "Logistics filed a freight damage claim with the carrier."
+    },
+    {
+      "term": "waybill",
+      "meaning": "貨物運送状・送り状",
+      "category": "ビジネス",
+      "scene": "国際物流",
+      "example": "Note any exterior damage on the carrier's waybill before signing."
+    },
+    {
+      "term": "manifest",
+      "meaning": "積荷目録・運送明細書（動詞：明示する）",
+      "category": "ビジネス",
+      "scene": "航空・海上物流",
+      "example": "The receiving clerk recorded the dents on the delivery manifest."
+    },
+    {
+      "term": "dent / dented",
+      "meaning": "へこみ / へこんだ",
+      "category": "日常会話",
+      "scene": "検品・品質",
+      "example": "Two cabinets arrived with dented side panels."
+    },
+    {
+      "term": "pallet",
+      "meaning": "パレット（荷役用の木製・樹脂製荷台）",
+      "category": "ビジネス",
+      "scene": "倉庫・輸送",
+      "example": "Please keep the damaged units on their original pallets."
+    },
+    {
+      "term": "receiving clerk",
+      "meaning": "荷受け担当者・検収係",
+      "category": "ビジネス",
+      "scene": "倉庫・店舗",
+      "example": "The receiving clerk inspected all four crates on the dock."
+    },
+    {
+      "term": "transit",
+      "meaning": "輸送・通過（in transit＝輸送中）",
+      "category": "ビジネス",
+      "scene": "物流",
+      "example": "All goods are insured against accidental damage in transit."
+    },
+    {
+      "term": "timestamped",
+      "meaning": "日時が記録された",
+      "category": "IT・デジタル",
+      "scene": "証拠・ログ",
+      "example": "Upload timestamped photos of the damaged packaging."
+    },
+    {
+      "term": "document",
+      "meaning": "（事実や経過を）記録する・文書化する",
+      "category": "ビジネス",
+      "scene": "監査・クレーム",
+      "example": "Always document shipping discrepancies upon delivery."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d43_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "Why was the client's action on the loading dock so important?",
+      "choices": [
+        "A) It provides necessary proof for the shipping insurance claim.",
+        "B) It allows the driver to skip customs inspection.",
+        "C) It reduces the weight of the return shipment."
+      ],
+      "answerIndex": 0,
+      "explanation": "noted 'damaged packaging' on the waybill, which is crucial for our freight insurance claim と一致する A が正解です。"
+    },
+    {
+      "id": "d43_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Customers who receive damaged merchandise must _______ a formal replacement claim within forty-eight hours of delivery.",
+      "choices": [
+        "A) file",
+        "B) waive",
+        "C) lapse",
+        "D) purge"
+      ],
+      "answerIndex": 0,
+      "explanation": "正式な交換請求を提出する（file a formal claim）が正解です。"
+    },
+    {
+      "id": "d43_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "All safety incidents on the factory floor must be thoroughly _______ in the supervisor's daily logbook.",
+      "choices": [
+        "A) documented",
+        "B) reimbursed",
+        "C) fluctuated",
+        "D) postponed"
+      ],
+      "answerIndex": 0,
+      "explanation": "日誌に詳細に記録・文書化される（documented）が文脈に適合します。"
+    },
+    {
+      "id": "d43_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "How will the two damaged server racks be returned to Thames Global?",
+      "choices": [
+        "A) They will be picked up when the replacement units are delivered.",
+        "B) The client must ship them back via postal parcel.",
+        "C) A technician will repair them on-site in Amsterdam.",
+        "D) They will be discarded by the client's receiving team."
+      ],
+      "answerIndex": 0,
+      "explanation": "The same driver will collect the two damaged units upon arrival の言い換え A が正解です。"
+    }
+  ]
+}

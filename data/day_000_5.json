@@ -1,0 +1,171 @@
+{
+  "day": 0.05,
+  "dayLabel": "000-5",
+  "level": 800,
+  "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+  "partFocus": "耳鳴らし 5/10 · 民間宇宙ビジネスと低軌道衛星通信",
+  "title": "Low-Earth-Orbit Satellites & Global Broadband Connectivity",
+  "listening": {
+    "title": "Space Economy Report: Satellite Internet Goes Mainstream",
+    "accent": "en-US",
+    "summaryJa": "再利用ロケットによる打ち上げコスト低下を背景に、低軌道（LEO）衛星コンステレーションによる高速通信が航空機・海運・遠隔地企業へ急速に普及している宇宙経済ニュース。",
+    "script": "Re-usable rockets have dramatically driven down the cost of launching payloads into orbit, turning commercial satellite broadband into one of the fastest-growing segments of the telecommunications market. Unlike legacy geostationary satellites orbiting thirty-six thousand kilometers above Earth, modern low-earth-orbit constellations operate just a few hundred kilometers up. That proximity slashes signal latency, allowing airlines, cargo ships, and remote mining operations to run cloud applications in real time. Telecom analysts project the commercial space connectivity market will surpass twenty billion dollars annually within five years.",
+    "phoneticNotes": [
+      {
+        "phrase": "driven down the cost of",
+        "note": "drive down（価格やコストを押し下げる・大幅に下げる）。"
+      },
+      {
+        "phrase": "launching payloads into orbit",
+        "note": "payload（ロケットや輸送機の積載物・搭載衛星）。"
+      },
+      {
+        "phrase": "slashes signal latency",
+        "note": "slash（価格・時間・遅延を大幅に削減する、ニュース見出し定番動詞）。"
+      },
+      {
+        "phrase": "in real time",
+        "note": "リアルタイムで・即座に。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "宇宙・通信テックニュース（耳鳴らし編）",
+    "title": "Maritime and Aviation Sectors Rapidly Adopt LEO Satellite Broadband",
+    "text": "LONDON — Global shipping lines and commercial airlines are upgrading onboard connectivity at a record pace, driven by falling terminal prices and expanded low-earth-orbit (LEO) satellite coverage.\n\nHistorically, maritime vessels relied on expensive, low-bandwidth satellite links limited to basic text emails and weather charts. With new flat-panel LEO antennas now delivering fiber-like speeds at sea, shipping operators can stream live engine telemetry to onshore engineers, monitor refrigerated cargo containers continuously, and offer reliable video calls to crew members.\n\nMeanwhile, major European and Asian carriers are rolling out complimentary gate-to-gate Wi-Fi across long-haul fleets to win over business travelers.",
+    "model3Points": {
+      "p1": "低軌道（LEO）衛星通信の普及により、海運業界や航空業界が高速通信導入を急速に進めているテック・経済ニュース。",
+      "p2": "船舶ではエンジンデータのリアルタイム送信や冷凍コンテナ監視、乗組員のビデオ通話が可能になり、航空会社は長距離便で無料Wi-Fiを展開している。",
+      "p3": "アンテナ端末の価格低下と衛星網の拡大が、従来の低速・高コストな静止衛星通信からの置き換えを後押ししている。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "drive down",
+      "meaning": "（コスト・価格・金利を）押し下げる・大幅に下げる",
+      "category": "ビジネス",
+      "scene": "経済・技術革新",
+      "example": "Reusable rockets have driven down satellite launch costs."
+    },
+    {
+      "term": "slash",
+      "meaning": "（費用・時間・人員などを）大幅に削減する・切り詰める",
+      "category": "ビジネス",
+      "scene": "ニュース見出し・経営",
+      "example": "Low-orbit satellites slash communication latency at sea."
+    },
+    {
+      "term": "win over",
+      "meaning": "（顧客・支持者・反対者を）味方につける・獲得する",
+      "category": "ビジネス",
+      "scene": "営業・マーケ",
+      "example": "Airlines offer free Wi-Fi to win over business travelers."
+    },
+    {
+      "term": "constellation",
+      "meaning": "（人工衛星の）連携衛星群・コンステレーション（星座）",
+      "category": "IT・デジタル",
+      "scene": "宇宙・通信",
+      "example": "Thousands of small satellites form a global communications constellation."
+    },
+    {
+      "term": "proximity",
+      "meaning": "近接・近さ（in close proximity to＝〜のすぐ近くに）",
+      "category": "ビジネス",
+      "scene": "立地・技術",
+      "example": "Proximity to Earth reduces data transmission delays."
+    },
+    {
+      "term": "maritime",
+      "meaning": "海上の・海運の",
+      "category": "ビジネス",
+      "scene": "国際物流・貿易",
+      "example": "Maritime vessels use satellite links to stream engine data."
+    },
+    {
+      "term": "vessel",
+      "meaning": "船舶・大型船",
+      "category": "ビジネス",
+      "scene": "海運・貿易",
+      "example": "Container vessels monitor cargo temperatures in real time."
+    },
+    {
+      "term": "payload",
+      "meaning": "（ロケット・航空機・トラックの）積載量・搭載貨物",
+      "category": "ビジネス",
+      "scene": "宇宙・輸送",
+      "example": "Commercial rockets carry multiple satellites as payload."
+    },
+    {
+      "term": "go mainstream",
+      "meaning": "一般化する・主流になる",
+      "category": "日常会話",
+      "scene": "トレンド・市場",
+      "example": "Satellite internet is rapidly going mainstream in aviation."
+    },
+    {
+      "term": "onshore",
+      "meaning": "陸上の・国内の（対義語：offshore＝沖合の・海外の）",
+      "category": "ビジネス",
+      "scene": "海運・エネルギー",
+      "example": "Ships transmit diagnostics directly to onshore engineers."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d005_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "How do low-earth-orbit satellites differ from older geostationary satellites?",
+      "choices": [
+        "A) They orbit much closer to Earth, reducing signal delays.",
+        "B) They are positioned thirty-six thousand kilometers above Earth.",
+        "C) They are used exclusively by government weather agencies."
+      ],
+      "answerIndex": 0,
+      "explanation": "operate just a few hundred kilometers up. That proximity slashes signal latency と一致する A が正解です。"
+    },
+    {
+      "id": "d005_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Mass production of solar panels over the past decade has _______ renewable electricity prices across global markets.",
+      "choices": [
+        "A) driven down",
+        "B) given in",
+        "C) fallen behind",
+        "D) turned up"
+      ],
+      "answerIndex": 0,
+      "explanation": "再生可能エネルギー価格を大幅に押し下げた（driven down）が正解です。"
+    },
+    {
+      "id": "d005_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The logistics provider opened a new fulfillment center in _______ to the port to speed up customs clearance.",
+      "choices": [
+        "A) proximity",
+        "B) discrepancy",
+        "C) forfeiture",
+        "D) tenure"
+      ],
+      "answerIndex": 0,
+      "explanation": "in proximity to（〜に近接して・近くに）というTOEIC頻出コロケーションです。"
+    },
+    {
+      "id": "d005_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "According to the article, why are airlines introducing free Wi-Fi on long-distance flights?",
+      "choices": [
+        "A) To attract corporate passengers.",
+        "B) To replace onboard entertainment screens.",
+        "C) To comply with European aviation regulations.",
+        "D) To monitor cargo containers in real time."
+      ],
+      "answerIndex": 0,
+      "explanation": "to win over business travelers（ビジネス客を獲得するため）の言い換え A が正解です。"
+    }
+  ]
+}

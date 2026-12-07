@@ -1,0 +1,170 @@
+{
+  "day": 32,
+  "level": 800,
+  "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
+  "partFocus": "Part 3・7（顧客オンボーディング・初期設定セッション）",
+  "title": "New Client Kickoff & Data Import Walkthrough",
+  "listening": {
+    "title": "Client Call: Preparing CSV Templates for Software Onboarding",
+    "accent": "en-US",
+    "summaryJa": "カスタマーサクセス担当者が新規導入企業の担当者に対し、来週のデータ移行に向けて既存顧客リストをCSVテンプレートに整理する手順を案内する会話。",
+    "script": "Hi Rachel, welcome aboard! We're excited to get your team started on our analytics platform next week. Before Tuesday's setup session, could you fill in the standard CSV import template I emailed over yesterday? Make sure all date columns use the year-month-day format so the system doesn't reject any rows. If you run into formatting snags with your legacy database export, just send a sample file over to our onboarding specialist, and we'll clean it up for you before Tuesday morning.",
+    "phoneticNotes": [
+      {
+        "phrase": "welcome aboard",
+        "note": "「ようこそ仲間へ・ご契約ありがとうございます」。welcome-aboard が連結します。"
+      },
+      {
+        "phrase": "fill in the standard",
+        "note": "fill in（項目に記入する・入力する）。fill-in が連結します。"
+      },
+      {
+        "phrase": "formatting snags",
+        "note": "snag（ちょっとした支障・引っかかり）。"
+      },
+      {
+        "phrase": "clean it up for you",
+        "note": "clean up（データや資料をきれいに整える）。clean-it-up が連結します。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "新規顧客向け導入案内メール（Lv.800 標準長）",
+    "title": "Welcome to Thames Analytics – Pre-Kickoff Checklist",
+    "text": "From: Customer Success <onboarding@thamesglobal.co.uk>\nTo: Rachel Kim <r.kim@northbridge-retail.com>\nSubject: Pre-Kickoff Checklist for Tuesday's Onboarding Session\n\nDear Rachel,\n\nWe look forward to hosting your team's kickoff workshop on Tuesday, December 10 at 14:00 GMT. To ensure a smooth setup, please complete the following steps by Monday at 12:00 GMT:\n\n1. Upload Employee Roster: Populate the attached CSV template with user names, departments, and work email addresses.\n2. Confirm Admin Permissions: Designate two primary system administrators who will manage billing and user access.\n3. Verify Firewall Whitelisting: Ask your IT team to allow automated notification emails from '@thamesglobal.co.uk'.\n\nIf you encounter any data-formatting snags, upload a 10-row sample to your secure onboarding folder and our specialists will format the file for you.",
+    "model3Points": {
+      "p1": "12月10日（火）14:00 GMTのキックオフ研修に向けた事前準備チェックリスト（月曜12:00 GMT締切）。",
+      "p2": "CSVテンプレートへの社員名簿入力、システム管理者2名の指定、社内ファイアウォールでの通知メール受信許可設定を行うこと。",
+      "p3": "データ形式に不具合がある場合は、10行分のサンプルを専用フォルダへ保存すれば専門スタッフが整形を代行する。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "fill in",
+      "meaning": "（書類・表・テンプレートに）記入する・入力する",
+      "category": "ビジネス",
+      "scene": "事務手続き",
+      "example": "Please fill in the standard CSV template before Tuesday."
+    },
+    {
+      "term": "clean up",
+      "meaning": "（データや文書を）整理する・不備を修正する",
+      "category": "IT・デジタル",
+      "scene": "データ移行",
+      "example": "Our specialist will clean up the legacy export file for you."
+    },
+    {
+      "term": "snag",
+      "meaning": "予想外の小さな支障・引っかかり",
+      "category": "日常会話",
+      "scene": "プロジェクト進行",
+      "example": "Let us know if you hit any data-formatting snags."
+    },
+    {
+      "term": "populate",
+      "meaning": "（表・データベースにデータを）入力する・埋める",
+      "category": "IT・デジタル",
+      "scene": "システム設定",
+      "example": "Populate the spreadsheet with each user's work email address."
+    },
+    {
+      "term": "designate",
+      "meaning": "指定する・任命する",
+      "category": "ビジネス",
+      "scene": "役割分担",
+      "example": "Please designate two primary system administrators."
+    },
+    {
+      "term": "whitelist",
+      "meaning": "（通信や送信元を）許可リストに登録する",
+      "category": "IT・デジタル",
+      "scene": "セキュリティ設定",
+      "example": "Ask IT to whitelist automated emails from our domain."
+    },
+    {
+      "term": "roster",
+      "meaning": "名簿・勤務表・担当者一覧",
+      "category": "ビジネス",
+      "scene": "人事・導入",
+      "example": "Upload the updated employee roster to the portal."
+    },
+    {
+      "term": "welcome aboard",
+      "meaning": "ようこそ（新入社員や新規契約顧客への歓迎表現）",
+      "category": "日常会話",
+      "scene": "挨拶・オンボーディング",
+      "example": "Welcome aboard! We are thrilled to partner with your firm."
+    },
+    {
+      "term": "kickoff",
+      "meaning": "開始・キックオフ（プロジェクトや研修の初回会議）",
+      "category": "ビジネス",
+      "scene": "プロジェクト開始",
+      "example": "Our kickoff workshop takes place on Tuesday afternoon."
+    },
+    {
+      "term": "reject",
+      "meaning": "（データや申請を）拒否する・弾く",
+      "category": "IT・デジタル",
+      "scene": "エラー処理",
+      "example": "Use the YYYY-MM-DD format so the importer does not reject rows."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d32_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What should Rachel do if she has trouble formatting her database file?",
+      "choices": [
+        "A) Send a sample file to the onboarding team for assistance.",
+        "B) Postpone Tuesday's setup session until next month.",
+        "C) Enter all customer records manually during the meeting."
+      ],
+      "answerIndex": 0,
+      "explanation": "send a sample file over to our onboarding specialist, and we'll clean it up for you と一致する A が正解です。"
+    },
+    {
+      "id": "d32_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "All workshop participants are asked to _______ the online feedback form before leaving the conference room.",
+      "choices": [
+        "A) fill in",
+        "B) turn down",
+        "C) break into",
+        "D) put off"
+      ],
+      "answerIndex": 0,
+      "explanation": "オンラインアンケート用紙に記入する（fill in）が正解です。"
+    },
+    {
+      "id": "d32_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Each regional branch must _______ a safety coordinator to oversee monthly fire drills.",
+      "choices": [
+        "A) designate",
+        "B) fluctuate",
+        "C) subside",
+        "D) reimburse"
+      ],
+      "answerIndex": 0,
+      "explanation": "安全管理担当者を指定・任命する（designate）が文脈に適合します。"
+    },
+    {
+      "id": "d32_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "By when must Rachel complete the three pre-kickoff items?",
+      "choices": [
+        "A) Monday at noon GMT.",
+        "B) Tuesday at 14:00 GMT.",
+        "C) Yesterday afternoon.",
+        "D) Friday evening."
+      ],
+      "answerIndex": 0,
+      "explanation": "complete the following steps by Monday at 12:00 GMT の言い換え A が正解です。"
+    }
+  ]
+}

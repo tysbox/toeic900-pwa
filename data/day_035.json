@@ -1,0 +1,170 @@
+{
+  "day": 35,
+  "level": 800,
+  "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
+  "partFocus": "Part 3・7（顧客向け機能リリースノート・使い方案内）",
+  "title": "Software Release Notes & Automated Invoice Reminders",
+  "listening": {
+    "title": "Product Demo: Automated Payment Reminder Feature",
+    "accent": "en-GB",
+    "summaryJa": "製品スペシャリストが、会計ソフトの新機能「自動請求リマインダー」の仕組みと、顧客ごとに送信タイミングをカスタマイズできる設定方法を説明する音声。",
+    "script": "Welcome to this month's product feature spotlight. Today we're highlighting our new Automated Invoice Reminder tool, which helps finance teams cut down on late client payments. Once you switch on the feature in your billing settings, the system automatically sends polite email reminders three days before an invoice is due, on the due date itself, and seven days afterward if payment hasn't cleared. You can also tailor the email wording for VIP accounts or pause reminders while an invoice is under review.",
+    "phoneticNotes": [
+      {
+        "phrase": "cut down on late",
+        "note": "cut down on（〜を減らす・削減する）。"
+      },
+      {
+        "phrase": "switch on the feature",
+        "note": "switch on（機能や電源をオンにする・有効化する）。switch-on が連結します。"
+      },
+      {
+        "phrase": "payment hasn't cleared",
+        "note": "clear（銀行決済・入金が完了する）。"
+      },
+      {
+        "phrase": "tailor the email wording",
+        "note": "tailor（相手や目的に合わせて調整・カスタマイズする）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "SaaS製品アップデート通知（Lv.800 標準長）",
+    "title": "What's New in Thames Billing v4.2: Automated Payment Reminders",
+    "text": "To: All Thames Billing Administrators\nSubject: New Feature Release: Automated Invoice Reminders (v4.2)\n\nWe are excited to introduce Automated Payment Reminders in version 4.2, designed to help your accounts receivable team get paid faster with less manual follow-up.\n\nKey Capabilities:\n- Customizable Schedule: Configure automatic email nudges before, on, and after invoice due dates.\n- VIP Account Exceptions: Tailor message templates by client tier or suppress reminders for accounts paying via direct debit.\n- Instant Pause: If a client raises a billing question, click 'Pause Reminders' on the invoice record until the query is resolved.\n\nHow to Enable:\nNavigate to Settings > Billing Automation > Reminder Rules and toggle the feature ON. No additional subscription fee applies.",
+    "model3Points": {
+      "p1": "Thames Billing v4.2の新機能「自動支払いリマインダー」（追加料金なし）のリリース案内。",
+      "p2": "Settings > Billing Automation > Reminder Rules から機能をオンにし、顧客ランク別の文面調整や一時停止を設定すること。",
+      "p3": "口座振替（direct debit）利用顧客への通知抑制や、請求内容の問い合わせ対応中のワンクリック一時停止にも対応している。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "switch on",
+      "meaning": "（機能・電源を）有効にする・オンにする",
+      "category": "IT・デジタル",
+      "scene": "システム設定",
+      "example": "Switch on automated reminders in your billing settings."
+    },
+    {
+      "term": "tailor",
+      "meaning": "（特定の相手・用途に）合わせる・カスタマイズする",
+      "category": "ビジネス",
+      "scene": "サービス・提案",
+      "example": "You can tailor email templates for VIP client accounts."
+    },
+    {
+      "term": "clear",
+      "meaning": "（小切手・振込などの決済が）完了する・精算される",
+      "category": "ビジネス",
+      "scene": "銀行・経理",
+      "example": "A follow-up is sent if payment has not cleared within seven days."
+    },
+    {
+      "term": "accounts receivable",
+      "meaning": "売掛金（管理部門）（対義語：accounts payable＝買掛金）",
+      "category": "ビジネス",
+      "scene": "経理・財務",
+      "example": "The tool saves hours for our accounts receivable team."
+    },
+    {
+      "term": "direct debit",
+      "meaning": "口座自動振替（英国ビジネス・生活の超頻出語）",
+      "category": "ビジネス",
+      "scene": "決済・銀行",
+      "example": "Suppress reminders for clients paying via direct debit."
+    },
+    {
+      "term": "suppress",
+      "meaning": "（通知・表示・問題などを）抑制する・非表示にする",
+      "category": "IT・デジタル",
+      "scene": "システム制御",
+      "example": "Admins can suppress duplicate alerts during maintenance."
+    },
+    {
+      "term": "nudge",
+      "meaning": "（行動を促す）軽い催促・リマインド",
+      "category": "ビジネス",
+      "scene": "顧客連絡・UI",
+      "example": "Configure polite email nudges before invoice due dates."
+    },
+    {
+      "term": "toggle",
+      "meaning": "（オン・オフを）切り替える",
+      "category": "IT・デジタル",
+      "scene": "操作説明",
+      "example": "Toggle the automation switch to ON to activate rules."
+    },
+    {
+      "term": "spotlight",
+      "meaning": "注目・特集・スポットライトを当てる",
+      "category": "ビジネス",
+      "scene": "製品紹介",
+      "example": "Welcome to this month's product feature spotlight."
+    },
+    {
+      "term": "wording",
+      "meaning": "言葉遣い・文面・表現",
+      "category": "ビジネス",
+      "scene": "文書・メール",
+      "example": "Legal approved the revised wording of the notice."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d35_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What benefit of the new feature does the speaker mention?",
+      "choices": [
+        "A) It helps reduce overdue customer payments.",
+        "B) It automatically calculates currency exchange rates.",
+        "C) It waives late fees for VIP accounts."
+      ],
+      "answerIndex": 0,
+      "explanation": "helps finance teams cut down on late client payments と一致する A が正解です。"
+    },
+    {
+      "id": "d35_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Our consulting firm _______ every training workshop to match the specific industry needs of each client.",
+      "choices": [
+        "A) tailors",
+        "B) incurs",
+        "C) lapses",
+        "D) subsides"
+      ],
+      "answerIndex": 0,
+      "explanation": "各顧客の業界ニーズに合わせて研修をカスタマイズする（tailors）が正解です。"
+    },
+    {
+      "id": "d35_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "International bank transfers typically take two to three business days to _______ before funds become available.",
+      "choices": [
+        "A) clear",
+        "B) waive",
+        "C) purge",
+        "D) cite"
+      ],
+      "answerIndex": 0,
+      "explanation": "銀行振込の決済が完了する（clear）という金融・経理の重要用法です。"
+    },
+    {
+      "id": "d35_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What should a user do if a customer contacts them with a question about an invoice?",
+      "choices": [
+        "A) Temporarily stop automated reminders for that invoice.",
+        "B) Delete the customer's profile from Thames Billing.",
+        "C) Switch the customer's account to direct debit.",
+        "D) Upgrade to a higher subscription tier."
+      ],
+      "answerIndex": 0,
+      "explanation": "click 'Pause Reminders' on the invoice record until the query is resolved の言い換え A が正解です。"
+    }
+  ]
+}

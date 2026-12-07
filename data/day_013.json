@@ -1,0 +1,170 @@
+{
+  "day": 13,
+  "level": 800,
+  "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+  "partFocus": "Part 2・5・7（出張手配・宿泊規定）",
+  "title": "Corporate Travel Booking & Policy Compliance",
+  "listening": {
+    "title": "Conversation: Booking Flights to Frankfurt",
+    "accent": "en-GB",
+    "summaryJa": "フランクフルト出張の航空券とホテル手配について、社内予約ポータル（TravelDesk）を使うルールと直前予約の承認手順を確認する会話。",
+    "script": "Hi Oliver, have you booked your flights for next week's Frankfurt trade show yet? Not yet—I found a direct flight on an airline website that's slightly cheaper than our internal portal. Can I book it on my personal card and claim it back? Actually, company policy requires all flights and hotels to be booked through the TravelDesk portal so our insurance covers the trip. If you see a lower fare elsewhere, just take a screenshot and upload it inside the portal—our travel agency will match the price within two hours. Oh, that's really helpful. I'll sort that out this afternoon.",
+    "phoneticNotes": [
+      {
+        "phrase": "claim it back",
+        "note": "「経費精算して払い戻しを受ける」（英国ビジネス頻出）。claim-it-back が連結します。"
+      },
+      {
+        "phrase": "covers the trip",
+        "note": "「（保険が）旅行を補償する」。cover のビジネス用法に注意。"
+      },
+      {
+        "phrase": "match the price",
+        "note": "「他社と同じ最安値に合わせる（価格対抗する）」。"
+      },
+      {
+        "phrase": "sort that out",
+        "note": "「解決する・片付ける・手配する」（英国超頻出句動詞）。sort-that-out が連結します。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "出張規定案内（Lv.800 標準長）",
+    "title": "Reminder: Corporate Travel Booking & Price-Match Guarantee",
+    "text": "From: Corporate Travel Desk <travel@thamesglobal.co.uk>\nTo: All Staff\nSubject: Booking Business Travel Through TravelDesk\n\nDear Colleagues,\n\nAs international client visits pick up this quarter, please remember that all air, rail, and hotel reservations must be arranged via our approved TravelDesk platform. Booking through the central portal ensures automatic travel insurance coverage and 24/7 emergency assistance.\n\nAdvance Booking & Price Match:\n- Domestic rail tickets should be booked at least 7 days prior to departure; international flights require 14 days' advance notice.\n- Found a lower public rate? Click 'Submit Price Match' in TravelDesk with a screenshot of the fare, and our partner agency will honor the lower rate.\n\nReservations made outside the portal without prior written approval from a department VP will not be eligible for reimbursement.",
+    "model3Points": {
+      "p1": "出張の航空券・鉄道・ホテルはすべて社内承認ポータル（TravelDesk）経由で予約するルールの再周知。",
+      "p2": "国内鉄道は7日前、国際線は14日前までに予約し、他サイトの方が安い場合はスクリーンショットで価格対抗を申請すること。",
+      "p3": "部門VPの事前書面承認なしにポータル外で予約した費用は経費精算の対象外となる。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "sort out",
+      "meaning": "（問題・手配を）片付ける・整理して解決する",
+      "category": "日常会話",
+      "scene": "英国ビジネス全般",
+      "example": "I will sort out my Frankfurt flight booking this afternoon."
+    },
+    {
+      "term": "pick up",
+      "meaning": "（勢い・活動・件数が）増える・活発になる",
+      "category": "ビジネス",
+      "scene": "業績・業務動向",
+      "example": "International client visits have picked up this quarter."
+    },
+    {
+      "term": "claim back",
+      "meaning": "（立て替えた経費などを）請求して取り戻す",
+      "category": "ビジネス",
+      "scene": "経費精算",
+      "example": "Can I pay on my personal card and claim it back later?"
+    },
+    {
+      "term": "price match",
+      "meaning": "他社と同額への値下げ対応（価格対抗）",
+      "category": "ビジネス",
+      "scene": "購買・予約",
+      "example": "Our partner agency offers a two-hour price match guarantee."
+    },
+    {
+      "term": "eligible",
+      "meaning": "資格がある・対象となる",
+      "category": "ビジネス",
+      "scene": "規定・福利厚生",
+      "example": "Unauthorized bookings are not eligible for reimbursement."
+    },
+    {
+      "term": "prior to",
+      "meaning": "〜より前に（before のフォーマル表現）",
+      "category": "ビジネス",
+      "scene": "期限・契約",
+      "example": "Book rail tickets at least seven days prior to departure."
+    },
+    {
+      "term": "honor",
+      "meaning": "（約束・割引・条件を）履行する・受け入れる",
+      "category": "ビジネス",
+      "scene": "契約・サービス",
+      "example": "The travel agency will honor the lower published fare."
+    },
+    {
+      "term": "coverage",
+      "meaning": "（保険の）補償範囲・適用",
+      "category": "ビジネス",
+      "scene": "保険・契約",
+      "example": "Portal bookings include automatic travel insurance coverage."
+    },
+    {
+      "term": "fare",
+      "meaning": "運賃・航空券料金",
+      "category": "ビジネス",
+      "scene": "出張・交通",
+      "example": "Upload a screenshot showing the lower airline fare."
+    },
+    {
+      "term": "trade show",
+      "meaning": "見本市・業界展示会",
+      "category": "ビジネス",
+      "scene": "営業・マーケ",
+      "example": "Three engineers are attending the Frankfurt trade show."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d13_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "Why does the company require staff to book flights through TravelDesk?",
+      "choices": [
+        "A) So the trip is covered by corporate insurance.",
+        "B) Because direct flights are unavailable elsewhere.",
+        "C) To earn personal airline miles."
+      ],
+      "answerIndex": 0,
+      "explanation": "so our insurance covers the trip と一致する A が正解です。"
+    },
+    {
+      "id": "d13_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Retail sales typically _______ significantly during the final two weeks of November.",
+      "choices": [
+        "A) pick up",
+        "B) turn down",
+        "C) fall apart",
+        "D) give out"
+      ],
+      "answerIndex": 0,
+      "explanation": "売上が活発になる・増える（pick up）が文脈に適合します。"
+    },
+    {
+      "id": "d13_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Full-time employees become _______ for annual health checkup benefits after three months of service.",
+      "choices": [
+        "A) eligible",
+        "B) adjacent",
+        "C) tentative",
+        "D) manual"
+      ],
+      "answerIndex": 0,
+      "explanation": "be eligible for（〜の資格・対象がある）はTOEIC最頻出の語彙です。"
+    },
+    {
+      "id": "d13_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Under what condition can an employee be reimbursed for a booking made outside TravelDesk?",
+      "choices": [
+        "A) If a department vice president approved it in writing beforehand.",
+        "B) If the ticket was purchased less than 24 hours before departure.",
+        "C) If the TravelDesk website was undergoing maintenance.",
+        "D) If the trip lasted fewer than two business days."
+      ],
+      "answerIndex": 0,
+      "explanation": "without prior written approval from a department VP will not be eligible の逆条件である A が正解です。"
+    }
+  ]
+}

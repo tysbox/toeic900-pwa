@@ -1,0 +1,170 @@
+{
+  "day": 4,
+  "level": 850,
+  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+  "partFocus": "Part 2・5・7（交渉・合意形成表現）",
+  "title": "Vendor Contract Renewal & Negotiation",
+  "listening": {
+    "title": "Meeting Excerpt: Weighing In on Vendor Pricing",
+    "accent": "en-US",
+    "summaryJa": "ソフトウェア契約の更新交渉において、法務と現場が意見を出し合い（weigh in）、認識を統一（on the same page）した上で条件を再交渉する会議の一幕。",
+    "script": "Before we sign the renewal agreement with CloudMetrics, I want everyone to weigh in on their proposed eight-percent price increase. Honestly, given the service interruptions we experienced in Q2, I think we should push back on that rate. I agree. If we commit to a two-year term instead of an annual contract, they might waive the increase to make up for last quarter's downtime. That's a solid angle. Let's make sure legal and procurement are on the same page before tomorrow's negotiation call. Could you draft a brief summary of the Q2 outage dates so we have concrete figures to reference?",
+    "phoneticNotes": [
+      {
+        "phrase": "weigh in on",
+        "note": "weigh-in-on がすべて母音連結し一単語のように響きます。"
+      },
+      {
+        "phrase": "given the service",
+        "note": "given（〜を考慮すると）はPart 3/4・7の重要接続表現です。"
+      },
+      {
+        "phrase": "make up for",
+        "note": "make-up が連結し「メイカップ・フォー」と発音されます。"
+      },
+      {
+        "phrase": "on the same page",
+        "note": "会議で全員の認識一致を確認する定番イディオムです。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "契約更新メモ＋交渉方針（Lv.850 中長文）",
+    "title": "Internal Memo: CloudMetrics Renewal Strategy",
+    "text": "To: Procurement & Legal Leads\nFrom: Rachel Lin, VP of Operations\nSubject: CloudMetrics Renewal Strategy – Negotiation Call Tomorrow\n\nThank you all for weighing in on the CloudMetrics renewal proposal. To ensure our team is completely on the same page ahead of tomorrow's 10:00 a.m. call, please review our agreed negotiation points below:\n\n1. Rate Adjustment:\nCloudMetrics has proposed an 8% annual fee increase effective November 1. We will push back on this increase, citing three unscheduled service interruptions during Q2 that exceeded our Service Level Agreement (SLA) threshold.\n\n2. Multi-Year Concession:\nIn exchange for locking in the current rate for 24 months, we are prepared to sign a two-year commitment. Additionally, we are requesting two complimentary onboarding seats to make up for the Q2 downtime.\n\nPlease review the attached SLA outage log prior to the call and keep me posted if any additional clauses require legal revision.",
+    "model3Points": {
+      "p1": "明日のCloudMetrics契約更新交渉に向けた社内交渉方針（値上げ拒否と2年契約条件）の共有。",
+      "p2": "Q2のSLA基準超え障害3件を根拠に8%値上げに異議を唱え、現行料金での2年契約と無料2ライセンスを要求する。",
+      "p3": "通話前に添付のSLA障害ログを確認し、法務修正が必要な条項があれば随時連絡すること。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "weigh in",
+      "meaning": "（議論に）意見・見解を述べる",
+      "category": "会議・交渉",
+      "scene": "意思決定会議",
+      "example": "I want everyone to weigh in on the proposed price increase."
+    },
+    {
+      "term": "on the same page",
+      "meaning": "共通の認識・理解を持っている状態",
+      "category": "会議・交渉",
+      "scene": "合意形成",
+      "example": "Let's ensure legal and procurement are on the same page."
+    },
+    {
+      "term": "make up for",
+      "meaning": "（遅れ・損失を）埋め合わせる",
+      "category": "日常会話",
+      "scene": "補償交渉",
+      "example": "We requested extra licenses to make up for last quarter's downtime."
+    },
+    {
+      "term": "keep posted",
+      "meaning": "最新情報を随時知らせる",
+      "category": "メール",
+      "scene": "進捗報告",
+      "example": "Please keep me posted if any clauses require revision."
+    },
+    {
+      "term": "in exchange for",
+      "meaning": "〜と引き換えに",
+      "category": "ビジネス",
+      "scene": "条件交渉",
+      "example": "We will sign a two-year deal in exchange for a rate freeze."
+    },
+    {
+      "term": "threshold",
+      "meaning": "基準値・しきい値・許容限度",
+      "category": "ビジネス",
+      "scene": "契約・SLA",
+      "example": "The outage duration exceeded our SLA threshold."
+    },
+    {
+      "term": "complimentary",
+      "meaning": "無料の・サービスの（綴り注意：i）",
+      "category": "ビジネス",
+      "scene": "顧客特典",
+      "example": "They offered two complimentary onboarding seats."
+    },
+    {
+      "term": "figure out",
+      "meaning": "（解決策・原因を）考え出す・理解する",
+      "category": "日常会話",
+      "scene": "問題解決",
+      "example": "We need to figure out the exact cost impact before Friday."
+    },
+    {
+      "term": "turn out",
+      "meaning": "（結果として）〜だと分かる",
+      "category": "日常会話",
+      "scene": "結果報告",
+      "example": "The multi-year option turned out to be far more economical."
+    },
+    {
+      "term": "action item",
+      "meaning": "会議などで決まった具体的な対応事項",
+      "category": "会議・交渉",
+      "scene": "議事録",
+      "example": "Each department lead has two action items before tomorrow."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d4_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "Did the legal department weigh in on the revised vendor contract yet?",
+      "choices": [
+        "A) Yes, they sent their comments an hour ago.",
+        "B) The package weighs about four kilograms.",
+        "C) We signed up for the annual conference."
+      ],
+      "answerIndex": 0,
+      "explanation": "weigh in（意見を述べる）を「重さを量る（weighs about four kilograms）」と混同させる典型的なひっかけ選択肢Bを見抜く問題です。"
+    },
+    {
+      "id": "d4_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The vendor agreed to provide free technical support to _______ the recent shipping delays.",
+      "choices": [
+        "A) make up for",
+        "B) look up to",
+        "C) run out of",
+        "D) get away with"
+      ],
+      "answerIndex": 0,
+      "explanation": "遅延の埋め合わせをする（make up for）が文脈にぴったり合います。"
+    },
+    {
+      "id": "d4_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "All hotel guests receive _______ access to the executive business lounge.",
+      "choices": [
+        "A) complimentary",
+        "B) complementary",
+        "C) complimenting",
+        "D) complemented"
+      ],
+      "answerIndex": 0,
+      "explanation": "「無料の」は complimentary（i）、complementary（e）は「補完的な」というTOEIC頻出の語彙識別問題です。"
+    },
+    {
+      "id": "d4_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What is the company willing to offer CloudMetrics during tomorrow's negotiation?",
+      "choices": [
+        "A) A longer contract duration.",
+        "B) An immediate 8% fee increase.",
+        "C) Additional engineering staff.",
+        "D) A revised Service Level Agreement."
+      ],
+      "answerIndex": 0,
+      "explanation": "sign a two-year commitment（2年契約の締結）の言い換えである A が正解です。"
+    }
+  ]
+}

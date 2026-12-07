@@ -1,0 +1,170 @@
+{
+  "day": 45,
+  "level": 850,
+  "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+  "partFocus": "Part 2・5・7（不動産リース更新・原状回復と賃料改定交渉）",
+  "title": "Commercial Office Lease Renewal & Tenant Improvement Allowance",
+  "listening": {
+    "title": "Facilities & Legal Call: Negotiating the Dublin Office Lease",
+    "accent": "en-GB",
+    "summaryJa": "総務・不動産責任者が、ダブリン支社のオフィス賃貸契約更新にあたり、家主側が提示した賃料値上げに対して内装改修費（tenant improvement allowance）の拠出を条件に交渉する会話。",
+    "script": "Hi Rachel, I've reviewed the landlord's renewal proposal for our Dublin office. Their initial asking rent represents a seven-percent increase over our current rate, which is slightly above market average for that district. However, they're eager to avoid a vacancy, so they've offered a six-month rent-free period if we commit to a five-year lease. That's attractive, provided they also throw in a tenant improvement allowance to upgrade the ventilation and lighting on the third floor. Let's put that counteroffer in writing before Friday.",
+    "phoneticNotes": [
+      {
+        "phrase": "asking rent represents",
+        "note": "asking rent（提示賃料・希望家賃）。"
+      },
+      {
+        "phrase": "eager to avoid a vacancy",
+        "note": "vacancy（空室・欠員）。eager-to-avoid-a が連結します。"
+      },
+      {
+        "phrase": "throw in a tenant improvement",
+        "note": "throw in（おまけ・追加特典として付ける）。throw-in-a が連結します。"
+      },
+      {
+        "phrase": "put that counteroffer in writing",
+        "note": "put in writing（書面にする・文書化する）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "商業不動産リース交渉メモ（Lv.850 中長文）",
+    "title": "Dublin Branch Lease Renewal – Commercial Terms & Counteroffer",
+    "text": "To: Chief Financial Officer & Legal Counsel\nFrom: Rachel Sterling, Head of Corporate Real Estate\nSubject: Dublin Office (St. Stephen's Green) – 5-Year Lease Renewal Terms\n\nOur current lease for the 12,000 sq. ft. Dublin office expires on June 30, 2027. Following negotiations with the property landlord, we have secured improved renewal terms:\n\n- Lease Term: 5 years (July 1, 2027 – June 30, 2032), with a tenant break option at Year 3 upon 6 months' notice.\n- Rent Concession: 6 months rent-free during the first year, offsetting the 5.5% base rent adjustment.\n- Landlord Fit-Out Contribution: The landlord agreed to throw in a €90,000 Tenant Improvement (TI) allowance for third-floor HVAC and LED lighting upgrades, payable upon submission of contractor invoices.\n\nPlease review the attached Heads of Terms so we can execute the formal lease addendum next week.",
+    "model3Points": {
+      "p1": "2027年6月末満了のダブリン支社オフィス賃貸契約（5年更新・3年目中途解約オプション付き）の交渉結果報告。",
+      "p2": "基本合意書（Heads of Terms）を確認し、来週正式な契約補遺に署名すること。",
+      "p3": "初年度6ヶ月間のフリーレント（賃料無料）に加え、家主負担で3階空調・LED改修費90,000ユーロの補助金を獲得した。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "throw in",
+      "meaning": "（交渉や取引で）おまけとして付ける・追加で提供する",
+      "category": "会議・交渉",
+      "scene": "条件交渉・販売",
+      "example": "The landlord agreed to throw in a €90,000 renovation allowance."
+    },
+    {
+      "term": "put in writing",
+      "meaning": "書面にする・文書で残す",
+      "category": "ビジネス",
+      "scene": "契約・合意",
+      "example": "Always put verbal counteroffers in writing before Friday."
+    },
+    {
+      "term": "vacancy",
+      "meaning": "空室・欠員",
+      "category": "ビジネス",
+      "scene": "不動産・採用",
+      "example": "Commercial landlords offer incentives to avoid building vacancies."
+    },
+    {
+      "term": "break option",
+      "meaning": "（賃貸契約等の）中途解約権・ブレイク条項",
+      "category": "ビジネス",
+      "scene": "英国不動産契約",
+      "example": "The five-year lease includes a tenant break option at Year 3."
+    },
+    {
+      "term": "Heads of Terms",
+      "meaning": "基本合意書・主要取引条件書（英国ビジネス頻出）",
+      "category": "ビジネス",
+      "scene": "契約交渉",
+      "example": "Both parties signed the non-binding Heads of Terms."
+    },
+    {
+      "term": "offset",
+      "meaning": "相殺する・埋め合わせる",
+      "category": "ビジネス",
+      "scene": "財務・交渉",
+      "example": "Six rent-free months help offset the base rent increase."
+    },
+    {
+      "term": "HVAC",
+      "meaning": "空調設備（Heating, Ventilation, and Air Conditioning）",
+      "category": "ビジネス",
+      "scene": "ビル管理・工事",
+      "example": "Part of the allowance will upgrade third-floor HVAC systems."
+    },
+    {
+      "term": "landlord",
+      "meaning": "家主・ビルオーナー",
+      "category": "ビジネス",
+      "scene": "不動産・賃貸",
+      "example": "We negotiated directly with the property landlord."
+    },
+    {
+      "term": "execute",
+      "meaning": "（契約書に署名して）締結する・（計画を）実行する",
+      "category": "ビジネス",
+      "scene": "法務・経営",
+      "example": "Legal will execute the formal lease addendum next week."
+    },
+    {
+      "term": "ventilation",
+      "meaning": "換気・通風",
+      "category": "ビジネス",
+      "scene": "施設環境",
+      "example": "Upgrading office ventilation improves air quality."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d45_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "Why is the Dublin landlord offering six months of free rent?",
+      "choices": [
+        "A) They want to keep the space occupied for five years.",
+        "B) The third floor is currently unusable due to flooding.",
+        "C) Property taxes in Dublin decreased this year."
+      ],
+      "answerIndex": 0,
+      "explanation": "eager to avoid a vacancy, so they've offered a six-month rent-free period if we commit to a five-year lease と一致する A が正解です。"
+    },
+    {
+      "id": "d45_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "To close the bulk equipment purchase before quarter-end, the supplier agreed to _______ two years of on-site maintenance.",
+      "choices": [
+        "A) throw in",
+        "B) give up",
+        "C) break out",
+        "D) fall behind"
+      ],
+      "answerIndex": 0,
+      "explanation": "2年間の現地保守をおまけとして付ける（throw in）が正解です。"
+    },
+    {
+      "id": "d45_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Strong overseas software subscriptions helped _______ weaker hardware sales in the domestic market.",
+      "choices": [
+        "A) offset",
+        "B) incur",
+        "C) lapse",
+        "D) vacate"
+      ],
+      "answerIndex": 0,
+      "explanation": "国内ハードウェア販売の低迷を相殺する（offset）が文脈に適合します。"
+    },
+    {
+      "id": "d45_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "How will Thames Global receive the €90,000 Tenant Improvement allowance?",
+      "choices": [
+        "A) By submitting invoices from renovation contractors.",
+        "B) As a direct deduction from Year 3 rent payments.",
+        "C) Automatically upon signing the Heads of Terms.",
+        "D) In monthly installments over five years."
+      ],
+      "answerIndex": 0,
+      "explanation": "payable upon submission of contractor invoices の言い換え A が正解です。"
+    }
+  ]
+}

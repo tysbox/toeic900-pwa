@@ -1,0 +1,170 @@
+{
+  "day": 8,
+  "level": 800,
+  "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+  "partFocus": "Part 3・7（発注・在庫確認・メール返信）",
+  "title": "Office Equipment Order & Delivery Tracking",
+  "listening": {
+    "title": "Phone Call: Checking on a Monitor Shipment",
+    "accent": "en-US",
+    "summaryJa": "総務担当者がIT機器サプライヤーに電話し、注文した大型モニターの配送状況を確認して、分納（split shipment）の手配を進める会話。",
+    "script": "Good morning, Apex Office Supplies, this is Hannah speaking. Hi Hannah, I'm calling from Thames Global regarding purchase order 8842 for twenty-five ergonomic monitors. They were supposed to arrive yesterday, so I wanted to follow up on the delivery status. Let me pull up your order record. Ah, I see that fifteen monitors are already out for delivery with our courier today, while the remaining ten are waiting for restock at our warehouse. Should we hold the whole order until Friday, or would you like us to send the first batch right away? Please ship the fifteen available units today so our new hires can get set up on Monday.",
+    "phoneticNotes": [
+      {
+        "phrase": "purchase order",
+        "note": "POと略されることも多い発注書。r の連結に注意。"
+      },
+      {
+        "phrase": "pull up your order",
+        "note": "pull-up（画面に呼び出す）が連結し「プラップ」と聞こえます。"
+      },
+      {
+        "phrase": "out for delivery",
+        "note": "配送中を表す宅配・物流の定番フレーズ。"
+      },
+      {
+        "phrase": "get set up",
+        "note": "t が連続し「ゲッ・セタップ」と短く発音されます。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "サプライヤー確認メール（Lv.800 標準長）",
+    "title": "Shipping Confirmation & Backorder Notice – PO #8842",
+    "text": "From: Hannah Brooks <h.brooks@apexsupplies.com>\nTo: Facilities Desk <facilities@thamesglobal.co.uk>\nSubject: Partial Shipment Confirmation – PO #8842\n\nDear Facilities Team,\n\nThank you for speaking with me earlier today regarding Purchase Order #8842. As requested, we have arranged a split shipment so your new employees can begin setting up their workstations on Monday morning.\n\nShipment 1 (Dispatched Today):\n- 15x UltraView 27-inch Ergonomic Monitors\n- Carrier: SwiftFreight Express (Tracking #: SF-90214)\n- Estimated Arrival: Today before 17:00\n\nShipment 2 (Backordered Items):\n- 10x UltraView 27-inch Ergonomic Monitors\n- Expected Dispatch Date: Friday, November 8\n\nPlease note that there is no extra delivery charge for splitting this order. Let me know if you need any further assistance.",
+    "model3Points": {
+      "p1": "発注書#8842（モニター25台）を15台（本日配送）と10台（11月8日発送予定）の分納にする確認メール。",
+      "p2": "本日17時までに届く15台を受け取り、新入社員のセットアップを進めること。",
+      "p3": "注文を2回に分けて発送することによる追加配送料は一切かからない。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "pull up",
+      "meaning": "（画面にデータや記録を）呼び出す・表示する",
+      "category": "IT・デジタル",
+      "scene": "顧客対応",
+      "example": "Let me pull up your order record on my screen."
+    },
+    {
+      "term": "purchase order",
+      "meaning": "発注書（略称：PO）",
+      "category": "ビジネス",
+      "scene": "購買・経理",
+      "example": "Please include the purchase order number on all invoices."
+    },
+    {
+      "term": "backorder",
+      "meaning": "入荷待ち注文・在庫切れ商品の予約手配",
+      "category": "ビジネス",
+      "scene": "物流・在庫",
+      "example": "Ten units are currently on backorder until Friday."
+    },
+    {
+      "term": "dispatch",
+      "meaning": "（荷物・製品を）発送する・出荷する",
+      "category": "ビジネス",
+      "scene": "物流",
+      "example": "The first batch was dispatched via express courier today."
+    },
+    {
+      "term": "set up",
+      "meaning": "（機器・環境を）設定する・準備する",
+      "category": "IT・デジタル",
+      "scene": "IT準備",
+      "example": "New hires will get their computers set up on Monday."
+    },
+    {
+      "term": "courier",
+      "meaning": "宅配業者・急便",
+      "category": "ビジネス",
+      "scene": "配送",
+      "example": "Fifteen monitors are out for delivery with our courier."
+    },
+    {
+      "term": "restock",
+      "meaning": "再入荷する・在庫を補充する",
+      "category": "ビジネス",
+      "scene": "在庫管理",
+      "example": "Our central warehouse will restock the monitors tomorrow."
+    },
+    {
+      "term": "batch",
+      "meaning": "（一度に処理・発送される）一団・ロット",
+      "category": "ビジネス",
+      "scene": "生産・出荷",
+      "example": "We decided to ship the first available batch immediately."
+    },
+    {
+      "term": "split",
+      "meaning": "分割する・分ける",
+      "category": "ビジネス",
+      "scene": "手配・精算",
+      "example": "There is no additional fee for splitting the shipment."
+    },
+    {
+      "term": "ergonomic",
+      "meaning": "人間工学に基づいた（疲労しにくい）",
+      "category": "ビジネス",
+      "scene": "オフィス機器",
+      "example": "The company ordered twenty-five ergonomic monitors."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d8_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "Why does the caller want fifteen monitors delivered right away?",
+      "choices": [
+        "A) New employees are starting next week.",
+        "B) The warehouse is closing on Friday.",
+        "C) The courier offered a discount."
+      ],
+      "answerIndex": 0,
+      "explanation": "so our new hires can get set up on Monday と一致する A が正解です。"
+    },
+    {
+      "id": "d8_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The customer service representative quickly _______ the client's account details on her computer.",
+      "choices": [
+        "A) pulled up",
+        "B) turned down",
+        "C) gave in",
+        "D) put off"
+      ],
+      "answerIndex": 0,
+      "explanation": "画面にデータを呼び出す（pull up）が正解です。"
+    },
+    {
+      "id": "d8_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "All replacement parts ordered before 3:00 p.m. will be _______ the same afternoon.",
+      "choices": [
+        "A) dispatched",
+        "B) postponed",
+        "C) withdrawn",
+        "D) subscribed"
+      ],
+      "answerIndex": 0,
+      "explanation": "午後3時までに注文された部品は同日午後に発送される（dispatched）が文脈に合います。"
+    },
+    {
+      "id": "d8_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What does Ms. Brooks mention about the partial shipment arrangement?",
+      "choices": [
+        "A) The client will not be billed extra for two deliveries.",
+        "B) All 25 monitors will arrive before 17:00 today.",
+        "C) The remaining items must be picked up at the warehouse.",
+        "D) A new purchase order number is required."
+      ],
+      "answerIndex": 0,
+      "explanation": "no extra delivery charge for splitting this order の言い換えである A が正解です。"
+    }
+  ]
+}

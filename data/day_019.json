@@ -1,0 +1,170 @@
+{
+  "day": 19,
+  "level": 850,
+  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+  "partFocus": "Part 2・5・7（オフィス移転・設備業者との調整）",
+  "title": "Regional Office Expansion & Contractor Walkthrough",
+  "listening": {
+    "title": "Site Visit: Inspecting the New Manchester Office",
+    "accent": "en-GB",
+    "summaryJa": "マンチェスター新オフィスの内装工事の最終確認（walkthrough）を行い、家具搬入日とネットワーク配線テストのスケジュールをすり合わせる会話。",
+    "script": "Thanks for walking me through the new Manchester floor, Richard. The acoustic meeting pods look fantastic. Are we still on track to wrap up the electrical cabling by Wednesday? Almost—our electricians ran into a minor delay waiting for specialty ceiling brackets, so cabling will finish on Thursday morning instead. That shouldn't throw off our overall schedule, though, because the office furniture isn't scheduled to arrive until Monday. Good to hear. Let's make sure the IT team gets in on Friday to test the fiber-optic connection before the desks are moved in.",
+    "phoneticNotes": [
+      {
+        "phrase": "walking me through",
+        "note": "walk [人] through（現場や手順を一通り案内・説明する）。"
+      },
+      {
+        "phrase": "on track to",
+        "note": "「順調に予定通り進んで」。"
+      },
+      {
+        "phrase": "throw off our overall schedule",
+        "note": "throw off（予定・計画を狂わせる）。throw-off-our が連結します。"
+      },
+      {
+        "phrase": "gets in on Friday",
+        "note": "get in（現場に入る・到着する）。gets-in-on が一息で読まれます。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "オフィス開設スケジュール表＋連絡メモ（Lv.850 中長文）",
+    "title": "Manchester Office Expansion – Final Fit-Out & Move-In Schedule",
+    "text": "To: Manchester Relocation Taskforce\nFrom: Richard Cole, Workplace Projects Lead\nSubject: Updated Fit-Out Milestones – Manchester 4th Floor\n\nFollowing today's site walkthrough, please note a slight adjustment to our pre-opening timeline for the new Manchester suite:\n\n- Thursday, Dec 5 (09:00–15:00): Final ceiling electrical cabling completion (shifted from Wednesday due to bracket delivery).\n- Friday, Dec 6 (10:00–17:00): IT Infrastructure Team on-site to test fiber-optic lines and Wi-Fi access points.\n- Monday, Dec 9 (08:00–18:00): Delivery and assembly of ergonomic desks and acoustic pods.\n- Wednesday, Dec 11: Soft opening for department leads; full staff move-in on Monday, December 16.\n\nBecause furniture installation remains firmly set for Monday, December 9, this one-day cabling adjustment will not throw off our December 16 opening date.",
+    "model3Points": {
+      "p1": "マンチェスター新オフィス（4階）の内装工事日程の一部変更と、12月16日全面オープン予定維持の報告。",
+      "p2": "12月5日に電気配線を完了し、翌6日にITチームが光回線・Wi-Fiテスト、9日に家具搬入を実施すること。",
+      "p3": "電気配線が1日後ろ倒しになったが、家具搬入（9日）より前に完了するため全体の開業日には影響しない。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "walk through",
+      "meaning": "（現場・資料・手順を）一通り案内する・確認する",
+      "category": "会議・交渉",
+      "scene": "視察・説明",
+      "example": "Richard walked the team through the newly renovated floor."
+    },
+    {
+      "term": "throw off",
+      "meaning": "（予定・計算・調子を）狂わせる・乱す",
+      "category": "ビジネス",
+      "scene": "スケジュール管理",
+      "example": "A one-day cabling delay will not throw off our opening date."
+    },
+    {
+      "term": "on track",
+      "meaning": "順調に進んで・予定通りで",
+      "category": "ビジネス",
+      "scene": "進捗報告",
+      "example": "We are still on track to open the office on December 16."
+    },
+    {
+      "term": "fit-out",
+      "meaning": "（商業ビル・オフィスの）内装工事・設備取り付け",
+      "category": "ビジネス",
+      "scene": "不動産・施設",
+      "example": "The office fit-out will be completed early next week."
+    },
+    {
+      "term": "acoustic",
+      "meaning": "音響の・防音の",
+      "category": "ビジネス",
+      "scene": "オフィス設備",
+      "example": "We installed six soundproof acoustic meeting pods."
+    },
+    {
+      "term": "fiber-optic",
+      "meaning": "光ファイバーの",
+      "category": "IT・デジタル",
+      "scene": "ネットワーク",
+      "example": "IT engineers tested the new fiber-optic internet lines."
+    },
+    {
+      "term": "soft opening",
+      "meaning": "プレオープン・試験開業（本格開業前の限定公開）",
+      "category": "ビジネス",
+      "scene": "店舗・拠点開設",
+      "example": "A soft opening for managers will take place on Wednesday."
+    },
+    {
+      "term": "assembly",
+      "meaning": "組み立て・集合",
+      "category": "ビジネス",
+      "scene": "家具・製造",
+      "example": "Desk delivery and assembly are scheduled for Monday."
+    },
+    {
+      "term": "bracket",
+      "meaning": "（壁や天井の）支持金具・ブラケット",
+      "category": "ビジネス",
+      "scene": "工事・設備",
+      "example": "Electricians waited for specialty ceiling brackets."
+    },
+    {
+      "term": "taskforce",
+      "meaning": "特別対策チーム・専門プロジェクト班",
+      "category": "ビジネス",
+      "scene": "組織・企画",
+      "example": "The relocation taskforce meets every Tuesday morning."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d19_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "When will the IT team test the internet connection at the Manchester office?",
+      "choices": [
+        "A) On Friday before the furniture arrives.",
+        "B) On Wednesday afternoon.",
+        "C) Right after the desks are assembled."
+      ],
+      "answerIndex": 0,
+      "explanation": "gets in on Friday to test the fiber-optic connection before the desks are moved in と一致する A が正解です。"
+    },
+    {
+      "id": "d19_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Heavy snowstorms across northern Europe _______ our regional distribution schedule by nearly a week.",
+      "choices": [
+        "A) threw off",
+        "B) signed up",
+        "C) came across",
+        "D) looked up"
+      ],
+      "answerIndex": 0,
+      "explanation": "配送スケジュールを約1週間狂わせた（threw off）が正解です。"
+    },
+    {
+      "id": "d19_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Despite minor supply chain adjustments, the construction project remains _______ for completion in May.",
+      "choices": [
+        "A) on track",
+        "B) in vain",
+        "C) at random",
+        "D) off duty"
+      ],
+      "answerIndex": 0,
+      "explanation": "5月完了に向けて順調・予定通り（on track）であるという頻出表現です。"
+    },
+    {
+      "id": "d19_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Who will use the new Manchester floor on Wednesday, December 11?",
+      "choices": [
+        "A) Department managers.",
+        "B) Electrical contractors.",
+        "C) All Manchester staff members.",
+        "D) Furniture delivery drivers."
+      ],
+      "answerIndex": 0,
+      "explanation": "Soft opening for department leads の言い換えである A が正解です。"
+    }
+  ]
+}

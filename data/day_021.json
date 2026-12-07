@@ -1,0 +1,170 @@
+{
+  "day": 21,
+  "level": 850,
+  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+  "partFocus": "Part 2・5・7（採用面接・候補者評価ミーティング）",
+  "title": "Hiring Panel Debrief & Offer Approval",
+  "listening": {
+    "title": "Hiring Sync: Comparing Finalist Candidates",
+    "accent": "en-GB",
+    "summaryJa": "採用責任者と部門マネージャーが、シニアデータアナリスト職の最終候補者2名を比較評価し、即戦力となる候補者へ内定オファーを出す判断をする会話。",
+    "script": "Now that we've wrapped up final-round interviews for the Senior Data Analyst role, I'd like to hear everyone's thoughts on our top two candidates. Both had strong SQL skills, but Daniel really impressed me during the case-study exercise. He zeroed in on the revenue anomaly right away and explained his findings clearly without getting bogged down in technical jargon. I completely agree. While the other finalist has slightly more years in finance, Daniel's ability to communicate insights to non-technical stakeholders sets him apart. Let's reach out to HR today to draw up an offer package before he accepts another role.",
+    "phoneticNotes": [
+      {
+        "phrase": "zeroed in on",
+        "note": "zero in on（核心・目標にピタリと焦点を絞る）。zeroed-in-on が連結します。"
+      },
+      {
+        "phrase": "getting bogged down in",
+        "note": "get bogged down in（細部や泥沼にはまり込んで身動きが取れなくなる）。"
+      },
+      {
+        "phrase": "sets him apart",
+        "note": "set [人] apart（他と一線を画す・際立たせる）。sets-him-apart が連結します。"
+      },
+      {
+        "phrase": "draw up an offer",
+        "note": "draw up（契約書・オファーレターなどを作成する）。draw-up-an が連結します。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "採用委員会評価メモ＋オファー承認依頼（Lv.850 中長文）",
+    "title": "Hiring Decision Summary: Senior Data Analyst (Req #418)",
+    "text": "To: Human Resources & Compensation Committee\nFrom: David Miller, Analytics Lead\nSubject: Offer Approval Request – Daniel Mercer (Senior Data Analyst)\n\nFollowing unanimous feedback from our four-person interview panel, we recommend extending an immediate employment offer to Daniel Mercer for the Senior Data Analyst position.\n\nCandidate Assessment:\n- Technical Proficiency: Scored in the top 5% on our practical SQL and dashboard modeling assessment.\n- Executive Communication: During the live case study, Daniel quickly zeroed in on key margin discrepancies and presented actionable recommendations without getting bogged down in unnecessary jargon.\n\nProposed Terms:\n- Start Date: Monday, January 13\n- Compensation: Band 6 base salary (£68,000) plus standard performance bonus.\n\nBecause Daniel mentioned he is in final-stage discussions with another London firm, please draw up the formal offer letter by 16:00 today so we can present it promptly.",
+    "model3Points": {
+      "p1": "シニアデータアナリスト職としてDaniel Mercer氏への内定オファー発行を人事・報酬委員会へ承認依頼するメモ。",
+      "p2": "他社とも最終選考中のため、本日16:00までに正式なオファーレターを作成すること（入社予定1月13日・年俸68,000ポンド）。",
+      "p3": "実技上位5%の技術力に加え、専門用語に溺れず経営層に分かりやすく説明できる点が採用の決め手となった。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "zero in on",
+      "meaning": "（核心・問題点・目標に）ピタリと焦点を絞る",
+      "category": "ビジネス",
+      "scene": "分析・問題解決",
+      "example": "Daniel zeroed in on the revenue discrepancy right away."
+    },
+    {
+      "term": "get bogged down",
+      "meaning": "（細部や困難に）はまり込んで停滞する",
+      "category": "ビジネス",
+      "scene": "会議・作業",
+      "example": "He explained the data without getting bogged down in jargon."
+    },
+    {
+      "term": "set apart",
+      "meaning": "（他と）際立たせる・一線を画す",
+      "category": "ビジネス",
+      "scene": "評価・競争優位",
+      "example": "Her clear communication skills truly set her apart."
+    },
+    {
+      "term": "draw up",
+      "meaning": "（契約書・計画書・書類を）作成する・起草する",
+      "category": "ビジネス",
+      "scene": "人事・法務",
+      "example": "HR will draw up the formal offer letter this afternoon."
+    },
+    {
+      "term": "unanimous",
+      "meaning": "満場一致の・全員一致の",
+      "category": "会議・交渉",
+      "scene": "意思決定",
+      "example": "The panel reached a unanimous decision to hire Daniel."
+    },
+    {
+      "term": "anomaly",
+      "meaning": "異常値・例外・変則",
+      "category": "IT・デジタル",
+      "scene": "データ分析",
+      "example": "The analyst spotted an anomaly in Q3 shipping figures."
+    },
+    {
+      "term": "jargon",
+      "meaning": "専門用語・業界用語",
+      "category": "ビジネス",
+      "scene": "プレゼン・説明",
+      "example": "Avoid technical jargon when presenting to clients."
+    },
+    {
+      "term": "stakeholder",
+      "meaning": "利害関係者・関係部署の担当者",
+      "category": "ビジネス",
+      "scene": "プロジェクト管理",
+      "example": "We must align all key stakeholders before launch."
+    },
+    {
+      "term": "debrief",
+      "meaning": "（面接・視察後の）結果報告・振り返りミーティング",
+      "category": "ビジネス",
+      "scene": "採用・営業",
+      "example": "The hiring team held a 15-minute debrief after the interview."
+    },
+    {
+      "term": "actionable",
+      "meaning": "実行可能な・具体的な行動につながる",
+      "category": "ビジネス",
+      "scene": "提案・分析",
+      "example": "She provided actionable recommendations to reduce churn."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d21_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "Why do the speakers want to contact Human Resources today?",
+      "choices": [
+        "A) To prepare a job offer before the candidate takes another job.",
+        "B) To schedule a third round of technical interviews.",
+        "C) To revise the job description for the analyst role."
+      ],
+      "answerIndex": 0,
+      "explanation": "draw up an offer package before he accepts another role と一致する A が正解です。"
+    },
+    {
+      "id": "d21_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Rather than discussing minor details, the committee _______ the primary cause of the production bottleneck.",
+      "choices": [
+        "A) zeroed in on",
+        "B) looked down on",
+        "C) came up with",
+        "D) ran out of"
+      ],
+      "answerIndex": 0,
+      "explanation": "生産ボトルネックの主因に焦点を絞った（zeroed in on）が正解です。"
+    },
+    {
+      "id": "d21_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Legal counsel has been asked to _______ a revised non-disclosure agreement for our new partners.",
+      "choices": [
+        "A) draw up",
+        "B) break out",
+        "C) give away",
+        "D) turn in"
+      ],
+      "answerIndex": 0,
+      "explanation": "秘密保持契約書を作成・起草する（draw up）が文脈に適合します。"
+    },
+    {
+      "id": "d21_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What strength helped Daniel Mercer stand out during the interview process?",
+      "choices": [
+        "A) Explaining complex findings in plain language.",
+        "B) Having more years of finance experience than any other applicant.",
+        "C) Developing the company's current SQL database.",
+        "D) Working previously at the London headquarters."
+      ],
+      "answerIndex": 0,
+      "explanation": "presented actionable recommendations without getting bogged down in unnecessary jargon の言い換え A が正解です。"
+    }
+  ]
+}

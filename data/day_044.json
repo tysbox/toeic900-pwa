@@ -1,0 +1,170 @@
+{
+  "day": 44,
+  "level": 850,
+  "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+  "partFocus": "Part 4・6（社内研修・クロスファンクショナル連携の効率化）",
+  "title": "Breaking Down Departmental Silos & Async Updates",
+  "listening": {
+    "title": "Operations Podcast: Replacing Status Meetings with Async Updates",
+    "accent": "en-US",
+    "summaryJa": "オペレーション部門長が、会議過多による生産性低下を防ぐため、単なる進捗報告会議を廃止して非同期の書面アップデート（async updates）へ切り替えた成功事例を語る音声。",
+    "script": "Over the past year, we noticed our product managers were spending nearly twenty hours a week in recurring status meetings, leaving very little time for deep strategic work. To break down departmental silos without clogging everyone's calendars, we introduced a new rule: routine progress updates must be posted asynchronously in our project hub every Wednesday afternoon. Live meetings are now reserved strictly for active problem-solving and decision-making. Within two months, meeting hours dropped by thirty-five percent while cross-team alignment actually improved.",
+    "phoneticNotes": [
+      {
+        "phrase": "break down departmental silos",
+        "note": "silo（縦割り組織・他部署との壁）。break down silos（縦割りを打破する）。"
+      },
+      {
+        "phrase": "clogging everyone's calendars",
+        "note": "clog（詰まらせる・いっぱいにする）。"
+      },
+      {
+        "phrase": "posted asynchronously",
+        "note": "asynchronously（非同期で＝各自が都合の良い時間に）。"
+      },
+      {
+        "phrase": "reserved strictly for",
+        "note": "「〜専用に限定されている」。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "社内働き方改革ガイドライン（Lv.850 中長文）",
+    "title": "Meeting Efficiency Charter: Shifting to Asynchronous Status Reporting",
+    "text": "From: Operations Excellence Team\nTo: All Global Project Leads & Managers\nSubject: New Meeting Charter – 'No-Agenda, No-Meeting' & Async Wednesdays\n\nTo reclaim focused work blocks across global time zones, Thames Global is adopting two core meeting standards starting January 11:\n\n1. Asynchronous Weekly Status Posts:\nRoutine project status updates will no longer be read aloud in live calls. Instead, project leads must post a concise 3-bullet update (Completed, In Progress, Blockers) in the Project Hub every Wednesday by 15:00 local time.\n\n2. 'No-Agenda, No-Meeting' Policy:\nCalendar invitations for live meetings must include a clear decision objective and pre-read links at least 24 hours in advance. Invitees are empowered to decline meetings lacking an agenda.\n\nAdditionally, Wednesday mornings (09:00–12:00) are designated as 'Focus Hours' with zero internal meetings permitted.",
+    "model3Points": {
+      "p1": "1月11日導入の会議効率化憲章（定例進捗報告の非同期化とアジェンダ必須ルール）の通知。",
+      "p2": "毎週水曜15時までにProject Hubへ3項目報告を投稿し、会議招待は24時間前までに議題・事前資料を添付すること。",
+      "p3": "アジェンダのない会議招待は参加者が辞退でき、水曜午前（9:00〜12:00）は社内会議禁止の集中時間帯となる。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "break down",
+      "meaning": "（障壁・縦割り・データを）打破する・細分化する",
+      "category": "ビジネス",
+      "scene": "組織改革・分析",
+      "example": "Shared project hubs help break down departmental silos."
+    },
+    {
+      "term": "silo",
+      "meaning": "縦割り組織・閉鎖的な部門（silo mentality＝セクショナリズム）",
+      "category": "ビジネス",
+      "scene": "組織論・経営",
+      "example": "Cross-functional teams eliminate communication silos."
+    },
+    {
+      "term": "asynchronous",
+      "meaning": "非同期の（リアルタイムではなく各自のタイミングで進める）",
+      "category": "IT・デジタル",
+      "scene": "リモートワーク",
+      "example": "We shifted routine status checks to asynchronous written posts."
+    },
+    {
+      "term": "clog",
+      "meaning": "詰まらせる・ふさぐ",
+      "category": "日常会話",
+      "scene": "スケジュール・物流",
+      "example": "Unnecessary status calls were clogging everyone's calendars."
+    },
+    {
+      "term": "blocker",
+      "meaning": "進行を妨げる障害・ボトルネック課題",
+      "category": "IT・デジタル",
+      "scene": "アジャイル・進捗",
+      "example": "Highlight any technical blockers in your Wednesday update."
+    },
+    {
+      "term": "pre-read",
+      "meaning": "会議前に目を通しておく事前配布資料",
+      "category": "ビジネス",
+      "scene": "会議運営",
+      "example": "Attach all pre-read documents 24 hours before the call."
+    },
+    {
+      "term": "charter",
+      "meaning": "憲章・基本方針・設立趣意書（チャーター便の意味も）",
+      "category": "ビジネス",
+      "scene": "ガバナンス・規定",
+      "example": "The new meeting charter takes effect on January 11."
+    },
+    {
+      "term": "empower",
+      "meaning": "権限を与える・自律的に行動できるようにする",
+      "category": "ビジネス",
+      "scene": "マネジメント",
+      "example": "Staff are empowered to decline meetings without an agenda."
+    },
+    {
+      "term": "alignment",
+      "meaning": "足並みが揃うこと・意見や方針の一致",
+      "category": "会議・交渉",
+      "scene": "組織連携",
+      "example": "Written updates improved alignment across global offices."
+    },
+    {
+      "term": "reclaim",
+      "meaning": "（時間・権利・資源を）取り戻す・回収する",
+      "category": "ビジネス",
+      "scene": "時間管理・IT",
+      "example": "The policy helps engineers reclaim uninterrupted focus hours."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d44_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "What are live meetings now primarily used for according to the speaker?",
+      "choices": [
+        "A) Solving problems and making decisions.",
+        "B) Reading weekly progress reports aloud.",
+        "C) Training newly hired project managers."
+      ],
+      "answerIndex": 0,
+      "explanation": "reserved strictly for active problem-solving and decision-making と一致する A が正解です。"
+    },
+    {
+      "id": "d44_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "To _______ communication barriers between engineering and sales, the company introduced joint product workshops.",
+      "choices": [
+        "A) break down",
+        "B) give in to",
+        "C) fall behind",
+        "D) turn down"
+      ],
+      "answerIndex": 0,
+      "explanation": "部署間のコミュニケーションの壁を打破する（break down）が正解です。"
+    },
+    {
+      "id": "d44_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "All meeting organizers must distribute _______ materials at least one day ahead so attendees can prepare questions.",
+      "choices": [
+        "A) pre-read",
+        "B) prepaid",
+        "C) retroactive",
+        "D) perishable"
+      ],
+      "answerIndex": 0,
+      "explanation": "事前配布資料（pre-read materials）が文脈に適合します。"
+    },
+    {
+      "id": "d44_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What are employees permitted to do if they receive a meeting invitation without an agenda?",
+      "choices": [
+        "A) Turn down the invitation.",
+        "B) Reschedule the meeting for Wednesday morning.",
+        "C) Forward the invitation to Operations Excellence.",
+        "D) Attend only the first fifteen minutes."
+      ],
+      "answerIndex": 0,
+      "explanation": "Invitees are empowered to decline meetings lacking an agenda の言い換え A が正解です。"
+    }
+  ]
+}

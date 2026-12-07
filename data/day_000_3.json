@@ -1,0 +1,171 @@
+{
+  "day": 0.03,
+  "dayLabel": "000-3",
+  "level": 800,
+  "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+  "partFocus": "耳鳴らし 3/10 · 次世代EV・全固体電池競争",
+  "title": "Solid-State Batteries & The Global EV Charging Race",
+  "listening": {
+    "title": "Innovation Watch: Automakers Trial Solid-State EV Batteries",
+    "accent": "en-US",
+    "summaryJa": "自動車メーカーと電池スタートアップが、航続距離を大幅に延ばし充電時間を10分台へ短縮する「全固体電池（solid-state batteries）」の試験生産ラインを立ち上げたテックニュース。",
+    "script": "In automotive technology news, several major carmakers have begun pilot production of solid-state batteries, a breakthrough long hailed as the holy grail of electric vehicles. Unlike conventional lithium-ion cells that rely on liquid electrolytes, solid-state batteries use a solid ceramic or polymer separator. This design packs far more energy into a lighter frame, potentially boosting driving range by forty percent while cutting fast-charging times down to twelve minutes. However, industry engineers caution that scaling up manufacturing without defects remains a costly hurdle before mass-market vehicles hit showrooms.",
+    "phoneticNotes": [
+      {
+        "phrase": "long hailed as",
+        "note": "hail A as B（AをBとして称賛・評価する）。"
+      },
+      {
+        "phrase": "rely on liquid electrolytes",
+        "note": "electrolyte（電解質）。"
+      },
+      {
+        "phrase": "cutting fast-charging times down to",
+        "note": "cut [数値] down to（〜まで短縮する）。"
+      },
+      {
+        "phrase": "scaling up manufacturing",
+        "note": "scale up（量産規模を拡大する・スケールアップする）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "テック業界分析記事（耳鳴らし編）",
+    "title": "Solid-State Batteries Move From Lab Prototypes to Pilot Lines",
+    "text": "TOKYO & MUNICH — After a decade of laboratory research, solid-state battery technology is entering a critical commercialization phase as global automakers open automated pilot lines.\n\nBy replacing flammable liquid electrolytes with solid materials, next-generation battery packs offer higher thermal stability and allow automakers to slim down heavy cooling hardware. Fleet operators—particularly commercial delivery vans and long-haul coaches—stand to benefit most from rapid 10-to-15-minute turnaround charging.\n\nStill, market researchers estimate that initial production costs will remain roughly 30% higher than standard lithium-iron-phosphate (LFP) packs until factory yields improve later this decade.",
+    "model3Points": {
+      "p1": "全固体電池が研究室の試作段階から自動車メーカーの自動パイロット生産ラインへ移行し始めたテックニュース。",
+      "p2": "熱安定性が高く冷却装置を小型化でき、10〜15分の急速充電が求められる商用配送バンや長距離バスに大きな恩恵をもたらす。",
+      "p3": "工場の歩留まり（yields）が改善するまでは、初期製造コストが既存のLFP電池より約30%高い状態が続く見通し。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "scale up",
+      "meaning": "（生産・事業規模を）拡大する・量産化する",
+      "category": "ビジネス",
+      "scene": "製造・スタートアップ",
+      "example": "Scaling up battery manufacturing without defects is challenging."
+    },
+    {
+      "term": "breakthrough",
+      "meaning": "飛躍的進歩・画期的な技術革新",
+      "category": "IT・デジタル",
+      "scene": "研究開発・ニュース",
+      "example": "Solid-state cells represent a major breakthrough in energy storage."
+    },
+    {
+      "term": "yield",
+      "meaning": "（製造の）歩留まり・良品率（金融では利回り）",
+      "category": "ビジネス",
+      "scene": "半導体・電池製造",
+      "example": "Unit costs will drop once factory production yields improve."
+    },
+    {
+      "term": "hail",
+      "meaning": "称賛する・高く評価する（be hailed as＝〜と称される）",
+      "category": "ビジネス",
+      "scene": "ニュース・評価",
+      "example": "The design was hailed as a milestone for clean transport."
+    },
+    {
+      "term": "slim down",
+      "meaning": "（構造・組織・コストを）スリム化する・軽量化する",
+      "category": "ビジネス",
+      "scene": "設計・経営",
+      "example": "Higher thermal stability lets engineers slim down cooling systems."
+    },
+    {
+      "term": "commercialization",
+      "meaning": "商業化・実用化・製品化",
+      "category": "ビジネス",
+      "scene": "R&D・市場投入",
+      "example": "The technology is entering its commercialization phase."
+    },
+    {
+      "term": "prototype",
+      "meaning": "試作品・プロトタイプ",
+      "category": "IT・デジタル",
+      "scene": "開発・設計",
+      "example": "Automakers tested early prototypes in winter conditions."
+    },
+    {
+      "term": "fleet",
+      "meaning": "（企業やバス会社が保有する）車両群・フリート",
+      "category": "ビジネス",
+      "scene": "物流・モビリティ",
+      "example": "Commercial delivery fleets benefit most from fast charging."
+    },
+    {
+      "term": "turnaround",
+      "meaning": "（作業・充電・処理の）所要時間・折り返し時間",
+      "category": "ビジネス",
+      "scene": "物流・航空",
+      "example": "Fifteen-minute charging enables rapid vehicle turnaround."
+    },
+    {
+      "term": "flammable",
+      "meaning": "可燃性の・燃えやすい（不燃性は non-flammable）",
+      "category": "ビジネス",
+      "scene": "安全・製造",
+      "example": "Solid electrolytes eliminate flammable liquid components."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d003_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "What challenge must engineers overcome before solid-state batteries reach mass-market cars?",
+      "choices": [
+        "A) Producing large quantities reliably without manufacturing flaws.",
+        "B) Reducing the driving range to match liquid batteries.",
+        "C) Replacing ceramic separators with liquid electrolytes."
+      ],
+      "answerIndex": 0,
+      "explanation": "scaling up manufacturing without defects remains a costly hurdle と一致する A が正解です。"
+    },
+    {
+      "id": "d003_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Following successful regional trials in Osaka, the robotics firm plans to _______ production to ten thousand units per month.",
+      "choices": [
+        "A) scale up",
+        "B) give in",
+        "C) fall behind",
+        "D) turn off"
+      ],
+      "answerIndex": 0,
+      "explanation": "月産1万台へ生産規模を拡大する（scale up）が正解です。"
+    },
+    {
+      "id": "d003_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Improving assembly-line _______ is essential to lowering the retail price of next-generation display panels.",
+      "choices": [
+        "A) yields",
+        "B) tariffs",
+        "C) proxies",
+        "D) parcels"
+      ],
+      "answerIndex": 0,
+      "explanation": "組立ラインの歩留まり・良品率（yields）の向上が文脈に適合します。"
+    },
+    {
+      "id": "d003_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Which group of users is expected to gain the greatest advantage from 10-to-15-minute charging?",
+      "choices": [
+        "A) Operators of commercial delivery and passenger vehicles.",
+        "B) Manufacturers of standard LFP battery packs.",
+        "C) Residential homeowners installing solar panels.",
+        "D) Laboratory researchers testing early prototypes."
+      ],
+      "answerIndex": 0,
+      "explanation": "Fleet operators—particularly commercial delivery vans and long-haul coaches—stand to benefit most の言い換え A が正解です。"
+    }
+  ]
+}

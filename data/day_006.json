@@ -1,0 +1,170 @@
+{
+  "day": 6,
+  "level": 900,
+  "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+  "partFocus": "Part 2・6・7（総合実戦・ひっかけ応答排除）",
+  "title": "Cross-Border Logistics & Contingency Protocol",
+  "listening": {
+    "title": "Supply Chain Alert: Port Congestion Contingency",
+    "accent": "en-US",
+    "summaryJa": "港湾混雑に伴う代替輸送ルート（contingency plan）の発動、遡及適用（retroactive）される料金調整、および顧客向け案内文の承認プロセスを扱う総合実戦音声。",
+    "script": "Team, we just received word from our Rotterdam logistics hub that severe port congestion is delaying container clearance by up to six days. To prevent stockouts for our UK retail clients, we are activating our air-freight contingency protocol for high-priority electronics shipments. Although air transit incurs higher upfront costs, our carrier has agreed to apply a retroactive volume discount once monthly tonnage exceeds fifty metric tons. I need marketing and account management to align on the client advisory notice before 4 p.m. today. Specifically, make sure we clarify that expedited shipping fees will be absorbed internally rather than passed on to buyers.",
+    "phoneticNotes": [
+      {
+        "phrase": "received word from",
+        "note": "receive word（知らせを受ける）はニュース・ビジネス頻出表現です。"
+      },
+      {
+        "phrase": "up to six days",
+        "note": "up-to が連結し「アプトゥ」と短く発音されます。"
+      },
+      {
+        "phrase": "incurs higher upfront",
+        "note": "upfront（前払いの・初期の）は第1音節・第2音節の強勢に注意。"
+      },
+      {
+        "phrase": "passed on to buyers",
+        "note": "pass on [費用] to [顧客]（費用を顧客に転嫁する）の受動態連結。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（物流アラート＋顧客通知ドラフト：Lv.900）",
+    "title": "Logistics Bulletin & Draft Client Advisory",
+    "text": "[Document 1: Internal Supply Chain Bulletin]\nFrom: Global Logistics Desk\nTo: EMEA Account Directors\nSubject: Rotterdam Hub Delay – Contingency Activation\n\nDue to severe berth congestion at the Port of Rotterdam, ocean freight clearance is currently delayed by 5–6 business days. Effective immediately, all Tier-1 electronics orders will be rerouted via air freight from Amsterdam Schiphol. While initial freight charges are higher, our carrier contract stipulates a retroactive 15% volume rebate once monthly shipments surpass 50 metric tons.\n\n[Document 2: Approved Client Advisory Notice]\nDear Valued Partner,\n\nTo ensure uninterrupted inventory delivery ahead of the holiday season, Thames Global has proactively upgraded your upcoming electronics shipment to expedited air transit at no additional cost to your organization. Your revised tracking details will be emailed within four hours. Should you wish to adjust delivery dock hours, please reach out to your dedicated account director.",
+    "model3Points": {
+      "p1": "ロッテルダム港混雑による航空便代替輸送（contingency）の発動と、追加送料を自社負担とする顧客向け通知。",
+      "p2": "月間50トン超で15%の遡及リベートが適用されるため、顧客へは追加費用なし（at no additional cost）で航空輸送へ切り替える。",
+      "p3": "4時間以内に新しい追跡番号がメール送信される。荷受け時間の変更は担当ディレクターへ連絡する。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "contingency",
+      "meaning": "不測の事態への備え・緊急時対応策",
+      "category": "ビジネス",
+      "scene": "危機管理",
+      "example": "We activated our air-freight contingency protocol today."
+    },
+    {
+      "term": "retroactive",
+      "meaning": "過去にさかのぼって適用される（遡及的な）",
+      "category": "ビジネス",
+      "scene": "契約・割引",
+      "example": "The carrier agreed to a retroactive volume discount."
+    },
+    {
+      "term": "absorb costs",
+      "meaning": "（増加した費用を自社で）吸収・負担する",
+      "category": "ビジネス",
+      "scene": "価格・経理",
+      "example": "Expedited shipping fees will be absorbed internally."
+    },
+    {
+      "term": "pass on",
+      "meaning": "（コスト・情報を他者へ）転嫁する・伝える",
+      "category": "ビジネス",
+      "scene": "価格交渉",
+      "example": "Additional freight charges will not be passed on to buyers."
+    },
+    {
+      "term": "congestion",
+      "meaning": "（交通・港湾・ネットワークの）混雑・渋滞",
+      "category": "ビジネス",
+      "scene": "物流・IT",
+      "example": "Severe port congestion is delaying container clearance."
+    },
+    {
+      "term": "incur",
+      "meaning": "（費用・損失・責任を）被る・発生させる",
+      "category": "ビジネス",
+      "scene": "財務・契約",
+      "example": "Air transit incurs higher upfront costs than ocean freight."
+    },
+    {
+      "term": "surpass",
+      "meaning": "（基準・数値・期待を）上回る・超える",
+      "category": "ビジネス",
+      "scene": "業績・契約",
+      "example": "The rebate applies once shipments surpass 50 metric tons."
+    },
+    {
+      "term": "proactively",
+      "meaning": "先手を打って・主体的に",
+      "category": "ビジネス",
+      "scene": "顧客対応",
+      "example": "We have proactively upgraded your shipment to air transit."
+    },
+    {
+      "term": "uninterrupted",
+      "meaning": "中断のない・途切れない",
+      "category": "IT・デジタル",
+      "scene": "サービス品質",
+      "example": "Our goal is to ensure uninterrupted inventory delivery."
+    },
+    {
+      "term": "align on",
+      "meaning": "（方針・内容について）足並みを揃える・合意する",
+      "category": "会議・交渉",
+      "scene": "部門間連携",
+      "example": "Marketing and sales need to align on the client notice."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d6_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "Should we pass the extra air-freight charges on to our retail clients?",
+      "choices": [
+        "A) No, management decided we'll absorb them.",
+        "B) The flight departs from Amsterdam at noon.",
+        "C) Yes, please pass the salt."
+      ],
+      "answerIndex": 0,
+      "explanation": "pass [費用] on to（費用を転嫁する）に対して absorb（自社で負担する）で返答する900点レベルの自然な語彙連携です。"
+    },
+    {
+      "id": "d6_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The negotiated salary adjustment will be _______ to the beginning of the fiscal quarter.",
+      "choices": [
+        "A) retroactive",
+        "B) consecutive",
+        "C) tentative",
+        "D) redundant"
+      ],
+      "answerIndex": 0,
+      "explanation": "「会計四半期の期首にさかのぼって適用される（retroactive to ...）」というTOEIC高得点帯の重要形容詞です。"
+    },
+    {
+      "id": "d6_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Every regional warehouse maintains a _______ plan in case severe weather disrupts highway transport.",
+      "choices": [
+        "A) contingency",
+        "B) discrepancy",
+        "C) proficiency",
+        "D) redundancy"
+      ],
+      "answerIndex": 0,
+      "explanation": "contingency plan（緊急時対応計画）のコロケーションを問う問題です。"
+    },
+    {
+      "id": "d6_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Based on both documents, how will Thames Global offset the higher cost of using Amsterdam Schiphol?",
+      "choices": [
+        "A) By qualifying for a volume rebate after shipping over 50 tons.",
+        "B) By charging retail clients an expedited delivery fee.",
+        "C) By delaying all non-urgent deliveries by six business days.",
+        "D) By canceling ocean freight contracts in Rotterdam."
+      ],
+      "answerIndex": 0,
+      "explanation": "文書1の「50トンを超えると15%の遡及ボリュームリベートが適用される」が、自社負担コストを相殺する根拠です。"
+    }
+  ]
+}

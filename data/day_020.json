@@ -1,0 +1,170 @@
+{
+  "day": 20,
+  "level": 850,
+  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+  "partFocus": "Part 4・6（顧客アンケート分析・製品改善ロードマップ）",
+  "title": "Customer Feedback Synthesis & Product Roadmap",
+  "listening": {
+    "title": "Product Strategy Briefing: Acting on Q4 Survey Results",
+    "accent": "en-US",
+    "summaryJa": "プロダクトマネージャーが、顧客アンケートの分析結果に基づき、要望が最も多かった「一括CSV出力機能」を優先開発し、利用率の低い旧機能を廃止する方針を語る音声。",
+    "script": "Good afternoon, everyone. We just finished analyzing over twelve hundred responses from our annual customer satisfaction survey. Overall retention intent remains high, but one clear theme stood out across enterprise accounts: users want faster bulk-export tools for quarterly reporting. Several clients pointed out that exporting large datasets currently takes too many manual steps. Based on that feedback, we're moving bulk CSV export to the top of our Q1 engineering roadmap. At the same time, we're going to sunset our legacy PDF widget, which fewer than two percent of users still rely on.",
+    "phoneticNotes": [
+      {
+        "phrase": "stood out across",
+        "note": "stand out（際立つ・目立つ）。stood-out-across が連結します。"
+      },
+      {
+        "phrase": "pointed out that",
+        "note": "「〜と指摘した」。pointed-out の t がフラップTになります。"
+      },
+      {
+        "phrase": "sunset our legacy PDF widget",
+        "note": "sunset（動詞：製品や機能を段階的に終了・廃止する、IT業界頻出語）。"
+      },
+      {
+        "phrase": "rely on",
+        "note": "rely-on が滑らかに連結します。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "製品ロードマップ更新メモ（Lv.850 中長文）",
+    "title": "Q1 Product Roadmap Priorities & Feature Deprecation Notice",
+    "text": "To: Product, Engineering & Customer Success Teams\nFrom: Elena Rostova, Director of Product Management\nSubject: Q1 Roadmap Adjustments Following Annual Customer Survey\n\nThank you to everyone who helped gather responses for our annual user survey. After reviewing 1,240 submissions, we have reprioritized our Q1 development sprint to address top customer pain points:\n\n1. High-Speed Bulk CSV Export (New Priority #1):\nOver 64% of enterprise respondents flagged multi-step data exporting as their primary reporting bottleneck. Engineering will deliver one-click bulk CSV export by February 15.\n\n2. Sunsetting the Legacy PDF Summary Widget:\nUsage telemetry confirms that only 1.8% of active accounts utilized the legacy PDF widget over the past six months. To free up engineering bandwidth, this feature will be deprecated on January 31. Customer Success will reach out to affected accounts with a simple migration guide.",
+    "model3Points": {
+      "p1": "年次顧客アンケート（1,240件）の結果を受けたQ1開発優先順位の変更（一括CSV出力の最優先化と旧PDF機能の廃止）。",
+      "p2": "2月15日までにワンクリック一括CSV出力をリリースし、1月31日に廃止される旧PDFウィジェット利用者へ移行案内を送ること。",
+      "p3": "旧PDFウィジェットの利用率は過去6ヶ月でわずか1.8%であり、開発リソースを解放するために廃止を決定した。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "stand out",
+      "meaning": "際立つ・目立つ・顕著である",
+      "category": "ビジネス",
+      "scene": "分析・評価",
+      "example": "One clear request stood out across all enterprise accounts."
+    },
+    {
+      "term": "point out",
+      "meaning": "指摘する・注意を向ける",
+      "category": "会議・交渉",
+      "scene": "議論・報告",
+      "example": "Clients pointed out that exporting large files takes too long."
+    },
+    {
+      "term": "sunset",
+      "meaning": "（製品・サービス・機能を）段階的に終了・廃止する",
+      "category": "IT・デジタル",
+      "scene": "製品ライフサイクル",
+      "example": "We plan to sunset the legacy PDF widget on January 31."
+    },
+    {
+      "term": "free up",
+      "meaning": "（時間・資金・人員を）解放する・空ける",
+      "category": "ビジネス",
+      "scene": "リソース配分",
+      "example": "Retiring old tools frees up engineering bandwidth."
+    },
+    {
+      "term": "deprecate",
+      "meaning": "（機能や仕様を）非推奨にする・廃止予定とする",
+      "category": "IT・デジタル",
+      "scene": "ソフトウェア更新",
+      "example": "The outdated reporting module will be deprecated next month."
+    },
+    {
+      "term": "bulk",
+      "meaning": "大量の・一括の",
+      "category": "IT・デジタル",
+      "scene": "データ処理・発注",
+      "example": "Users requested a one-click bulk CSV export feature."
+    },
+    {
+      "term": "pain point",
+      "meaning": "（顧客や現場が抱える）悩みの種・課題",
+      "category": "ビジネス",
+      "scene": "顧客分析・営業",
+      "example": "The Q1 roadmap directly addresses top customer pain points."
+    },
+    {
+      "term": "telemetry",
+      "meaning": "（利用状況や機器データの）遠隔自動計測データ",
+      "category": "IT・デジタル",
+      "scene": "製品分析",
+      "example": "Usage telemetry showed very low adoption of the old widget."
+    },
+    {
+      "term": "respondent",
+      "meaning": "（アンケート・調査の）回答者",
+      "category": "ビジネス",
+      "scene": "市場調査",
+      "example": "Over 64% of survey respondents requested faster exports."
+    },
+    {
+      "term": "reprioritize",
+      "meaning": "優先順位を見直す・再設定する",
+      "category": "ビジネス",
+      "scene": "プロジェクト管理",
+      "example": "We reprioritized our Q1 sprint based on client feedback."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d20_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "What feature will the engineering team prioritize in Q1?",
+      "choices": [
+        "A) A faster bulk data-export tool.",
+        "B) An upgraded PDF summary widget.",
+        "C) An automated customer survey form."
+      ],
+      "answerIndex": 0,
+      "explanation": "moving bulk CSV export to the top of our Q1 engineering roadmap と一致する A が正解です。"
+    },
+    {
+      "id": "d20_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Among the twenty candidates interviewed, Ms. Alvarez _______ for her extensive experience in international logistics.",
+      "choices": [
+        "A) stood out",
+        "B) gave in",
+        "C) ran out",
+        "D) broke down"
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の豊富さで際立っていた（stood out）が正解です。"
+    },
+    {
+      "id": "d20_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Consolidating weekly status meetings will _______ at least three hours for senior developers.",
+      "choices": [
+        "A) free up",
+        "B) turn down",
+        "C) look after",
+        "D) put off"
+      ],
+      "answerIndex": 0,
+      "explanation": "開発者の時間を少なくとも3時間空ける・解放する（free up）が文脈に適合します。"
+    },
+    {
+      "id": "d20_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Why is the legacy PDF summary widget being discontinued?",
+      "choices": [
+        "A) Very few customers actively use it.",
+        "B) It conflicts with the new CSV export tool.",
+        "C) It failed a recent cybersecurity audit.",
+        "D) Licensing fees for the widget increased."
+      ],
+      "answerIndex": 0,
+      "explanation": "only 1.8% of active accounts utilized the legacy PDF widget の言い換え A が正解です。"
+    }
+  ]
+}

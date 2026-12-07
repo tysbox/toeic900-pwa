@@ -1,0 +1,170 @@
+{
+  "day": 38,
+  "level": 800,
+  "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
+  "partFocus": "Part 3・4・7（Month 2 Stage 1 まとめ・年次棚卸しと物流停止期間）",
+  "title": "Year-End Warehouse Stocktake & Holiday Shipping Cutoff",
+  "listening": {
+    "title": "Logistics Announcement: December Inventory Count & Order Deadlines",
+    "accent": "en-US",
+    "summaryJa": "物流センター長が、年末の実地棚卸し（stocktake）に伴う出荷停止期間と、年内に確実にお届けするための最終注文締切日を営業チームに伝えるアナウンス。",
+    "script": "Attention all sales and account teams. Our European distribution center in Rotterdam will carry out its annual physical inventory count from December 27 through December 30. During those four days, all inbound receiving and outbound parcel dispatches will be paused. To guarantee year-end delivery for your clients, please ensure all standard orders are entered into the ERP system no later than December 20 at 3:00 p.m. CET. Any orders placed after that cutoff will be queued up for dispatch when warehouse operations resume on January 2.",
+    "phoneticNotes": [
+      {
+        "phrase": "annual physical inventory count",
+        "note": "年次実地棚卸し（英国では stocktake とも言う）。"
+      },
+      {
+        "phrase": "inbound receiving and outbound",
+        "note": "inbound（入荷・着信）と outbound（出荷・発信）の対比。"
+      },
+      {
+        "phrase": "no later than",
+        "note": "「遅くとも〜までに」（期限表現の超定番）。"
+      },
+      {
+        "phrase": "queued up for dispatch",
+        "note": "queue up（順番待ちの列に入る・処理待ちにする）。queued-up が連結します。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "物流・営業合同スケジュール通知（Lv.800 仕上げ長文）",
+    "title": "Holiday Logistics Schedule & Year-End Order Cutoff Dates",
+    "text": "From: European Supply Chain Operations\nTo: All Sales Representatives & Customer Support\nSubject: Year-End Warehouse Stocktake & Final Shipping Dates\n\nPlease share the following year-end shipping deadlines with your enterprise clients so they can plan December hardware restocks accordingly:\n\n- Friday, Dec 20 (15:00 CET): Final cutoff for standard ground shipments scheduled for 2026 delivery.\n- Monday, Dec 23 (12:00 CET): Final cutoff for urgent air-express orders (additional courier surcharge applies).\n- Dec 27 – Dec 30: Rotterdam warehouse closed for mandatory annual stocktake (no shipments dispatched or received).\n- Thursday, Jan 2: Normal warehouse operations resume; queued holiday orders ship in chronological sequence.\n\nPlease flag any critical year-end client rollouts to Logistics by December 13 so we can reserve stock in advance.",
+    "model3Points": {
+      "p1": "ロッテルダム物流センターの年末棚卸し（12月27〜30日）に伴う出荷停止と、2026年内配送の最終注文締切日の案内。",
+      "p2": "通常便は12月20日15時CET、航空急便は23日12時CETまでに注文確定し、重要案件は12月13日までに物流へ事前連絡すること。",
+      "p3": "1月2日に通常稼働を再開し、休暇期間中に受け付けた注文は受付順（chronological sequence）に発送される。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "queue up",
+      "meaning": "（処理・発送の）順番待ちに入る・列に並ぶ",
+      "category": "IT・デジタル",
+      "scene": "システム・物流",
+      "example": "Late orders will be queued up for dispatch on January 2."
+    },
+    {
+      "term": "stocktake",
+      "meaning": "棚卸し・在庫調査（米国では inventory count）",
+      "category": "ビジネス",
+      "scene": "物流・経理",
+      "example": "The warehouse closes for four days for its annual stocktake."
+    },
+    {
+      "term": "inbound / outbound",
+      "meaning": "入荷の・着信の / 出荷の・発信の",
+      "category": "ビジネス",
+      "scene": "物流・コールセンター",
+      "example": "Both inbound and outbound shipments pause during stocktake."
+    },
+    {
+      "term": "surcharge",
+      "meaning": "追加料金・割増料金",
+      "category": "ビジネス",
+      "scene": "物流・航空・請求",
+      "example": "Urgent air-express deliveries incur a courier surcharge."
+    },
+    {
+      "term": "chronological",
+      "meaning": "時系列の・発生順の",
+      "category": "ビジネス",
+      "scene": "記録・処理順",
+      "example": "Queued orders are shipped in chronological sequence."
+    },
+    {
+      "term": "no later than",
+      "meaning": "遅くとも〜までに",
+      "category": "ビジネス",
+      "scene": "期限表記",
+      "example": "Submit orders no later than December 20 at 3:00 p.m."
+    },
+    {
+      "term": "ground shipment",
+      "meaning": "陸送便・通常便（航空便の対義語）",
+      "category": "ビジネス",
+      "scene": "配送方法",
+      "example": "December 20 is the cutoff for standard ground shipments."
+    },
+    {
+      "term": "parcel",
+      "meaning": "小包・荷物",
+      "category": "ビジネス",
+      "scene": "宅配・物流",
+      "example": "Outbound parcel dispatches resume on January 2."
+    },
+    {
+      "term": "reserve",
+      "meaning": "（在庫・座席を）確保する・予約する",
+      "category": "ビジネス",
+      "scene": "在庫・手配",
+      "example": "Notify Logistics early so we can reserve hardware stock."
+    },
+    {
+      "term": "resume",
+      "meaning": "再開する・再び始める",
+      "category": "ビジネス",
+      "scene": "業務・運行",
+      "example": "Normal warehouse operations will resume on Thursday."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d38_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "What will happen at the Rotterdam distribution center from December 27 to December 30?",
+      "choices": [
+        "A) Staff will conduct an annual inventory count.",
+        "B) Extended weekend shipping hours will be offered.",
+        "C) A new ERP software system will be installed."
+      ],
+      "answerIndex": 0,
+      "explanation": "carry out its annual physical inventory count from December 27 through December 30 と一致する A が正解です。"
+    },
+    {
+      "id": "d38_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "All grant applications must be received _______ Friday, March 14 at 5:00 p.m. to be considered for spring funding.",
+      "choices": [
+        "A) no later than",
+        "B) as far as",
+        "C) in spite of",
+        "D) on behalf of"
+      ],
+      "answerIndex": 0,
+      "explanation": "遅くとも3月14日金曜17時までに（no later than）が正解です。"
+    },
+    {
+      "id": "d38_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Due to rising fuel prices, international air carriers have temporarily introduced a five-percent shipping _______.",
+      "choices": [
+        "A) surcharge",
+        "B) turnover",
+        "C) discrepancy",
+        "D) threshold"
+      ],
+      "answerIndex": 0,
+      "explanation": "5%の配送追加料金（shipping surcharge）が文脈に適合します。"
+    },
+    {
+      "id": "d38_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What is the latest deadline for placing an urgent air-express order for 2026 delivery?",
+      "choices": [
+        "A) December 23 at noon CET.",
+        "B) December 20 at 15:00 CET.",
+        "C) December 13.",
+        "D) January 2."
+      ],
+      "answerIndex": 0,
+      "explanation": "Monday, Dec 23 (12:00 CET): Final cutoff for urgent air-express orders の言い換え A が正解です。"
+    }
+  ]
+}

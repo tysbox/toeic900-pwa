@@ -1,0 +1,171 @@
+{
+  "day": 0.06,
+  "dayLabel": "000-6",
+  "level": 800,
+  "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+  "partFocus": "耳鳴らし 6/10 · フィンテックと国際即時決済インフラ",
+  "title": "Cross-Border Instant Payments & Fintech Treasury Tools",
+  "listening": {
+    "title": "Fintech Focus: Cutting the Cost of International Business Payments",
+    "accent": "en-GB",
+    "summaryJa": "フィンテック企業と大手銀行がリアルタイム国際決済ネットワークを接続したことで、中小輸出入企業が何日も待たされていた海外送金が数秒で着金し、為替手数料も大幅に下がっている経済ニュース。",
+    "script": "For small and mid-sized exporters, sending money across borders has traditionally meant high bank fees, opaque exchange rates, and settlement delays lasting up to four business days. Now, a wave of fintech platforms and linked national instant-payment systems is shaking up international trade finance. By routing transactions through local clearing networks rather than lengthy correspondent bank chains, modern treasury platforms can settle cross-border supplier invoices in seconds. Economists estimate these efficiencies could save global businesses tens of billions of dollars annually in transaction costs.",
+    "phoneticNotes": [
+      {
+        "phrase": "opaque exchange rates",
+        "note": "opaque（不透明な・分かりにくい、対義語は transparent）。"
+      },
+      {
+        "phrase": "shaking up international trade finance",
+        "note": "shake up（業界や組織に大きな変革・衝撃をもたらす）。"
+      },
+      {
+        "phrase": "local clearing networks",
+        "note": "clearing（銀行間の手形交換・資金決済精算）。"
+      },
+      {
+        "phrase": "correspondent bank chains",
+        "note": "correspondent bank（コルレス銀行＝国際送金を中継する提携銀行）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "金融テックニュース記事（耳鳴らし編）",
+    "title": "Instant Cross-Border Payment Links Gain Traction Among SME Exporters",
+    "text": "SINGAPORE & LONDON — Central bank payment linkages across Asia and Europe are increasingly enabling small and medium-sized enterprises (SMEs) to settle cross-border invoices almost instantaneously.\n\nHistorically, international wire transfers passed through multiple intermediary banks, each deducting handling fees and applying wide foreign-exchange spreads. Today, interconnected fast-payment rails allow buyers in London to pay suppliers in Singapore or Tokyo directly using local currency accounts with upfront FX rate locks.\n\nTreasury consultants note that instant settlement not only improves supplier relationships, but also frees up cash previously trapped in multi-day banking transit.",
+    "model3Points": {
+      "p1": "アジア・欧州間の即時決済網接続により、中小輸出入企業が海外請求書をほぼ瞬時に低コストで決済できるようになった金融ニュース。",
+      "p2": "複数の中継銀行（コルレス銀行）を通さず現地通貨口座同士を直接つなぐことで、事前確定レートでの即時着金を実現している。",
+      "p3": "数日間の送金滞留（transit）に縛られていた運転資金が解放され、サプライヤーとの関係強化にもつながっている。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "shake up",
+      "meaning": "（業界・組織・制度に）大きな変革を起こす・揺さぶる",
+      "category": "ビジネス",
+      "scene": "イノベーション・経済",
+      "example": "Fintech startups are shaking up cross-border trade finance."
+    },
+    {
+      "term": "gain traction",
+      "meaning": "勢いを増す・普及し始める・支持を得る",
+      "category": "ビジネス",
+      "scene": "市場動向・新サービス",
+      "example": "Instant payment links are gaining traction among exporters."
+    },
+    {
+      "term": "opaque",
+      "meaning": "不透明な・分かりにくい（対義語：transparent＝透明な）",
+      "category": "ビジネス",
+      "scene": "料金・ガバナンス",
+      "example": "Businesses disliked opaque foreign-exchange markups."
+    },
+    {
+      "term": "intermediary",
+      "meaning": "仲介業者・中継機関（形容詞：中間の）",
+      "category": "ビジネス",
+      "scene": "金融・流通",
+      "example": "Direct rails eliminate costly intermediary banks."
+    },
+    {
+      "term": "spread",
+      "meaning": "（売値と買値の）価格差・スプレッド・広がり",
+      "category": "ビジネス",
+      "scene": "為替・金融市場",
+      "example": "Digital platforms offer much narrower currency spreads."
+    },
+    {
+      "term": "instantaneously",
+      "meaning": "瞬時に・即座に",
+      "category": "IT・デジタル",
+      "scene": "通信・決済",
+      "example": "Cross-border invoices now settle almost instantaneously."
+    },
+    {
+      "term": "treasury",
+      "meaning": "財務・資金管理部門（Treasury＝財務省）",
+      "category": "ビジネス",
+      "scene": "企業財務・金融",
+      "example": "Corporate treasury teams benefit from real-time cash visibility."
+    },
+    {
+      "term": "deduct",
+      "meaning": "差し引く・控除する",
+      "category": "ビジネス",
+      "scene": "経理・銀行手数料",
+      "example": "Intermediary banks often deduct flat wire fees."
+    },
+    {
+      "term": "linkage",
+      "meaning": "連携・接続・つながり",
+      "category": "IT・デジタル",
+      "scene": "インフラ・金融",
+      "example": "Bilateral payment linkages simplify regional trade."
+    },
+    {
+      "term": "SME (Small and Medium-sized Enterprise)",
+      "meaning": "中小企業",
+      "category": "ビジネス",
+      "scene": "経済・政策報道",
+      "example": "Lower transfer fees directly boost SME profit margins."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d006_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "How do modern treasury platforms speed up international payments?",
+      "choices": [
+        "A) By using local clearing systems instead of multiple intermediary banks.",
+        "B) By requiring all suppliers to open bank accounts in London.",
+        "C) By batching all foreign invoices once per month."
+      ],
+      "answerIndex": 0,
+      "explanation": "routing transactions through local clearing networks rather than lengthy correspondent bank chains と一致する A が正解です。"
+    },
+    {
+      "id": "d006_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Subscription-based electric bike rentals are rapidly _______ in congested European city centers.",
+      "choices": [
+        "A) gaining traction",
+        "B) falling behind",
+        "C) giving way",
+        "D) running out"
+      ],
+      "answerIndex": 0,
+      "explanation": "混雑した欧州都市中心部で急速に普及し始めている（gaining traction）が正解です。"
+    },
+    {
+      "id": "d006_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Standard shipping insurance fees will be _______ automatically from the final settlement amount.",
+      "choices": [
+        "A) deducted",
+        "B) convened",
+        "C) incurred",
+        "D) subsided"
+      ],
+      "answerIndex": 0,
+      "explanation": "最終精算額から自動的に差し引かれる（deducted）が文脈に適合します。"
+    },
+    {
+      "id": "d006_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "What benefit of instant settlement is highlighted by treasury consultants?",
+      "choices": [
+        "A) Cash is no longer tied up for days during bank transfers.",
+        "B) Companies no longer need to hold local currency accounts.",
+        "C) Central banks guarantee fixed exchange rates for twelve months.",
+        "D) Exporters can delay paying suppliers for up to four days."
+      ],
+      "answerIndex": 0,
+      "explanation": "frees up cash previously trapped in multi-day banking transit の言い換え A が正解です。"
+    }
+  ]
+}

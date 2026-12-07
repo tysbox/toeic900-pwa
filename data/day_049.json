@@ -1,0 +1,170 @@
+{
+  "day": 49,
+  "level": 900,
+  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+  "partFocus": "Part 3・4（意図問題・M&Aデューデリジェンスと知財監査）",
+  "title": "M&A Due Diligence: Open-Source Licensing Audit",
+  "listening": {
+    "title": "M&A Committee Call: Software Codebase Audit Findings",
+    "accent": "en-GB",
+    "summaryJa": "企業買収の法務・技術デューデリジェンス責任者が、買収対象企業のソフトウェアコード内に制限の強いオープンソースライセンス（GPL）が混入している問題と、取引完了前の修正条件（condition precedent）を報告する900点音声。",
+    "script": "Good morning, deal team. Our external code auditors just delivered their findings on NovaTech's core analytics repository. Overall, the architecture is clean, but the scan flagged three legacy modules governed by copyleft open-source licenses that would require us to disclose proprietary source code if integrated into our commercial cloud suite. We've notified NovaTech's founders that refactoring those three components is a non-negotiable condition precedent to closing. Their engineers estimate it will take ten days, which means our target closing date will likely slip from January 31 to mid-February.",
+    "phoneticNotes": [
+      {
+        "phrase": "governed by copyleft open-source",
+        "note": "copyleft（派生ソフトにも同一ライセンス継承を求める規定）。"
+      },
+      {
+        "phrase": "condition precedent to closing",
+        "note": "condition precedent（契約発効・取引完了の前提条件、M&A・法務の超重要専門用語）。"
+      },
+      {
+        "phrase": "refactoring those three components",
+        "note": "refactor（外部仕様を変えずにプログラム内部構造を書き直すこと）。"
+      },
+      {
+        "phrase": "will likely slip from",
+        "note": "slip（日程・期限が後ろへずれ込む）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "複数文書形式（M&A技術監査サマリー＋売買契約修正条項：Lv.900）",
+    "title": "NovaTech Acquisition – IP Remediation Schedule & SPA Clause 6.4",
+    "text": "[Document 1: Technical Due Diligence Summary – NovaTech Ltd.]\nPrepared by: Verity Code Audits LLP\nFinding #IP-03 (High Severity): Three authentication sub-modules in NovaTech v2.8 incorporate AGPL-3.0 licensed libraries. Incorporating AGPL libraries into Thames Global's hosted SaaS platform creates an unacceptable copyleft disclosure obligation.\nRemediation Plan: NovaTech engineering must replace the three libraries with permissive MIT-licensed alternatives and pass a clean re-scan prior to deal closing.\n\n[Document 2: Share Purchase Agreement (SPA) – Addendum Clause 6.4]\n'6.4 Conditions Precedent to Closing: Seller shall, at Seller's sole expense, complete the Open-Source Remediation Plan set forth in Finding #IP-03 and deliver an unqualified Clean Scan Certificate from Verity Code Audits LLP no later than February 12, 2027. If Seller fails to deliver such certificate by February 12, Buyer may either extend the Long-Stop Date or terminate this Agreement without penalty.'",
+    "model3Points": {
+      "p1": "NovaTech社買収のデューデリジェンスで判明したオープンソースライセンス（AGPL-3.0）混入問題と売買契約（SPA）前提条件の文書。",
+      "p2": "売り手側（NovaTech）の単独費用負担で3モジュールをMITライセンス代替品へ置換し、2月12日までに監査法人の合格証明書を提出すること。",
+      "p3": "期限の2月12日までに証明書が提出されない場合、買い手（Thames Global）は最終期限延長または違約金なしでの契約解除を選択できる。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "condition precedent",
+      "meaning": "（契約発効・買収完了のための）停止条件・前提条件",
+      "category": "ビジネス",
+      "scene": "M&A・法務契約",
+      "example": "Code remediation is a strict condition precedent to closing."
+    },
+    {
+      "term": "slip",
+      "meaning": "（日程・締切・業績が）後ろへずれ込む・低下する",
+      "category": "ビジネス",
+      "scene": "スケジュール管理",
+      "example": "The target closing date will slip to mid-February."
+    },
+    {
+      "term": "refactor",
+      "meaning": "（動作を変えずにソフトウェアのコードを）再構築・書き直す",
+      "category": "IT・デジタル",
+      "scene": "ソフトウェア開発",
+      "example": "Engineers need ten days to refactor the legacy modules."
+    },
+    {
+      "term": "repository",
+      "meaning": "（ソースコードやデータの）保管庫・リポジトリ",
+      "category": "IT・デジタル",
+      "scene": "開発管理",
+      "example": "Auditors scanned NovaTech's core software repository."
+    },
+    {
+      "term": "permissive",
+      "meaning": "許容度の高い・制限の緩やかな（MITライセンス等）",
+      "category": "IT・デジタル",
+      "scene": "知財・ライセンス",
+      "example": "Replace restricted code with permissive open-source libraries."
+    },
+    {
+      "term": "unqualified",
+      "meaning": "無条件の・留保なしの（unqualified certificate＝無限定適正証明書）",
+      "category": "ビジネス",
+      "scene": "監査・法務",
+      "example": "Seller must deliver an unqualified audit certificate by February 12."
+    },
+    {
+      "term": "sole expense",
+      "meaning": "単独の費用負担（at Seller's sole expense＝売り手全額負担で）",
+      "category": "ビジネス",
+      "scene": "契約条件",
+      "example": "Repairs shall be completed at the contractor's sole expense."
+    },
+    {
+      "term": "incorporate",
+      "meaning": "組み込む・取り入れる・法人化する",
+      "category": "ビジネス",
+      "scene": "技術・契約",
+      "example": "The sub-modules incorporate third-party open-source code."
+    },
+    {
+      "term": "due diligence",
+      "meaning": "デューデリジェンス（買収・投資前の適正評価手続き）",
+      "category": "ビジネス",
+      "scene": "M&A・金融",
+      "example": "Technical due diligence uncovered a licensing conflict."
+    },
+    {
+      "term": "Long-Stop Date",
+      "meaning": "（M&A等の前提条件充足の）最終期限日",
+      "category": "ビジネス",
+      "scene": "M&A契約",
+      "example": "Buyer may terminate the deal if conditions miss the Long-Stop Date."
+    }
+  ],
+  "questions": [
+    {
+      "id": "d49_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "What does the speaker imply about the January 31 target closing date?",
+      "choices": [
+        "A) It will likely be postponed by about two weeks.",
+        "B) It remains firmly unchanged despite the audit.",
+        "C) It has been brought forward to next Friday."
+      ],
+      "answerIndex": 0,
+      "explanation": "target closing date will likely slip from January 31 to mid-February と一致する A が正解です。"
+    },
+    {
+      "id": "d49_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Securing regulatory clearance from European antitrust authorities is a mandatory _______ to completing the merger.",
+      "choices": [
+        "A) condition precedent",
+        "B) gross margin",
+        "C) price match",
+        "D) dry run"
+      ],
+      "answerIndex": 0,
+      "explanation": "合併完了の必須前提条件（condition precedent）が正解です。"
+    },
+    {
+      "id": "d49_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Because the shipping schedule _______ by four days due to port congestion, the retail launch was pushed back.",
+      "choices": [
+        "A) slipped",
+        "B) waived",
+        "C) convened",
+        "D) entitled"
+      ],
+      "answerIndex": 0,
+      "explanation": "配送スケジュールが4日後ろへずれ込んだ（slipped）が文脈に適合します。"
+    },
+    {
+      "id": "d49_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, who is financially responsible for replacing the AGPL-3.0 libraries?",
+      "choices": [
+        "A) NovaTech Ltd.",
+        "B) Thames Global.",
+        "C) Verity Code Audits LLP.",
+        "D) Both companies will split the cost equally."
+      ],
+      "answerIndex": 0,
+      "explanation": "文書2の 'Seller shall, at Seller's sole expense, complete the Open-Source Remediation Plan'（売り手＝NovaTechの単独費用負担）と一致する A が正解です。"
+    }
+  ]
+}

@@ -1,0 +1,593 @@
+{
+  "version": "2.1",
+  "description": "耳鳴らし時事ニュース編（Day 000-1〜000-10）＋本編 Day 1〜Day 60 完全収録版。",
+  "levels": [
+    {
+      "level": 800,
+      "name": "Lv.800 耳鳴らし時事ニュース＆基礎スピード（000-1〜10, Day 1〜14, 31〜38）",
+      "description": "テック・経済ニュースの耳鳴らしから入り、現代メール・IT基礎表現を固める段階"
+    },
+    {
+      "level": 850,
+      "name": "Lv.850 速度強化・会議交渉と障害対応（Day 15〜22, 39〜48）",
+      "description": "音の連結・弱音への適応と、中長文の要旨把握・交渉表現を強化する段階"
+    },
+    {
+      "level": 900,
+      "name": "Lv.900 本番高難度・暗示的意図と複数文書（Day 23〜30, 49〜60）",
+      "description": "話者の意図問題・複数文書クロス参照・契約/監査/財務/知財語彙を高速処理する仕上げ段階"
+    }
+  ],
+  "lessons": [
+    {
+      "day": 0.01,
+      "dayLabel": "000-1",
+      "level": 800,
+      "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+      "partFocus": "耳鳴らし 1/10 · テック＆エネルギー経済",
+      "title": "AI Data Centers & Next-Generation Power Grids",
+      "file": "day_000_1.json"
+    },
+    {
+      "day": 0.02,
+      "dayLabel": "000-2",
+      "level": 800,
+      "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+      "partFocus": "耳鳴らし 2/10 · 中央銀行・インフレと金融政策",
+      "title": "Central Bank Rate Decisions & European Inflation Trends",
+      "file": "day_000_2.json"
+    },
+    {
+      "day": 0.03,
+      "dayLabel": "000-3",
+      "level": 800,
+      "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+      "partFocus": "耳鳴らし 3/10 · 次世代EV・全固体電池競争",
+      "title": "Solid-State Batteries & The Global EV Charging Race",
+      "file": "day_000_3.json"
+    },
+    {
+      "day": 0.04,
+      "dayLabel": "000-4",
+      "level": 800,
+      "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+      "partFocus": "耳鳴らし 4/10 · 半導体サプライチェーンと先端パッケージング",
+      "title": "Semiconductor Packaging & Resilient Chip Supply Chains",
+      "file": "day_000_4.json"
+    },
+    {
+      "day": 0.05,
+      "dayLabel": "000-5",
+      "level": 800,
+      "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+      "partFocus": "耳鳴らし 5/10 · 民間宇宙ビジネスと低軌道衛星通信",
+      "title": "Low-Earth-Orbit Satellites & Global Broadband Connectivity",
+      "file": "day_000_5.json"
+    },
+    {
+      "day": 0.06,
+      "dayLabel": "000-6",
+      "level": 800,
+      "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+      "partFocus": "耳鳴らし 6/10 · フィンテックと国際即時決済インフラ",
+      "title": "Cross-Border Instant Payments & Fintech Treasury Tools",
+      "file": "day_000_6.json"
+    },
+    {
+      "day": 0.07,
+      "dayLabel": "000-7",
+      "level": 800,
+      "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+      "partFocus": "耳鳴らし 7/10 · 倉庫自動化・ロボティクスと労働市場経済",
+      "title": "Warehouse Robotics & Logistics Labor Shortages",
+      "file": "day_000_7.json"
+    },
+    {
+      "day": 0.08,
+      "dayLabel": "000-8",
+      "level": 800,
+      "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+      "partFocus": "耳鳴らし 8/10 · 量子コンピューティングと耐量子暗号移行",
+      "title": "Quantum Computing Milestones & Post-Quantum Encryption",
+      "file": "day_000_8.json"
+    },
+    {
+      "day": 0.09,
+      "dayLabel": "000-9",
+      "level": 800,
+      "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+      "partFocus": "耳鳴らし 9/10 · 持続可能な航空燃料（SAF）と脱炭素経済",
+      "title": "Sustainable Aviation Fuel (SAF) Mandates & Airline Economics",
+      "file": "day_000_9.json"
+    },
+    {
+      "day": 0.1,
+      "dayLabel": "000-10",
+      "level": 800,
+      "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
+      "partFocus": "耳鳴らし 10/10 · バイオテックAI創薬と医療生産性",
+      "title": "AI-Driven Drug Discovery & Pharmaceutical R&D Productivity",
+      "file": "day_000_10.json"
+    },
+    {
+      "day": 1,
+      "level": 800,
+      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+      "partFocus": "Part 2・5（現代メール・IT基礎）",
+      "title": "Cloud Migration & Team Sync",
+      "file": "day_001.json"
+    },
+    {
+      "day": 2,
+      "level": 800,
+      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+      "partFocus": "Part 3・7（日程調整・社内連絡）",
+      "title": "Client Presentation Schedule Adjustment",
+      "file": "day_002.json"
+    },
+    {
+      "day": 3,
+      "level": 850,
+      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+      "partFocus": "Part 4・6（障害報告・文脈挿入）",
+      "title": "Server Outage & Temporary Workaround",
+      "file": "day_003.json"
+    },
+    {
+      "day": 4,
+      "level": 850,
+      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+      "partFocus": "Part 2・5・7（交渉・合意形成表現）",
+      "title": "Vendor Contract Renewal & Negotiation",
+      "file": "day_004.json"
+    },
+    {
+      "day": 5,
+      "level": 900,
+      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+      "partFocus": "Part 3・4（話者の意図問題・UK/US高速発話）",
+      "title": "Legacy System Decommissioning & Compliance Audit",
+      "file": "day_005.json"
+    },
+    {
+      "day": 6,
+      "level": 900,
+      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+      "partFocus": "Part 2・6・7（総合実戦・ひっかけ応答排除）",
+      "title": "Cross-Border Logistics & Contingency Protocol",
+      "file": "day_006.json"
+    },
+    {
+      "day": 7,
+      "level": 800,
+      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+      "partFocus": "Part 2・5（リモートワーク・社内ツール運用）",
+      "title": "Hybrid Work Policy & Calendar Syncing",
+      "file": "day_007.json"
+    },
+    {
+      "day": 8,
+      "level": 800,
+      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+      "partFocus": "Part 3・7（発注・在庫確認・メール返信）",
+      "title": "Office Equipment Order & Delivery Tracking",
+      "file": "day_008.json"
+    },
+    {
+      "day": 9,
+      "level": 800,
+      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+      "partFocus": "Part 4・6（社内研修案内・文脈接続）",
+      "title": "Cybersecurity & Phishing Awareness Training",
+      "file": "day_009.json"
+    },
+    {
+      "day": 10,
+      "level": 800,
+      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+      "partFocus": "Part 2・5・7（経費精算・領収書アプリ運用）",
+      "title": "Digital Expense Reporting & Reimbursement",
+      "file": "day_010.json"
+    },
+    {
+      "day": 11,
+      "level": 800,
+      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+      "partFocus": "Part 3・7（顧客ウェビナー・参加登録案内）",
+      "title": "Online Webinar Hosting & Technical Rehearsal",
+      "file": "day_011.json"
+    },
+    {
+      "day": 12,
+      "level": 800,
+      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+      "partFocus": "Part 4・6（社内設備メンテナンス・事前告知）",
+      "title": "Weekend Building Maintenance & Power Shutdown",
+      "file": "day_012.json"
+    },
+    {
+      "day": 13,
+      "level": 800,
+      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+      "partFocus": "Part 2・5・7（出張手配・宿泊規定）",
+      "title": "Corporate Travel Booking & Policy Compliance",
+      "file": "day_013.json"
+    },
+    {
+      "day": 14,
+      "level": 800,
+      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
+      "partFocus": "Part 3・4・7（Stage 1 総仕上げ・プロジェクト進捗確認）",
+      "title": "Stage 1 Milestone: Website Redesign Launch Check",
+      "file": "day_014.json"
+    },
+    {
+      "day": 15,
+      "level": 850,
+      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+      "partFocus": "Part 3・7（顧客クレーム対応・SLA違反補償）",
+      "title": "Enterprise Client SLA Credit & Retention Call",
+      "file": "day_015.json"
+    },
+    {
+      "day": 16,
+      "level": 850,
+      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+      "partFocus": "Part 4・6（組織再編・人事異動の公式発表）",
+      "title": "Departmental Restructuring & Leadership Transition",
+      "file": "day_016.json"
+    },
+    {
+      "day": 17,
+      "level": 850,
+      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+      "partFocus": "Part 2・5・7（予算超過対策・コスト見直し会議）",
+      "title": "Q4 Budget Review & Cloud Cost Optimization",
+      "file": "day_017.json"
+    },
+    {
+      "day": 18,
+      "level": 850,
+      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+      "partFocus": "Part 3・6・7（製品不具合の自主回収・顧客対応）",
+      "title": "Hardware Firmware Bug & Proactive Replacement",
+      "file": "day_018.json"
+    },
+    {
+      "day": 19,
+      "level": 850,
+      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+      "partFocus": "Part 2・5・7（オフィス移転・設備業者との調整）",
+      "title": "Regional Office Expansion & Contractor Walkthrough",
+      "file": "day_019.json"
+    },
+    {
+      "day": 20,
+      "level": 850,
+      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+      "partFocus": "Part 4・6（顧客アンケート分析・製品改善ロードマップ）",
+      "title": "Customer Feedback Synthesis & Product Roadmap",
+      "file": "day_020.json"
+    },
+    {
+      "day": 21,
+      "level": 850,
+      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+      "partFocus": "Part 2・5・7（採用面接・候補者評価ミーティング）",
+      "title": "Hiring Panel Debrief & Offer Approval",
+      "file": "day_021.json"
+    },
+    {
+      "day": 22,
+      "level": 850,
+      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
+      "partFocus": "Part 3・4・7（Stage 2 総仕上げ・企業買収後のシステム統合）",
+      "title": "Stage 2 Milestone: Post-Merger IT & Billing Integration",
+      "file": "day_022.json"
+    },
+    {
+      "day": 23,
+      "level": 900,
+      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+      "partFocus": "Part 3・4（話者の暗示的意図問題・UK高速発話）",
+      "title": "Board Briefing: Supply Chain Diversification & Tariff Hedging",
+      "file": "day_023.json"
+    },
+    {
+      "day": 24,
+      "level": 900,
+      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+      "partFocus": "Part 2・5・7（法務契約・不可抗力条項と責任制限）",
+      "title": "Master Services Agreement: Liability Caps & Indemnification",
+      "file": "day_024.json"
+    },
+    {
+      "day": 25,
+      "level": 900,
+      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+      "partFocus": "Part 3・4（財務決算説明・為替影響と利益率分析）",
+      "title": "Q3 Earnings Call: Currency Headwinds & SaaS ARR Growth",
+      "file": "day_025.json"
+    },
+    {
+      "day": 26,
+      "level": 900,
+      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+      "partFocus": "Part 2・6・7（データプライバシー規制・GDPRデータ削除要請）",
+      "title": "GDPR Data Erasure Request & Multi-System Purge",
+      "file": "day_026.json"
+    },
+    {
+      "day": 27,
+      "level": 900,
+      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+      "partFocus": "Part 3・4（国際会議・イベント中止と不可抗力交渉）",
+      "title": "Conference Venue Force Majeure & Deposit Rollover",
+      "file": "day_027.json"
+    },
+    {
+      "day": 28,
+      "level": 900,
+      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+      "partFocus": "Part 2・5・7（ESG持続可能性報告・外部検証とサプライヤー基準）",
+      "title": "Annual Sustainability Audit & Scope 3 Supplier Disclosures",
+      "file": "day_028.json"
+    },
+    {
+      "day": 29,
+      "level": 900,
+      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+      "partFocus": "Part 3・4・6（AI導入ガバナンス・社内利用ポリシー）",
+      "title": "Enterprise AI Governance & Proprietary Data Safeguards",
+      "file": "day_029.json"
+    },
+    {
+      "day": 30,
+      "level": 900,
+      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
+      "partFocus": "Part 2・3・4・5・7（30日達成・総合模擬実戦パック）",
+      "title": "Day 30 Capstone: Global Annual Strategic Offsite & Budget Sign-Off",
+      "file": "day_030.json"
+    },
+    {
+      "day": 31,
+      "level": 800,
+      "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
+      "partFocus": "Part 2・5・7（社内チケット管理・ITヘルプデスク運用）",
+      "title": "IT Helpdesk Queue & Priority Triage Workflow",
+      "file": "day_031.json"
+    },
+    {
+      "day": 32,
+      "level": 800,
+      "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
+      "partFocus": "Part 3・7（顧客オンボーディング・初期設定セッション）",
+      "title": "New Client Kickoff & Data Import Walkthrough",
+      "file": "day_032.json"
+    },
+    {
+      "day": 33,
+      "level": 800,
+      "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
+      "partFocus": "Part 4・6（社内福利厚生・健康支援プログラム案内）",
+      "title": "Employee Wellness Stipend & Gym Membership Portal",
+      "file": "day_033.json"
+    },
+    {
+      "day": 34,
+      "level": 800,
+      "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
+      "partFocus": "Part 2・5・7（社内文書管理・クラウドフォルダ権限整理）",
+      "title": "Shared Drive Permissions & Folder Archiving Cleanup",
+      "file": "day_034.json"
+    },
+    {
+      "day": 35,
+      "level": 800,
+      "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
+      "partFocus": "Part 3・7（顧客向け機能リリースノート・使い方案内）",
+      "title": "Software Release Notes & Automated Invoice Reminders",
+      "file": "day_035.json"
+    },
+    {
+      "day": 36,
+      "level": 800,
+      "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
+      "partFocus": "Part 4・6（社内ニュースレター・社員表彰と研修助成）",
+      "title": "Professional Certification Stipend & Tuition Reimbursement",
+      "file": "day_036.json"
+    },
+    {
+      "day": 37,
+      "level": 800,
+      "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
+      "partFocus": "Part 2・5・7（顧客フィードバック収集・NPS調査メール）",
+      "title": "Post-Support Survey & Customer Experience Metrics",
+      "file": "day_037.json"
+    },
+    {
+      "day": 38,
+      "level": 800,
+      "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
+      "partFocus": "Part 3・4・7（Month 2 Stage 1 まとめ・年次棚卸しと物流停止期間）",
+      "title": "Year-End Warehouse Stocktake & Holiday Shipping Cutoff",
+      "file": "day_038.json"
+    },
+    {
+      "day": 39,
+      "level": 850,
+      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+      "partFocus": "Part 3・7（パートナー企業との共同販促・予算折半交渉）",
+      "title": "Co-Marketing Campaign & Shared Lead Attribution",
+      "file": "day_039.json"
+    },
+    {
+      "day": 40,
+      "level": 850,
+      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+      "partFocus": "Part 4・6（社内システム障害の事後振り返り・再発防止策）",
+      "title": "Post-Incident Review (Blameless Postmortem) & Alert Tuning",
+      "file": "day_040.json"
+    },
+    {
+      "day": 41,
+      "level": 850,
+      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+      "partFocus": "Part 2・5・7（法人営業・価格割引と承認エスカレーション）",
+      "title": "Enterprise Deal Desk: Multi-Year Discount Approval",
+      "file": "day_041.json"
+    },
+    {
+      "day": 42,
+      "level": 850,
+      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+      "partFocus": "Part 3・6・7（社内広報・サステナビリティ認証取得とプレス対応）",
+      "title": "ISO 27001 Recertification & Press Release Coordination",
+      "file": "day_042.json"
+    },
+    {
+      "day": 43,
+      "level": 850,
+      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+      "partFocus": "Part 2・5・7（物流クレーム・輸送破損時の保険請求手続き）",
+      "title": "Freight Damage Claim & Replacement Dispatch Protocol",
+      "file": "day_043.json"
+    },
+    {
+      "day": 44,
+      "level": 850,
+      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+      "partFocus": "Part 4・6（社内研修・クロスファンクショナル連携の効率化）",
+      "title": "Breaking Down Departmental Silos & Async Updates",
+      "file": "day_044.json"
+    },
+    {
+      "day": 45,
+      "level": 850,
+      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+      "partFocus": "Part 2・5・7（不動産リース更新・原状回復と賃料改定交渉）",
+      "title": "Commercial Office Lease Renewal & Tenant Improvement Allowance",
+      "file": "day_045.json"
+    },
+    {
+      "day": 46,
+      "level": 850,
+      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+      "partFocus": "Part 3・6・7（社内データ分析・顧客解約率の要因特定）",
+      "title": "Customer Churn Analysis & Proactive Retention Outreach",
+      "file": "day_046.json"
+    },
+    {
+      "day": 47,
+      "level": 850,
+      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+      "partFocus": "Part 2・5・7（国際カンファレンス出展・展示ブース運営）",
+      "title": "European Tech Expo Booth Logistics & Lead Capture",
+      "file": "day_047.json"
+    },
+    {
+      "day": 48,
+      "level": 850,
+      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
+      "partFocus": "Part 3・4・7（Month 2 Stage 2 まとめ・年間業績評価と目標設定）",
+      "title": "Annual Performance Calibration & Competency Framework",
+      "file": "day_048.json"
+    },
+    {
+      "day": 49,
+      "level": 900,
+      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+      "partFocus": "Part 3・4（意図問題・M&Aデューデリジェンスと知財監査）",
+      "title": "M&A Due Diligence: Open-Source Licensing Audit",
+      "file": "day_049.json"
+    },
+    {
+      "day": 50,
+      "level": 900,
+      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+      "partFocus": "Part 2・5・7（貿易・輸出管理コンプライアンスと原産地証明）",
+      "title": "Export Control Screening & Certificate of Origin Audit",
+      "file": "day_050.json"
+    },
+    {
+      "day": 51,
+      "level": 900,
+      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+      "partFocus": "Part 3・4（意図問題・株主総会および取締役会ガバナンス）",
+      "title": "Corporate Governance: Proxy Voting & Audit Committee Charter",
+      "file": "day_051.json"
+    },
+    {
+      "day": 52,
+      "level": 900,
+      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+      "partFocus": "Part 2・5・7（知的財産・特許ライセンスとロイヤリティ監査）",
+      "title": "Patent Cross-Licensing & Royalty Audit Reconciliation",
+      "file": "day_052.json"
+    },
+    {
+      "day": 53,
+      "level": 900,
+      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+      "partFocus": "Part 3・4（意図問題・事業継続計画BCPと災害復旧訓練）",
+      "title": "Disaster Recovery (DR) Failover Drill & RTO/RPO Targets",
+      "file": "day_053.json"
+    },
+    {
+      "day": 54,
+      "level": 900,
+      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+      "partFocus": "Part 2・6・7（サプライヤー倫理規定・内部通報と監査是正措置）",
+      "title": "Supplier Code of Conduct Audit & Corrective Action Plan (CAP)",
+      "file": "day_054.json"
+    },
+    {
+      "day": 55,
+      "level": 900,
+      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+      "partFocus": "Part 3・4（意図問題・国際税務・移転価格と源泉徴収税）",
+      "title": "Cross-Border SaaS Licensing & Withholding Tax Treaties",
+      "file": "day_055.json"
+    },
+    {
+      "day": 56,
+      "level": 900,
+      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+      "partFocus": "Part 2・5・7（新規市場参入・現地パートナー販売代理店契約）",
+      "title": "APAC Channel Partner Agreement & Minimum Quota Clauses",
+      "file": "day_056.json"
+    },
+    {
+      "day": 57,
+      "level": 900,
+      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+      "partFocus": "Part 3・4（意図問題・株主アクティビズムと自社株買い・配当政策）",
+      "title": "Capital Allocation Briefing: Share Buyback vs. R&D Reinvestment",
+      "file": "day_057.json"
+    },
+    {
+      "day": 58,
+      "level": 900,
+      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+      "partFocus": "Part 2・6・7（雇用契約・競業避止義務と知的財産帰属）",
+      "title": "Executive Employment Agreement: Garden Leave & Non-Solicitation",
+      "file": "day_058.json"
+    },
+    {
+      "day": 59,
+      "level": 900,
+      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+      "partFocus": "Part 3・4（意図問題・顧客価格改定とインフレ条項の適用）",
+      "title": "Annual SaaS Price Indexation & Multi-Year Renewal Outreach",
+      "file": "day_059.json"
+    },
+    {
+      "day": 60,
+      "level": 900,
+      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
+      "partFocus": "Part 2・3・4・5・7（60日達成・2ヶ月目総合実戦パック）",
+      "title": "Day 60 Milestone: Cross-Regional Product Launch & Regulatory Clearance",
+      "file": "day_060.json"
+    }
+  ]
+}
