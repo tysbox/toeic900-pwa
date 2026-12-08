@@ -177,6 +177,14 @@
       display: inline;
     }
     .idiom-hl:active { background: #fde68a; }
+    .idiom-star {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 26px; min-height: 26px; margin: 0 2px 0 1px; padding: 1px 4px;
+      border: 1px solid #f59e0b; border-radius: 999px; background: #fffbeb;
+      color: #b45309; font-size: 0.82em; line-height: 1; cursor: pointer;
+      vertical-align: middle;
+    }
+    .idiom-star.starred { background: #f59e0b; color: #fff; }
 
     /* Ear-Training Player Card */
     .ear-player {
@@ -819,6 +827,11 @@
       .replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;');
   }
+  // Escape a string for a single-quoted inline onclick argument.
+  // ("\'" in JS source is just "'", which broke terms like buyer's premium.)
+  function escapeJsString(str) {
+    return String(str || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+  }
 
   function showToast(msg) {
     const el = document.getElementById('toast');
@@ -1040,8 +1053,11 @@
         matched = entries.find(v => lower.startsWith(v.term.toLowerCase()));
       }
       if (!matched) return match;
-      const key = matched.term.toLowerCase().replace(/'/g, "\'");
-      return `<span class="idiom-hl" onclick="openIdiomDrawer('${key}')">${match}</span>`;
+      const key = matched.term.toLowerCase();
+      const safeKey = escapeJsString(key);
+      const starred = !!(state.vocabState[key] && state.vocabState[key].starred);
+      const star = starred ? '★' : '☆';
+      return `<span class="idiom-hl" onclick="openIdiomDrawer('${safeKey}')">${match}</span><button type="button" class="idiom-star ${starred ? 'starred' : ''}" onclick="event.stopPropagation(); toggleVocabStar('${safeKey}')" title="重点リスト登録" aria-label="重点リスト登録">${star}</button>`;
     });
   }
 
@@ -1074,6 +1090,15 @@
       btn.textContent = '☆ 重点リストに追加';
       btn.className = 'btn btn-secondary btn-sm';
     }
+  }
+
+  function refreshHighlights() {
+    const pack = getCurrentPack();
+    if (!pack) return;
+    const scriptBox = document.getElementById('listenScriptBox');
+    if (scriptBox) scriptBox.innerHTML = buildHighlightedHtml(pack.listening.script, pack);
+    const readBox = document.getElementById('readTextBox');
+    if (readBox && pack.reading) readBox.innerHTML = buildHighlightedHtml(pack.reading.text, pack);
   }
 
   function toggleDrawerStar() {
@@ -1160,7 +1185,7 @@
     document.getElementById('phoneticNotesList').innerHTML = (pack.listening.phoneticNotes || []).map(n => `
       <div style="padding:8px 0; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; gap:8px;">
         <div><strong>${escapeHtml(n.phrase)}</strong><br><span class="muted">${escapeHtml(n.note)}</span></div>
-        <button class="btn btn-sm btn-secondary" onclick="speakSinglePhrase('${n.phrase.replace(/'/g, "\'")}')">🔊</button>
+        <button class="btn btn-sm btn-secondary" onclick="speakSinglePhrase('${escapeJsString(n.phrase)}')">🔊</button>
       </div>
     `).join('');
 
@@ -1411,7 +1436,7 @@
         <div style="padding:12px 0; border-bottom:1px solid var(--border);">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
             <span class="badge ${badgeCls}">Q${idx + 1} · ${q.part}</span>
-            ${q.isAudio ? `<button class="btn btn-sm btn-secondary" onclick="speakPrompt('${q.prompt.replace(/'/g, "\'")}')">🔊 設問音声</button>` : ''}
+            ${q.isAudio ? `<button class="btn btn-sm btn-secondary" onclick="speakPrompt('${escapeJsString(q.prompt)}')">🔊 設問音声</button>` : ''}
           </div>
           <p style="font-weight:700; margin:6px 0 10px;">${q.isAudio && !answered ? '（音声を聞いて応答を選んでください）' : escapeHtml(q.prompt)}</p>
           ${q.choices.map((c, cIdx) => {
@@ -1644,6 +1669,8 @@
     v.starred = !v.starred;
     saveLocalState(true);
     renderVocab();
+    refreshHighlights();
+    if (activeDrawerKey === key) updateDrawerStarBtn();
     const starredCount = Object.values(state.vocabState).filter(x => x.starred).length;
     document.getElementById('statVocabCount').textContent = `${Object.keys(state.vocabState).length}（★${starredCount}）`;
     showToast(v.starred ? `★「${v.term}」を重点リストに追加しました` : `「${v.term}」の★を解除しました`);
@@ -1683,7 +1710,7 @@
 
     document.getElementById('vocabList').innerHTML = list.map(v => {
       const key = v.term.toLowerCase();
-      const safeKey = key.replace(/'/g, "\'");
+      const safeKey = escapeJsString(key);
       const isWu = Number(v.day) < 1;
       return `
         <div style="padding:12px 0; border-bottom:1px solid var(--border);">
@@ -1701,7 +1728,7 @@
           </div>
           <div class="muted" style="font-style:italic; display:flex; justify-content:space-between; align-items:center; gap:8px;">
             <span>"${escapeHtml(v.example)}"</span>
-            <button class="btn btn-sm btn-secondary" style="min-height:28px; padding:2px 8px; flex-shrink:0;" onclick="speakSinglePhrase('${v.example.replace(/'/g, "\'")}')">🔊例文</button>
+            <button class="btn btn-sm btn-secondary" style="min-height:28px; padding:2px 8px; flex-shrink:0;" onclick="speakSinglePhrase('${escapeJsString(v.example)}')">🔊例文</button>
           </div>
         </div>
       `;
