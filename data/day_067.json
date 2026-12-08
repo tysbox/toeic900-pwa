@@ -1,0 +1,157 @@
+{
+  "day": 67,
+  "level": 900,
+  "stageLabel": "Season 5 · 第14章 文化外交：ウィーンの文化財返還と来歴鑑定（Lv.900+）",
+  "partFocus": "Ep.67 · Part 3・5・7（来歴ブロックチェーン改ざんと本物の行方）",
+  "title": "The Missing Originals",
+  "listening": {
+    "title": "Episode 67: The Missing Originals (Vienna Archival Vault)",
+    "accent": "en-US",
+    "summaryJa": "では、レプリカにすり替えられた9点の「本物の18世紀航海機器」はどこへ消えたのか？Kenがドナウ・トラストの来歴ブロックチェーンを解析すると、本物はすでにジュネーブのフリーポート（保税美術品倉庫）へ密かに運び出されていた。",
+    "script": "Elena, Mia—I just traced where the nine genuine 18th-century instruments went, and it ties Dr. Viktor Novak straight into the theft. When the Danube Trust digitized the Habsburg collection for 'conservation scanning' last winter, Novak's cloud contractor swapped nine original brass astrolabes for laser-sintered copies and quietly shipped the originals to a tax-free Geneva Freeport vault under a shell consignment. Meanwhile, they minted a flashy blockchain provenance ledger claiming all forty-two items on display in Vienna were verified authentic. Putting false data on an immutable blockchain doesn't make it true—it just locks a lie in digital concrete!",
+    "phoneticNotes": [
+      {
+        "phrase": "ties Dr. Viktor Novak straight into",
+        "note": "tie [人] into（〜を事件・計画へ直接結びつける）。"
+      },
+      {
+        "phrase": "swapped nine original brass astrolabes for",
+        "note": "swap A for B（AをBとすり替える・交換する）。"
+      },
+      {
+        "phrase": "minted a flashy blockchain provenance",
+        "note": "mint（暗号トークンやデジタル証明書を新規発行・鋳造する）。"
+      },
+      {
+        "phrase": "locks a lie in digital concrete",
+        "note": "「嘘をデジタルのコンクリートで固めただけ（ゴミを入れればゴミが出る＝GIGOの皮肉）」。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "ジュネーブ・フリーポート入庫記録＋ブロックチェーン監査メモ（複数文書・Lv.900+）",
+    "title": "Geneva Freeport Consignment Log & Blockchain Oracle Audit",
+    "text": "[Document 1: Swiss Customs Free-Zone Manifest – Geneva Freeport Vault #G-114]\nDate Entered: January 22, 2027 | Declared Goods: '9x Antique Maritime Precision Instruments (Restoration Loan)'\nShipper: Danube Cloud Logistics GmbH (Vienna, Director: V. Novak)\nBeneficial Vault Lessee: 'Boreal Cultural Holdings AG' (Zurich)\nNote: Goods stored under customs suspension; exempt from EU VAT and public registry disclosure.\n\n[Document 2: EIRC Digital Ledger Audit – Ken Takahashi]\nWhile the Danube Trust marketed its provenance blockchain as 'unhackable', our audit confirmed a classic 'oracle vulnerability': all 42 metallurgical authenticity hashes were manually uploaded by a single admin key controlled by Dr. Novak's firm—with zero independent museum curator signatures.",
+    "model3Points": {
+      "p1": "本物の18世紀航海機器9点は、昨冬のデジタルスキャン作業時にViktor Novakの会社がレプリカとすり替え、ジュネーブの保税美術品倉庫（フリーポート）へ移送していた。",
+      "p2": "「改ざん不能」と謳われた来歴ブロックチェーンも、入力元の鑑定データ自体をNovakの単独管理者キーで書き込む「オラクル脆弱性」を抱えていた。",
+      "p3": "本物の現物をBorealが隠し持ちつつ、偽物＋水増し査定のトークンを欧州各国政府保証付きで金融担保に使う二重詐欺の全容が暴かれた。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "swap ... for",
+      "meaning": "AをBとすり替える・交換する",
+      "category": "ビジネス",
+      "scene": "不正・取引",
+      "example": "Contractors swapped nine authentic pieces for 3D-printed copies."
+    },
+    {
+      "term": "mint",
+      "meaning": "（デジタルトークンや証明書をブロックチェーン上で）新規発行する・鋳造する",
+      "category": "IT・デジタル",
+      "scene": "Web3・デジタル資産",
+      "example": "The trust minted provenance certificates without curator review."
+    },
+    {
+      "term": "freeport",
+      "meaning": "フリーポート・自由港保税倉庫（美術品等を無税・匿名で長期保管する施設）",
+      "category": "ビジネス",
+      "scene": "美術取引・国際税務",
+      "example": "The stolen originals were hidden inside a Geneva freeport vault."
+    },
+    {
+      "term": "oracle",
+      "meaning": "オラクル（ブロックチェーンへ現実世界の外部データを入力・橋渡しする仕組み）",
+      "category": "IT・デジタル",
+      "scene": "ブロックチェーン監査",
+      "example": "False inputs create a classic blockchain oracle vulnerability."
+    },
+    {
+      "term": "flashy",
+      "meaning": "派手な・見掛け倒しの",
+      "category": "日常会話",
+      "scene": "プレゼン・評価",
+      "example": "A flashy digital dashboard hid nine missing museum originals."
+    },
+    {
+      "term": "customs suspension",
+      "meaning": "関税保留・保税状態（域内課税が一時留保された状態）",
+      "category": "ビジネス",
+      "scene": "貿易・通関",
+      "example": "Freeport shipments sit under indefinite customs suspension."
+    },
+    {
+      "term": "authentic",
+      "meaning": "本物の・真正な（名詞：authenticity＝真正性）",
+      "category": "ビジネス",
+      "scene": "鑑定・セキュリティ",
+      "example": "No independent curator verified the instruments as authentic."
+    },
+    {
+      "term": "lock in concrete",
+      "meaning": "（嘘や誤りを）変更不能な形で固定化してしまう",
+      "category": "日常会話",
+      "scene": "IT・ガバナンス",
+      "example": "Uploading fake scans simply locks a lie in digital concrete."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s5d67_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What point is Ken making when he says, 'Putting false data on an immutable blockchain doesn't make it true'?",
+      "choices": [
+        "A) Blockchain technology cannot verify authenticity if the initial inputs are faked.",
+        "B) Geneva Freeport does not accept digital provenance records.",
+        "C) All 42 brass astrolabes were destroyed during laser scanning.",
+        "D) Museum curators should stop using cloud computers entirely."
+      ],
+      "answerIndex": 0,
+      "explanation": "900点頻出の意図問題。「改ざん不能なブロックチェーンに嘘を載せても真実にはならない」＝「元の入力データが偽造されていればブロックチェーンでも真正性は保証できない」というAが正解です。"
+    },
+    {
+      "id": "s5d67_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Before issuing the final customs certificate, inspectors verified that all serial numbers belonged to _______ luxury watches.",
+      "choices": [
+        "A) dormant",
+        "B) authentic",
+        "C) flashy",
+        "D) hollow"
+      ],
+      "answerIndex": 1,
+      "explanation": "本物の高級時計（authentic luxury watches）であることを確認したためBが正解です。"
+    },
+    {
+      "id": "s5d67_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Art collectors often store high-value paintings inside Swiss _______ to defer import taxes while negotiating international sales.",
+      "choices": [
+        "A) freeports",
+        "B) honeypots",
+        "C) scrutineers",
+        "D) aggregators"
+      ],
+      "answerIndex": 0,
+      "explanation": "国際売買交渉中に関税を繰り延べるためスイスのフリーポート（freeports）に保管するためAが正解です。"
+    },
+    {
+      "id": "s5d67_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, who holds the beneficial lease on Geneva Freeport Vault #G-114?",
+      "choices": [
+        "A) The Ministry of Culture in Lisbon.",
+        "B) Elena Costa's conservation lab.",
+        "C) Boreal Cultural Holdings AG of Zurich.",
+        "D) European Trust Services."
+      ],
+      "answerIndex": 2,
+      "explanation": "Document 1の 'Beneficial Vault Lessee: Boreal Cultural Holdings AG (Zurich)' と一致するCが正解です。"
+    }
+  ]
+}

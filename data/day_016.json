@@ -1,170 +1,157 @@
 {
   "day": 16,
-  "level": 850,
-  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-  "partFocus": "Part 4・6（組織再編・人事異動の公式発表）",
-  "title": "Departmental Restructuring & Leadership Transition",
+  "level": 800,
+  "stageLabel": "Season 2 · 第4章 宇宙ビジネス：衛星衝突回避と保険（Lv.800）",
+  "partFocus": "Ep.16 · Part 3・5・7（軌道上の接近警報と緊急回避判断）",
+  "title": "Close Approach",
   "listening": {
-    "title": "Town Hall Excerpt: Merging EMEA & APAC Operations",
-    "accent": "en-US",
-    "summaryJa": "COOが全社ミーティングで、EMEAとAPACの顧客サポート部門を統合して24時間体制（follow-the-sun）を構築する組織再編と新責任者を発表するスピーチ。",
-    "script": "Good morning, everyone. As our global client base expands, we need our support structure to keep pace. Effective January 1, we are bringing together our EMEA and APAC customer operations under a single Global Support division. By aligning handoffs across London, Singapore, and Tokyo, we'll be able to offer true twenty-four-hour coverage without requiring night shifts at any single hub. I'm pleased to announce that Kenji Takahashi, who has led our Tokyo operations for the past five years, will step up as Vice President of Global Support. Existing reporting lines will remain unchanged through December while Kenji works with regional leads to map out the transition.",
+    "title": "Episode 16: Close Approach (Lloyd's Space Risk Desk, London)",
+    "accent": "en-GB",
+    "summaryJa": "ロイズ保険のシニア引受人Claire AshfordがMiaとKenを緊急招集。ブラジルの農作物を観測する衛星AgriSat-7が謎の噴射異常で軌道を外れ、36時間以内に大型気象衛星と衝突する恐れが出ている。",
+    "script": "Thank you for coming straight over to Lime Street, Mia and Ken. Two hours ago, European Space Surveillance issued a red conjunction alert for AgriSat-7—the agricultural imaging satellite we underwrite for eighty-five million dollars. Its attitude thruster fired unexpectedly during an unscheduled pass, pushing it off-orbit and straight toward MeteoRelay-3, a vital weather satellite. Ground control in Harwell says they have a thirty-six-hour window to execute an avoidance burn before the two craft cross paths. If they collide, we don't just face a total-loss payout—we'll trigger a debris field that knocks out South American crop imaging right before Brazil's harvest estimate.",
     "phoneticNotes": [
       {
-        "phrase": "keep pace",
-        "note": "「歩調を合わせる・遅れずについていく」。"
+        "phrase": "coming straight over to",
+        "note": "come straight over（すぐ駆けつける）。straight-over が連結します。"
       },
       {
-        "phrase": "bringing together",
-        "note": "「統合する・まとめる」。bringing の g が弱化します。"
+        "phrase": "issued a red conjunction alert",
+        "note": "conjunction alert（衛星同士の異常接近・衝突警報）。"
       },
       {
-        "phrase": "step up as",
-        "note": "「（より重い役職・責任に）昇格する・名乗り出る」。step-up-as が連結します。"
+        "phrase": "cross paths",
+        "note": "（軌道や進路が）交差する・鉢合わせする。"
       },
       {
-        "phrase": "map out the transition",
-        "note": "「移行計画を詳しく立てる」。map-out が連結します。"
+        "phrase": "knocks out South American",
+        "note": "knock out（機能停止に追い込む・破壊する）。knocks-out が連結します。"
       }
     ]
   },
   "reading": {
-    "docType": "経営陣からの組織変更通達（Lv.850 中長文）",
-    "title": "Organizational Announcement: Formation of Global Support Division",
-    "text": "From: Office of the Chief Operating Officer\nTo: All Global Employees\nSubject: Organizational Update – Global Customer Support Integration\n\nDear Team,\n\nTo deliver faster response times across time zones, we are consolidating our EMEA and APAC support teams into a unified Global Support division, effective January 1.\n\nKey Benefits & Leadership:\n- Follow-the-Sun Coverage: Tickets opened in London at the end of the business day will seamlessly hand off to Singapore and Tokyo engineers, eliminating overnight resolution delays.\n- Leadership Appointment: Kenji Takahashi has been promoted to Vice President of Global Support. He will relocate to our London headquarters in mid-January while maintaining regular oversight of APAC hubs.\n\nTransition Timeline:\nThroughout December, regional managers will map out updated escalation workflows. All current team structures and reporting lines remain unchanged until December 31. Please join me in congratulating Kenji on his expanded role.",
+    "docType": "宇宙監視警報＋保険証券概要（複数文書）",
+    "title": "Orbital Conjunction Alert #CONJ-812 & Lloyd's Policy Schedule",
+    "text": "[Document 1: European Space Surveillance Bulletin – March 10, 08:15 GMT]\nObject A: AgriSat-7 (Operated by Verdant Orbit Ltd., Harwell, UK)\nObject B: MeteoRelay-3 (Weather & Maritime Telemetry Satellite)\nPredicted Closest Approach: March 11, 20:40 GMT (Miss distance < 140 meters; collision probability 1 in 65)\nAction Required: Verdant Orbit must upload a collision-avoidance burn command no later than March 11 at 06:00 GMT to preserve safe fuel margins.\n\n[Document 2: Lloyd's Syndicate 42 – Policy #SP-4490 Summary]\nInsured Asset: AgriSat-7 (Sum Insured: $85,000,000)\nCovered Perils: Accidental thruster failure, micrometeoroid impact, and constructive total loss.\nKey Exclusion (Clause 11.4): Coverage is void if the operator refuses a mandatory avoidance maneuver when sufficient propellant remains on board.",
     "model3Points": {
-      "p1": "1月1日付でEMEAとAPACのサポート部門を統合し、高橋健司氏がグローバルサポート担当VPに就任する発表。",
-      "p2": "12月中は現行体制を維持しつつ新しいエスカレーション手順を策定し、1月中旬に高橋氏がロンドン本社へ赴任する。",
-      "p3": "ロンドン・シンガポール・東京の連携により、夜勤なしで24時間途切れない顧客対応を実現する。"
+      "p1": "農業観測衛星AgriSat-7（保険金額8,500万ドル）が気象衛星と36時間以内に衝突する危機（接近距離140m未満）とロイズ保険証券の要点。",
+      "p2": "運用会社Verdant Orbitは3月11日06:00 GMTまでに衝突回避噴射（avoidance burn）を実行する必要がある。",
+      "p3": "保険条項11.4により、十分な燃料があるのに回避操作を拒否した場合は保険金支払い対象外（void）となる。"
     }
   },
   "vocab": [
     {
-      "term": "step up",
-      "meaning": "（より高い役職・責任ある立場に）昇進する・立ち上がる",
-      "category": "ビジネス",
-      "scene": "人事・昇進",
-      "example": "Kenji Takahashi will step up as Vice President of Global Support."
+      "term": "knock out",
+      "meaning": "（設備・衛星・システムを）機能停止させる・破壊する",
+      "category": "IT・デジタル",
+      "scene": "宇宙・インフラ障害",
+      "example": "An orbital collision could knock out regional crop monitoring."
     },
     {
-      "term": "map out",
-      "meaning": "（計画・戦略を）詳細に立てる・設計する",
-      "category": "ビジネス",
-      "scene": "企画・計画",
-      "example": "Regional leads will map out the transition plan in December."
+      "term": "cross paths",
+      "meaning": "（軌道・進路が）交差する・鉢合わせする",
+      "category": "日常会話",
+      "scene": "宇宙・出会い",
+      "example": "Both satellites will cross paths within thirty-six hours."
     },
     {
-      "term": "keep pace",
-      "meaning": "（変化や成長に）遅れずについていく・歩調を合わせる",
+      "term": "underwrite",
+      "meaning": "（保険を）引き受ける・（証券発行を）保証する",
       "category": "ビジネス",
-      "scene": "事業成長",
-      "example": "Our support structure must keep pace with global demand."
+      "scene": "保険・金融",
+      "example": "Syndicate 42 underwrites AgriSat-7 for eighty-five million dollars."
     },
     {
-      "term": "consolidate",
-      "meaning": "統合する・集約する・強化する",
-      "category": "ビジネス",
-      "scene": "組織再編",
-      "example": "We are consolidating two regional teams into one division."
+      "term": "conjunction",
+      "meaning": "（衛星・天体の）異常接近・合（接続詞の意味も）",
+      "category": "IT・デジタル",
+      "scene": "宇宙ビジネス",
+      "example": "Surveillance teams issued a red conjunction alert at dawn."
     },
     {
-      "term": "hand off",
-      "meaning": "（業務・案件を次の担当者へ）引き継ぐ",
+      "term": "propellant",
+      "meaning": "（ロケット・衛星の）推進剤・燃料",
       "category": "ビジネス",
-      "scene": "シフト・連携",
-      "example": "Open tickets will hand off smoothly between London and Tokyo."
+      "scene": "宇宙・航空",
+      "example": "Avoidance maneuvers consume precious onboard propellant."
     },
     {
-      "term": "reporting line",
-      "meaning": "指揮命令系統・直属の上司関係",
+      "term": "void",
+      "meaning": "（契約・保険が）無効の（動詞：無効にする）",
       "category": "ビジネス",
-      "scene": "組織図",
-      "example": "Current reporting lines remain unchanged until December 31."
+      "scene": "法務・保険",
+      "example": "The policy becomes void if mandatory safety orders are ignored."
     },
     {
-      "term": "oversight",
-      "meaning": "監督・管理・統括",
+      "term": "total loss",
+      "meaning": "全損（修理不能・全額保険金支払い対象）",
       "category": "ビジネス",
-      "scene": "マネジメント",
-      "example": "He will maintain oversight of all regional support hubs."
+      "scene": "保険・海運・宇宙",
+      "example": "A direct debris strike would result in a constructive total loss."
     },
     {
-      "term": "unified",
-      "meaning": "統一された・一本化された",
+      "term": "debris",
+      "meaning": "破片・残骸・宇宙ゴミ（発音注意：sは発音せずデブリー）",
       "category": "ビジネス",
-      "scene": "組織・システム",
-      "example": "The merger creates a unified global support organization."
-    },
-    {
-      "term": "eliminate",
-      "meaning": "排除する・なくす",
-      "category": "ビジネス",
-      "scene": "業務改善",
-      "example": "The new schedule eliminates overnight response delays."
-    },
-    {
-      "term": "relocate",
-      "meaning": "（勤務地・拠点を）移転する・転勤する",
-      "category": "ビジネス",
-      "scene": "人事異動",
-      "example": "He will relocate to the London office in mid-January."
+      "scene": "宇宙・災害",
+      "example": "A collision would create a dangerous orbital debris field."
     }
   ],
   "questions": [
     {
-      "id": "d16_q1",
-      "part": "Part 4",
+      "id": "s2d16_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "How will the company achieve 24-hour support coverage?",
+      "prompt": "Why is Claire Ashford especially worried about the timing of a potential satellite collision?",
       "choices": [
-        "A) By coordinating handoffs across offices in different time zones.",
-        "B) By hiring additional overnight staff in London.",
-        "C) By automating all customer inquiries."
+        "A) Harwell ground control is closed for annual maintenance.",
+        "B) It would disrupt crop imaging right before Brazil's harvest estimate.",
+        "C) Lloyd's Syndicate 42 is renewing its maritime contracts tomorrow.",
+        "D) MeteoRelay-3 is scheduled to be decommissioned next week."
       ],
-      "answerIndex": 0,
-      "explanation": "aligning handoffs across London, Singapore, and Tokyo と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "衝突によるデブリで、ブラジルの収穫予測直前に南米の農作物観測が停止する（knocks out South American crop imaging right before Brazil's harvest estimate）ためBが正解です。"
     },
     {
-      "id": "d16_q2",
+      "id": "s2d16_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "The project committee met on Monday to _______ a detailed schedule for the factory relocation.",
+      "prompt": "A severe lightning strike near the substation _______ broadband service across three northern districts.",
       "choices": [
-        "A) map out",
-        "B) drop off",
-        "C) give in",
-        "D) turn away"
+        "A) knocked out",
+        "B) tied out",
+        "C) signed off",
+        "D) met halfway"
       ],
       "answerIndex": 0,
-      "explanation": "詳細なスケジュールを策定する（map out）が正解です。"
+      "explanation": "落雷が3地区のブロードバンドを機能停止させた（knocked out）ためAが正解です。"
     },
     {
-      "id": "d16_q3",
+      "id": "s2d16_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "To reduce administrative overhead, the firm decided to _______ its three regional purchasing offices.",
+      "prompt": "Under Clause 9, any warranty claim becomes _______ if unauthorized parts are installed inside the turbine.",
       "choices": [
-        "A) consolidate",
-        "B) hesitate",
-        "C) fluctuate",
-        "D) reimburse"
+        "A) fragile",
+        "B) ample",
+        "C) void",
+        "D) gradual"
       ],
-      "answerIndex": 0,
-      "explanation": "3つの購買拠点を統合・集約する（consolidate）が文脈に適合します。"
+      "answerIndex": 2,
+      "explanation": "非正規部品を取り付けると保証請求が無効になる（becomes void）ためCが正解です。"
     },
     {
-      "id": "d16_q4",
+      "id": "s2d16_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "What is stated about Mr. Takahashi's new position?",
+      "prompt": "Cross-referencing both documents, by when must Verdant Orbit upload the avoidance burn command to remain safely covered?",
       "choices": [
-        "A) He will move to the United Kingdom in January.",
-        "B) He will begin overseeing global teams immediately.",
-        "C) He is stepping down from his role in Tokyo this week.",
-        "D) He will report directly to the EMEA sales manager."
+        "A) March 10 at 08:15 GMT.",
+        "B) March 11 at 20:40 GMT.",
+        "C) Within fourteen days of the conjunction alert.",
+        "D) No later than March 11 at 06:00 GMT."
       ],
-      "answerIndex": 0,
-      "explanation": "relocate to our London headquarters in mid-January の言い換え A が正解です。"
+      "answerIndex": 3,
+      "explanation": "Document 1の 'upload a collision-avoidance burn command no later than March 11 at 06:00 GMT' と一致するDが正解です。"
     }
   ]
 }

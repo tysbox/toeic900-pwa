@@ -1,0 +1,157 @@
+{
+  "day": 80,
+  "level": 900,
+  "stageLabel": "Season 6 · 第16章 国際海事仲裁：北極海航路の通行料独占（Lv.900+）",
+  "partFocus": "Ep.80 · Part 3・5・7（第16章完結：北極海航路の勝利とオランダ半導体輸出規制の急報）",
+  "title": "The Silicon Pivot",
+  "listening": {
+    "title": "Episode 80: The Silicon Pivot (The Hague to Eindhoven)",
+    "accent": "en-GB",
+    "summaryJa": "第16章の幕切れ。ハーグでの北極海航路勝利を祝う間もなく、オランダ経済省・輸出管理局長からMiaへ緊急連絡が入る。Boreal傘下の『Nordic Quantum Foundry』が、欧州の軍民両用輸出規制をすり抜けて耐量子暗号チップ設計を国外移転し、140億ドルのM&Aで欧州半導体網を掌握しようとしていた。",
+    "script": "Mia, congratulations on dismantling Boreal's Arctic toll cartel at the Peace Palace—your testimony saved Europe–Asia shipping lines tens of millions of dollars. However, I'm calling from the Dutch Export Control Directorate in The Hague because Henrik Lindholm has already moved on to a far higher-stakes play. Earlier this year, Boreal Sovereign acquired a controlling stake in Nordic Quantum Foundry, a specialized chip-design house in Eindhoven. Under EU Dual-Use Regulation Category 5 Part 2, high-grade post-quantum cryptographic processors require strict export licensing before any schematic leaves the European Union. Yet our customs cyber-unit just flagged encrypted cloud transfers from Eindhoven to an unlicensed assembly affiliate in Singapore—right ahead of Friday's $14 billion merger hearing in Brussels.",
+    "phoneticNotes": [
+      {
+        "phrase": "moved on to a far higher-stakes play",
+        "note": "high-stakes（極めて利害・リスクの大きい、大勝負の）。"
+      },
+      {
+        "phrase": "acquired a controlling stake in",
+        "note": "controlling stake（支配株式・経営権を握る過半数株式）。"
+      },
+      {
+        "phrase": "require strict export licensing before any schematic",
+        "note": "schematic（電子回路図・設計図）。"
+      },
+      {
+        "phrase": "flagged encrypted cloud transfers",
+        "note": "暗号化されたクラウド転送を検知した。第17章「量子暗号と半導体輸出規制」へ直結。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "オランダ輸出管理局緊急照会書＋EUデュアルユース規制抜粋（複数文書・第16章完結）",
+    "title": "Dutch Export Control Alert #NL-PQC-08 & EU Dual-Use Annex I",
+    "text": "[Document 1: Ministry of Economic Affairs (The Netherlands) – Urgent Liaison Note]\nTo: Mia Vance, Chairwoman, European Infrastructure Resilience Council\nSubject: Suspected Unlicensed PQC Chip Schematic Transfer – Nordic Quantum Foundry (Eindhoven)\n\nCustoms telemetry indicates that 48 gigabytes of lithography masks and post-quantum cryptographic (PQC) core schematics were uploaded from Eindhoven to 'Boreal Silicon Asia Pte. Ltd.' (Singapore) without an export license. Simultaneously, Boreal Sovereign is seeking EU merger clearance by Friday to acquire German lithography giant RheinLitho AG for $14 billion.\n\n[Document 2: EU Dual-Use Export Control Regulation (EU) 2021/821 – Category 5 Part 2]\n'Integrated circuits and design schematics implementing post-quantum lattice-based cryptography with key lengths exceeding 256 bits are controlled dual-use items. Physical OR electronic transmission outside the EU customs territory without prior national export authorization is a criminal offense.'",
+    "model3Points": {
+      "p1": "北極海航路カルテルを粉砕した直後、オランダ輸出管理局から「Boreal傘下のEindhoven半導体設計会社が、耐量子暗号チップ設計図48GBをシンガポールへ無許可クラウド送信した」との緊急連絡が入った。",
+      "p2": "EUデュアルユース輸出規制（Category 5 Part 2）は、256ビット超の耐量子暗号回路設計図の物理的・電子的国外移転の双方に事前許可を義務付けている。",
+      "p3": "さらにBorealは金曜期限でドイツ半導体装置大手RheinLitho AGの140億ドル買収承認を迫っており、舞台は第17章「量子暗号と半導体輸出規制（Day 81〜85）」へ移る。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "high-stakes",
+      "meaning": "極めて利害の大きい・成否が重大な結果を生む（high-stakes negotiation）",
+      "category": "ビジネス",
+      "scene": "M&A・外交・経営",
+      "example": "Lindholm pivoted to a high-stakes €14 billion semiconductor merger."
+    },
+    {
+      "term": "controlling stake",
+      "meaning": "支配株式・経営支配権（通常50%超の株式保有）",
+      "category": "ビジネス",
+      "scene": "M&A・投資",
+      "example": "Boreal acquired a controlling stake in the Eindhoven chip lab."
+    },
+    {
+      "term": "schematic",
+      "meaning": "回路図・設計図・概略図",
+      "category": "IT・デジタル",
+      "scene": "半導体・工学",
+      "example": "Uploading chip schematics abroad requires an export license."
+    },
+    {
+      "term": "lithography",
+      "meaning": "リソグラフィ（半導体製造の露光技術・微細回路転写工程）",
+      "category": "IT・デジタル",
+      "scene": "半導体製造",
+      "example": "RheinLitho AG is a leading European lithography toolmaker."
+    },
+    {
+      "term": "lattice-based",
+      "meaning": "格子暗号ベースの（次世代耐量子暗号の主流方式）",
+      "category": "IT・デジタル",
+      "scene": "量子計算・セキュリティ",
+      "example": "Lattice-based cryptography resists quantum computer decryption."
+    },
+    {
+      "term": "customs territory",
+      "meaning": "関税領域（EU customs territory＝EU関税同盟域内）",
+      "category": "ビジネス",
+      "scene": "国際貿易・税関",
+      "example": "Electronic transfers outside the EU customs territory are regulated."
+    },
+    {
+      "term": "move on to",
+      "meaning": "（次の課題・段階・ターゲットへ）移る・進む",
+      "category": "日常会話",
+      "scene": "会議・戦略転換",
+      "example": "Having lost in The Hague, Boreal moved on to its silicon merger."
+    },
+    {
+      "term": "mask",
+      "meaning": "フォトマスク（半導体回路をウェハーに焼き付ける原版）",
+      "category": "IT・デジタル",
+      "scene": "半導体製造",
+      "example": "Forty-eight gigabytes of lithography masks left the server."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s6d80_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "Why did the Dutch Export Control Directorate contact Mia immediately after the Hague hearing?",
+      "choices": [
+        "A) To ask for help relocating Eindhoven's chip factories to Norway.",
+        "B) Because a Boreal-controlled chip firm sent restricted cryptographic designs to Singapore without a license.",
+        "C) Because EU Dual-Use Regulation Category 5 was repealed last week.",
+        "D) To cancel all container ship departures from Rotterdam."
+      ],
+      "answerIndex": 1,
+      "explanation": "Boreal支配下のEindhoven半導体設計会社が、事前輸出許可なしに耐量子暗号プロセッサ設計図をシンガポールへ暗号転送した（encrypted cloud transfers ... without an export license）ためBが正解です。"
+    },
+    {
+      "id": "s6d80_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "After two years as a minority investor, the telecommunications group purchased a _______ in the regional fiber operator.",
+      "choices": [
+        "A) controlling stake",
+        "B) protection racket",
+        "C) dry run",
+        "D) fine print"
+      ],
+      "answerIndex": 0,
+      "explanation": "少数株主から経営支配権・支配株式（controlling stake）を取得したためAが正解です。"
+    },
+    {
+      "id": "s6d80_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Because the upcoming merger talks carry _______ regulatory consequences, both boards retained senior antitrust counsel in Brussels.",
+      "choices": [
+        "A) dormant",
+        "B) high-stakes",
+        "C) trivial",
+        "D) inaudible"
+      ],
+      "answerIndex": 1,
+      "explanation": "極めて利害の大きい・重大な結果を伴う（high-stakes）合併交渉であるためBが正解です。"
+    },
+    {
+      "id": "s6d80_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, why does uploading the 48 GB PQC schematic file to Singapore violate EU Regulation 2021/821 even though no physical chips were shipped?",
+      "choices": [
+        "A) Because Singapore is located inside the EU customs territory.",
+        "B) Because electronic transmission of controlled schematics outside the EU without authorization is also a criminal offense.",
+        "C) Because files larger than 10 GB require customs stamp approval.",
+        "D) Because RheinLitho AG holds exclusive copyright over all lattice algorithms."
+      ],
+      "answerIndex": 1,
+      "explanation": "Document 2の 'Physical OR electronic transmission outside the EU customs territory without prior national export authorization is a criminal offense' と一致するBが正解です。"
+    }
+  ]
+}

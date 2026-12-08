@@ -1,0 +1,157 @@
+{
+  "day": 73,
+  "level": 900,
+  "stageLabel": "Season 5 · 第15章 金融主権：中央銀行デジタル通貨と為替介入（Lv.900+）",
+  "partFocus": "Ep.73 · Part 2・5・7（為替市場の偽介入噂と3中央銀行の協調声明）",
+  "title": "Coordinated Defense",
+  "listening": {
+    "title": "Episode 73: Coordinated Defense (ECB–BoE–SNB Press Conference)",
+    "accent": "en-GB",
+    "summaryJa": "攻撃失敗直後、Boreal側は最後の攪乱としてSNSと金融チャットに「Project Auroraがハッキングされユーロ決済が停止した」という偽噂を流す。しかしECB・英中銀・スイス中銀の3総裁が即座に共同会見を開き、完全な稼働記録を公開して為替パニックを秒殺する。",
+    "script": "Good morning from Frankfurt. Ten minutes ago, coordinated anonymous bots flooded European financial feeds claiming that Project Aurora had suffered a liquidity freeze, briefly knocking the euro down half a percent against the Swiss franc. Let me set the record straight immediately on behalf of the European Central Bank, the Bank of England, and the Swiss National Bank. Project Aurora completed its inaugural two-hour live pilot at 11:00 CET with one hundred percent uptime—settling twelve-point-four billion euros in cross-border institutional FX swaps in an average of one-point-four seconds. An external attempt to spoof public timing relays was detected, neutralized, and resulted in an eighty-five-million-euro regulatory freeze. Sovereign monetary infrastructure proved impervious to manipulation.",
+    "phoneticNotes": [
+      {
+        "phrase": "Let me set the record straight immediately",
+        "note": "set the record straight（誤解や偽情報を正して正確な事実を明らかにする）。"
+      },
+      {
+        "phrase": "completed its inaugural two-hour live pilot",
+        "note": "inaugural（初の・記念すべき第1回の）。"
+      },
+      {
+        "phrase": "settled twelve-point-four billion euros",
+        "note": "124億ユーロを決済完了。"
+      },
+      {
+        "phrase": "proved impervious to manipulation",
+        "note": "impervious to（〜を一切寄せ付けない・〜に影響されない）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "3中央銀行共同公式声明＋為替市場レポート（複数文書・Lv.900+）",
+    "title": "Joint Central Bank Communiqué & European FX Market Stabilization",
+    "text": "[Document 1: Joint Communiqué – ECB, Bank of England & Swiss National Bank (May 18, 11:15 CET)]\nProject Aurora successfully settled €12.4 billion across 380 institutional PvP transactions during its inaugural live window (average finality: 1.4 seconds; zero failed Tier-1 transfers). All three central banks confirm full cryptographic and timing integrity. Circulating social-media rumors of a liquidity freeze are categorically false.\n\n[Document 2: London FX Desk Closing Note – 12:30 GMT]\nFollowing the unusually rapid joint central bank communiqué and publication of real-time settlement telemetry, EUR/CHF rebounded completely within twelve minutes—wiping out short-term speculative bets placed during the rumor spike. Market analysts praised the 'pre-bunking' transparency model developed by the European Infrastructure Resilience Council.",
+    "model3Points": {
+      "p1": "「Project Auroraがハッキングで凍結された」という偽噂でユーロが一時0.5%下落したが、ECB・英中銀・スイス中銀が11:15に即座に共同声明を出して誤報を完全否定（set the record straight）。",
+      "p2": "初回2時間試験で380件・総額124億ユーロを平均1.4秒・稼働率100%で決済完了した実績を公開し、ユーロ/スイスフラン相場は12分で完全回復した。",
+      "p3": "EIRC（Miaの評議会）が構築した迅速な透明性開示モデルが金融市場のパニックを完全に封じた。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "set the record straight",
+      "meaning": "誤解やデマを正して正確な事実を明らかにする",
+      "category": "会議・交渉",
+      "scene": "広報・記者会見",
+      "example": "The three central banks held a briefing to set the record straight."
+    },
+    {
+      "term": "impervious to",
+      "meaning": "（攻撃・影響・批判を）一切寄せ付けない・影響されない",
+      "category": "ビジネス",
+      "scene": "セキュリティ・金融",
+      "example": "Optical clock sync rendered the ledger impervious to NTP spoofing."
+    },
+    {
+      "term": "inaugural",
+      "meaning": "初の・第1回の・就任の（inaugural flight / inaugural pilot）",
+      "category": "ビジネス",
+      "scene": "イベント・事業開始",
+      "example": "Project Aurora settled €12.4B during its inaugural live window."
+    },
+    {
+      "term": "communiqué",
+      "meaning": "公式声明・共同コミュニケ（国際会議・中央銀行の公式発表）",
+      "category": "ビジネス",
+      "scene": "外交・中央銀行",
+      "example": "A joint communiqué calmed European FX desks within minutes."
+    },
+    {
+      "term": "categorically",
+      "meaning": "断固として・明確に・全面的に（categorically false / categorically deny）",
+      "category": "ビジネス",
+      "scene": "広報・法務声明",
+      "example": "Regulators stated that liquidity-freeze rumors were categorically false."
+    },
+    {
+      "term": "finality",
+      "meaning": "決済完了性（ファイナリティ＝取引が二度と覆らない最終確定状態）",
+      "category": "ビジネス",
+      "scene": "銀行決済・CBDC",
+      "example": "Cross-border PvP swaps achieved settlement finality in 1.4 seconds."
+    },
+    {
+      "term": "pre-bunking",
+      "meaning": "プレバンキング（偽情報が広がる前に先手を打って事実開示・免疫をつける広報手法）",
+      "category": "ビジネス",
+      "scene": "危機広報・メディア",
+      "example": "Analysts credited rapid pre-bunking for preventing an FX panic."
+    },
+    {
+      "term": "knock down",
+      "meaning": "（相場・価格を）押し下げる・下落させる",
+      "category": "ビジネス",
+      "scene": "為替・株式市場",
+      "example": "Anonymous bot rumors briefly knocked the euro down half a percent."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s5d73_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "What was the average settlement time for cross-border swaps during Project Aurora's live pilot?",
+      "choices": [
+        "A) Twelve minutes.",
+        "B) One point four seconds.",
+        "C) Four hundred milliseconds.",
+        "D) Two hours."
+      ],
+      "answerIndex": 1,
+      "explanation": "平均1.4秒（in an average of one-point-four seconds）で決済完了したためBが正解です。"
+    },
+    {
+      "id": "s5d73_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "After a rival blog misquoted our quarterly revenue forecast, the investor relations director issued a press note to _______.",
+      "choices": [
+        "A) set the record straight",
+        "B) cherry-pick the data",
+        "C) walk into an ambush",
+        "D) hold out for long"
+      ],
+      "answerIndex": 0,
+      "explanation": "誤引用を正して正確な事実を明らかにする（set the record straight）ためAが正解です。"
+    },
+    {
+      "id": "s5d73_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The pharmaceutical company _______ denied media allegations that clinical test results had been delayed.",
+      "choices": [
+        "A) grossly",
+        "B) unlawfully",
+        "C) categorically",
+        "D) fractionally"
+      ],
+      "answerIndex": 2,
+      "explanation": "報道された疑惑を断固として全面否定した（categorically denied）ためCが正解です。"
+    },
+    {
+      "id": "s5d73_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, how quickly did EUR/CHF exchange rates recover after the joint communiqué was issued?",
+      "choices": [
+        "A) Within 1.4 seconds.",
+        "B) Within 12 minutes.",
+        "C) After 380 hours.",
+        "D) By the following Monday morning."
+      ],
+      "answerIndex": 1,
+      "explanation": "Document 2の 'EUR/CHF rebounded completely within twelve minutes' と一致するBが正解です。"
+    }
+  ]
+}

@@ -1,170 +1,157 @@
 {
   "day": 36,
-  "level": 800,
-  "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
-  "partFocus": "Part 4・6（社内ニュースレター・社員表彰と研修助成）",
-  "title": "Professional Certification Stipend & Tuition Reimbursement",
+  "level": 900,
+  "stageLabel": "Season 3 · 第8章 規制・知財：欧州EMA審査と特許紛争（Lv.900）",
+  "partFocus": "Ep.36 · Part 3・5・7（デジタル鑑識：偽造された2022年論文のほころび）",
+  "title": "The Impossible Font",
   "listening": {
-    "title": "Talent Development Update: External Certification Funding",
+    "title": "Episode 36: The Impossible Font (Munich Patent Counsel Office)",
     "accent": "en-US",
-    "summaryJa": "人材開発担当者が、クラウド技術やプロジェクト管理などの外部資格取得を支援する年間1,200ポンドの学習補助制度と、事前申請ルールを案内する音声。",
-    "script": "Hi everyone, I'm excited to share an update on our Learning and Development budget for 2027. Starting in January, full-time staff can apply for up to twelve hundred pounds per year toward job-related certifications, such as cloud architecture, data analytics, or project management credentials. To qualify, simply get your line manager to sign off on your study plan before you enroll in the course. Once you pass the exam and upload your certificate, Finance will reimburse both the course tuition and exam fee.",
+    "summaryJa": "ミュンヘンの特許弁護士事務所で、Kenは2022年6月公開とされる先行技術PDFのバイナリ構造を徹底解析。日付メタデータは巧妙に書き換えられていたが、PDF内部に埋め込まれたフォントと化学式描画ソフトのバージョンが「2025年発売」のものだった。",
+    "script": "Mia, Priya—cancel the panic in Basel. The Vaduz Foundation's '2022 preprint' is a textbook forgery, and they left a smoking gun right inside the PDF binary. Whoever fabricated the document scrubbed the creation timestamp and even faked an archival web snapshot. However, they overlooked two internal dependencies: first, the molecular diagrams were rendered using ChemDraw Pro 24.2—a software build that wasn't released until January 2025. Second, the footnote references a 2024 IUPAC naming convention that didn't exist in 2022! No matter how aggressively their lawyers argue at the European Patent Office, you can't publish a paper in 2022 using software invented three years later.",
     "phoneticNotes": [
       {
-        "phrase": "Learning and Development",
-        "note": "L&D（企業の人材開発・研修部門）。"
+        "phrase": "is a textbook forgery",
+        "note": "textbook（典型的な・教科書通りの）。"
       },
       {
-        "phrase": "apply for up to",
-        "note": "apply-for-up-to が滑らかに連結します。"
+        "phrase": "left a smoking gun right inside",
+        "note": "smoking gun（言い逃れできない決定的な物的証拠）。"
       },
       {
-        "phrase": "enroll in the course",
-        "note": "enroll in（コース・講座に受講登録する）。enroll-in が連結します。"
+        "phrase": "scrubbed the creation timestamp",
+        "note": "scrub（メタデータや痕跡を徹底消去する）。"
       },
       {
-        "phrase": "pass the exam and upload",
-        "note": "exam-and が連結し「イグザマンド」と発音されます。"
+        "phrase": "No matter how aggressively their lawyers",
+        "note": "No matter how + 副詞/形容詞（どれほど〜しても）。"
       }
     ]
   },
   "reading": {
-    "docType": "人事・研修制度ガイドライン（Lv.800 標準長）",
-    "title": "2027 Professional Certification & Study Leave Policy",
-    "text": "From: Learning & Development <learning@thamesglobal.co.uk>\nTo: All Full-Time Employees\nSubject: Expanded 2027 Certification Funding & Exam Leave\n\nTo support continuous career growth, Thames Global is increasing its annual Professional Development Grant from £800 to £1,200 per employee effective January 2, 2027.\n\nProgram Guidelines:\n- Covered Costs: Accredited exam fees, official study guides, and instructor-led online bootcamps relevant to your current or next career track.\n- Pre-Approval Required: Submit a brief application on the Learning Portal at least 14 days prior to purchasing any course.\n- Paid Study Leave: Employees sitting for an approved industry certification exam are entitled to two paid study days per calendar year.\n\nReimbursements are processed upon submission of a passing score report or completion certificate.",
+    "docType": "デジタル鑑識宣誓供述書＋EPO審理規則抜粋（複数文書・Lv.900）",
+    "title": "Forensic Affidavit #MUC-11 & EPO Bad-Faith Filing Sanctions",
+    "text": "[Document 1: Sworn Technical Affidavit – Ken Takahashi (Submitted to EPO Munich)]\nExhibit Analyzed: 'Preprint #VOS-2022-88.pdf' (Purported Publication Date: June 14, 2022)\nAnachronistic Artifacts Verified:\n1. Embedded Font & Vector Engine: Diagram layers contain header tag 'ChemDraw-24.2-Build809' (initial commercial release: January 18, 2025).\n2. Nomenclature Error: Page 4 utilizes protein folding code 'AMY-9X', a classification first adopted by the International Union of Biochemistry in November 2024.\nConclusion: Document #VOS-2022-88 was fabricated no earlier than January 2025 and fraudulently backdated to defeat Patent EP-4109288.\n\n[Document 2: European Patent Convention – Procedural Guidelines (Rule 88 & Costs)]\nWhere an Opposition Division determines that prior-art evidence has been deliberately fabricated, the Division shall summarily dismiss the opposition, award full legal costs against the opponent, and refer the submitting attorneys to national disciplinary bar authorities.",
     "model3Points": {
-      "p1": "2027年1月2日より社員向け資格取得助成金を年間800ポンドから1,200ポンドへ増額し、年2日の有給試験休暇を付与する案内。",
-      "p2": "コース購入の少なくとも14日前までにLearning Portalで事前承認を申請し、合格後に証明書を提出すること。",
-      "p3": "対象費用には認定試験料・公式テキスト・オンライン集中講座が含まれ、合格スコアまたは修了証の提出後に払い戻される。"
+      "p1": "Kenのデジタル鑑識により、2022年6月付とされる先行技術PDFが「2025年1月発売の描画ソフト」と「2024年11月採択の命名規則」を使って偽造された決定的証拠（smoking gun）を特定。",
+      "p2": "欧州特許条約（EPC）規則により、意図的な証拠捏造が判明した場合、異議申立は即座に却下（summarily dismiss）され、訴訟費用全額負担と提出弁護士への懲戒処分付託が行われる。",
+      "p3": "CamBioの特許の有効性が揺るぎないものとなっただけでなく、チューリッヒの黒幕法律事務所にも法的制裁が迫る。"
     }
   },
   "vocab": [
     {
-      "term": "enroll in",
-      "meaning": "（講座・学校・プログラムに）登録する・申し込む",
-      "category": "ビジネス",
-      "scene": "研修・教育",
-      "example": "Get manager approval before you enroll in the training course."
+      "term": "smoking gun",
+      "meaning": "決定的な物的証拠・言い逃れできない動かぬ証拠",
+      "category": "日常会話",
+      "scene": "監査・裁判・調査",
+      "example": "The 2025 software tag served as an undeniable smoking gun."
     },
     {
-      "term": "sit for",
-      "meaning": "（試験を）受験する（英国ビジネス・教育頻出表現）",
+      "term": "fabricate",
+      "meaning": "（証拠・文書・言い訳を）捏造する・でっち上げる",
       "category": "ビジネス",
-      "scene": "資格・試験",
-      "example": "Staff sitting for approved exams receive two paid study days."
+      "scene": "法務・監査",
+      "example": "Forensic experts proved the 2022 preprint was fabricated."
     },
     {
-      "term": "be entitled to",
-      "meaning": "〜を受ける権利・資格がある",
+      "term": "purported",
+      "meaning": "〜と称される・名目上の・自称の",
       "category": "ビジネス",
-      "scene": "規定・福利厚生",
-      "example": "Full-time staff are entitled to two paid study days per year."
+      "scene": "法務・報道",
+      "example": "Its purported publication date was June 14, 2022."
     },
     {
-      "term": "tuition",
-      "meaning": "授業料・受講料",
+      "term": "summarily",
+      "meaning": "即座に・略式手続きで（審理を長引かせず）",
       "category": "ビジネス",
-      "scene": "研修・教育",
-      "example": "The company reimburses both course tuition and exam fees."
+      "scene": "裁判・特許審査",
+      "example": "The EPO panel summarily dismissed the fraudulent opposition."
     },
     {
-      "term": "grant",
-      "meaning": "助成金・補助金（動詞：授与する・認める）",
+      "term": "affidavit",
+      "meaning": "宣誓供述書（法廷・当局へ提出する正式な事実証明書）",
       "category": "ビジネス",
-      "scene": "予算・支援制度",
-      "example": "The annual development grant increased to £1,200."
+      "scene": "法務・国際訴訟",
+      "example": "Ken signed a sworn technical affidavit for Munich counsel."
     },
     {
-      "term": "bootcamp",
-      "meaning": "短期集中トレーニング講座",
-      "category": "IT・デジタル",
-      "scene": "IT研修",
-      "example": "Online data-analytics bootcamps qualify for funding."
+      "term": "anachronistic",
+      "meaning": "時代錯誤の・年代が矛盾した",
+      "category": "ビジネス",
+      "scene": "鑑識・歴史・監査",
+      "example": "Two anachronistic artifacts exposed the backdated PDF."
     },
     {
-      "term": "qualify",
-      "meaning": "資格を得る・条件を満たす",
+      "term": "overlook",
+      "meaning": "見落とす・見過ごす",
       "category": "ビジネス",
-      "scene": "規定・審査",
-      "example": "To qualify, submit your study plan two weeks in advance."
+      "scene": "レビュー・監査",
+      "example": "The forgers scrubbed timestamps but overlooked font headers."
     },
     {
-      "term": "track",
-      "meaning": "進路・キャリアコース・軌道",
+      "term": "disciplinary",
+      "meaning": "懲戒の・規律上の",
       "category": "ビジネス",
-      "scene": "キャリア開発",
-      "example": "Choose courses relevant to your current career track."
-    },
-    {
-      "term": "instructor-led",
-      "meaning": "講師指導型の（リアルタイム講義形式）",
-      "category": "ビジネス",
-      "scene": "研修形式",
-      "example": "Funding covers both self-paced and instructor-led classes."
-    },
-    {
-      "term": "continuous",
-      "meaning": "継続的な・絶え間ない",
-      "category": "ビジネス",
-      "scene": "改善・成長",
-      "example": "We encourage continuous professional development."
+      "scene": "人事・弁護士会",
+      "example": "Submitting fake evidence triggers disciplinary bar proceedings."
     }
   ],
   "questions": [
     {
-      "id": "d36_q1",
-      "part": "Part 4",
+      "id": "s3d36_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "What must employees do before registering for a certification course?",
+      "prompt": "What does Ken imply when he says, 'you can't publish a paper in 2022 using software invented three years later'?",
       "choices": [
-        "A) Obtain their manager's approval on a study plan.",
-        "B) Pay the exam fee out of pocket without notice.",
-        "C) Complete an internal HR placement test."
+        "A) ChemDraw Pro 24.2 contains major scientific errors.",
+        "B) The 2022 preprint is undeniably a recent forgery.",
+        "C) CamBio AI should upgrade its own diagram software.",
+        "D) Patent attorneys in Munich do not accept PDF filings."
       ],
-      "answerIndex": 0,
-      "explanation": "get your line manager to sign off on your study plan before you enroll と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "900点頻出の意図問題。「3年後に発明されたソフトで2022年に論文を出せるはずがない」＝「論文が最近の偽造であることは動かぬ事実だ」という意味のBが正解です。"
     },
     {
-      "id": "d36_q2",
+      "id": "s3d36_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Employees with more than five years of service are _______ to an additional week of paid annual vacation.",
+      "prompt": "Following the internal audit, the compliance officer was dismissed for _______ quarterly safety inspection logs.",
       "choices": [
-        "A) entitled",
-        "B) adjacent",
-        "C) tentative",
-        "D) redundant"
+        "A) fabricating",
+        "B) upholding",
+        "C) rebounding",
+        "D) unwinding"
       ],
       "answerIndex": 0,
-      "explanation": "be entitled to（〜の権利・資格がある）はTOEIC最頻出表現です。"
+      "explanation": "四半期安全点検ログを捏造した（fabricating）罪で解雇されたためAが正解です。"
     },
     {
-      "id": "d36_q3",
+      "id": "s3d36_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Over three hundred junior engineers _______ the cloud security workshop offered by the training department last month.",
+      "prompt": "Because the plaintiff failed to submit standing documentation by the statutory deadline, the tribunal _______ dismissed the claim.",
       "choices": [
-        "A) enrolled in",
-        "B) gave in to",
-        "C) ran out of",
-        "D) looked down on"
+        "A) prematurely",
+        "B) notoriously",
+        "C) summarily",
+        "D) retroactively"
       ],
-      "answerIndex": 0,
-      "explanation": "ワークショップに受講登録した（enrolled in）が正解です。"
+      "answerIndex": 2,
+      "explanation": "法定要件不備により審理を即座に却下した（summarily dismissed）ためCが正解です。"
     },
     {
-      "id": "d36_q4",
+      "id": "s3d36_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "How far in advance must an employee request pre-approval for a course?",
+      "prompt": "Cross-referencing both documents, what consequence will the submitting Zurich attorneys face once the EPO confirms Document 1's findings?",
       "choices": [
-        "A) At least two weeks before buying the course.",
-        "B) Within 14 days after passing the exam.",
-        "C) On January 2, 2027.",
-        "D) Immediately after receiving the completion certificate."
+        "A) They will be granted a six-month extension to amend the preprint.",
+        "B) They will be referred to national disciplinary bar authorities.",
+        "C) They will be appointed to audit Helvetia Pharma's patents.",
+        "D) They will receive a partial refund of EPO filing fees."
       ],
-      "answerIndex": 0,
-      "explanation": "at least 14 days prior to purchasing any course の言い換え A が正解です。"
+      "answerIndex": 1,
+      "explanation": "Document 2の 'refer the submitting attorneys to national disciplinary bar authorities' と一致するBが正解です。"
     }
   ]
 }

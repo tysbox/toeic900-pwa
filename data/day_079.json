@@ -1,0 +1,157 @@
+{
+  "day": 79,
+  "level": 900,
+  "stageLabel": "Season 6 · 第16章 国際海事仲裁：北極海航路の通行料独占（Lv.900+）",
+  "partFocus": "Ep.79 · Part 3・5・7（コンテナ船団救出と海運ブローカーとの違法リベート発覚）",
+  "title": "The Cartel Toll",
+  "listening": {
+    "title": "Episode 79: The Cartel Toll (The Hague Evidentiary Session)",
+    "accent": "en-GB",
+    "summaryJa": "仲裁廷の命令に屈したBorealの砕氷船が出動し、コンテナ船団3隻は無事横浜へ向けて航行再開。さらに救援された船団の船長から提出された通信記録により、Borealが一部海運ブローカーに30%のリベート（kickback）を払って商船を強制誘導させていた裏カルテルが暴かれる。",
+    "script": "Good news from the Arctic first, Mia: MV Boreal Vanguard complied with the Tribunal's thirty-minute ultimatum, broke the ice pack, and escorted all three container ships safely back into open water toward Yokohama. Better yet, the convoy's lead captain handed over encrypted broker invoices showing how Boreal enforced its monopoly before today. Boreal Sovereign was paying a secret thirty-percent kickback to two major European freight-forwarding brokers to steer Asia-bound vessels into Sector 3 without public ice bulletins—effectively running a maritime protection racket. Faced with stolen Copernicus maps, extortion during a distress call, and illegal broker rebates, the Tribunal is poised to throw out Boreal's entire eighteen-billion-dollar—excuse me, one-point-eight-billion-dollar—arbitration claim.",
+    "phoneticNotes": [
+      {
+        "phrase": "complied with the Tribunal's thirty-minute ultimatum",
+        "note": "ultimatum（最後通牒・最終期限付き要求）。"
+      },
+      {
+        "phrase": "paying a secret thirty-percent kickback to",
+        "note": "kickback（裏リベート・賄賂・割戻金）。"
+      },
+      {
+        "phrase": "running a maritime protection racket",
+        "note": "protection racket（みかじめ料・保護料を脅し取る違法ビジネス）。"
+      },
+      {
+        "phrase": "the Tribunal is poised to throw out",
+        "note": "be poised to ~（まさに〜しようとする態勢にある・寸前である）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "海運ブローカー裏契約書＋仲裁廷中間命令要旨（複数文書・Lv.900+）",
+    "title": "Undisclosed Broker Rebate Agreement & PCA Interim Award #79",
+    "text": "[Document 1: Confidential Volume-Referral Addendum – Boreal Sovereign & BalticFreight Brokers]\n'For each commercial vessel routed through Trans-Arctic Sector 3 under a non-negotiable Boreal Ice-Escort Contract ($410,000/transit), Boreal Sovereign shall remit a 30% marketing rebate ($123,000 per vessel) to BalticFreight's offshore account in Panama, provided Broker suppresses public Norwegian Polar Institute ice-free advisories from vessel charterers.'\n\n[Document 2: Permanent Court of Arbitration – Interim Procedural Ruling (May 24)]\nIn light of corroborated evidence of public satellite data plagiarism, unlawful distress-rescue coercion, and undisclosed broker kickbacks, the Tribunal suspends all hearings on Claimant's $1.8B toll claim and refers the evidentiary dossier to European Union Competition Authorities for cartel investigation.",
+    "model3Points": {
+      "p1": "Borealの砕氷船が最後通牒（ultimatum）に従ってコンテナ船団を無事救出し、船団長から提出された証拠により海運ブローカーとの違法カルテルが発覚。",
+      "p2": "Borealはノルウェー極地研究所の「氷なし安全情報」を船主に隠す見返りとして、1隻あたり30%（12万3,000ドル）の裏リベートをパナマ口座へ支払っていた。",
+      "p3": "ハーグ仲裁廷は18億ドルの通行料請求審理を停止し、カルテル捜査のため証拠一式をEU競争当局へ付託する中間裁定を下した。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "ultimatum",
+      "meaning": "最後通牒・期限付きの最終要求",
+      "category": "ビジネス",
+      "scene": "外交・法廷・労使交渉",
+      "example": "Boreal complied within twenty minutes of the Tribunal's ultimatum."
+    },
+    {
+      "term": "kickback",
+      "meaning": "裏リベート・違法な割戻金・賄賂",
+      "category": "ビジネス",
+      "scene": "コンプラ・購買・独禁",
+      "example": "Boreal paid a 30% kickback to freight brokers to hide safety maps."
+    },
+    {
+      "term": "be poised to",
+      "meaning": "まさに〜する態勢にある・〜する寸前である",
+      "category": "ビジネス",
+      "scene": "ニュース・市場動向",
+      "example": "Arbitrators are poised to dismiss the entire $1.8B claim."
+    },
+    {
+      "term": "coercion",
+      "meaning": "強制・脅迫・威圧",
+      "category": "ビジネス",
+      "scene": "法務・契約無効",
+      "example": "Demanding fee waivers during a sea rescue constitutes coercion."
+    },
+    {
+      "term": "charterer",
+      "meaning": "傭船者（船舶を借り受けて貨物を運ぶ海運会社・商社）",
+      "category": "ビジネス",
+      "scene": "海運・貿易",
+      "example": "Brokers withheld public ice-free reports from vessel charterers."
+    },
+    {
+      "term": "protection racket",
+      "meaning": "みかじめ料商法・保護料を盾にした恐喝ビジネス",
+      "category": "日常会話",
+      "scene": "報道・犯罪経済",
+      "example": "The escort scheme operated like a maritime protection racket."
+    },
+    {
+      "term": "remit",
+      "meaning": "（代金・手数料・送金を）送金する・支払う",
+      "category": "ビジネス",
+      "scene": "国際決済・経理",
+      "example": "Boreal remitted $123,000 per ship to an offshore Panama account."
+    },
+    {
+      "term": "referral",
+      "meaning": "紹介・斡旋・付託（referral fee＝紹介手数料）",
+      "category": "ビジネス",
+      "scene": "営業・法務",
+      "example": "Auditors uncovered an undisclosed volume-referral agreement."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s6d79_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What did the two European freight-forwarding brokers do in exchange for a 30% kickback from Boreal?",
+      "choices": [
+        "A) They steered ships into Sector 3 while hiding public ice reports.",
+        "B) They paid for the fuel used by MV Boreal Vanguard.",
+        "C) They filed a countersuit against the Norwegian Coast Guard.",
+        "D) They rerouted all Yokohama cargo through the Panama Canal."
+      ],
+      "answerIndex": 0,
+      "explanation": "公的な氷況速報を隠したままアジア行き船舶をSector 3へ誘導（steer Asia-bound vessels into Sector 3 without public ice bulletins）していたためAが正解です。"
+    },
+    {
+      "id": "s6d79_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Following three quarters of strong semiconductor demand, the chipmaker is _______ to report record annual operating profits.",
+      "choices": [
+        "A) poised",
+        "B) stranded",
+        "C) baffled",
+        "D) recused"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去最高の年間営業利益を報告する態勢にある・目前である（is poised to report）ためAが正解です。"
+    },
+    {
+      "id": "s6d79_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Internal procurement guidelines strictly prohibit purchasing managers from accepting any _______ or undisclosed gifts from suppliers.",
+      "choices": [
+        "A) kickbacks",
+        "B) scrutineers",
+        "C) layovers",
+        "D) excerpts"
+      ],
+      "answerIndex": 0,
+      "explanation": "仕入先からの裏リベート（kickbacks）や未申告の贈答品の受領を厳禁しているためAが正解です。"
+    },
+    {
+      "id": "s6d79_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, how much money did BalticFreight Brokers receive per vessel routed under Boreal's escort contract?",
+      "choices": [
+        "A) $410,000.",
+        "B) $123,000.",
+        "C) $26,650,000.",
+        "D) $1.8 billion."
+      ],
+      "answerIndex": 1,
+      "explanation": "Document 1の 'remit a 30% marketing rebate ($123,000 per vessel)' と一致するBが正解です。"
+    }
+  ]
+}

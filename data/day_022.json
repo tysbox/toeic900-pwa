@@ -1,170 +1,157 @@
 {
   "day": 22,
   "level": 850,
-  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-  "partFocus": "Part 3・4・7（Stage 2 総仕上げ・企業買収後のシステム統合）",
-  "title": "Stage 2 Milestone: Post-Merger IT & Billing Integration",
+  "stageLabel": "Season 2 · 第5章 食と気候：不作のコーヒー産地と商社の駆け引き（Lv.850）",
+  "partFocus": "Ep.22 · Part 3・5・7（買い叩き阻止と欧州焙煎大手の直接買い付け交渉）",
+  "title": "Calling the Bluff",
   "listening": {
-    "title": "Integration Briefing: Unifying Client Billing Portals",
-    "accent": "en-US",
-    "summaryJa": "企業統合プロジェクトの責任者が、買収した子会社の顧客請求ポータルを親会社のシステムへ統合する際のデータ移行と、顧客向け事前周知のポイントを説明する音声。",
-    "script": "Welcome to our weekly integration sync. Over the past month, our engineering and finance teams have been working side by side to merge NorthStar's client billing portal into Thames Global's unified platform. Data validation is ninety-five percent complete, and we haven't run into any major schema conflicts. Starting next Monday, NorthStar clients will receive automated invitations to activate their new single-sign-on credentials. To prevent confusion during the switchover, we've set up a dedicated migration hotline and extended support hours through the end of January. Let's make sure all account managers are briefed before those invitations go out.",
+    "title": "Episode 22: Calling the Bluff (Cooperative Boardroom, Varginha)",
+    "accent": "en-GB",
+    "summaryJa": "Miaは協同組合の理事会で「Andes Horizonが衛星データを盗み、不作を知りながら豊作と嘘をついている」証拠を提示。さらにロンドン経由で欧州の大手焙煎メーカーと直接連絡を取り、公正な価格での取引を模索する。",
+    "script": "Board members, I know five o'clock is approaching, and Andes Horizon is counting on you to panic. Don't fall for it. Here is the Norwegian telecom audit proving they downloaded AgriSat-7's infrared frost scans three days ago—right before knocking the public feed offline. They aren't trying to bail you out of a surplus; they're trying to lock in Grade-1 beans at two dollars before global prices surge past three dollars on Friday. Sofia and I just got a call through to NordRoast in Hamburg, one of Europe's largest specialty roasters. They're willing to match Andes Horizon's upfront cash advance today, with final pricing pegged to Friday's verified London exchange rate.",
     "phoneticNotes": [
       {
-        "phrase": "working side by side",
-        "note": "「協力して・並んで作業して」。side-by-side が滑らかに連結します。"
+        "phrase": "counting on you to panic",
+        "note": "count on [人] to ~（〜が…するのを当てにする・見込む）。"
       },
       {
-        "phrase": "single-sign-on",
-        "note": "SSO（1つのID/PWで複数サービスにログインする仕組み）。"
+        "phrase": "Don't fall for it",
+        "note": "fall for（嘘・策略・ワナに引っかかる）。"
       },
       {
-        "phrase": "during the switchover",
-        "note": "switchover（システムや体制の切り替え）。"
+        "phrase": "bail you out of a surplus",
+        "note": "bail out（窮地から救済する・助け出す）。"
       },
       {
-        "phrase": "go out",
-        "note": "（案内やメールなどが）発送される・送信される。"
+        "phrase": "pegged to Friday's verified",
+        "note": "peg A to B（Aの価格やレートをBに連動・固定させる）。"
       }
     ]
   },
   "reading": {
-    "docType": "統合プロジェクト計画書＋顧客案内概要（Lv.850 仕上げ長文）",
-    "title": "Integration Update: NorthStar Billing Portal Cutover Plan",
-    "text": "To: All Account Management & Billing Operations Staff\nFrom: Integration Management Office (IMO)\nSubject: NorthStar Client Portal Cutover – Key Dates & Support Protocol\n\nAs the final phase of our NorthStar acquisition integration, all NorthStar enterprise accounts will transition to the Thames Global Unified Billing Portal on Monday, December 16.\n\nCutover Timeline:\n- December 9: Automated onboarding emails sent to all active NorthStar billing contacts with single-sign-on (SSO) activation links.\n- December 13 (17:00 GMT): Legacy NorthStar portal enters read-only mode; historical invoices remain downloadable for 90 days.\n- December 16 (08:00 GMT): Unified portal goes live for all new invoice payments and subscription updates.\n\nDedicated Support:\nA specialized Migration Support Desk will operate extended hours (07:00–21:00 GMT) from December 9 through January 31. Account managers should review the attached FAQ sheet before Monday so they can walk their clients through the first-time login process.",
+    "docType": "欧州焙煎大手の対抗買付書簡（Lv.850）",
+    "title": "Direct Offtake Letter of Intent – NordRoast GmbH (Hamburg)",
+    "text": "From: Henrik Lindqvist, Head of Green Coffee Procurement, NordRoast GmbH\nTo: Sofia Mendes, Cooperativa Sul de Minas\nDate: March 12, 15:10 BRT\nSubject: Direct Fair-Value Purchase Commitment – 60,000 Bags Arabica\n\nDear Sofia,\n\nThank you for alerting us to the confirmed frost damage in Minas Gerais. NordRoast prefers transparent, long-term grower partnerships over speculative intermediaries. We hereby propose the following direct terms:\n\n1. Immediate Liquidity: 30% upfront cash advance wired tomorrow morning so member farms can fund frost-recovery pruning immediately.\n2. Transparent Pricing: Final contract price pegged directly to the ICE Arabica Front-Month settlement price on Monday, March 16 (after AgriSat-7's verified crop maps return online), plus a $0.25/lb quality differential.\n3. Flexible Delivery: Staggered shipments from Port of Santos between May and July with zero penalty for verified frost-related volume shortfalls up to 15%.",
     "model3Points": {
-      "p1": "買収したNorthStar社の顧客請求ポータルを12月16日にThames Global統合ポータルへ切り替える移行計画の通知。",
-      "p2": "12月9日にSSO有効化メールを送信し、担当者は事前にFAQを確認して初回ログイン手順を顧客へ案内できるよう備えること。",
-      "p3": "旧ポータルは12月13日17時に閲覧専用となり過去請求書は90日間ダウンロード可能。専用サポート窓口は1月31日まで延長稼働する。"
+      "p1": "ハンブルクの焙煎大手NordRoast社が協同組合へ提示した直接買い付け意向書（Andes Horizonへの対抗案）。",
+      "p2": "明日朝に30%の前払い現金を送金しつつ、最終価格は衛星データ復旧後の3月16日市場価格＋品質プレミアム0.25ドルに連動させる公正条件。",
+      "p3": "さらに霜害による最大15%の出荷数量不足に対しても違約金免除を認め、農園側の懸念を一掃した。"
     }
   },
   "vocab": [
     {
-      "term": "cutover",
-      "meaning": "（新システム・新体制への）切り替え・移行",
-      "category": "IT・デジタル",
-      "scene": "システム移行",
-      "example": "The billing portal cutover is scheduled for December 16."
+      "term": "call someone's bluff",
+      "meaning": "（相手のはったり・虚勢を）見破って突く",
+      "category": "会議・交渉",
+      "scene": "価格交渉・駆け引き",
+      "example": "Sofia called Andes Horizon's bluff and rejected the $2.05 offer."
     },
     {
-      "term": "switchover",
-      "meaning": "転換・切り替え（cutoverの類義語）",
+      "term": "fall for",
+      "meaning": "（嘘・策略・甘い話に）だまされる・引っかかる",
+      "category": "日常会話",
+      "scene": "詐欺対策・交渉",
+      "example": "Do not fall for a 24-hour deadline designed to cause panic."
+    },
+    {
+      "term": "bail out",
+      "meaning": "（財政難・窮地から）救済する・助け出す",
       "category": "ビジネス",
-      "scene": "運用変更",
-      "example": "We set up a hotline to assist clients during the switchover."
+      "scene": "金融・企業再建",
+      "example": "They aren't trying to bail farmers out; they want cheap beans."
     },
     {
-      "term": "onboarding",
-      "meaning": "（新規顧客・新入社員の）導入支援・受け入れ手続き",
+      "term": "peg to",
+      "meaning": "（価格・為替・賃金を特定の指標に）連動させる・固定する",
       "category": "ビジネス",
-      "scene": "顧客導入・人事",
-      "example": "Onboarding emails with SSO links will be sent on Monday."
+      "scene": "契約・金融市場",
+      "example": "Final pricing will be pegged to Monday's London exchange rate."
     },
     {
-      "term": "single-sign-on",
-      "meaning": "シングルサインオン（一度の認証で複数システムを利用する機能）",
-      "category": "IT・デジタル",
-      "scene": "認証・セキュリティ",
-      "example": "Clients will activate their new single-sign-on credentials."
-    },
-    {
-      "term": "side by side",
-      "meaning": "協力して・肩を並べて",
+      "term": "count on",
+      "meaning": "〜を当てにする・頼りにする",
       "category": "ビジネス",
-      "scene": "チームワーク",
-      "example": "Finance and IT worked side by side to validate the records."
+      "scene": "計画・交渉",
+      "example": "The trading house was counting on growers to panic."
     },
     {
-      "term": "go out",
-      "meaning": "（通知・招待状・メールが）発送される・発信される",
-      "category": "メール",
-      "scene": "一斉送信",
-      "example": "Brief all account managers before the invitations go out."
-    },
-    {
-      "term": "acquisition",
-      "meaning": "企業買収・取得",
+      "term": "differential",
+      "meaning": "（品質や産地に応じた）価格差・プレミアム加算額",
       "category": "ビジネス",
-      "scene": "M&A・経営",
-      "example": "Portal integration marks the final stage of the acquisition."
+      "scene": "商品取引・商社",
+      "example": "Specialty beans earn a $0.25 per pound quality differential."
     },
     {
-      "term": "validation",
-      "meaning": "妥当性確認・データの検証",
-      "category": "IT・デジタル",
-      "scene": "データ移行",
-      "example": "Customer data validation is ninety-five percent complete."
-    },
-    {
-      "term": "brief",
-      "meaning": "（事前に）要点を説明する・状況報告する",
+      "term": "staggered",
+      "meaning": "（出荷・出勤時間などを）段階的にずらした・分散した",
       "category": "ビジネス",
-      "scene": "会議・準備",
-      "example": "Please brief your team on the new support protocol."
+      "scene": "物流・スケジュール",
+      "example": "NordRoast agreed to staggered shipments between May and July."
     },
     {
-      "term": "go live",
-      "meaning": "（システムやサービスが）本番稼働を開始する",
-      "category": "IT・デジタル",
-      "scene": "リリース",
-      "example": "The unified billing portal goes live on December 16."
+      "term": "shortfall",
+      "meaning": "不足額・目標未達分・供給不足",
+      "category": "ビジネス",
+      "scene": "財務・生産・貿易",
+      "example": "Frost-related volume shortfalls up to 15% carry zero penalty."
     }
   ],
   "questions": [
     {
-      "id": "d22_q1",
+      "id": "s2d22_q1",
       "part": "Part 3",
       "isAudio": true,
-      "prompt": "What will happen next Monday according to the speaker?",
+      "prompt": "Why does Mia say NordRoast's offer is better for the cooperative than Andes Horizon's?",
       "choices": [
-        "A) NorthStar clients will receive login activation emails.",
-        "B) Data validation will begin for finance records.",
-        "C) The dedicated migration hotline will close."
+        "A) NordRoast will repair AgriSat-7's cameras for free.",
+        "B) NordRoast offers cash upfront while tying final prices to verified market rates.",
+        "C) NordRoast guarantees a fixed price of $2.05 regardless of weather.",
+        "D) NordRoast operates its own container terminal in Santos."
       ],
-      "answerIndex": 0,
-      "explanation": "Starting next Monday, NorthStar clients will receive automated invitations と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "前払い現金を同等に提供しつつ、最終価格を検証済み市場レートに連動（pegged to）させる公正条件であるためBが正解です。"
     },
     {
-      "id": "d22_q2",
+      "id": "s2d22_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "All account executives were _______ on the revised pricing tiers prior to the annual client summit.",
+      "prompt": "Experienced procurement officers rarely _______ artificial twenty-four-hour deadlines during vendor price negotiations.",
       "choices": [
-        "A) briefed",
-        "B) incurred",
-        "C) surpassed",
-        "D) purged"
+        "A) stand down",
+        "B) tie out",
+        "C) clear out",
+        "D) fall for"
       ],
-      "answerIndex": 0,
-      "explanation": "年次顧客サミット前に新価格体系について説明を受けた（briefed）が正解です。"
+      "answerIndex": 3,
+      "explanation": "人為的な24時間期限の揺さぶりに引っかかる（fall for）ことは滅多にないためDが正解です。"
     },
     {
-      "id": "d22_q3",
+      "id": "s2d22_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "To ensure a smooth _______ to the new accounting software, weekend training workshops will be offered.",
+      "prompt": "To prevent port congestion, the terminal authority introduced _______ truck arrival windows throughout the business day.",
       "choices": [
-        "A) switchover",
-        "B) discrepancy",
-        "C) congestion",
-        "D) threshold"
+        "A) staggered",
+        "B) stranded",
+        "C) baffled",
+        "D) spotless"
       ],
       "answerIndex": 0,
-      "explanation": "新会計ソフトへのスムーズな切り替え（switchover）が文脈に適合します。"
+      "explanation": "段階的に時間をずらした到着枠（staggered truck arrival windows）を導入したためAが正解です。"
     },
     {
-      "id": "d22_q4",
+      "id": "s2d22_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Until when can NorthStar clients download their past invoices from the old system?",
+      "prompt": "According to NordRoast's letter, what happens if frost reduces the cooperative's deliverable harvest by 12%?",
       "choices": [
-        "A) For three months after December 13.",
-        "B) Only until December 9 at 17:00 GMT.",
-        "C) Until the end of January.",
-        "D) Past invoices will be deleted on December 16."
+        "A) The 30% upfront cash advance must be refunded immediately.",
+        "B) NordRoast will cancel the entire 60,000-bag commitment.",
+        "C) No financial penalty will be charged to the cooperative.",
+        "D) The quality differential will drop to zero."
       ],
-      "answerIndex": 0,
-      "explanation": "December 13 ... historical invoices remain downloadable for 90 days（90日間＝約3ヶ月）の言い換え A が正解です。"
+      "answerIndex": 2,
+      "explanation": "Item 3の 'zero penalty for verified frost-related volume shortfalls up to 15%'（15%までの不足は違約金ゼロ）に12%は収まるためCが正解です。"
     }
   ]
 }

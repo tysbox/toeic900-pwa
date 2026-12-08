@@ -1,170 +1,157 @@
 {
   "day": 33,
-  "level": 800,
-  "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
-  "partFocus": "Part 4・6（社内福利厚生・健康支援プログラム案内）",
-  "title": "Employee Wellness Stipend & Gym Membership Portal",
+  "level": 850,
+  "stageLabel": "Season 3 · 第7章 医療テック：新薬データと国際提携（Lv.850）",
+  "partFocus": "Ep.33 · Part 3・5・7（ウィーン第14治験施設の現場監査と温度異常の痕跡）",
+  "title": "Cold Storage in Vienna",
   "listening": {
-    "title": "HR Announcement: Annual Wellness Allowance Reminder",
-    "accent": "en-GB",
-    "summaryJa": "人事担当者が、社員向け年間ウェルネス補助金（500ポンド）の申請期限が年末に迫っていることを知らせ、対象となる利用項目と申請手順を説明する音声。",
-    "script": "Hello everyone, this is a friendly reminder from Human Resources that the deadline to use your annual five-hundred-pound wellness allowance is December 20. You can put this allowance toward gym memberships, fitness classes, ergonomic home-office chairs, or mindfulness apps. Please keep in mind that unused balances do not carry over into the new year. To claim your funds, simply upload your receipt to the Benefits Hub before the cutoff date, and the reimbursement will be added to your January payslip.",
+    "title": "Episode 33: Cold Storage in Vienna (Danube Clinical Center)",
+    "accent": "en-US",
+    "summaryJa": "MiaとPriyaがウィーンの第14施設へ緊急監査に入ると、2月18日以降に脱落した患者16名は全員「ある特定のロット番号の治験薬」を投与されていた。さらに冷凍庫の保管ログに不審な温度上昇（thawing）の痕跡が見つかる。",
+    "script": "Priya, look at the dispensing ledger here at Clinic 14—every single one of the sixteen patients who dropped out with dizziness received vials from Batch 409-V, which arrived via regional courier on February 17. Patients dosed from Batch 408 had zero complaints. Now check the pharmacy freezer log: the digital display reads minus eighty degrees Celsius, but when I pulled the secondary battery sensor tucked inside the storage tray, it recorded a four-hour warm-up to plus twelve degrees on February 17—right before delivery! Biologic proteins degrade rapidly when thawed and refrozen, triggering nausea and dizziness. Someone sabotaged Batch 409-V in transit to sink your Phase III numbers.",
     "phoneticNotes": [
       {
-        "phrase": "put this allowance toward",
-        "note": "put [資金] toward（〜に充てる・使用する）。"
+        "phrase": "look at the dispensing ledger",
+        "note": "dispensing（調剤・治験薬の払い出し）。"
       },
       {
-        "phrase": "keep in mind that",
-        "note": "「〜を心に留めておく・忘れないでおく」。keep-in-mind が連結します。"
+        "phrase": "zero complaints",
+        "note": "苦情・副作用の訴えゼロ。"
       },
       {
-        "phrase": "carry over into",
-        "note": "「（翌年・次回に）繰り越される」。carry-over-into が連結します。"
+        "phrase": "when thawed and refrozen",
+        "note": "thaw（解凍される・溶ける）。"
       },
       {
-        "phrase": "added to your January payslip",
-        "note": "payslip（給与明細書・英国ビジネス頻出語）。"
+        "phrase": "to sink your Phase III numbers",
+        "note": "sink（計画・数値・契約を台無しにする・沈める）。"
       }
     ]
   },
   "reading": {
-    "docType": "福利厚生案内メール（Lv.800 標準長）",
-    "title": "Year-End Reminder: Claim Your £500 Annual Wellness Stipend",
-    "text": "From: People & Benefits <benefits@thamesglobal.co.uk>\nTo: All Permanent UK Employees\nSubject: Use It or Lose It: £500 Wellness Stipend Deadline (Dec 20)\n\nDear Colleagues,\n\nWith the end of the calendar year approaching, please remember to submit any remaining receipts for your £500 Annual Wellness Stipend by Friday, December 20 at 17:00 GMT.\n\nEligible Expenses Include:\n- Health club, swimming pool, or yoga studio memberships\n- Home-office ergonomic equipment (standing desks, monitor risers, supportive chairs)\n- Accredited nutrition or stress-management subscriptions\n\nImportant Policy Note:\nAny unclaimed stipend balance will expire on December 20 and cannot be carried over into 2027. Claims approved by the deadline will be paid out alongside your January 28 salary transfer.",
+    "docType": "ウィーン治験施設監査報告書（Lv.850）",
+    "title": "Site 14 Quality Audit – Batch #409-V Thermal Excursion Finding",
+    "text": "URGENT CLINICAL QUALITY REPORT – CAMBIO AI THERAPEUTICS\nLocation: Danube Clinical Center (Site 14, Vienna) | Date: March 18\n\nAudit Discovery:\n1. Batch Correlation: 100% of the 16 patient withdrawals at Site 14 received biologic doses from Batch #409-V (delivered Feb 17 by third-party subcontractor 'Alpine ColdExpress'). None of the 29 other European sites received vials from this subcontractor.\n2. Concealed Thermal Excursion: While the outer shipping container's primary LCD logger displayed a flat -80°C reading, an independent passive micro-sensor inside the foam tray logged a 4-hour thermal excursion peaking at +12.4°C during a customs layover outside Munich.\n\nRegulatory Consequence:\nUnder EMA Good Clinical Practice (GCP) guidelines, documented transit-compromised lots may be quarantined and excluded from per-protocol efficacy analysis without invalidating the remaining 29 trial sites.",
     "model3Points": {
-      "p1": "年間500ポンドのウェルネス補助金（ジム・在宅勤務用人間工学機器など対象）の申請期限（12月20日17時）の再周知。",
-      "p2": "12月20日までにBenefits Hubへ領収書をアップロードして申請すること。",
-      "p3": "未使用残高は2027年へ繰り越し不可（失効）。承認分は1月28日の給与振込と合算して支給される。"
+      "p1": "ウィーン第14施設での脱落者16名全員が、2月17日に配送業者Alpine ColdExpressが運んだロット#409-Vを投与されていたことが判明。",
+      "p2": "外箱のLCD温度計は-80℃のまま偽装されていたが、内部の予備センサーがミュンヘン近郊の経由地で4時間の+12.4℃温度逸脱（解凍・再凍結）を記録していた。",
+      "p3": "欧州医薬品庁（EMA）のGCP規定により、輸送中の劣化が証明されたロットは治験全体の無効化を招かず解析対象から正当に除外できる。"
     }
   },
   "vocab": [
     {
-      "term": "carry over",
-      "meaning": "（残高・有給・予算を翌期に）繰り越す",
-      "category": "ビジネス",
-      "scene": "福利厚生・経理",
-      "example": "Unused wellness balances do not carry over into next year."
-    },
-    {
-      "term": "put toward",
-      "meaning": "（資金・補助金を〜の支払いに）充てる",
-      "category": "ビジネス",
-      "scene": "予算・福利厚生",
-      "example": "Staff can put the stipend toward ergonomic home-office chairs."
-    },
-    {
-      "term": "keep in mind",
-      "meaning": "留意する・忘れないでおく",
+      "term": "sink",
+      "meaning": "（計画・交渉・数値を）台無しにする・頓挫させる",
       "category": "日常会話",
-      "scene": "注意喚起",
-      "example": "Please keep in mind that the portal closes at 5:00 p.m."
+      "scene": "ビジネス・危機",
+      "example": "Sabotaging Batch 409-V was meant to sink the Phase III readout."
     },
     {
-      "term": "stipend",
-      "meaning": "定期支給金・補助金・手当",
+      "term": "thermal excursion",
+      "meaning": "（冷蔵・冷凍輸送中の）許容範囲外への温度逸脱",
       "category": "ビジネス",
-      "scene": "人事・福利厚生",
-      "example": "Employees receive an annual £500 wellness stipend."
+      "scene": "医療物流・コールドチェーン",
+      "example": "Passive micro-sensors logged a four-hour thermal excursion."
     },
     {
-      "term": "payslip",
-      "meaning": "給与明細書（米国では pay stub）",
+      "term": "thaw",
+      "meaning": "解凍する・溶ける（交渉の雪解けの意味も）",
       "category": "ビジネス",
-      "scene": "人事・給与",
-      "example": "Approved claims appear on your January payslip."
+      "scene": "物流・外交",
+      "example": "Biologic proteins degrade quickly if thawed and refrozen."
     },
     {
-      "term": "accredited",
-      "meaning": "公認された・認定を受けた",
+      "term": "quarantine",
+      "meaning": "（不良ロットや感染源を）隔離する・使用停止措置にする",
       "category": "ビジネス",
-      "scene": "教育・資格",
-      "example": "Only accredited nutrition programs qualify for reimbursement."
+      "scene": "品質管理・医療",
+      "example": "Quality assurance quarantined all remaining vials from Batch 409-V."
     },
     {
-      "term": "expire",
-      "meaning": "有効期限が切れる・失効する",
+      "term": "dispense",
+      "meaning": "（薬を）調剤して交付する・払い出す",
       "category": "ビジネス",
-      "scene": "契約・クーポン",
-      "example": "Unclaimed balances automatically expire on December 20."
+      "scene": "医療・薬局",
+      "example": "The pharmacy ledger tracked every vial dispensed to patients."
     },
     {
-      "term": "permanent",
-      "meaning": "正社員の・恒久的な",
+      "term": "layover",
+      "meaning": "（輸送・フライトの）経由地での一時滞在・待機時間",
       "category": "ビジネス",
-      "scene": "雇用形態",
-      "example": "The benefit is open to all permanent UK employees."
+      "scene": "航空・物流",
+      "example": "The temperature spike occurred during a four-hour layover."
     },
     {
-      "term": "alongside",
-      "meaning": "〜と一緒に・〜と並んで",
+      "term": "efficacy",
+      "meaning": "（医薬品・施策の）有効性・効能",
       "category": "ビジネス",
-      "scene": "スケジュール・支給",
-      "example": "Reimbursements are paid alongside your regular salary."
+      "scene": "製薬・評価",
+      "example": "Excluding spoiled vials preserved per-protocol efficacy data."
     },
     {
-      "term": "allowance",
-      "meaning": "手当・支給枠・許容量",
+      "term": "vial",
+      "meaning": "（注射薬などの）小型ガラス瓶・バイアル",
       "category": "ビジネス",
-      "scene": "経費・福利厚生",
-      "example": "Check your remaining travel allowance in the HR portal."
+      "scene": "医療・製薬",
+      "example": "Each cryo-box holds sixty numbered glass vials."
     }
   ],
   "questions": [
     {
-      "id": "d33_q1",
-      "part": "Part 4",
+      "id": "s3d33_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "What happens to wellness funds that are not used by December 20?",
+      "prompt": "How did Mia prove that Batch 409-V had warmed up during transit?",
       "choices": [
-        "A) They expire and cannot be used next year.",
-        "B) They are automatically donated to charity.",
-        "C) They are converted into extra vacation days."
+        "A) The outer container's digital screen flashed a red warning.",
+        "B) A hidden secondary battery sensor inside the tray recorded +12°C.",
+        "C) The courier driver confessed to turning off the truck freezer.",
+        "D) Patients from Batch 408 reported identical symptoms."
       ],
-      "answerIndex": 0,
-      "explanation": "unused balances do not carry over into the new year と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "外箱のLCDは-80℃のままだったが、トレイ内部の予備バッテリーセンサーが+12℃への4時間上昇を記録していたためBが正解です。"
     },
     {
-      "id": "d33_q2",
+      "id": "s3d33_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Up to five days of unused annual leave may _______ into the first quarter of the following year.",
+      "prompt": "Last-minute tax disputes threatened to _______ the cross-border joint venture just days before signing.",
       "choices": [
-        "A) carry over",
-        "B) break down",
-        "C) give in",
-        "D) turn off"
+        "A) forge",
+        "B) splice",
+        "C) sink",
+        "D) unveil"
       ],
-      "answerIndex": 0,
-      "explanation": "未使用の有給休暇を翌年第1四半期へ繰り越す（carry over）が正解です。"
+      "answerIndex": 2,
+      "explanation": "直前の税務紛争が合弁事業を台無しにしかけた（threatened to sink）ためCが正解です。"
     },
     {
-      "id": "d33_q3",
+      "id": "s3d33_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Corporate training grants may only be used for _______ courses approved by the Human Resources department.",
+      "prompt": "To guarantee vaccine _______, regional distributors monitor refrigerated trucks continuously from factory gate to clinic.",
       "choices": [
-        "A) accredited",
-        "B) hesitant",
-        "C) fragile",
-        "D) vacant"
+        "A) efficacy",
+        "B) leniency",
+        "C) forfeiture",
+        "D) vacancy"
       ],
       "answerIndex": 0,
-      "explanation": "人事部承認の認定コース（accredited courses）が文脈に適合します。"
+      "explanation": "ワクチンの有効性・効能（efficacy）を保証するため継続監視するためAが正解です。"
     },
     {
-      "id": "d33_q4",
+      "id": "s3d33_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "When will employees receive reimbursement for claims submitted by December 20?",
+      "prompt": "According to EMA Good Clinical Practice guidelines cited in the report, what can CamBio AI do with Batch #409-V?",
       "choices": [
-        "A) Late January.",
-        "B) December 20 at 17:00 GMT.",
-        "C) Early March.",
-        "D) Immediately upon uploading a receipt."
+        "A) Restart the entire three-year trial across all 30 hospitals.",
+        "B) Re-freeze the vials and redistribute them to Munich clinics.",
+        "C) Exclude the transit-damaged lot from efficacy analysis while keeping the other 29 sites valid.",
+        "D) Pay a penalty to Alpine ColdExpress for customs delays."
       ],
-      "answerIndex": 0,
-      "explanation": "paid out alongside your January 28 salary transfer（1月28日＝1月下旬）の言い換え A が正解です。"
+      "answerIndex": 2,
+      "explanation": "Regulatory Consequenceの 'quarantined and excluded from per-protocol efficacy analysis without invalidating the remaining 29 trial sites' と一致するCが正解です。"
     }
   ]
 }

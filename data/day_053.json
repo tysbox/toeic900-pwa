@@ -1,170 +1,157 @@
 {
   "day": 53,
   "level": 900,
-  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-  "partFocus": "Part 3・4（意図問題・事業継続計画BCPと災害復旧訓練）",
-  "title": "Disaster Recovery (DR) Failover Drill & RTO/RPO Targets",
+  "stageLabel": "Season 4 · 第11章 メディア＆AI：配信独占権と著作権（Lv.900）",
+  "partFocus": "Ep.53 · Part 3・5・7（生中継の意図的遅延操作とライブ賭博市場の不正利益）",
+  "title": "The Latency Edge",
   "listening": {
-    "title": "Infrastructure Briefing: Annual Multi-Region Failover Test",
-    "accent": "en-GB",
-    "summaryJa": "インフラ基盤部長が、今週末に実施する大規模災害復旧訓練（DRドリル）において、ロンドン主データセンターの切断を模擬し、フランクフルト副拠点へ15分以内に切り替える目標（RTO）を説明する高速音声。",
-    "script": "Good afternoon, engineering leads. This Sunday at 2:00 a.m. GMT, we will conduct our annual disaster-recovery failover drill. During the exercise, we will simulate a complete network isolation of our primary London data center and reroute all live European traffic to our Frankfurt warm-standby facility. Our contractual Recovery Time Objective for enterprise clients is fifteen minutes, with zero data loss. Last year's drill took eighteen minutes due to a DNS propagation bottleneck, which we've since automated. Every team lead must be on the bridge call by one-forty-five sharp.",
+    "title": "Episode 53: The Latency Edge (Geneva Technical Discovery)",
+    "accent": "en-US",
+    "summaryJa": "Kenがプラハ開発元から入手したVoxGlobal AIのソースコード仕様書を解析すると、さらに恐ろしい裏機能が発覚。AI翻訳処理の名目で一般視聴者の生中継映像を意図的に6秒遅らせ、その6秒間の「未来の試合結果」をスポーツ賭博市場で悪用する『コートサイディング』の仕組みが組み込まれていた。",
+    "script": "Mia, stop everything—copyright theft wasn't even Evelyn's biggest endgame in Package B! When I inspected the streaming architecture specs VocalForge handed over, I found a hidden buffer module built into Apex's global distribution network. Under the pretext of 'AI audio-sync smoothing,' the platform introduces an intentional six-second delay on all public live streams—while routing an unbuffered, ultra-low-latency raw video feed to a private server cluster in Gibraltar. Do you know what a six-second head start on live goals, tennis serves, and track finishes is worth on global in-play sports betting exchanges? It's industrial-scale 'courtsiding'—guaranteed risk-free arbitrage across billions of dollars in live wagers!",
     "phoneticNotes": [
       {
-        "phrase": "warm-standby facility",
-        "note": "ウォームスタンバイ（常に最小限稼働しており短時間で本番切替できる待機系拠点）。"
+        "phrase": "wasn't even Evelyn's biggest endgame",
+        "note": "endgame（最終目的・真の狙い・終盤戦）。"
       },
       {
-        "phrase": "Recovery Time Objective",
-        "note": "RTO（目標復旧時間＝システム停止から復旧までの許容時間）。"
+        "phrase": "Under the pretext of",
+        "note": "under the pretext of（〜という口実・名目の下で）。"
       },
       {
-        "phrase": "DNS propagation bottleneck",
-        "note": "DNS情報の浸透・反映遅延によるボトルネック。"
+        "phrase": "a six-second head start on",
+        "note": "head start（他者より有利な先行スタート・時間的優位）。"
       },
       {
-        "phrase": "on the bridge call by one-forty-five sharp",
-        "note": "bridge call（緊急対応用の電話・音声会議ブリッジ）。sharp（きっかりに）。"
+        "phrase": "guaranteed risk-free arbitrage",
+        "note": "arbitrage（裁定取引・価格差や時間差を利用した無リスク利ざや稼ぎ）。"
       }
     ]
   },
   "reading": {
-    "docType": "複数文書形式（DR訓練計画書＋SLA復旧基準表：Lv.900）",
-    "title": "Sunday Disaster Recovery Exercise #DR-2027 & Enterprise SLA Targets",
-    "text": "[Document 1: Infrastructure Operations Notice – Sunday DR Drill]\nWindow: Sunday, January 24 (02:00–05:00 GMT)\nDrill Scope: Simulated loss of Primary London Availability Zone (UK-LON-1); automated failover to Frankfurt Secondary Zone (EU-FRA-2).\nTarget Metrics for Sunday's Exercise:\n- DNS & Load-Balancer Cutover: < 4 minutes\n- Database Read/Write Promotion (EU-FRA-2): < 8 minutes\n- Total End-to-End Service Restoration: < 12 minutes\nNote: Live client transactions will pause briefly during database promotion; automated retry queues will prevent transaction drops.\n\n[Document 2: Enterprise SLA Schedule C – Business Continuity]\n- Tier-1 Financial & Healthcare Clients: Maximum Recovery Time Objective (RTO) = 15 minutes; Recovery Point Objective (RPO) = 0 minutes (zero data loss).\n- Tier-2 Standard Commercial Clients: Maximum RTO = 60 minutes; RPO = 5 minutes.",
+    "docType": "配信遅延モジュール解析書＋国際スポーツ賭博監視機構アラート（複数文書・Lv.900）",
+    "title": "Hidden Buffer Spec #VG-BUF6 & Sports Betting Integrity Alert",
+    "text": "[Document 1: Forensic Code Review – VoxGlobal Distribution Gateway]\nModule Name: 'SyncSmooth_Delay_v3' (Default Public Stream Buffer = 6,200 ms)\nUndisclosed Parallel Branch: 'Direct_Raw_Tap' bypasses AI dubbing and transmits raw stadium camera feeds (< 180 ms latency) exclusively to IP Range 185.x.x.x (Gibraltar Gaming & Financial Hub).\nResulting Time Advantage: 6.02 seconds ahead of public broadcast and official sportsbook data feeds.\n\n[Document 2: International Betting Integrity Association (IBIA) – Advisory]\n'Courtsiding'—exploiting ultra-low-latency stadium feeds to place in-play wagers before bookmakers update odds—is strictly prohibited under Federation Media Integrity Rule 24. Any broadcast bidder embedding undisclosed latency asymmetry faces permanent global disqualification from all Federation tenders.",
     "model3Points": {
-      "p1": "1月24日（日）02:00〜05:00 GMTに実施されるロンドン主拠点からフランクフルト副拠点への災害復旧（DR）切替訓練の計画書とSLA基準。",
-      "p2": "各チームリードは01:45 GMTきっかりに緊急ブリッジ会議へ参加し、合計12分以内でのエンドツーエンド復旧を検証すること。",
-      "p3": "Tier-1顧客の契約上の許容復旧時間（RTO）は15分・データ損失ゼロ（RPO 0分）であり、今回の目標値（12分未満）は全顧客基準を満たす。"
+      "p1": "VoxGlobal AIの真の狙い（endgame）は広告枠だけでなく、「AI音声同期」を口実（pretext）に一般配信を6.2秒遅らせ、ジブラルタルの私設サーバーへ0.18秒の超低遅延生映像を横流しする仕組みだった。",
+      "p2": "約6秒間の先行優位（head start）をライブスポーツ賭博市場（in-play betting）で使えば、試合結果が確定した後に賭ける無リスクの裁定取引（courtsiding）が可能になる。",
+      "p3": "国際連盟メディア公正規約第24条により、未開示の遅延格差（latency asymmetry）を組み込んだ入札者は全大会入札から永久追放（permanent disqualification）される。"
     }
   },
   "vocab": [
     {
-      "term": "bridge call",
-      "meaning": "（障害対応などの）緊急合同電話会議・音声ブリッジ",
-      "category": "IT・デジタル",
-      "scene": "インシデント対応",
-      "example": "All engineering leads must join the bridge call at 01:45 sharp."
-    },
-    {
-      "term": "sharp",
-      "meaning": "（時刻の後ろに置いて）きっかりに・時間通りに",
-      "category": "日常会話",
-      "scene": "時間厳守",
-      "example": "The failover simulation begins at two o'clock sharp."
-    },
-    {
-      "term": "warm standby",
-      "meaning": "ウォームスタンバイ（待機系システムを常時準稼働させておく冗長構成）",
-      "category": "IT・デジタル",
-      "scene": "災害復旧・BCP",
-      "example": "Frankfurt operates as our warm-standby data center."
-    },
-    {
-      "term": "propagation",
-      "meaning": "（ネットワーク設定や情報の）伝播・浸透・反映",
-      "category": "IT・デジタル",
-      "scene": "DNS・インフラ",
-      "example": "Automated scripts eliminated DNS propagation delays."
-    },
-    {
-      "term": "simulate",
-      "meaning": "模擬実験する・シミュレーションする",
-      "category": "IT・デジタル",
-      "scene": "訓練・テスト",
-      "example": "The drill will simulate a complete power loss in London."
-    },
-    {
-      "term": "reroute",
-      "meaning": "（通信トラフィックや輸送の）ルートを変更する",
-      "category": "IT・デジタル",
-      "scene": "ネットワーク・物流",
-      "example": "Live traffic will automatically reroute to Frankfurt."
-    },
-    {
-      "term": "availability zone",
-      "meaning": "アベイラビリティゾーン（クラウド基盤の独立したデータセンター区画）",
-      "category": "IT・デジタル",
-      "scene": "クラウド設計",
-      "example": "Traffic shifts between UK-LON-1 and EU-FRA-2 zones."
-    },
-    {
-      "term": "business continuity",
-      "meaning": "事業継続性（BCP＝事業継続計画）",
+      "term": "under the pretext of",
+      "meaning": "〜という口実・名目の下で",
       "category": "ビジネス",
-      "scene": "危機管理・監査",
-      "example": "Schedule C defines our business continuity commitments."
+      "scene": "監査・法務・外交",
+      "example": "The gateway delayed public streams under the pretext of audio sync."
     },
     {
-      "term": "promotion",
-      "meaning": "（待機系データベースの主系への）昇格（昇進・販促の意味も）",
-      "category": "IT・デジタル",
-      "scene": "データベース運用",
-      "example": "Database promotion completes in under eight minutes."
+      "term": "head start",
+      "meaning": "先行スタート・時間的優位",
+      "category": "ビジネス",
+      "scene": "競争・市場戦略",
+      "example": "A six-second head start lets bettors beat sportsbook odds."
     },
     {
-      "term": "end-to-end",
-      "meaning": "端から端までの・全体を通した",
+      "term": "endgame",
+      "meaning": "最終目的・真の狙い・終盤の決着",
+      "category": "ビジネス",
+      "scene": "経営戦略・交渉",
+      "example": "In-play betting arbitrage was Evelyn's true endgame."
+    },
+    {
+      "term": "arbitrage",
+      "meaning": "裁定取引・アービトラージ（時間差や市場間価格差で利益を得ること）",
+      "category": "ビジネス",
+      "scene": "金融・市場",
+      "example": "Ultra-low-latency feeds enable risk-free market arbitrage."
+    },
+    {
+      "term": "asymmetry",
+      "meaning": "非対称性・格差（information asymmetry＝情報の非対称性）",
+      "category": "ビジネス",
+      "scene": "経済学・規制",
+      "example": "Undisclosed latency asymmetry violates Federation Rule 24."
+    },
+    {
+      "term": "disqualification",
+      "meaning": "失格・資格剥奪・入札除外",
+      "category": "ビジネス",
+      "scene": "スポーツ・公的入札",
+      "example": "Embedding secret feeds triggers permanent tender disqualification."
+    },
+    {
+      "term": "buffer",
+      "meaning": "緩衝記憶装置・バッファ（意図的な遅延や予備枠）",
       "category": "IT・デジタル",
-      "scene": "システム・業務工程",
-      "example": "End-to-end service restoration is targeted under 12 minutes."
+      "scene": "配信・プロジェクト管理",
+      "example": "The module added a hidden six-second video buffer."
+    },
+    {
+      "term": "wager",
+      "meaning": "賭け・賭け金（動詞：賭ける）",
+      "category": "ビジネス",
+      "scene": "ゲーミング規制・金融",
+      "example": "Global in-play sports wagers reach billions during major Games."
     }
   ],
   "questions": [
     {
-      "id": "d53_q1",
-      "part": "Part 4",
+      "id": "s4d53_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "What does the speaker imply about last year's disaster-recovery drill?",
+      "prompt": "Why did Apex Civic Media build a hidden six-second delay into its public streaming platform?",
       "choices": [
-        "A) It took three minutes longer than the contractual target.",
-        "B) It caused permanent data loss for European clients.",
-        "C) It had to be canceled due to a DNS outage."
+        "A) To give private servers in Gibraltar a 6-second advantage on live sports betting.",
+        "B) Because forty-language AI translation physically requires six seconds to process.",
+        "C) To prevent BBC and NHK from detecting electronic watermarks.",
+        "D) To reduce GPU cloud electricity bills in Luxembourg."
       ],
       "answerIndex": 0,
-      "explanation": "契約目標（RTO）が15分であるのに対し、昨年の訓練は18分かかった（18 - 15 = 3分超過）ことを読み取る900点問題です。"
+      "explanation": "AI音声同期を口実に一般配信を6秒遅らせ、ジブラルタルへ超低遅延映像を送ってライブスポーツ賭博で6秒先の有利な賭け（courtsiding/arbitrage）を行うためAが正解です。"
     },
     {
-      "id": "d53_q2",
+      "id": "s4d53_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Because the executive board meeting begins at 9:00 a.m. _______, all department directors are advised to arrive ten minutes early.",
+      "prompt": "_______ conducting a routine fire inspection, an unauthorized contractor entered the server room and photographed wiring diagrams.",
       "choices": [
-        "A) sharp",
-        "B) retroactive",
-        "C) tentative",
-        "D) adjacent"
+        "A) In light of",
+        "B) Pursuant to",
+        "C) Under the pretext of",
+        "D) Regardless of"
       ],
-      "answerIndex": 0,
-      "explanation": "午前9時きっかり（9:00 a.m. sharp）に始まるという定番表現です。"
+      "answerIndex": 2,
+      "explanation": "定期消防点検という口実の下で（Under the pretext of）サーバールームへ侵入したためCが正解です。"
     },
     {
-      "id": "d53_q3",
+      "id": "s4d53_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "During severe winter storms in northern Germany, cargo flights are routinely _______ to Frankfurt Airport.",
+      "prompt": "Strict disclosure rules are designed to eliminate information _______ between corporate insiders and retail shareholders.",
       "choices": [
-        "A) rerouted",
-        "B) waived",
-        "C) compiled",
-        "D) entitled"
+        "A) asymmetry",
+        "B) cadence",
+        "C) replenishment",
+        "D) monetization"
       ],
       "answerIndex": 0,
-      "explanation": "貨物便がフランクフルト空港へルート変更される（rerouted）が文脈に適合します。"
+      "explanation": "インサイダーと個人株主の間の情報の非対称性（information asymmetry）を解消するためAが正解です。"
     },
     {
-      "id": "d53_q4",
+      "id": "s4d53_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Cross-referencing both documents, will Sunday's target restoration time satisfy Tier-1 enterprise SLA requirements?",
+      "prompt": "Cross-referencing both documents, what penalty does Apex Civic Media face under Federation Media Integrity Rule 24?",
       "choices": [
-        "A) Yes, because 12 minutes is within the 15-minute maximum limit.",
-        "B) No, because Tier-1 clients require restoration in under 8 minutes.",
-        "C) No, because live transactions will pause briefly.",
-        "D) Yes, because Tier-1 clients allow up to 60 minutes of downtime."
+        "A) A temporary 6-second broadcast delay during opening ceremonies.",
+        "B) A 12% surcharge on Package B's reserve price.",
+        "C) Mandatory relocation of its servers from Gibraltar to Prague.",
+        "D) Permanent disqualification from all International Games Federation tenders."
       ],
-      "answerIndex": 0,
-      "explanation": "文書1の目標合計時間（12分未満）と文書2のTier-1上限（RTO 15分）を照合する A が正解です。"
+      "answerIndex": 3,
+      "explanation": "Document 2末尾の 'faces permanent global disqualification from all Federation tenders' と一致するDが正解です。"
     }
   ]
 }

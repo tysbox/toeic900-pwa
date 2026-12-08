@@ -1,170 +1,157 @@
 {
   "day": 20,
-  "level": 850,
-  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-  "partFocus": "Part 4・6（顧客アンケート分析・製品改善ロードマップ）",
-  "title": "Customer Feedback Synthesis & Product Roadmap",
+  "level": 800,
+  "stageLabel": "Season 2 · 第4章 宇宙ビジネス：衛星衝突回避と保険（Lv.800）",
+  "partFocus": "Ep.20 · Part 3・5・7（第4章完結：情報空白の72時間とブラジルへの緊急出張）",
+  "title": "Flying Blind",
   "listening": {
-    "title": "Product Strategy Briefing: Acting on Q4 Survey Results",
-    "accent": "en-US",
-    "summaryJa": "プロダクトマネージャーが、顧客アンケートの分析結果に基づき、要望が最も多かった「一括CSV出力機能」を優先開発し、利用率の低い旧機能を廃止する方針を語る音声。",
-    "script": "Good afternoon, everyone. We just finished analyzing over twelve hundred responses from our annual customer satisfaction survey. Overall retention intent remains high, but one clear theme stood out across enterprise accounts: users want faster bulk-export tools for quarterly reporting. Several clients pointed out that exporting large datasets currently takes too many manual steps. Based on that feedback, we're moving bulk CSV export to the top of our Q1 engineering roadmap. At the same time, we're going to sunset our legacy PDF widget, which fewer than two percent of users still rely on.",
+    "title": "Episode 20: Flying Blind (Heathrow Departure Lounge)",
+    "accent": "en-GB",
+    "summaryJa": "衝突は防いだが、AgriSat-7の公開データ復旧まで72時間の情報空白が生じる。その間にAndes Horizonはサンパウロで独占データを使い、不作の実態を知らない農園協同組合から安値で買い叩くか先物を操縦しようとしている。Miaはブラジルへ飛ぶ。",
+    "script": "Mia, I just got off the phone with our agricultural commodities desk in London. Because AgriSat-7's public imaging feed is offline for seventy-two hours, global coffee traders are effectively flying blind ahead of Friday's Brazilian crop report. Rumors are swirling that frost hit Minas Gerais hard last week, yet nobody has verified satellite confirmation—except Andes Horizon Commodities, who stole fourteen gigabytes of raw infrared scans from Svalbard. Even more concerning, their parent holding company shares the same Cayman address as Meridian Horizon Fund from last month. You need to get down to São Paulo and warn the growers' cooperative before they lock in below-market forward contracts.",
     "phoneticNotes": [
       {
-        "phrase": "stood out across",
-        "note": "stand out（際立つ・目立つ）。stood-out-across が連結します。"
+        "phrase": "effectively flying blind ahead of",
+        "note": "fly blind（計器やデータなしで暗中模索・手探りで判断する）。"
       },
       {
-        "phrase": "pointed out that",
-        "note": "「〜と指摘した」。pointed-out の t がフラップTになります。"
+        "phrase": "Rumors are swirling that",
+        "note": "swirl（噂や憶測が渦巻く）。"
       },
       {
-        "phrase": "sunset our legacy PDF widget",
-        "note": "sunset（動詞：製品や機能を段階的に終了・廃止する、IT業界頻出語）。"
+        "phrase": "get down to São Paulo",
+        "note": "get down to（現地へ急行する・本題に入る）。"
       },
       {
-        "phrase": "rely on",
-        "note": "rely-on が滑らかに連結します。"
+        "phrase": "lock in below-market forward contracts",
+        "note": "forward contract（先渡契約＝将来の受渡価格を今固定する契約）。"
       }
     ]
   },
   "reading": {
-    "docType": "製品ロードマップ更新メモ（Lv.850 中長文）",
-    "title": "Q1 Product Roadmap Priorities & Feature Deprecation Notice",
-    "text": "To: Product, Engineering & Customer Success Teams\nFrom: Elena Rostova, Director of Product Management\nSubject: Q1 Roadmap Adjustments Following Annual Customer Survey\n\nThank you to everyone who helped gather responses for our annual user survey. After reviewing 1,240 submissions, we have reprioritized our Q1 development sprint to address top customer pain points:\n\n1. High-Speed Bulk CSV Export (New Priority #1):\nOver 64% of enterprise respondents flagged multi-step data exporting as their primary reporting bottleneck. Engineering will deliver one-click bulk CSV export by February 15.\n\n2. Sunsetting the Legacy PDF Summary Widget:\nUsage telemetry confirms that only 1.8% of active accounts utilized the legacy PDF widget over the past six months. To free up engineering bandwidth, this feature will be deprecated on January 31. Customer Success will reach out to affected accounts with a simple migration guide.",
+    "docType": "商品市場ブリーフィング＋協同組合への連絡状（複数文書・第4章完結）",
+    "title": "ICE Arabica Coffee Market Brief & Contact Intro: Sofia Mendes",
+    "text": "[Document 1: London Soft Commodities Briefing – March 11]\nArabica coffee futures traded nervously in London and New York today after AgriSat-7's 72-hour data outage delayed independent yield verification for Brazil's Minas Gerais highlands—which supply over 30% of global Arabica beans. Without satellite moisture and frost maps, buyers and local exporters are relying on conflicting ground rumors.\n\n[Document 2: Introduction Email – Lloyd's Agricultural Risk Desk]\nTo: Mia Vance\nSubject: Ground Contact in Minas Gerais – Sofia Mendes\n\nMia, I have looped in Sofia Mendes, Commercial Director of Cooperativa Sul de Minas, representing 420 family coffee farms. She tells me a trading house called Andes Horizon arrived in Varginha this morning offering 'emergency fixed-price buyouts' at yesterday's pre-frost price—valid for 24 hours only. Meet her at the cooperative warehouse tomorrow at 09:00 local time.",
     "model3Points": {
-      "p1": "年次顧客アンケート（1,240件）の結果を受けたQ1開発優先順位の変更（一括CSV出力の最優先化と旧PDF機能の廃止）。",
-      "p2": "2月15日までにワンクリック一括CSV出力をリリースし、1月31日に廃止される旧PDFウィジェット利用者へ移行案内を送ること。",
-      "p3": "旧PDFウィジェットの利用率は過去6ヶ月でわずか1.8%であり、開発リソースを解放するために廃止を決定した。"
+      "p1": "AgriSat-7の72時間データ停止により世界のコーヒー市場が情報空白（flying blind）に陥る中、Andes HorizonはSeason 1のMeridian Horizonと同一ケイマン住所の関連会社だった。",
+      "p2": "Andes Horizonはすでにブラジル現地（バルジーニャ）へ乗り込み、420軒の農園協同組合に「24時間限定・霜害前価格での一括買い取り」を迫っている。",
+      "p3": "Miaは協同組合の商業責任者Sofia Mendesと合流し、農園が安値で買い叩かれるのを阻止するためブラジルへ飛ぶ（第5章へ続く）。"
     }
   },
   "vocab": [
     {
-      "term": "stand out",
-      "meaning": "際立つ・目立つ・顕著である",
+      "term": "fly blind",
+      "meaning": "情報・データなしで手探り（暗中模索）で判断する",
       "category": "ビジネス",
-      "scene": "分析・評価",
-      "example": "One clear request stood out across all enterprise accounts."
+      "scene": "市場分析・経営",
+      "example": "Without satellite maps, commodity traders are flying blind."
     },
     {
-      "term": "point out",
-      "meaning": "指摘する・注意を向ける",
-      "category": "会議・交渉",
-      "scene": "議論・報告",
-      "example": "Clients pointed out that exporting large files takes too long."
+      "term": "swirl",
+      "meaning": "（噂・憶測・議論が）渦巻く",
+      "category": "日常会話",
+      "scene": "報道・市場",
+      "example": "Rumors are swirling about severe frost damage in Minas Gerais."
     },
     {
-      "term": "sunset",
-      "meaning": "（製品・サービス・機能を）段階的に終了・廃止する",
-      "category": "IT・デジタル",
-      "scene": "製品ライフサイクル",
-      "example": "We plan to sunset the legacy PDF widget on January 31."
-    },
-    {
-      "term": "free up",
-      "meaning": "（時間・資金・人員を）解放する・空ける",
+      "term": "forward contract",
+      "meaning": "先渡契約（将来の取引価格・数量を現時点で確定する契約）",
       "category": "ビジネス",
-      "scene": "リソース配分",
-      "example": "Retiring old tools frees up engineering bandwidth."
+      "scene": "商社・商品取引",
+      "example": "Exporters often hedge prices using six-month forward contracts."
     },
     {
-      "term": "deprecate",
-      "meaning": "（機能や仕様を）非推奨にする・廃止予定とする",
-      "category": "IT・デジタル",
-      "scene": "ソフトウェア更新",
-      "example": "The outdated reporting module will be deprecated next month."
-    },
-    {
-      "term": "bulk",
-      "meaning": "大量の・一括の",
-      "category": "IT・デジタル",
-      "scene": "データ処理・発注",
-      "example": "Users requested a one-click bulk CSV export feature."
-    },
-    {
-      "term": "pain point",
-      "meaning": "（顧客や現場が抱える）悩みの種・課題",
+      "term": "below-market",
+      "meaning": "市場相場を下回る・実勢より安い",
       "category": "ビジネス",
-      "scene": "顧客分析・営業",
-      "example": "The Q1 roadmap directly addresses top customer pain points."
+      "scene": "価格交渉・不動産",
+      "example": "The trading house pushed below-market buyout offers."
     },
     {
-      "term": "telemetry",
-      "meaning": "（利用状況や機器データの）遠隔自動計測データ",
-      "category": "IT・デジタル",
-      "scene": "製品分析",
-      "example": "Usage telemetry showed very low adoption of the old widget."
-    },
-    {
-      "term": "respondent",
-      "meaning": "（アンケート・調査の）回答者",
+      "term": "soft commodities",
+      "meaning": "ソフトコモディティ（コーヒー・砂糖・カカオ等の農産物商品）",
       "category": "ビジネス",
-      "scene": "市場調査",
-      "example": "Over 64% of survey respondents requested faster exports."
+      "scene": "商社・金融市場",
+      "example": "London's soft commodities desk tracks global coffee yields."
     },
     {
-      "term": "reprioritize",
-      "meaning": "優先順位を見直す・再設定する",
+      "term": "cooperative",
+      "meaning": "協同組合（農業協同組合など）",
       "category": "ビジネス",
-      "scene": "プロジェクト管理",
-      "example": "We reprioritized our Q1 sprint based on client feedback."
+      "scene": "農業・貿易",
+      "example": "Sofia leads a coffee cooperative representing 420 farms."
+    },
+    {
+      "term": "conflicting",
+      "meaning": "相反する・食い違った",
+      "category": "ビジネス",
+      "scene": "情報・証言",
+      "example": "Traders are confused by conflicting weather reports on the ground."
+    },
+    {
+      "term": "buyout",
+      "meaning": "一括買い取り・買収",
+      "category": "ビジネス",
+      "scene": "商社・M&A",
+      "example": "Andes Horizon offered an urgent 24-hour harvest buyout."
     }
   ],
   "questions": [
     {
-      "id": "d20_q1",
-      "part": "Part 4",
+      "id": "s2d20_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "What feature will the engineering team prioritize in Q1?",
+      "prompt": "Why does the speaker tell Mia to fly to Brazil immediately?",
       "choices": [
-        "A) A faster bulk data-export tool.",
-        "B) An upgraded PDF summary widget.",
-        "C) An automated customer survey form."
+        "A) To repair a broken satellite dish in São Paulo.",
+        "B) To purchase coffee futures on behalf of Thames Global.",
+        "C) To alert a coffee growers' group before they sign unfair contracts.",
+        "D) To investigate an earthquake near the Meridian Strait."
       ],
-      "answerIndex": 0,
-      "explanation": "moving bulk CSV export to the top of our Q1 engineering roadmap と一致する A が正解です。"
+      "answerIndex": 2,
+      "explanation": "農園協同組合が相場より安い先渡契約を結んでしまう前に警告する（warn the growers' cooperative before they lock in below-market forward contracts）ためCが正解です。"
     },
     {
-      "id": "d20_q2",
+      "id": "s2d20_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Among the twenty candidates interviewed, Ms. Alvarez _______ for her extensive experience in international logistics.",
+      "prompt": "Without accurate quarterly inventory figures, retail buyers were effectively _______ when placing autumn orders.",
       "choices": [
-        "A) stood out",
-        "B) gave in",
-        "C) ran out",
-        "D) broke down"
+        "A) flying blind",
+        "B) breathing easy",
+        "C) tying out",
+        "D) standing down"
       ],
       "answerIndex": 0,
-      "explanation": "経験の豊富さで際立っていた（stood out）が正解です。"
+      "explanation": "正確な在庫数字なしで手探り状態（flying blind）で発注していたためAが正解です。"
     },
     {
-      "id": "d20_q3",
+      "id": "s2d20_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Consolidating weekly status meetings will _______ at least three hours for senior developers.",
+      "prompt": "Analysts struggled to forecast Q4 demand after receiving _______ sales reports from northern and southern branches.",
       "choices": [
-        "A) free up",
-        "B) turn down",
-        "C) look after",
-        "D) put off"
+        "A) unanimous",
+        "B) conflicting",
+        "C) complimentary",
+        "D) spotless"
       ],
-      "answerIndex": 0,
-      "explanation": "開発者の時間を少なくとも3時間空ける・解放する（free up）が文脈に適合します。"
+      "answerIndex": 1,
+      "explanation": "相反する・食い違った売上報告（conflicting sales reports）を受けたためBが正解です。"
     },
     {
-      "id": "d20_q4",
+      "id": "s2d20_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Why is the legacy PDF summary widget being discontinued?",
+      "prompt": "Cross-referencing both documents, what connection links Andes Horizon Commodities to Season 1's Meridian Horizon Fund?",
       "choices": [
-        "A) Very few customers actively use it.",
-        "B) It conflicts with the new CSV export tool.",
-        "C) It failed a recent cybersecurity audit.",
-        "D) Licensing fees for the widget increased."
+        "A) Both firms are headquartered at Cooperativa Sul de Minas.",
+        "B) Both firms operate weather satellites for European Space Surveillance.",
+        "C) Both firms share the same corporate address in the Cayman Islands.",
+        "D) Both firms signed long-term leases with EuroStar Container Line."
       ],
-      "answerIndex": 0,
-      "explanation": "only 1.8% of active accounts utilized the legacy PDF widget の言い換え A が正解です。"
+      "answerIndex": 2,
+      "explanation": "音声の 'their parent holding company shares the same Cayman address as Meridian Horizon Fund' とDocument 2・前話のケイマン籍情報が一致するためCが正解です。"
     }
   ]
 }

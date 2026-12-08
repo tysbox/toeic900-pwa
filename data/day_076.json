@@ -1,0 +1,157 @@
+{
+  "day": 76,
+  "level": 900,
+  "stageLabel": "Season 6 · 第16章 国際海事仲裁：北極海航路の通行料独占（Lv.900+）",
+  "partFocus": "Ep.76 · Part 3・5・7（ハーグ平和宮開廷：18億ドル北極海航路独占請求の応酬）",
+  "title": "The Peace Palace",
+  "listening": {
+    "title": "Episode 76: The Peace Palace (Permanent Court of Arbitration, The Hague)",
+    "accent": "en-GB",
+    "summaryJa": "オランダ・ハーグの平和宮で開廷した国際仲裁審理。Boreal SovereignのCEO・Henrik Lindholmは「自社敷設の音響ブイ網と砕氷誘導システムなしに北極海航路は航行不能だ」と主張し、全商船に対する排他的通行料徴収権と18億ドルの補償を求める。",
+    "script": "Welcome to the Great Hall of Justice at the Peace Palace, Ms. Vance. Before the tribunal adjourns for lunch, you should hear how boldly Boreal Sovereign's chief executive, Henrik Lindholm, is framing his case. Under Article 234 of the UN Convention on the Law of the Sea, coastal states may enforce non-discriminatory rules to prevent marine pollution in ice-covered waters. Lindholm is twisting that environmental provision to claim that Boreal's private acoustic ice-buoy network makes it the sole safe pilot along Sector 3 of the Trans-Arctic Corridor—demanding binding authority to levy a mandatory transit toll on every Europe–Asia container ship, plus one-point-eight billion dollars in retroactive infrastructure fees. If the tribunal buys that argument, a private syndicate will effectively hold a chokepoint on global trade.",
+    "phoneticNotes": [
+      {
+        "phrase": "how boldly Boreal Sovereign's chief executive",
+        "note": "boldly（大胆不敵に・図々しく）。"
+      },
+      {
+        "phrase": "twisting that environmental provision",
+        "note": "twist（条文・意図を自分に都合よくねじ曲げる・曲解する）。"
+      },
+      {
+        "phrase": "levy a mandatory transit toll on",
+        "note": "levy（税金・手数料・通行料を課す・徴収する）。"
+      },
+      {
+        "phrase": "hold a chokepoint on global trade",
+        "note": "chokepoint（海上交通の要衝・急所・チョークポイント）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "ハーグ仲裁申立書抜粋＋国連海洋法条約第234条解説（複数文書・Lv.900+）",
+    "title": "PCA Case #2027-88 Statement of Claim & UNCLOS Article 234",
+    "text": "[Document 1: Claimant's Memorial – Boreal Sovereign Resources Group]\nRelief Sought: Declaratory ruling recognizing Boreal Sovereign's exclusive ice-pilotage concession across Trans-Arctic Sector 3 (420 nautical miles) and awarding $1.8B in recoverable sonar-buoy deployment costs.\nPrimary Contention: 'Because public hydrographic agencies lack continuous sub-surface ice-keel telemetry in Sector 3, commercial transit without Boreal's proprietary icebreaker escort creates unacceptable environmental hazard under UNCLOS Article 234.'\n\n[Document 2: Nordic Maritime Transit Coalition – Rebuttal Brief (Oslo & Helsinki)]\nUnder UNCLOS Article 234, regulatory authority rests strictly with sovereign coastal states and must be 'non-discriminatory' with due regard to freedom of navigation. No private corporation may enclose international transit straits or levy unilateral commercial tolls without state ratification.",
+    "model3Points": {
+      "p1": "ハーグ平和宮の常設仲裁裁判所で、BorealのCEO・Henrik Lindholmが「独自ソナー網が唯一の安全航行手段」と主張し、北極海航路の排他的通行料徴収権と18億ドルを請求した。",
+      "p2": "国連海洋法条約（UNCLOS）第234条の環境保護規定を曲解し、世界の海運の急所（chokepoint）を私企業で独占しようとする狙いがある。",
+      "p3": "北欧海運連合は「同条項の権限は主権国家のみに属し、無差別原則の下で航行の自由を尊重すべきで、私企業の独占課金は違法」と真っ向から反論している。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "chokepoint",
+      "meaning": "（海上交通・物流・供給網の）要衝・急所・チョークポイント",
+      "category": "ビジネス",
+      "scene": "国際海運・地政学",
+      "example": "A private firm must not control a strategic global trade chokepoint."
+    },
+    {
+      "term": "levy",
+      "meaning": "（税金・通行料・制裁金を）課す・徴収する",
+      "category": "ビジネス",
+      "scene": "税務・貿易・海運",
+      "example": "Boreal demanded the right to levy mandatory tolls on all vessels."
+    },
+    {
+      "term": "twist",
+      "meaning": "（条文・事実・言葉の意味を）ねじ曲げる・曲解する",
+      "category": "ビジネス",
+      "scene": "法務・議論・報道",
+      "example": "Claimant's counsel is twisting an environmental treaty clause."
+    },
+    {
+      "term": "buy",
+      "meaning": "（説明・主張・言い訳を）信じ込む・受け入れる",
+      "category": "日常会話",
+      "scene": "交渉・審理",
+      "example": "Arbitrators are unlikely to buy Boreal's monopoly argument."
+    },
+    {
+      "term": "pilotage",
+      "meaning": "水先案内・航行誘導（ice-pilotage＝砕氷先導）",
+      "category": "ビジネス",
+      "scene": "海運・港湾",
+      "example": "Arctic vessels rely on specialized ice-pilotage in winter."
+    },
+    {
+      "term": "non-discriminatory",
+      "meaning": "無差別の・公平な（国際貿易・海洋法の重要原則）",
+      "category": "ビジネス",
+      "scene": "WTO・国際条約",
+      "example": "Coastal regulations must remain transparent and non-discriminatory."
+    },
+    {
+      "term": "declaratory",
+      "meaning": "宣言的の（declaratory ruling＝権利関係を確認する宣言的裁定）",
+      "category": "ビジネス",
+      "scene": "法務・仲裁",
+      "example": "The syndicate sought a declaratory ruling granting sole concession."
+    },
+    {
+      "term": "due regard",
+      "meaning": "妥当な考慮・十分な配慮（with due regard to〜）",
+      "category": "ビジネス",
+      "scene": "国際法・公式文書",
+      "example": "Regulations must be enforced with due regard to free navigation."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s6d76_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What is Henrik Lindholm trying to achieve at the Peace Palace arbitration?",
+      "choices": [
+        "A) To ban all container vessels from entering the North Sea.",
+        "B) To obtain exclusive toll-collection rights and $1.8B along an Arctic shipping sector.",
+        "C) To transfer ownership of Boreal's icebreakers to Norwegian coastal authorities.",
+        "D) To overturn the European Central Bank's Project Aurora settlement."
+      ],
+      "answerIndex": 1,
+      "explanation": "北極海航路Sector 3での強制通行料徴収権と18億ドルのインフラ費用回収を要求している（levy a mandatory transit toll ... plus $1.8B）ためBが正解です。"
+    },
+    {
+      "id": "s6d76_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Following the bilateral trade dispute, customs authorities threatened to _______ an additional fifteen-percent duty on imported steel.",
+      "choices": [
+        "A) levy",
+        "B) adjourn",
+        "C) mint",
+        "D) thaw"
+      ],
+      "answerIndex": 0,
+      "explanation": "輸入鋼材に15%の追加関税を課す（levy an additional duty）と警告したためAが正解です。"
+    },
+    {
+      "id": "s6d76_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Because the Suez and Panama canals act as critical maritime _______, disruptions there rapidly inflate global freight rates.",
+      "choices": [
+        "A) freeports",
+        "B) chokepoints",
+        "C) honeypots",
+        "D) sign-ups"
+      ],
+      "answerIndex": 1,
+      "explanation": "スエズ・パナマ両運河は世界の海上輸送の重要な要衝（maritime chokepoints）であるためBが正解です。"
+    },
+    {
+      "id": "s6d76_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, on what legal ground does the Nordic Maritime Transit Coalition reject Boreal's claim?",
+      "choices": [
+        "A) UNCLOS Article 234 grants regulatory powers only to sovereign coastal states, not private firms.",
+        "B) Boreal Sovereign never deployed any sonar buoys in Sector 3.",
+        "C) Container vessels no longer travel between Europe and Asia.",
+        "D) The Peace Palace lacks jurisdiction over maritime treaties."
+      ],
+      "answerIndex": 0,
+      "explanation": "Document 2の 'regulatory authority rests strictly with sovereign coastal states ... No private corporation may enclose international transit straits' と一致するAが正解です。"
+    }
+  ]
+}

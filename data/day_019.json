@@ -1,170 +1,157 @@
 {
   "day": 19,
-  "level": 850,
-  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-  "partFocus": "Part 2・5・7（オフィス移転・設備業者との調整）",
-  "title": "Regional Office Expansion & Contractor Walkthrough",
+  "level": 800,
+  "stageLabel": "Season 2 · 第4章 宇宙ビジネス：衛星衝突回避と保険（Lv.800）",
+  "partFocus": "Ep.19 · Part 2・5・7（衝突回避噴射の断行と保険免責の突きつけ）",
+  "title": "The Avoidance Burn",
   "listening": {
-    "title": "Site Visit: Inspecting the New Manchester Office",
+    "title": "Episode 19: The Avoidance Burn (05:50 GMT Countdown)",
     "accent": "en-GB",
-    "summaryJa": "マンチェスター新オフィスの内装工事の最終確認（walkthrough）を行い、家具搬入日とネットワーク配線テストのスケジュールをすり合わせる会話。",
-    "script": "Thanks for walking me through the new Manchester floor, Richard. The acoustic meeting pods look fantastic. Are we still on track to wrap up the electrical cabling by Wednesday? Almost—our electricians ran into a minor delay waiting for specialty ceiling brackets, so cabling will finish on Thursday morning instead. That shouldn't throw off our overall schedule, though, because the office furniture isn't scheduled to arrive until Monday. Good to hear. Let's make sure the IT team gets in on Friday to test the fiber-optic connection before the desks are moved in.",
+    "summaryJa": "期限10分前。ClaireはJulianに偽装の証拠と保険約款11.4を突きつけ、「今すぐ回避噴射を実行しなければ保険は無効、さらに詐欺容疑で当局へ通報する」と迫る。緊迫のカウントダウンの末、衛星は無事回避に成功する。",
+    "script": "It's 5:50 a.m., Julian, and the collision-avoidance window closes in ten minutes. Here is Ken's raw downlink audit proving AgriSat-7 still has twenty-four percent fuel. Under Clause 11.4 of Policy 4490, if you refuse to fire the thrusters now, Syndicate 42 will void your eighty-five-million-dollar policy on the spot and turn this spoofing evidence over to the UK Space Agency. You can either save your satellite right now or explain to your board why you threw away an eighty-five-million-dollar asset. Alright—alright, stand by! Flight Dynamics, override the display filter and upload Burn Sequence Alpha. Thrusters firing... telemetry confirms delta-V achieved! AgriSat-7 is clear of MeteoRelay-3.",
     "phoneticNotes": [
       {
-        "phrase": "walking me through",
-        "note": "walk [人] through（現場や手順を一通り案内・説明する）。"
+        "phrase": "void your eighty-five-million-dollar policy on the spot",
+        "note": "on the spot（その場で即座に）。"
       },
       {
-        "phrase": "on track to",
-        "note": "「順調に予定通り進んで」。"
+        "phrase": "turn this spoofing evidence over to",
+        "note": "turn [物] over to（〜へ引き渡す・提出する）。"
       },
       {
-        "phrase": "throw off our overall schedule",
-        "note": "throw off（予定・計画を狂わせる）。throw-off-our が連結します。"
+        "phrase": "threw away an eighty-five-million-dollar",
+        "note": "throw away（せっかくの資産や機会を棒に振る・無駄にする）。"
       },
       {
-        "phrase": "gets in on Friday",
-        "note": "get in（現場に入る・到着する）。gets-in-on が一息で読まれます。"
+        "phrase": "is clear of MeteoRelay-3",
+        "note": "be clear of（〜から安全に離脱した・接触の危険が去った）。"
       }
     ]
   },
   "reading": {
-    "docType": "オフィス開設スケジュール表＋連絡メモ（Lv.850 中長文）",
-    "title": "Manchester Office Expansion – Final Fit-Out & Move-In Schedule",
-    "text": "To: Manchester Relocation Taskforce\nFrom: Richard Cole, Workplace Projects Lead\nSubject: Updated Fit-Out Milestones – Manchester 4th Floor\n\nFollowing today's site walkthrough, please note a slight adjustment to our pre-opening timeline for the new Manchester suite:\n\n- Thursday, Dec 5 (09:00–15:00): Final ceiling electrical cabling completion (shifted from Wednesday due to bracket delivery).\n- Friday, Dec 6 (10:00–17:00): IT Infrastructure Team on-site to test fiber-optic lines and Wi-Fi access points.\n- Monday, Dec 9 (08:00–18:00): Delivery and assembly of ergonomic desks and acoustic pods.\n- Wednesday, Dec 11: Soft opening for department leads; full staff move-in on Monday, December 16.\n\nBecause furniture installation remains firmly set for Monday, December 9, this one-day cabling adjustment will not throw off our December 16 opening date.",
+    "docType": "衛星軌道復旧ログ＋スヴァールバル地上局照会結果（複数文書）",
+    "title": "Burn Execution Confirmation & Svalbard Dish Lease Record",
+    "text": "[Document 1: Harwell Mission Control – Maneuver Log (March 11, 05:56 GMT)]\nCommand Executed: Burn Sequence Alpha (14-second prograde burn)\nPost-Burn Status: AgriSat-7 miss distance from MeteoRelay-3 widened from 140m to 4.8 km. Collision risk eliminated. Onboard fuel remaining: 21.8%. Public optical imaging feed will resume in 72 hours after camera recalibration.\n\n[Document 2: Norwegian Telecom Registry – Dish Lease Query]\nFacility: Svalbard Arctic Relay Pad #3\nShort-Term Lessee (March 8–10): 'Andes Horizon Commodities Ltd.' (Registered in Cayman Islands)\nNote: High-speed encrypted burst transmitted to AgriSat-7 on March 9 at 19:12 GMT; simultaneously, 14 gigabytes of raw Minas Gerais infrared crop imagery were downloaded to a private server in São Paulo.",
     "model3Points": {
-      "p1": "マンチェスター新オフィス（4階）の内装工事日程の一部変更と、12月16日全面オープン予定維持の報告。",
-      "p2": "12月5日に電気配線を完了し、翌6日にITチームが光回線・Wi-Fiテスト、9日に家具搬入を実施すること。",
-      "p3": "電気配線が1日後ろ倒しになったが、家具搬入（9日）より前に完了するため全体の開業日には影響しない。"
+      "p1": "05:56 GMTに回避噴射が成功し衝突回避（残燃料21.8%）。ただしカメラ再調整のため公開データ復旧には72時間かかる。",
+      "p2": "ノルウェーのスヴァールバル地上局を借りていたのはケイマン籍の『Andes Horizon Commodities』だった。",
+      "p3": "彼らは衛星を逸脱させただけでなく、ブラジル・ミナスジェライス州の最新赤外線収穫データ14GBをサンパウロの私設サーバーへ独占ダウンロードしていた。"
     }
   },
   "vocab": [
     {
-      "term": "walk through",
-      "meaning": "（現場・資料・手順を）一通り案内する・確認する",
-      "category": "会議・交渉",
-      "scene": "視察・説明",
-      "example": "Richard walked the team through the newly renovated floor."
+      "term": "on the spot",
+      "meaning": "その場で即座に・現場で",
+      "category": "日常会話",
+      "scene": "決断・交渉",
+      "example": "Claire threatened to void the policy on the spot."
     },
     {
-      "term": "throw off",
-      "meaning": "（予定・計算・調子を）狂わせる・乱す",
+      "term": "turn over to",
+      "meaning": "（証拠・権限・業務を）〜へ引き渡す・委ねる",
       "category": "ビジネス",
-      "scene": "スケジュール管理",
-      "example": "A one-day cabling delay will not throw off our opening date."
+      "scene": "法務・引き継ぎ",
+      "example": "The syndicate would turn the audit log over to regulators."
     },
     {
-      "term": "on track",
-      "meaning": "順調に進んで・予定通りで",
+      "term": "be clear of",
+      "meaning": "（危険・障害物・負債から）安全に離れる・免れている",
       "category": "ビジネス",
-      "scene": "進捗報告",
-      "example": "We are still on track to open the office on December 16."
+      "scene": "航空・宇宙・財務",
+      "example": "Telemetry confirmed AgriSat-7 was clear of the weather relay."
     },
     {
-      "term": "fit-out",
-      "meaning": "（商業ビル・オフィスの）内装工事・設備取り付け",
+      "term": "stand by",
+      "meaning": "待機する・すぐ動ける状態で構える",
       "category": "ビジネス",
-      "scene": "不動産・施設",
-      "example": "The office fit-out will be completed early next week."
+      "scene": "運用・緊急時",
+      "example": "Stand by to upload Burn Sequence Alpha on my mark."
     },
     {
-      "term": "acoustic",
-      "meaning": "音響の・防音の",
+      "term": "throw away",
+      "meaning": "（好機・資産・努力を）無駄にする・棒に振る",
+      "category": "日常会話",
+      "scene": "経営判断",
+      "example": "Refusing to fire would throw away an $85M corporate asset."
+    },
+    {
+      "term": "lessee",
+      "meaning": "賃借人・借り手（貸し手は lessor）",
       "category": "ビジネス",
-      "scene": "オフィス設備",
-      "example": "We installed six soundproof acoustic meeting pods."
+      "scene": "リース・不動産契約",
+      "example": "Registry records named a Cayman firm as the dish lessee."
     },
     {
-      "term": "fiber-optic",
-      "meaning": "光ファイバーの",
+      "term": "recalibration",
+      "meaning": "再較正・再調整",
       "category": "IT・デジタル",
-      "scene": "ネットワーク",
-      "example": "IT engineers tested the new fiber-optic internet lines."
+      "scene": "センサー・機器",
+      "example": "Optical imaging resumes after 72 hours of recalibration."
     },
     {
-      "term": "soft opening",
-      "meaning": "プレオープン・試験開業（本格開業前の限定公開）",
-      "category": "ビジネス",
-      "scene": "店舗・拠点開設",
-      "example": "A soft opening for managers will take place on Wednesday."
-    },
-    {
-      "term": "assembly",
-      "meaning": "組み立て・集合",
-      "category": "ビジネス",
-      "scene": "家具・製造",
-      "example": "Desk delivery and assembly are scheduled for Monday."
-    },
-    {
-      "term": "bracket",
-      "meaning": "（壁や天井の）支持金具・ブラケット",
-      "category": "ビジネス",
-      "scene": "工事・設備",
-      "example": "Electricians waited for specialty ceiling brackets."
-    },
-    {
-      "term": "taskforce",
-      "meaning": "特別対策チーム・専門プロジェクト班",
-      "category": "ビジネス",
-      "scene": "組織・企画",
-      "example": "The relocation taskforce meets every Tuesday morning."
+      "term": "burst",
+      "meaning": "（データ通信や活動の）短時間集中送信・バースト",
+      "category": "IT・デジタル",
+      "scene": "衛星通信",
+      "example": "An encrypted burst downloaded 14 gigabytes of crop imagery."
     }
   ],
   "questions": [
     {
-      "id": "d19_q1",
+      "id": "s2d19_q1",
       "part": "Part 2",
       "isAudio": true,
-      "prompt": "When will the IT team test the internet connection at the Manchester office?",
+      "prompt": "What finally convinced Julian Cross to order the avoidance burn?",
       "choices": [
-        "A) On Friday before the furniture arrives.",
-        "B) On Wednesday afternoon.",
-        "C) Right after the desks are assembled."
+        "A) The UK Space Agency offered to pay for extra fuel.",
+        "B) Claire threatened to cancel the $85M policy and report the spoofing.",
+        "C) MeteoRelay-3 moved out of AgriSat-7's path first.",
+        "D) Ken repaired the display filter automatically."
       ],
-      "answerIndex": 0,
-      "explanation": "gets in on Friday to test the fiber-optic connection before the desks are moved in と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "保険契約の即時無効化と宇宙庁への偽装証拠提出を突きつけられたためBが正解です。"
     },
     {
-      "id": "d19_q2",
+      "id": "s2d19_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Heavy snowstorms across northern Europe _______ our regional distribution schedule by nearly a week.",
+      "prompt": "Impressed by the candidate's case-study presentation, the hiring director offered her the position _______.",
       "choices": [
-        "A) threw off",
-        "B) signed up",
-        "C) came across",
-        "D) looked up"
+        "A) in limbo",
+        "B) on a hunch",
+        "C) on the spot",
+        "D) off the table"
       ],
-      "answerIndex": 0,
-      "explanation": "配送スケジュールを約1週間狂わせた（threw off）が正解です。"
+      "answerIndex": 2,
+      "explanation": "その場で即座に（on the spot）採用オファーを出したためCが正解です。"
     },
     {
-      "id": "d19_q3",
+      "id": "s2d19_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Despite minor supply chain adjustments, the construction project remains _______ for completion in May.",
+      "prompt": "Once internal auditors complete their verification, all seized transaction records will be _______ the national fraud office.",
       "choices": [
-        "A) on track",
-        "B) in vain",
-        "C) at random",
-        "D) off duty"
+        "A) turned over to",
+        "B) owned up to",
+        "C) dropped out of",
+        "D) cashed in on"
       ],
       "answerIndex": 0,
-      "explanation": "5月完了に向けて順調・予定通り（on track）であるという頻出表現です。"
+      "explanation": "不正対策当局へ引き渡される（turned over to）ためAが正解です。"
     },
     {
-      "id": "d19_q4",
+      "id": "s2d19_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Who will use the new Manchester floor on Wednesday, December 11?",
+      "prompt": "Cross-referencing both documents, what advantage does Andes Horizon Commodities hold during the next 72 hours?",
       "choices": [
-        "A) Department managers.",
-        "B) Electrical contractors.",
-        "C) All Manchester staff members.",
-        "D) Furniture delivery drivers."
+        "A) It owns the exclusive rights to operate Harwell Mission Control.",
+        "B) It collected $85 million from Lloyd's Syndicate 42.",
+        "C) It cancelled all coffee shipments leaving Rotterdam.",
+        "D) It possesses Brazil's latest crop imagery while the public feed is down."
       ],
-      "answerIndex": 0,
-      "explanation": "Soft opening for department leads の言い換えである A が正解です。"
+      "answerIndex": 3,
+      "explanation": "Document 1（公開データは72時間停止中）とDocument 2（ミナスジェライス州の赤外線作物データ14GBをサンパウロへ独占取得済み）の照合からDが正解です。"
     }
   ]
 }

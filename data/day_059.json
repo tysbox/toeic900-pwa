@@ -1,170 +1,157 @@
 {
   "day": 59,
   "level": 900,
-  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-  "partFocus": "Part 3・4（意図問題・顧客価格改定とインフレ条項の適用）",
-  "title": "Annual SaaS Price Indexation & Multi-Year Renewal Outreach",
+  "stageLabel": "Season 4 · 第12章 世界情勢：ロンドン最終決着（Lv.900）",
+  "partFocus": "Ep.59 · Part 2・5・7（2030年大会開催都市決定と50億ドル放映権の公正落札）",
+  "title": "The Verdict",
   "listening": {
-    "title": "Commercial Strategy Call: Communicating CPI Price Adjustments",
+    "title": "Episode 59: The Verdict (2030 Host City & Broadcast Rights Announcement)",
     "accent": "en-GB",
-    "summaryJa": "コマーシャルディレクターが、契約上の消費者物価指数（CPI）連動価格改定条項を適用するにあたり、単なる値上げ通知ではなく新機能追加の価値を強調し、複数年契約への切替で改定幅を抑える営業戦略を語る音声。",
-    "script": "Good morning, account directors. As we prepare Q2 renewal notices, we'll be applying our contractual CPI plus two-percent indexation adjustment to legacy annual plans. Rather than sending a dry automated billing notice that invites pushback, I want account managers to lead with the three major AI analytics features we rolled out at no extra cost over the past year. Furthermore, if an annual client agrees to lock in a two-year renewal before thirty days out, we're authorized to cap their price increase at a flat three percent.",
+    "summaryJa": "不正が一掃されたギルドホールで、国際競技連盟による2030年開催都市の最終投票と50億ドル放映権の公開落札がついに実施される。透明な競争の末、ロンドンが僅差で2030年大会の開催権を勝ち取り、放映権も史上最高額の53億ドルで公正に決着する。",
+    "script": "Ladies and gentlemen, the ballots have been tallied and audited by independent scrutineers. On a completely clean slate, the International Games Federation is proud to award the 2030 International Games to the City of London—winning by a narrow margin of fifty-four votes to forty-eight over an exemplary bid from Valencia. Immediately afterward, our open Global Media Tender concluded with record transparency: a joint consortium of public broadcasters and licensed streaming partners secured Packages A and B for a combined five-point-three billion dollars—three hundred million above our reserve target, with ironclad copyright safeguards and zero hidden ad carve-outs. Justice has been served, and sport comes out the winner.",
     "phoneticNotes": [
       {
-        "phrase": "CPI plus two-percent indexation",
-        "note": "indexation（物価指数連動改定）。"
+        "phrase": "tallied and audited by independent scrutineers",
+        "note": "tally（票や数値を集計する）。scrutineer（選挙・投票の立会監査人、英国頻出語）。"
       },
       {
-        "phrase": "invites pushback",
-        "note": "invite pushback（反発・異議申し立てを招く）。"
+        "phrase": "winning by a narrow margin",
+        "note": "by a narrow margin（僅差で）。"
       },
       {
-        "phrase": "lead with the three major",
-        "note": "lead with（〜を真っ先に切り出す・前面に出す）。"
+        "phrase": "with ironclad copyright safeguards",
+        "note": "ironclad（鉄壁の・揺るぎない・絶対確実な）。"
       },
       {
-        "phrase": "before thirty days out",
-        "note": "thirty days out（満了日・予定日の30日前時点で）。"
+        "phrase": "Justice has been served",
+        "note": "「正義が果たされた・公正な決着がついた」。"
       }
     ]
   },
   "reading": {
-    "docType": "複数文書形式（営業向け価格改定プレイブック＋顧客案内テンプレート：Lv.900）",
-    "title": "Q2 Renewal Pricing Guidelines & Client Value Summary",
-    "text": "[Document 1: Commercial Operations Memo – Q2 Renewal Indexation]\nTo: EMEA & APAC Account Management Teams\nSubject: Q2 Annual Renewal Uplift & Early Multi-Year Incentive\n\nUnder Section 7.3 of our standard subscription agreement, annual renewal fees are subject to an inflationary uplift equal to UK CPI (3.2%) + 2.0% = 5.2% total adjustment.\n\nRetention Offer for Early Multi-Year Conversion:\nTo encourage multi-year predictability, Account Directors may offer a capped 3.0% annual uplift (waiving the remaining 2.2%) if the client executes a 24-month renewal addendum at least 30 days prior to their current contract expiration date.\n\n[Document 2: Client Account Summary – Northern Rail Logistics Ltd.]\n- Current Annual Subscription Fee: £50,000\n- Current Contract Expiration Date: May 31, 2027\n- Standard 5.2% Uplift Renewal Fee: £52,600/year\n- Early 24-Month Conversion Offer (if signed by May 1, 2027): £51,500/year",
+    "docType": "国際競技連盟公式結果発表＋英国SFO最終処分報告（複数文書・Lv.900）",
+    "title": "2030 Games Award Certificate & SFO Asset Recovery Summary",
+    "text": "[Document 1: International Games Federation – Official Outcome (April 11, 17:00 GMT)]\n2030 Host City Vote: London (54 votes) vs. Valencia (48 votes); 0 abstentions.\nGlobal Media Tender Result:\n- Package A (Free-to-Air National Networks, led by BBC/NHK/EBU): $3.25B.\n- Package B (Global Licensed Streaming Consortium, human & licensed AI translation): $2.05B.\nTotal Rights Realized: $5.30 Billion (+$300M above $5.0B target). 100% of surplus directed to global grassroots youth athletics.\n\n[Document 2: UK Serious Fraud Office – Final Asset Recovery Bulletin]\nFollowing Evelyn Thorne's sworn disclosures, European authorities have arrested all three Crown Meridian principals in Zurich and Luxembourg. Over €350M in frozen assets across Seasons 1–4 will be applied first to victim restitution (reimbursing cable repair expenses, Brazilian grower legal fees, and European clinical audit costs), with remaining penalties paid into public treasuries.",
     "model3Points": {
-      "p1": "Q2更新顧客に対する物価指数連動値上げ（CPI 3.2% + 2.0% = 5.2%）の適用と、早期2年契約切替による値上げ幅3.0%上限特典の営業指針。",
-      "p2": "自動通知ではなく過去1年の無料新機能追加の価値を前面に出して交渉し、契約満了30日前までに2年更新合意書を締結させること。",
-      "p3": "Northern Rail Logistics社（現行50,000ポンド・5月31日満了）の場合、5月1日までに2年契約へ切り替えれば年額51,500ポンド（1,100ポンド節約）となる。"
+      "p1": "公正な最終投票の結果、ロンドンが54対48の僅差で2030年国際スポーツ大会の開催権を獲得し、放映権も鉄壁の著作権保護付きで目標を3億ドル上回る総額53億ドルで落札された。",
+      "p2": "超過収益3億ドルはすべて世界の草の根青少年スポーツ振興へ充当される。",
+      "p3": "Evelynの証言に基づきチューリッヒとルクセンブルクで黒幕3名が逮捕され、凍結資産3.5億ユーロ超は海底ケーブル・ブラジル農園・治験監査などの被害補償へ優先充当される。"
     }
   },
   "vocab": [
     {
-      "term": "lead with",
-      "meaning": "（交渉やプレゼンで〜を）真っ先に切り出す・前面に出す",
-      "category": "会議・交渉",
-      "scene": "営業・プレゼン",
-      "example": "Lead with the new AI features before mentioning renewal pricing."
-    },
-    {
-      "term": "indexation",
-      "meaning": "物価指数連動制・スライド制",
+      "term": "by a narrow margin",
+      "meaning": "僅差で・わずかな差で",
       "category": "ビジネス",
-      "scene": "契約・経済",
-      "example": "Multi-year contracts include an annual CPI indexation clause."
+      "scene": "投票・競争・決算",
+      "example": "London won the 2030 host vote by a narrow margin of six votes."
     },
     {
-      "term": "uplift",
-      "meaning": "（価格・売上・業績の）引き上げ・上昇",
+      "term": "ironclad",
+      "meaning": "鉄壁の・揺るぎない・絶対確実な（ironclad guarantee）",
       "category": "ビジネス",
-      "scene": "価格改定・財務",
-      "example": "Standard annual renewals carry a 5.2% inflationary uplift."
+      "scene": "契約・保証・セキュリティ",
+      "example": "The new broadcast deal includes ironclad copyright safeguards."
     },
     {
-      "term": "days out",
-      "meaning": "（基準日・満了日の）〜日前時点で",
+      "term": "tally",
+      "meaning": "（票・得点・金額を）集計する・合計する",
       "category": "ビジネス",
-      "scene": "スケジュール",
-      "example": "Send renewal proposals at least sixty days out."
+      "scene": "投票・経理",
+      "example": "Independent scrutineers tallied all 102 delegate ballots."
     },
     {
-      "term": "predictability",
-      "meaning": "予測可能性・安定性",
+      "term": "scrutineer",
+      "meaning": "（投票・選挙・審査の）立会人・監査人",
       "category": "ビジネス",
-      "scene": "財務・経営",
-      "example": "Multi-year agreements improve revenue predictability."
+      "scene": "英国総会・投票",
+      "example": "Two external scrutineers certified the final vote count."
     },
     {
-      "term": "inflationary",
-      "meaning": "インフレの・物価上昇に伴う",
+      "term": "exemplary",
+      "meaning": "模範的な・称賛に値する",
       "category": "ビジネス",
-      "scene": "経済・契約",
-      "example": "The clause adjusts fees for inflationary cost increases."
+      "scene": "評価・挨拶",
+      "example": "The chair praised Valencia for its exemplary clean campaign."
     },
     {
-      "term": "dry",
-      "meaning": "無味乾燥な・そっけない（乾いたの意味も）",
-      "category": "日常会話",
-      "scene": "文書・表現",
-      "example": "Avoid sending a dry automated notice to enterprise accounts."
-    },
-    {
-      "term": "conversion",
-      "meaning": "転換・切り替え（単年契約から複数年契約への移行等）",
+      "term": "abstention",
+      "meaning": "棄権（投票での白票・不参加）",
       "category": "ビジネス",
-      "scene": "営業・マーケ",
-      "example": "Offer a capped rate to incentivize multi-year conversion."
+      "scene": "取締役会・国際投票",
+      "example": "All 102 voting delegates cast ballots with zero abstentions."
     },
     {
-      "term": "subject to",
-      "meaning": "〜の対象となる・〜を条件として",
+      "term": "realize",
+      "meaning": "（売上・収益・資産価値を）実現する・獲得する",
       "category": "ビジネス",
-      "scene": "契約・規定",
-      "example": "Annual fees are subject to an annual indexation adjustment."
+      "scene": "財務・入札",
+      "example": "The open tender realized $5.3 billion in global media rights."
     },
     {
-      "term": "flat",
-      "meaning": "一律の・固定の（at a flat three percent＝一律3%で）",
+      "term": "treasury",
+      "meaning": "国庫・財務省（public treasuries）",
       "category": "ビジネス",
-      "scene": "料金・割引",
-      "example": "Early renewers qualify for a flat three-percent rate cap."
+      "scene": "財政・法務",
+      "example": "Remaining fines will be deposited into national treasuries."
     }
   ],
   "questions": [
     {
-      "id": "d59_q1",
-      "part": "Part 3",
+      "id": "s4d59_q1",
+      "part": "Part 2",
       "isAudio": true,
-      "prompt": "What strategy does the speaker recommend when discussing renewal prices with clients?",
+      "prompt": "How did the final Global Media Tender perform compared with the Federation's $5 billion target?",
       "choices": [
-        "A) Highlighting recently added software features first.",
-        "B) Sending automated invoices sixty days before expiration.",
-        "C) Waiving all price increases for single-year contracts."
+        "A) It fell short by three hundred million dollars.",
+        "B) It exceeded the target by three hundred million dollars.",
+        "C) It matched the $5 billion target to the penny.",
+        "D) Package B had to be canceled due to copyright lawsuits."
       ],
-      "answerIndex": 0,
-      "explanation": "lead with the three major AI analytics features we rolled out at no extra cost と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "総額53億ドルで目標の50億ドルを3億ドル上回った（three hundred million above our reserve target）ためBが正解です。"
     },
     {
-      "id": "d59_q2",
+      "id": "s4d59_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "During the investor presentation, the CEO _______ the company's record-breaking Asian expansion before addressing domestic supply costs.",
+      "prompt": "The bank refused to release construction funds until the developer provided an _______ performance guarantee from an international insurer.",
       "choices": [
-        "A) led with",
-        "B) gave in to",
-        "C) fell behind",
-        "D) turned off"
+        "A) ironclad",
+        "B) murky",
+        "C) interim",
+        "D) anachronistic"
       ],
       "answerIndex": 0,
-      "explanation": "アジア事業拡大の好調さを真っ先に切り出した（led with）が正解です。"
+      "explanation": "国際保険会社からの鉄壁の履行保証（ironclad performance guarantee）を求めたためAが正解です。"
     },
     {
-      "id": "d59_q3",
+      "id": "s4d59_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "All commercial leases in the business park are _______ an annual rent review linked to the national consumer price index.",
+      "prompt": "Independent accountants were hired to _______ shareholder proxy votes ahead of Thursday's annual general meeting.",
       "choices": [
-        "A) subject to",
-        "B) proficient in",
-        "C) adjacent to",
-        "D) representative of"
+        "A) tally",
+        "B) derail",
+        "C) faze",
+        "D) enjoin"
       ],
       "answerIndex": 0,
-      "explanation": "年次賃料見直しの対象となる（subject to）が文脈に適合します。"
+      "explanation": "株主の委任状投票を集計する（tally）ため独立会計士が雇われたためAが正解です。"
     },
     {
-      "id": "d59_q4",
+      "id": "s4d59_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Cross-referencing both documents, how much will Northern Rail Logistics save annually if it signs a 24-month renewal by May 1, 2027?",
+      "prompt": "Cross-referencing both documents, how will the €350M+ in recovered Crown Meridian assets be allocated first?",
       "choices": [
-        "A) £1,100.",
-        "B) £1,500.",
-        "C) £2,600.",
-        "D) £51,500."
+        "A) Distributed evenly to London and Valencia stadium budgets.",
+        "B) Paid immediately into Luxembourg's public treasury.",
+        "C) Used to compensate victims across all four disrupted sectors.",
+        "D) Invested in a new AI voice-dubbing startup in Prague."
       ],
-      "answerIndex": 0,
-      "explanation": "標準更新額 £52,600 - 早期2年切替額 £51,500 = £1,100 の年間節約額を算出する900点計算問題です。"
+      "answerIndex": 2,
+      "explanation": "Document 2の 'applied first to victim restitution (reimbursing cable repair expenses, Brazilian grower legal fees, and European clinical audit costs)' と一致するCが正解です。"
     }
   ]
 }

@@ -1,170 +1,157 @@
 {
   "day": 40,
-  "level": 850,
-  "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
-  "partFocus": "Part 4・6（社内システム障害の事後振り返り・再発防止策）",
-  "title": "Post-Incident Review (Blameless Postmortem) & Alert Tuning",
+  "level": 900,
+  "stageLabel": "Season 3 · 第8章 規制・知財：欧州EMA審査と特許紛争（Lv.900）",
+  "partFocus": "Ep.40 · Part 3・5・7（第8章完結：出荷前夜のドライアイス供給網への異変）",
+  "title": "Dry Ice Shortage",
   "listening": {
-    "title": "Engineering Retrospective: Preventing Alert Fatigue",
-    "accent": "en-US",
-    "summaryJa": "サイト信頼性エンジニア（SRE）が、先日のデータベース停止事案の振り返り会議で、過剰な低重要度アラートによる「アラート疲れ」を解消し、自動フェイルオーバーを導入する改善策を語る音声。",
-    "script": "Thanks everyone for joining our post-incident review for Tuesday's reporting outage. To recap, an expired SSL certificate on a secondary analytics node triggered a cascade of timeout errors across the dashboard. While our on-call engineer resolved it within forty minutes, we discovered that the certificate renewal warning got buried under hundreds of low-priority informational alerts. Moving forward, we're automating SSL renewals and filtering out non-critical noise so urgent warnings stand out immediately.",
+    "title": "Episode 40: Dry Ice Shortage (Cambridge Packaging Facility, 21:00 GMT)",
+    "accent": "en-GB",
+    "summaryJa": "第8章の幕切れ。木曜正午の納品に向け、水曜夜にケンブリッジ工場で6ロットの梱包が始まる矢先、契約していた医療用ドライアイス供給業者が「製造プラントの急な故障」を理由に納品をドタキャンする。しかしKenはそれが意図的な兵糧攻めであることを見抜く。",
+    "script": "Mia, we've got a crisis at the Cambridge packaging bay. Our contracted medical-grade dry-ice supplier just pulled the plug on tonight's delivery—claiming a sudden compressor failure at their Midlands plant. Without two hundred and forty kilograms of pelletized dry ice to pack the six cryogenic shippers, we can't hold minus eighty degrees past Heathrow check-in! I called three backup suppliers across southern England, and every single one of them told me the exact same thing: an unnamed industrial buyer walked in this afternoon and bought out their entire regional dry-ice stock in cash. Evelyn didn't need to hack our trucks—she just cornered the dry-ice market across southeast England.",
     "phoneticNotes": [
       {
-        "phrase": "To recap",
-        "note": "「要点を振り返ると・まとめると」。"
+        "phrase": "just pulled the plug on tonight's",
+        "note": "pull the plug on（計画・供給・事業を突然打ち切る・中止する）。"
       },
       {
-        "phrase": "triggered a cascade of",
-        "note": "cascade（連鎖・滝のように連続して発生すること）。triggered-a が連結します。"
+        "phrase": "can't hold minus eighty degrees past",
+        "note": "hold [温度] past [時点]（〜を超えて温度を維持する）。"
       },
       {
-        "phrase": "got buried under",
-        "note": "get buried under（〜の下に埋もれる・見落とされる）。"
+        "phrase": "bought out their entire regional",
+        "note": "buy out（在庫や企業を丸ごと買い占める・買収する）。"
       },
       {
-        "phrase": "filtering out non-critical noise",
-        "note": "filter out（不要なものを取り除く・フィルタリングする）。"
+        "phrase": "cornered the dry-ice market",
+        "note": "corner the market（市場を買い占めて独占する）。"
       }
     ]
   },
   "reading": {
-    "docType": "IT障害事後報告書（Postmortem）（Lv.850 中長文）",
-    "title": "Post-Incident Report #PIR-118: Reporting Dashboard Outage",
-    "text": "Incident Date: Tuesday, December 10 (09:12–09:52 GMT)\nSeverity: Priority 1 (40-minute dashboard unavailability)\nAuthor: Site Reliability Engineering (SRE)\n\n1. Summary & Root Cause:\nAn intermediate SSL certificate expired on reporting-node-02, causing authentication handshakes to fail. Although automated expiration alerts were sent 14 days prior, those notifications got buried under routine system logs in the shared '#ops-alerts' channel.\n\n2. Corrective Action Items:\n- Automated Certificate Lifecycle: Enable zero-touch auto-renewal for all internal and external TLS/SSL certificates by December 20.\n- Alert Noise Reduction: Filter out low-severity informational messages from '#ops-alerts' and route certificate warnings directly to PagerDuty high-urgency escalation.\n- Automated Failover: Configure load balancers to bypass unhealthy reporting nodes within 10 seconds.",
+    "docType": "緊急梱包遅延アラート＋代替冷却手段検討メモ（複数文書・第8章完結）",
+    "title": "Dry-Ice Supply Disruption & Liquid-Nitrogen Dry-Shipper Option",
+    "text": "[Document 1: CamBio Logistics Desk – Emergency Alert (March 25, 21:15 GMT)]\nProblem: Zero dry-ice replenishment available within 150 miles of Cambridge due to sudden bulk cash buyouts across four industrial gas depots.\nImpact: Passive dry-ice boxes cannot depart tomorrow morning (06:00 GMT flights from Heathrow) without immediate thermal recharge.\n\n[Document 2: Technical Workaround Memo – Dr. Priya Nair]\nMia, dry ice isn't the only way to ship at -80°C! University of Cambridge's Cryobiology Lab owns eight IATA-certified liquid-nitrogen 'dry-vapor shippers' (operating at -150°C to -80°C for up to 10 days with zero dry ice required). Because liquid nitrogen is absorbed into a porous internal matrix, IATA classifies them as non-hazardous cargo! If the university dean lends us six units tonight, Evelyn's dry-ice blockade completely misfires.",
     "model3Points": {
-      "p1": "12月10日に発生した40分間のダッシュボード停止（SSL証明書期限切れ）に関する原因分析と再発防止策レポート。",
-      "p2": "12月20日までにSSL証明書の自動更新を有効化し、低重要度ログを除外して緊急アラートをPagerDutyへ直結させること。",
-      "p3": "14日前に期限切れ予告は送信されていたが、大量の通常ログに埋もれて見落とされたことが根本要因だった。"
+      "p1": "水曜夜21時、東南イングランド全域のドライアイス在庫が何者かの現金一括買い占め（corner the market）に遭い、6ロットの梱包が暗礁に乗り上げた。",
+      "p2": "しかしPriyaの機転により、ケンブリッジ大学低温生物学研究所が保有するIATA認定「液体窒素ドライシッパー（ドライアイス不要・最大10日間保持・非危険物扱い）」を6基借りる代替策が浮上。",
+      "p3": "Evelynの兵糧攻めを突破し、いよいよ第9章「国際物流：極低温輸送と航空便の攻防（Day 41〜45）」へ突入する。"
     }
   },
   "vocab": [
     {
-      "term": "filter out",
-      "meaning": "（不要な情報・ノイズ・不純物を）取り除く・選別して除外する",
-      "category": "IT・デジタル",
-      "scene": "データ・監視設定",
-      "example": "We filtered out low-priority alerts so critical warnings stand out."
-    },
-    {
-      "term": "get buried under",
-      "meaning": "（大量のメールや業務に）埋もれる・見落とされる",
+      "term": "pull the plug on",
+      "meaning": "（計画・供給・契約を）突然打ち切る・停止する",
       "category": "日常会話",
-      "scene": "メール・通知管理",
-      "example": "The renewal warning got buried under hundreds of routine logs."
+      "scene": "ビジネス・交渉",
+      "example": "The gas supplier pulled the plug on tonight's dry-ice delivery."
     },
     {
-      "term": "recap",
-      "meaning": "要点を振り返る・要約する（名詞：要約・振り返り）",
-      "category": "会議・交渉",
-      "scene": "会議の進行",
-      "example": "To recap, the outage lasted forty minutes on Tuesday morning."
+      "term": "corner the market",
+      "meaning": "（商品・資源の）市場を買い占めて独占する",
+      "category": "ビジネス",
+      "scene": "経済・商社・金融",
+      "example": "Someone tried to corner the regional dry-ice market in cash."
     },
     {
-      "term": "cascade",
-      "meaning": "連鎖（反応）・次々と連続して発生すること",
+      "term": "buy out",
+      "meaning": "（在庫・企業・持ち分を）丸ごと買い取る・買収する",
+      "category": "ビジネス",
+      "scene": "M&A・購買",
+      "example": "An unnamed buyer bought out four depots across southern England."
+    },
+    {
+      "term": "misfire",
+      "meaning": "（計画・策略・工作が）不発に終わる・失敗する",
+      "category": "ビジネス",
+      "scene": "戦略・競争",
+      "example": "Borrowing nitrogen shippers made Evelyn's blockade misfire."
+    },
+    {
+      "term": "replenishment",
+      "meaning": "補充・再充填（在庫・冷却材の補充）",
+      "category": "ビジネス",
+      "scene": "物流・在庫管理",
+      "example": "No dry-ice replenishment was available within 150 miles."
+    },
+    {
+      "term": "non-hazardous",
+      "meaning": "非危険物の（航空輸送規制上の安全区分）",
+      "category": "ビジネス",
+      "scene": "航空貨物・物流",
+      "example": "Absorbed-vapor nitrogen shippers qualify as non-hazardous cargo."
+    },
+    {
+      "term": "depot",
+      "meaning": "集積所・貯蔵庫・物流拠点（発音注意：tは発音せずデポ/ディーポウ）",
+      "category": "ビジネス",
+      "scene": "物流・エネルギー",
+      "example": "All four industrial gas depots reported empty stockrooms."
+    },
+    {
+      "term": "matrix",
+      "meaning": "（吸収材の）母材・構造体・マトリクス",
       "category": "IT・デジタル",
-      "scene": "障害分析",
-      "example": "One expired certificate triggered a cascade of timeout errors."
-    },
-    {
-      "term": "failover",
-      "meaning": "フェイルオーバー（障害発生時に待機系システムへ自動切替すること）",
-      "category": "IT・デジタル",
-      "scene": "高可用性設計",
-      "example": "We configured automated failover to healthy backup nodes."
-    },
-    {
-      "term": "bypass",
-      "meaning": "（障害箇所や手順を）迂回する・スキップする",
-      "category": "IT・デジタル",
-      "scene": "ネットワーク・業務",
-      "example": "Load balancers now bypass unhealthy servers within ten seconds."
-    },
-    {
-      "term": "on-call",
-      "meaning": "待機当番の・緊急呼び出し対応の",
-      "category": "IT・デジタル",
-      "scene": "運用シフト",
-      "example": "The on-call engineer resolved the issue within forty minutes."
-    },
-    {
-      "term": "intermediate",
-      "meaning": "中間の・中級の",
-      "category": "IT・デジタル",
-      "scene": "ネットワーク・研修",
-      "example": "An intermediate SSL certificate expired unexpectedly."
-    },
-    {
-      "term": "zero-touch",
-      "meaning": "人手を介さない・完全自動の",
-      "category": "IT・デジタル",
-      "scene": "自動化・IT運用",
-      "example": "We are enabling zero-touch certificate renewal next week."
-    },
-    {
-      "term": "severity",
-      "meaning": "重大度・深刻度",
-      "category": "IT・デジタル",
-      "scene": "インシデント管理",
-      "example": "Alerts are categorized by severity level."
+      "scene": "科学・管理",
+      "example": "Liquid nitrogen is locked inside a porous internal matrix."
     }
   ],
   "questions": [
     {
-      "id": "d40_q1",
-      "part": "Part 4",
+      "id": "s3d40_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "Why was the certificate expiration warning missed before Tuesday's outage?",
+      "prompt": "Why were none of the three backup suppliers able to deliver dry ice to Cambridge?",
       "choices": [
-        "A) It was hidden among too many routine notifications.",
-        "B) The monitoring software failed to send any alert.",
-        "C) The on-call engineer was out on vacation."
+        "A) All four gas plants suffered simultaneous compressor failures.",
+        "B) An unidentified buyer had purchased all their regional stock in cash.",
+        "C) Severe fog closed all highways leading out of the Midlands.",
+        "D) IATA regulations banned dry-ice shipping from Heathrow."
       ],
-      "answerIndex": 0,
-      "explanation": "got buried under hundreds of low-priority informational alerts と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "無名の買い手が午後に東南イングランド全域のドライアイス在庫を現金で丸ごと買い占めた（bought out their entire regional dry-ice stock in cash）ためBが正解です。"
     },
     {
-      "id": "d40_q2",
+      "id": "s3d40_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Our new email security gateway automatically _______ spam messages before they reach employee inboxes.",
+      "prompt": "After quarterly subscription growth stalled for three consecutive periods, investors forced the startup to _______ its unprofitable video app.",
       "choices": [
-        "A) filters out",
-        "B) gives away",
-        "C) turns into",
-        "D) drops off"
+        "A) pull the plug on",
+        "B) clear the bar for",
+        "C) blow past",
+        "D) get to the bottom of"
       ],
       "answerIndex": 0,
-      "explanation": "迷惑メールを自動的に除外する（filters out）が正解です。"
+      "explanation": "不採算アプリの開発・運営を打ち切る（pull the plug on）よう投資家が迫ったためAが正解です。"
     },
     {
-      "id": "d40_q3",
+      "id": "s3d40_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "During highway construction, heavy delivery trucks were instructed to _______ the downtown district via the outer ring road.",
+      "prompt": "Automated inventory sensors notify central distribution _______ whenever regional medical stock falls below ten days of supply.",
       "choices": [
-        "A) bypass",
-        "B) incur",
-        "C) compile",
-        "D) subsidize"
+        "A) depots",
+        "B) tranches",
+        "C) affidavits",
+        "D) proxies"
       ],
       "answerIndex": 0,
-      "explanation": "市街地を迂回する（bypass）が文脈に適合します。"
+      "explanation": "中央の物流集積所・貯蔵拠点（distribution depots）へ自動通知するためAが正解です。"
     },
     {
-      "id": "d40_q4",
+      "id": "s3d40_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "What change will be completed by December 20 according to the report?",
+      "prompt": "According to Document 2, why can Cambridge University's liquid-nitrogen dry-vapor shippers board commercial flights smoothly?",
       "choices": [
-        "A) Automatic renewal for security certificates.",
-        "B) Hiring additional on-call engineers.",
-        "C) Replacing the '#ops-alerts' messaging platform.",
-        "D) Extending dashboard business hours."
+        "A) They operate at standard room temperature until arrival.",
+        "B) Because the nitrogen is absorbed into a porous matrix, IATA classifies them as non-hazardous.",
+        "C) They use 240 kilograms of pelletized dry ice instead of nitrogen.",
+        "D) The university dean owns a private cargo airline at Heathrow."
       ],
-      "answerIndex": 0,
-      "explanation": "Enable zero-touch auto-renewal for all internal and external TLS/SSL certificates by December 20 の言い換え A が正解です。"
+      "answerIndex": 1,
+      "explanation": "Document 2の 'Because liquid nitrogen is absorbed into a porous internal matrix, IATA classifies them as non-hazardous cargo!' と一致するBが正解です。"
     }
   ]
 }

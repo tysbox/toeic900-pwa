@@ -1,170 +1,157 @@
 {
   "day": 27,
-  "level": 900,
-  "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
-  "partFocus": "Part 3・4（国際会議・イベント中止と不可抗力交渉）",
-  "title": "Conference Venue Force Majeure & Deposit Rollover",
+  "level": 850,
+  "stageLabel": "Season 2 · 第6章 金融・貿易：ロイズ保険市場と先物（Lv.850）",
+  "partFocus": "Ep.27 · Part 3・5・7（清算機関の緊急介入と匿名口座の特定）",
+  "title": "The Clearing House",
   "listening": {
-    "title": "Events Negotiation: Rescheduling an Annual Summit",
+    "title": "Episode 27: The Clearing House (ICE Europe Surveillance, London)",
     "accent": "en-GB",
-    "summaryJa": "イベント責任者が、大規模な鉄道ストライキ予告を受けてロンドン開催の年次サミットを春へ延期し、会場ホテル側と違約金なしでデポジットを次回へ充当する交渉経過を報告する音声。",
-    "script": "Hi everyone, I've just come out of a negotiation with the events director at the Kensington Grand Hotel regarding next week's user summit. Given the nationwide rail strike announced for Thursday and Friday, nearly forty percent of our out-of-town speakers and attendees won't be able to reach central London. While the hotel initially cited their fourteen-day cancellation penalty, we invoked the transit-disruption clause in our venue contract. After some back-and-forth, they agreed to waive the cancellation fee and roll over our entire £25,000 deposit toward a rescheduled date in March, provided we lock in the new dates by this Friday.",
+    "summaryJa": "月曜の決済直前、MiaとClaireはICEヨーロッパ取引所の市場監視局へ証拠一式を提出。監視局は偽レポート急落時の4,000枚の買い注文が、スイスのプライベートバンク経由で「ある単一の最終受益者」へ集約されていることを突き止める。",
+    "script": "Thank you for bringing us Ken's PDF metadata and the Svalbard lease log, Mia. Combined with our order-book timestamps from Friday's flash crash, we now have grounds to invoke emergency clearing-house intervention. Those four thousand Arabica long contracts were routed through three separate brokerage accounts in Geneva and Singapore to cover their tracks. However, under European Market Abuse Regulation, we just forced the prime brokers to unmask the ultimate beneficial owner before Monday's settlement bell. All three accounts lead back to a single Cayman master fund—the exact umbrella group behind both Meridian Horizon and Andes Horizon. We are freezing payout of the thirty-million-dollar gain effective immediately.",
     "phoneticNotes": [
       {
-        "phrase": "come out of a negotiation",
-        "note": "「交渉を終えて出てきたところ」。come-out-of-a が連結します。"
+        "phrase": "we now have grounds to invoke",
+        "note": "have grounds to ~（〜する正当な法的根拠がある）。"
       },
       {
-        "phrase": "out-of-town speakers",
-        "note": "out-of-town（地方・遠方から来る）。t がフラップTになります。"
+        "phrase": "to cover their tracks",
+        "note": "cover one's tracks（足跡・証拠・痕跡を消す）。"
       },
       {
-        "phrase": "invoked the transit-disruption clause",
-        "note": "invoke（契約条項や権利を行使・援用する）。"
+        "phrase": "unmask the ultimate beneficial owner",
+        "note": "unmask（正体を暴く）。"
       },
       {
-        "phrase": "After some back-and-forth",
-        "note": "back-and-forth（やり取り・押し問答・交渉）。"
+        "phrase": "before Monday's settlement bell",
+        "note": "settlement bell（決済開始の鐘・決済締切時刻）。"
       }
     ]
   },
   "reading": {
-    "docType": "複数文書形式（ホテル会場修正合意書＋社内告知ドラフト：Lv.900）",
-    "title": "Venue Addendum & Attendee Postponement Notice",
-    "text": "[Document 1: Kensington Grand Hotel – Event Date Modification Addendum]\nOriginal Event Date: December 12–13\nNew Confirmed Date: March 19–20\nDeposit Status: £25,000 initial deposit transferred in full without forfeiture, contingent upon signed addendum receipt by December 6 at 17:00 GMT.\nRevised Minimum F&B Spend: £18,000 (unchanged from original agreement; complimentary morning coffee station added for March 19).\n\n[Document 2: Draft Attendee Notification Email]\nSubject: Important Date Change: Thames Global Annual User Summit Moved to March 19–20\n\nDue to announced national rail disruptions affecting travel into London next week, we have made the proactive decision to postpone our Annual User Summit to March 19–20 at the Kensington Grand Hotel. Your existing registration automatically transfers to the March dates. If you are unable to attend in March, you may transfer your pass to a colleague at no cost or request a full ticket refund through December 20.",
+    "docType": "取引所清算機関の緊急凍結指令（Lv.850）",
+    "title": "ICE Clear Europe – Emergency Settlement Freeze Notice #MR-302",
+    "text": "REGULATORY NOTICE – ICE CLEAR EUROPE MARKET SURVEILLANCE\nEffective: March 16, 07:30 GMT (Prior to 08:00 GMT Settlement Window)\nSubject: Suspected Cross-Market Spoofing & Information-Based Manipulation\n\nPursuant to Market Abuse Regulation (MAR) Article 12, ICE Clear Europe has ordered an immediate settlement hold on 4,120 May Arabica Coffee futures contracts acquired between 13:20 and 13:32 GMT on March 13 through prime-brokerage omnibus accounts in Geneva and Singapore.\n\nFindings:\nMandatory Know-Your-Client (KYC) unmasking confirmed that all three accounts are controlled by 'Helios Apex Master Fund' (Cayman Islands)—the parent vehicle of both Andes Horizon Commodities and Meridian Horizon Fund. Profit disbursement ($31.4M) is frozen pending joint FCA and UK Serious Fraud Office prosecution.",
     "model3Points": {
-      "p1": "英国鉄道ストライキ予報に伴い、年次ユーザーサミットを12月12〜13日から3月19〜20日へ延期する会場合意書と参加者案内。",
-      "p2": "12月6日17時までに修正合意書へ署名返送すれば25,000ポンドのデポジットが全額繰り越され、参加者には12月20日まで全額返金または代理出席を認める。",
-      "p3": "会場側の飲食最低保証額（18,000ポンド）は据え置きで、3月19日朝の無料コーヒーステーションが追加特典として付与される。"
+      "p1": "ICE Clear Europeが月曜08:00 GMTの決済30分前に、偽急落時に取得されたコーヒー先物4,120枚（利益3,140万ドル）の支払い凍結を緊急発令した通知。",
+      "p2": "ジュネーブとシンガポールの3つの証券口座に分散して痕跡を隠していたが、MAR規制による強制開示で最終受益者が判明した。",
+      "p3": "Season 1のMeridian HorizonとSeason 2のAndes Horizonの双方を束ねる親ファンド『Helios Apex Master Fund』の名がついに浮かび上がった。"
     }
   },
   "vocab": [
     {
-      "term": "invoke",
-      "meaning": "（契約条項・法律・権利などを）発動する・援用する",
-      "category": "ビジネス",
-      "scene": "法務・交渉",
-      "example": "We invoked the transit-disruption clause in our venue contract."
-    },
-    {
-      "term": "back-and-forth",
-      "meaning": "（意見・交渉の）やり取り・応酬",
-      "category": "会議・交渉",
-      "scene": "交渉経過",
-      "example": "After some back-and-forth, the hotel waived the penalty."
-    },
-    {
-      "term": "forfeiture",
-      "meaning": "（デポジット・権利などの）没収・喪失",
-      "category": "ビジネス",
-      "scene": "契約・キャンセル",
-      "example": "The £25,000 deposit was transferred without forfeiture."
-    },
-    {
-      "term": "contingent upon",
-      "meaning": "〜を条件として・〜次第で",
-      "category": "ビジネス",
-      "scene": "契約条件",
-      "example": "The rollover is contingent upon signing the addendum by Friday."
-    },
-    {
-      "term": "addendum",
-      "meaning": "（契約書の）追加条項・付属書・補遺",
-      "category": "ビジネス",
-      "scene": "法務・契約",
-      "example": "Both parties signed the event date modification addendum."
-    },
-    {
-      "term": "waive",
-      "meaning": "（手数料・罰則・権利を）免除する・放棄する",
-      "category": "ビジネス",
-      "scene": "交渉・請求",
-      "example": "The venue agreed to waive the standard cancellation fee."
-    },
-    {
-      "term": "cite",
-      "meaning": "（根拠・条項・事例を）引き合いに出す・引用する",
-      "category": "ビジネス",
-      "scene": "議論・法務",
-      "example": "The hotel initially cited its fourteen-day cancellation policy."
-    },
-    {
-      "term": "nationwide",
-      "meaning": "全国的な・国全体の",
-      "category": "ビジネス",
-      "scene": "ニュース・物流",
-      "example": "A nationwide rail strike is scheduled for Thursday and Friday."
-    },
-    {
-      "term": "lock in",
-      "meaning": "（日程・価格・条件を）確定する・固定する",
-      "category": "ビジネス",
-      "scene": "契約・予約",
-      "example": "We must lock in the new March dates by Friday afternoon."
-    },
-    {
-      "term": "out-of-town",
-      "meaning": "市外・遠方から来る",
+      "term": "cover one's tracks",
+      "meaning": "（不正や行動の）痕跡・足跡を消す・隠蔽する",
       "category": "日常会話",
-      "scene": "イベント・出張",
-      "example": "Forty percent of out-of-town attendees faced train cancellations."
+      "scene": "監査・サスペンス",
+      "example": "They split orders across three brokers to cover their tracks."
+    },
+    {
+      "term": "have grounds to",
+      "meaning": "〜する正当な根拠・理由がある",
+      "category": "ビジネス",
+      "scene": "法務・規制",
+      "example": "Regulators have legal grounds to freeze suspicious payouts."
+    },
+    {
+      "term": "unmask",
+      "meaning": "（匿名口座や黒幕の）正体を暴く",
+      "category": "ビジネス",
+      "scene": "金融規制・調査",
+      "example": "KYC rules forced brokers to unmask the beneficial owner."
+    },
+    {
+      "term": "disbursement",
+      "meaning": "（資金・利益・融資の）支払い・支出・実行",
+      "category": "ビジネス",
+      "scene": "金融・経理",
+      "example": "Profit disbursement of $31.4M was frozen ahead of settlement."
+    },
+    {
+      "term": "umbrella group",
+      "meaning": "統括組織・傘下に複数社を持つ親グループ",
+      "category": "ビジネス",
+      "scene": "企業構造・M&A",
+      "example": "Helios Apex serves as the umbrella group for both funds."
+    },
+    {
+      "term": "prime broker",
+      "meaning": "プライムブローカー（ヘッジファンド向けに決済・融資を担う大手証券）",
+      "category": "ビジネス",
+      "scene": "投資銀行・金融",
+      "example": "Three prime brokers received mandatory disclosure orders."
+    },
+    {
+      "term": "omnibus account",
+      "meaning": "オムニバス口座（複数投資家の注文をまとめて処理する総括口座）",
+      "category": "ビジネス",
+      "scene": "証券・決済",
+      "example": "Orders were routed through omnibus accounts in Geneva."
+    },
+    {
+      "term": "prosecution",
+      "meaning": "起訴・訴追・刑事追及",
+      "category": "ビジネス",
+      "scene": "法務・当局",
+      "example": "Funds remain locked pending Serious Fraud Office prosecution."
     }
   ],
   "questions": [
     {
-      "id": "d27_q1",
+      "id": "s2d27_q1",
       "part": "Part 3",
       "isAudio": true,
-      "prompt": "How did Thames Global avoid paying a cancellation penalty to the hotel?",
+      "prompt": "Why were the 4,000 coffee futures contracts split across brokerage accounts in Geneva and Singapore?",
       "choices": [
-        "A) By applying a specific clause covering transportation delays.",
-        "B) By booking twice as many guest rooms for March.",
-        "C) By paying an extra £25,000 deposit."
+        "A) To qualify for lower exchange transaction fees.",
+        "B) To disguise the fact that a single fund controlled all the trades.",
+        "C) Because London clearing houses were closed on Friday.",
+        "D) To comply with Brazilian coffee export quotas."
       ],
-      "answerIndex": 0,
-      "explanation": "invoked the transit-disruption clause in our venue contract と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "痕跡を隠すため（to cover their tracks）にジュネーブとシンガポールの3口座に分散していたが、正体を暴くと単一の親ファンドに繋がっていたためBが正解です。"
     },
     {
-      "id": "d27_q2",
+      "id": "s2d27_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Final approval of the international joint venture is _______ upon clearance from European competition regulators.",
+      "prompt": "The former accountant deleted backup spreadsheets in a failed attempt to _______ before the external audit began.",
       "choices": [
-        "A) contingent",
-        "B) adjacent",
-        "C) proficient",
-        "D) redundant"
+        "A) cut to the chase",
+        "B) cover his tracks",
+        "C) call their bluff",
+        "D) run on fumes"
       ],
-      "answerIndex": 0,
-      "explanation": "be contingent upon（〜を条件としている）は900点レベルの重要熟語です。"
+      "answerIndex": 1,
+      "explanation": "外部監査前に痕跡を消そうとして（cover his tracks）スプレッドシートを削除したためBが正解です。"
     },
     {
-      "id": "d27_q3",
+      "id": "s2d27_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Because the shipping delay was caused by severe weather, the buyer agreed to _______ the late-delivery penalty.",
+      "prompt": "Final loan _______ will occur within forty-eight hours once both parties sign the collateral agreement.",
       "choices": [
-        "A) waive",
-        "B) incur",
-        "C) purge",
-        "D) vet"
+        "A) disbursement",
+        "B) retraction",
+        "C) declinature",
+        "D) shortfall"
       ],
       "answerIndex": 0,
-      "explanation": "遅延違約金を免除する（waive the penalty）が文脈に適合します。"
+      "explanation": "担保契約署名後48時間以内に最終融資実行・支払い（disbursement）が行われるためAが正解です。"
     },
     {
-      "id": "d27_q4",
+      "id": "s2d27_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "What new benefit did the Kensington Grand Hotel offer as part of the March rescheduling?",
+      "prompt": "What major discovery did KYC unmasking reveal about Meridian Horizon and Andes Horizon?",
       "choices": [
-        "A) Free morning coffee service on the first day of the event.",
-        "B) A reduction in the minimum food and beverage requirement.",
-        "C) Full ticket refunds for speakers who cancel after December 20.",
-        "D) Complimentary airport transfers for out-of-town guests."
+        "A) Both companies are owned by NordRoast GmbH.",
+        "B) Neither fund traded on ICE Clear Europe.",
+        "C) Both funds operate under the same Cayman parent vehicle, Helios Apex.",
+        "D) Both funds were dissolved prior to March 13."
       ],
-      "answerIndex": 0,
-      "explanation": "complimentary morning coffee station added for March 19 の言い換え A が正解です。"
+      "answerIndex": 2,
+      "explanation": "Document 1の 'controlled by Helios Apex Master Fund (Cayman Islands)—the parent vehicle of both Andes Horizon Commodities and Meridian Horizon Fund' と一致するCが正解です。"
     }
   ]
 }

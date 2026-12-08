@@ -1,27 +1,26 @@
 {
-  "version": "2.1",
-  "description": "耳鳴らし時事ニュース編（Day 000-1〜000-10）＋本編 Day 1〜Day 60 完全収録版。",
+  "version": "4.0",
+  "description": "TOEIC 900 連続ドラマシリーズ 全90話完全完結版（Season 1〜6: Day 1-90）。900点突破〜900点以上維持・実戦完成まで全網羅。",
   "levels": [
     {
       "level": 800,
-      "name": "Lv.800 耳鳴らし時事ニュース＆基礎スピード（000-1〜10, Day 1〜14, 31〜38）",
-      "description": "テック・経済ニュースの耳鳴らしから入り、現代メール・IT基礎表現を固める段階"
+      "name": "Lv.800（基礎スピード・IT＆宇宙ビジネス：Day 1〜7, 16〜20）",
+      "description": "海底ケーブル切断・リスボン古地図・衛星衝突回避。基礎イディオムと速読・聴解を定着"
     },
     {
       "level": 850,
-      "name": "Lv.850 速度強化・会議交渉と障害対応（Day 15〜22, 39〜48）",
-      "description": "音の連結・弱音への適応と、中長文の要旨把握・交渉表現を強化する段階"
+      "name": "Lv.850（中長文・交渉・気候・医療テック：Day 8〜15, 21〜35）",
+      "description": "オークション心理戦・海峡封鎖・コーヒー産地・ロイズ保険・AI創薬治験。複数文書照合と意図問題を強化"
     },
     {
       "level": 900,
-      "name": "Lv.900 本番高難度・暗示的意図と複数文書（Day 23〜30, 49〜60）",
-      "description": "話者の意図問題・複数文書クロス参照・契約/監査/財務/知財語彙を高速処理する仕上げ段階"
+      "name": "Lv.900 / 900+（本番高難度＆900点以上維持編：Day 36〜90）",
+      "description": "EPO特許・極低温物流・50億ドル放映権・北海送電網・文化財外交・CBDC・北極海国際仲裁・耐量子半導体・140億ユーロM&A最終決着"
     }
   ],
   "lessons": [
     {
       "day": 0.01,
-      "dayLabel": "000-1",
       "level": 800,
       "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
       "partFocus": "耳鳴らし 1/10 · テック＆エネルギー経済",
@@ -30,7 +29,6 @@
     },
     {
       "day": 0.02,
-      "dayLabel": "000-2",
       "level": 800,
       "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
       "partFocus": "耳鳴らし 2/10 · 中央銀行・インフレと金融政策",
@@ -39,7 +37,6 @@
     },
     {
       "day": 0.03,
-      "dayLabel": "000-3",
       "level": 800,
       "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
       "partFocus": "耳鳴らし 3/10 · 次世代EV・全固体電池競争",
@@ -48,7 +45,6 @@
     },
     {
       "day": 0.04,
-      "dayLabel": "000-4",
       "level": 800,
       "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
       "partFocus": "耳鳴らし 4/10 · 半導体サプライチェーンと先端パッケージング",
@@ -57,7 +53,6 @@
     },
     {
       "day": 0.05,
-      "dayLabel": "000-5",
       "level": 800,
       "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
       "partFocus": "耳鳴らし 5/10 · 民間宇宙ビジネスと低軌道衛星通信",
@@ -66,7 +61,6 @@
     },
     {
       "day": 0.06,
-      "dayLabel": "000-6",
       "level": 800,
       "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
       "partFocus": "耳鳴らし 6/10 · フィンテックと国際即時決済インフラ",
@@ -75,7 +69,6 @@
     },
     {
       "day": 0.07,
-      "dayLabel": "000-7",
       "level": 800,
       "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
       "partFocus": "耳鳴らし 7/10 · 倉庫自動化・ロボティクスと労働市場経済",
@@ -84,7 +77,6 @@
     },
     {
       "day": 0.08,
-      "dayLabel": "000-8",
       "level": 800,
       "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
       "partFocus": "耳鳴らし 8/10 · 量子コンピューティングと耐量子暗号移行",
@@ -93,7 +85,6 @@
     },
     {
       "day": 0.09,
-      "dayLabel": "000-9",
       "level": 800,
       "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
       "partFocus": "耳鳴らし 9/10 · 持続可能な航空燃料（SAF）と脱炭素経済",
@@ -102,7 +93,6 @@
     },
     {
       "day": 0.1,
-      "dayLabel": "000-10",
       "level": 800,
       "stageLabel": "Stage 0: 耳鳴らし・時事ニュース編（テック＆経済）",
       "partFocus": "耳鳴らし 10/10 · バイオテックAI創薬と医療生産性",
@@ -112,482 +102,722 @@
     {
       "day": 1,
       "level": 800,
-      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
-      "partFocus": "Part 2・5（現代メール・IT基礎）",
-      "title": "Cloud Migration & Team Sync",
+      "stageLabel": "Season 1 · 第1章 ハイテク：切れた海底ケーブル（Lv.800）",
+      "partFocus": "Ep.1 · Part 3・5・7（障害発生と不審な提案）",
+      "title": "The Silent Cable",
       "file": "day_001.json"
     },
     {
       "day": 2,
       "level": 800,
-      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
-      "partFocus": "Part 3・7（日程調整・社内連絡）",
-      "title": "Client Presentation Schedule Adjustment",
+      "stageLabel": "Season 1 · 第1章 ハイテク：切れた海底ケーブル（Lv.800）",
+      "partFocus": "Ep.2 · Part 3・5・7（海底ログの異常と人為的切断の疑い）",
+      "title": "Too Clean",
       "file": "day_002.json"
     },
     {
       "day": 3,
-      "level": 850,
-      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-      "partFocus": "Part 4・6（障害報告・文脈挿入）",
-      "title": "Server Outage & Temporary Workaround",
+      "level": 800,
+      "stageLabel": "Season 1 · 第1章 ハイテク：切れた海底ケーブル（Lv.800）",
+      "partFocus": "Ep.3 · Part 3・5・7（AI監視システムの不可解な自動行動）",
+      "title": "The Helpful Machine",
       "file": "day_003.json"
     },
     {
       "day": 4,
-      "level": 850,
-      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-      "partFocus": "Part 2・5・7（交渉・合意形成表現）",
-      "title": "Vendor Contract Renewal & Negotiation",
+      "level": 800,
+      "stageLabel": "Season 1 · 第1章 ハイテク：切れた海底ケーブル（Lv.800）",
+      "partFocus": "Ep.4 · Part 2・5・7（Leoへの詰問と外部コンサルタントの存在）",
+      "title": "Leo's Answer",
       "file": "day_004.json"
     },
     {
       "day": 5,
-      "level": 900,
-      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
-      "partFocus": "Part 3・4（話者の意図問題・UK/US高速発話）",
-      "title": "Legacy System Decommissioning & Compliance Audit",
+      "level": 800,
+      "stageLabel": "Season 1 · 第1章 ハイテク：切れた海底ケーブル（Lv.800）",
+      "partFocus": "Ep.5 · Part 3・5・7（第1章完結：消えたコンサルタントとリスボンへの手がかり）",
+      "title": "The Consultant",
       "file": "day_005.json"
     },
     {
       "day": 6,
-      "level": 900,
-      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
-      "partFocus": "Part 2・6・7（総合実戦・ひっかけ応答排除）",
-      "title": "Cross-Border Logistics & Contingency Protocol",
+      "level": 800,
+      "stageLabel": "Season 1 · 第2章 文化：リスボンの蝋管と古地図（Lv.800）",
+      "partFocus": "Ep.6 · Part 3・5・7（リスボンのオークション会場と異常な事前入札）",
+      "title": "Lot 27",
       "file": "day_006.json"
     },
     {
       "day": 7,
       "level": 800,
-      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
-      "partFocus": "Part 2・5（リモートワーク・社内ツール運用）",
-      "title": "Hybrid Work Policy & Calendar Syncing",
+      "stageLabel": "Season 1 · 第2章 文化：リスボンの蝋管と古地図（Lv.800）",
+      "partFocus": "Ep.7 · Part 3・5・7（古地図に描かれた海底地形と海底ケーブルの接点）",
+      "title": "The Old Map",
       "file": "day_007.json"
     },
     {
       "day": 8,
-      "level": 800,
-      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
-      "partFocus": "Part 3・7（発注・在庫確認・メール返信）",
-      "title": "Office Equipment Order & Delivery Tracking",
+      "level": 850,
+      "stageLabel": "Season 1 · 第2章 文化：リスボンの蝋管と古地図（Lv.850）",
+      "partFocus": "Ep.8 · Part 3・5・7（急ぐ後援者：オークション前の裏取引工作）",
+      "title": "A Sponsor in a Hurry",
       "file": "day_008.json"
     },
     {
       "day": 9,
-      "level": 800,
-      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
-      "partFocus": "Part 4・6（社内研修案内・文脈接続）",
-      "title": "Cybersecurity & Phishing Awareness Training",
+      "level": 850,
+      "stageLabel": "Season 1 · 第2章 文化：リスボンの蝋管と古地図（Lv.850）",
+      "partFocus": "Ep.9 · Part 3・5・7（緊迫の公開競売：予算上限と心理戦）",
+      "title": "Going Once",
       "file": "day_009.json"
     },
     {
       "day": 10,
-      "level": 800,
-      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
-      "partFocus": "Part 2・5・7（経費精算・領収書アプリ運用）",
-      "title": "Digital Expense Reporting & Reimbursement",
+      "level": 850,
+      "stageLabel": "Season 1 · 第2章 文化：リスボンの蝋管と古地図（Lv.850）",
+      "partFocus": "Ep.10 · Part 3・5・7（第2章完結：蝋管の歌に隠された警告と海峡の異変）",
+      "title": "The Song",
       "file": "day_010.json"
     },
     {
       "day": 11,
-      "level": 800,
-      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
-      "partFocus": "Part 3・7（顧客ウェビナー・参加登録案内）",
-      "title": "Online Webinar Hosting & Technical Rehearsal",
+      "level": 850,
+      "stageLabel": "Season 1 · 第3章 経済・世界情勢：封鎖された海峡（Lv.850）",
+      "partFocus": "Ep.11 · Part 4・5・7（海峡封鎖による運賃急騰とサプライチェーン衝撃）",
+      "title": "The Strait Closes",
       "file": "day_011.json"
     },
     {
       "day": 12,
-      "level": 800,
-      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
-      "partFocus": "Part 4・6（社内設備メンテナンス・事前告知）",
-      "title": "Weekend Building Maintenance & Power Shutdown",
+      "level": 850,
+      "stageLabel": "Season 1 · 第3章 経済・世界情勢：封鎖された海峡（Lv.850）",
+      "partFocus": "Ep.12 · Part 3・5・7（資金の追跡：空売りポジションとオフショア口座）",
+      "title": "Follow the Money",
       "file": "day_012.json"
     },
     {
       "day": 13,
-      "level": 800,
-      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
-      "partFocus": "Part 2・5・7（出張手配・宿泊規定）",
-      "title": "Corporate Travel Booking & Policy Compliance",
+      "level": 850,
+      "stageLabel": "Season 1 · 第3章 経済・世界情勢：封鎖された海峡（Lv.850）",
+      "partFocus": "Ep.13 · Part 2・5・7（社内の真の内通者：取締役会への極秘情報漏洩）",
+      "title": "The Insider",
       "file": "day_013.json"
     },
     {
       "day": 14,
-      "level": 800,
-      "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
-      "partFocus": "Part 3・4・7（Stage 1 総仕上げ・プロジェクト進捗確認）",
-      "title": "Stage 1 Milestone: Website Redesign Launch Check",
+      "level": 850,
+      "stageLabel": "Season 1 · 第3章 経済・世界情勢：封鎖された海峡（Lv.850）",
+      "partFocus": "Ep.14 · Part 3・5・7（緊迫の緊急取締役会：全面対決と逆転の証拠）",
+      "title": "The Boardroom",
       "file": "day_014.json"
     },
     {
       "day": 15,
       "level": 850,
-      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-      "partFocus": "Part 3・7（顧客クレーム対応・SLA違反補償）",
-      "title": "Enterprise Client SLA Credit & Retention Call",
+      "stageLabel": "Season 1 · 第3章 経済・世界情勢：封鎖された海峡（Lv.850）",
+      "partFocus": "Ep.15 · Part 3・4・5・7（Season 1 完結：海峡再開と次シーズンへの伏線）",
+      "title": "The Real Route",
       "file": "day_015.json"
     },
     {
       "day": 16,
-      "level": 850,
-      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-      "partFocus": "Part 4・6（組織再編・人事異動の公式発表）",
-      "title": "Departmental Restructuring & Leadership Transition",
+      "level": 800,
+      "stageLabel": "Season 2 · 第4章 宇宙ビジネス：衛星衝突回避と保険（Lv.800）",
+      "partFocus": "Ep.16 · Part 3・5・7（軌道上の接近警報と緊急回避判断）",
+      "title": "Close Approach",
       "file": "day_016.json"
     },
     {
       "day": 17,
-      "level": 850,
-      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-      "partFocus": "Part 2・5・7（予算超過対策・コスト見直し会議）",
-      "title": "Q4 Budget Review & Cloud Cost Optimization",
+      "level": 800,
+      "stageLabel": "Season 2 · 第4章 宇宙ビジネス：衛星衝突回避と保険（Lv.800）",
+      "partFocus": "Ep.17 · Part 3・5・7（燃料残量の食い違いと運用会社の不可解な主張）",
+      "title": "Running on Fumes",
       "file": "day_017.json"
     },
     {
       "day": 18,
-      "level": 850,
-      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-      "partFocus": "Part 3・6・7（製品不具合の自主回収・顧客対応）",
-      "title": "Hardware Firmware Bug & Proactive Replacement",
+      "level": 800,
+      "stageLabel": "Season 2 · 第4章 宇宙ビジネス：衛星衝突回避と保険（Lv.800）",
+      "partFocus": "Ep.18 · Part 3・5・7（生テレメトリの逆解析と隠されたコマンド）",
+      "title": "Ghost Telemetry",
       "file": "day_018.json"
     },
     {
       "day": 19,
-      "level": 850,
-      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-      "partFocus": "Part 2・5・7（オフィス移転・設備業者との調整）",
-      "title": "Regional Office Expansion & Contractor Walkthrough",
+      "level": 800,
+      "stageLabel": "Season 2 · 第4章 宇宙ビジネス：衛星衝突回避と保険（Lv.800）",
+      "partFocus": "Ep.19 · Part 2・5・7（衝突回避噴射の断行と保険免責の突きつけ）",
+      "title": "The Avoidance Burn",
       "file": "day_019.json"
     },
     {
       "day": 20,
-      "level": 850,
-      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-      "partFocus": "Part 4・6（顧客アンケート分析・製品改善ロードマップ）",
-      "title": "Customer Feedback Synthesis & Product Roadmap",
+      "level": 800,
+      "stageLabel": "Season 2 · 第4章 宇宙ビジネス：衛星衝突回避と保険（Lv.800）",
+      "partFocus": "Ep.20 · Part 3・5・7（第4章完結：情報空白の72時間とブラジルへの緊急出張）",
+      "title": "Flying Blind",
       "file": "day_020.json"
     },
     {
       "day": 21,
       "level": 850,
-      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-      "partFocus": "Part 2・5・7（採用面接・候補者評価ミーティング）",
-      "title": "Hiring Panel Debrief & Offer Approval",
+      "stageLabel": "Season 2 · 第5章 食と気候：不作のコーヒー産地と商社の駆け引き（Lv.850）",
+      "partFocus": "Ep.21 · Part 3・5・7（ミナスジェライス高地の霜害実態と商社の揺さぶり）",
+      "title": "Black Frost",
       "file": "day_021.json"
     },
     {
       "day": 22,
       "level": 850,
-      "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-      "partFocus": "Part 3・4・7（Stage 2 総仕上げ・企業買収後のシステム統合）",
-      "title": "Stage 2 Milestone: Post-Merger IT & Billing Integration",
+      "stageLabel": "Season 2 · 第5章 食と気候：不作のコーヒー産地と商社の駆け引き（Lv.850）",
+      "partFocus": "Ep.22 · Part 3・5・7（買い叩き阻止と欧州焙煎大手の直接買い付け交渉）",
+      "title": "Calling the Bluff",
       "file": "day_022.json"
     },
     {
       "day": 23,
-      "level": 900,
-      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
-      "partFocus": "Part 3・4（話者の暗示的意図問題・UK高速発話）",
-      "title": "Board Briefing: Supply Chain Diversification & Tariff Hedging",
+      "level": 850,
+      "stageLabel": "Season 2 · 第5章 食と気候：不作のコーヒー産地と商社の駆け引き（Lv.850）",
+      "partFocus": "Ep.23 · Part 3・5・7（サントス港の倉庫封鎖と不可抗力条項の応酬）",
+      "title": "Port of Santos",
       "file": "day_023.json"
     },
     {
       "day": 24,
-      "level": 900,
-      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
-      "partFocus": "Part 2・5・7（法務契約・不可抗力条項と責任制限）",
-      "title": "Master Services Agreement: Liability Caps & Indemnification",
+      "level": 850,
+      "stageLabel": "Season 2 · 第5章 食と気候：不作のコーヒー産地と商社の駆け引き（Lv.850）",
+      "partFocus": "Ep.24 · Part 3・5・7（偽レポート流出とエチオピア産地の連携）",
+      "title": "The Fake Forecast",
       "file": "day_024.json"
     },
     {
       "day": 25,
-      "level": 900,
-      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
-      "partFocus": "Part 3・4（財務決算説明・為替影響と利益率分析）",
-      "title": "Q3 Earnings Call: Currency Headwinds & SaaS ARR Growth",
+      "level": 850,
+      "stageLabel": "Season 2 · 第5章 食と気候：不作のコーヒー産地と商社の駆け引き（Lv.850）",
+      "partFocus": "Ep.25 · Part 2・5・7（第5章完結：衛星データ復旧と真実の公開）",
+      "title": "Clear Skies",
       "file": "day_025.json"
     },
     {
       "day": 26,
-      "level": 900,
-      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
-      "partFocus": "Part 2・6・7（データプライバシー規制・GDPRデータ削除要請）",
-      "title": "GDPR Data Erasure Request & Multi-System Purge",
+      "level": 850,
+      "stageLabel": "Season 2 · 第6章 金融・貿易：ロイズ保険市場と先物（Lv.850）",
+      "partFocus": "Ep.26 · Part 3・5・7（ロイズ保険審査会：虚偽請求の追及と補償拒絶）",
+      "title": "The Underwriting Room",
       "file": "day_026.json"
     },
     {
       "day": 27,
-      "level": 900,
-      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
-      "partFocus": "Part 3・4（国際会議・イベント中止と不可抗力交渉）",
-      "title": "Conference Venue Force Majeure & Deposit Rollover",
+      "level": 850,
+      "stageLabel": "Season 2 · 第6章 金融・貿易：ロイズ保険市場と先物（Lv.850）",
+      "partFocus": "Ep.27 · Part 3・5・7（清算機関の緊急介入と匿名口座の特定）",
+      "title": "The Clearing House",
       "file": "day_027.json"
     },
     {
       "day": 28,
-      "level": 900,
-      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
-      "partFocus": "Part 2・5・7（ESG持続可能性報告・外部検証とサプライヤー基準）",
-      "title": "Annual Sustainability Audit & Scope 3 Supplier Disclosures",
+      "level": 850,
+      "stageLabel": "Season 2 · 第6章 金融・貿易：ロイズ保険市場と先物（Lv.850）",
+      "partFocus": "Ep.28 · Part 2・5・7（Julianの司法取引と衛星事業買収の舞台裏）",
+      "title": "The Whistleblower",
       "file": "day_028.json"
     },
     {
       "day": 29,
-      "level": 900,
-      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
-      "partFocus": "Part 3・4・6（AI導入ガバナンス・社内利用ポリシー）",
-      "title": "Enterprise AI Governance & Proprietary Data Safeguards",
+      "level": 850,
+      "stageLabel": "Season 2 · 第6章 金融・貿易：ロイズ保険市場と先物（Lv.850）",
+      "partFocus": "Ep.29 · Part 3・5・7（宇宙保険の新基準策定とブラジル・ロンドン国際協調）",
+      "title": "New Rules of Orbit",
       "file": "day_029.json"
     },
     {
       "day": 30,
-      "level": 900,
-      "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
-      "partFocus": "Part 2・3・4・5・7（30日達成・総合模擬実戦パック）",
-      "title": "Day 30 Capstone: Global Annual Strategic Offsite & Budget Sign-Off",
+      "level": 850,
+      "stageLabel": "Season 2 · 第6章 金融・貿易：ロイズ保険市場と先物（Lv.850）",
+      "partFocus": "Ep.30 · Part 3・4・5・7（Season 2 完結：黒幕の逃亡とSeason 3医療テックへの伏線）",
+      "title": "The Next Target",
       "file": "day_030.json"
     },
     {
       "day": 31,
-      "level": 800,
-      "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
-      "partFocus": "Part 2・5・7（社内チケット管理・ITヘルプデスク運用）",
-      "title": "IT Helpdesk Queue & Priority Triage Workflow",
+      "level": 850,
+      "stageLabel": "Season 3 · 第7章 医療テック：新薬データと国際提携（Lv.850）",
+      "partFocus": "Ep.31 · Part 3・5・7（ケンブリッジAI創薬拠点と治験データの異変）",
+      "title": "The Blinded Vault",
       "file": "day_031.json"
     },
     {
       "day": 32,
-      "level": 800,
-      "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
-      "partFocus": "Part 3・7（顧客オンボーディング・初期設定セッション）",
-      "title": "New Client Kickoff & Data Import Walkthrough",
+      "level": 850,
+      "stageLabel": "Season 3 · 第7章 医療テック：新薬データと国際提携（Lv.850）",
+      "partFocus": "Ep.32 · Part 3・5・7（統計データの異常値とバーゼル製薬大手の懸念）",
+      "title": "The Outlier Clinic",
       "file": "day_032.json"
     },
     {
       "day": 33,
-      "level": 800,
-      "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
-      "partFocus": "Part 4・6（社内福利厚生・健康支援プログラム案内）",
-      "title": "Employee Wellness Stipend & Gym Membership Portal",
+      "level": 850,
+      "stageLabel": "Season 3 · 第7章 医療テック：新薬データと国際提携（Lv.850）",
+      "partFocus": "Ep.33 · Part 3・5・7（ウィーン第14治験施設の現場監査と温度異常の痕跡）",
+      "title": "Cold Storage in Vienna",
       "file": "day_033.json"
     },
     {
       "day": 34,
-      "level": 800,
-      "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
-      "partFocus": "Part 2・5・7（社内文書管理・クラウドフォルダ権限整理）",
-      "title": "Shared Drive Permissions & Folder Archiving Cleanup",
+      "level": 850,
+      "stageLabel": "Season 3 · 第7章 医療テック：新薬データと国際提携（Lv.850）",
+      "partFocus": "Ep.34 · Part 2・5・7（独立モニタリング委員会の開封：劇的な統計結果）",
+      "title": "Unblinding Day",
       "file": "day_034.json"
     },
     {
       "day": 35,
-      "level": 800,
-      "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
-      "partFocus": "Part 3・7（顧客向け機能リリースノート・使い方案内）",
-      "title": "Software Release Notes & Automated Invoice Reminders",
+      "level": 850,
+      "stageLabel": "Season 3 · 第7章 医療テック：新薬データと国際提携（Lv.850）",
+      "partFocus": "Ep.35 · Part 3・5・7（第7章完結：ミュンヘン特許異議申立と黒幕の再浮上）",
+      "title": "The Patent Ambush",
       "file": "day_035.json"
     },
     {
       "day": 36,
-      "level": 800,
-      "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
-      "partFocus": "Part 4・6（社内ニュースレター・社員表彰と研修助成）",
-      "title": "Professional Certification Stipend & Tuition Reimbursement",
+      "level": 900,
+      "stageLabel": "Season 3 · 第8章 規制・知財：欧州EMA審査と特許紛争（Lv.900）",
+      "partFocus": "Ep.36 · Part 3・5・7（デジタル鑑識：偽造された2022年論文のほころび）",
+      "title": "The Impossible Font",
       "file": "day_036.json"
     },
     {
       "day": 37,
-      "level": 800,
-      "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
-      "partFocus": "Part 2・5・7（顧客フィードバック収集・NPS調査メール）",
-      "title": "Post-Support Survey & Customer Experience Metrics",
+      "level": 900,
+      "stageLabel": "Season 3 · 第8章 規制・知財：欧州EMA審査と特許紛争（Lv.900）",
+      "partFocus": "Ep.37 · Part 3・5・7（バーゼル8億ユーロ契約の逆転調印とEMA迅速審査）",
+      "title": "The Basel Signature",
       "file": "day_037.json"
     },
     {
       "day": 38,
-      "level": 800,
-      "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
-      "partFocus": "Part 3・4・7（Month 2 Stage 1 まとめ・年次棚卸しと物流停止期間）",
-      "title": "Year-End Warehouse Stocktake & Holiday Shipping Cutoff",
+      "level": 900,
+      "stageLabel": "Season 3 · 第8章 規制・知財：欧州EMA審査と特許紛争（Lv.900）",
+      "partFocus": "Ep.38 · Part 3・5・7（空売りポジションの再確認とチューリッヒ法律事務所の陥落）",
+      "title": "The Biotech Short",
       "file": "day_038.json"
     },
     {
       "day": 39,
-      "level": 850,
-      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
-      "partFocus": "Part 3・7（パートナー企業との共同販促・予算折半交渉）",
-      "title": "Co-Marketing Campaign & Shared Lead Attribution",
+      "level": 900,
+      "stageLabel": "Season 3 · 第8章 規制・知財：欧州EMA審査と特許紛争（Lv.900）",
+      "partFocus": "Ep.39 · Part 2・5・7（EMA審査官への事前透明性ブリーフィングと信頼確保）",
+      "title": "Full Disclosure",
       "file": "day_039.json"
     },
     {
       "day": 40,
-      "level": 850,
-      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
-      "partFocus": "Part 4・6（社内システム障害の事後振り返り・再発防止策）",
-      "title": "Post-Incident Review (Blameless Postmortem) & Alert Tuning",
+      "level": 900,
+      "stageLabel": "Season 3 · 第8章 規制・知財：欧州EMA審査と特許紛争（Lv.900）",
+      "partFocus": "Ep.40 · Part 3・5・7（第8章完結：出荷前夜のドライアイス供給網への異変）",
+      "title": "Dry Ice Shortage",
       "file": "day_040.json"
     },
     {
       "day": 41,
-      "level": 850,
-      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
-      "partFocus": "Part 2・5・7（法人営業・価格割引と承認エスカレーション）",
-      "title": "Enterprise Deal Desk: Multi-Year Discount Approval",
+      "level": 900,
+      "stageLabel": "Season 3 · 第9章 国際物流：極低温輸送と航空便の攻防（Lv.900）",
+      "partFocus": "Ep.41 · Part 3・5・7（ヒースロー貨物ターミナルでの偽装通関差し止め）",
+      "title": "Heathrow Cargo Bay 9",
       "file": "day_041.json"
     },
     {
       "day": 42,
-      "level": 850,
-      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
-      "partFocus": "Part 3・6・7（社内広報・サステナビリティ認証取得とプレス対応）",
-      "title": "ISO 27001 Recertification & Press Release Coordination",
+      "level": 900,
+      "stageLabel": "Season 3 · 第9章 国際物流：極低温輸送と航空便の攻防（Lv.900）",
+      "partFocus": "Ep.42 · Part 3・5・7（スキポール空港での通信妨害とリアルタイム監視の死角）",
+      "title": "Signal Jam",
       "file": "day_042.json"
     },
     {
       "day": 43,
-      "level": 850,
-      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
-      "partFocus": "Part 2・5・7（物流クレーム・輸送破損時の保険請求手続き）",
-      "title": "Freight Damage Claim & Replacement Dispatch Protocol",
+      "level": 900,
+      "stageLabel": "Season 3 · 第9章 国際物流：極低温輸送と航空便の攻防（Lv.900）",
+      "partFocus": "Ep.43 · Part 2・5・7（木曜正午のEMA受理完了と4,000万ユーロ空売りの崩壊）",
+      "title": "Noon in Amsterdam",
       "file": "day_043.json"
     },
     {
       "day": 44,
-      "level": 850,
-      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
-      "partFocus": "Part 4・6（社内研修・クロスファンクショナル連携の効率化）",
-      "title": "Breaking Down Departmental Silos & Async Updates",
+      "level": 900,
+      "stageLabel": "Season 3 · 第9章 国際物流：極低温輸送と航空便の攻防（Lv.900）",
+      "partFocus": "Ep.44 · Part 3・5・7（国際コールドチェーン標準化とHelios Apexの資金枯渇）",
+      "title": "Closing the Net",
       "file": "day_044.json"
     },
     {
       "day": 45,
-      "level": 850,
-      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
-      "partFocus": "Part 2・5・7（不動産リース更新・原状回復と賃料改定交渉）",
-      "title": "Commercial Office Lease Renewal & Tenant Improvement Allowance",
+      "level": 900,
+      "stageLabel": "Season 3 · 第9章 国際物流：極低温輸送と航空便の攻防（Lv.900）",
+      "partFocus": "Ep.45 · Part 3・4・5・7（Season 3 完結：新薬承認の祝賀とSeason 4スポーツ放映権への幕開け）",
+      "title": "The Next Arena",
       "file": "day_045.json"
     },
     {
       "day": 46,
-      "level": 850,
-      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
-      "partFocus": "Part 3・6・7（社内データ分析・顧客解約率の要因特定）",
-      "title": "Customer Churn Analysis & Proactive Retention Outreach",
+      "level": 900,
+      "stageLabel": "Season 4 · 第10章 スポーツ＆放映権：国際大会の都市招致（Lv.900）",
+      "partFocus": "Ep.46 · Part 3・5・7（ローザンヌ本部：50億ドル放映権入札と「無料AI翻訳」の罠）",
+      "title": "The Lausanne Briefing",
       "file": "day_046.json"
     },
     {
       "day": 47,
-      "level": 850,
-      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
-      "partFocus": "Part 2・5・7（国際カンファレンス出展・展示ブース運営）",
-      "title": "European Tech Expo Booth Logistics & Lead Capture",
+      "level": 900,
+      "stageLabel": "Season 4 · 第10章 スポーツ＆放映権：国際大会の都市招致（Lv.900）",
+      "partFocus": "Ep.47 · Part 3・5・7（デジタル広告枠の価値試算と12%抜取り構造の解明）",
+      "title": "The Ad-Inventory Trap",
       "file": "day_047.json"
     },
     {
       "day": 48,
-      "level": 850,
-      "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
-      "partFocus": "Part 3・4・7（Month 2 Stage 2 まとめ・年間業績評価と目標設定）",
-      "title": "Annual Performance Calibration & Competency Framework",
+      "level": 900,
+      "stageLabel": "Season 4 · 第10章 スポーツ＆放映権：国際大会の都市招致（Lv.900）",
+      "partFocus": "Ep.48 · Part 3・5・7（極秘インフラ評価書のリークとロンドン採点引き下げ工作）",
+      "title": "The Scoring Leak",
       "file": "day_048.json"
     },
     {
       "day": 49,
       "level": 900,
-      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-      "partFocus": "Part 3・4（意図問題・M&Aデューデリジェンスと知財監査）",
-      "title": "M&A Due Diligence: Open-Source Licensing Audit",
+      "stageLabel": "Season 4 · 第10章 スポーツ＆放映権：国際大会の都市招致（Lv.900）",
+      "partFocus": "Ep.49 · Part 2・5・7（競合都市スタジアム契約に潜む架空見積もりと資金還流）",
+      "title": "The Phantom Stadium",
       "file": "day_049.json"
     },
     {
       "day": 50,
       "level": 900,
-      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-      "partFocus": "Part 2・5・7（貿易・輸出管理コンプライアンスと原産地証明）",
-      "title": "Export Control Screening & Certificate of Origin Audit",
+      "stageLabel": "Season 4 · 第10章 スポーツ＆放映権：国際大会の都市招致（Lv.900）",
+      "partFocus": "Ep.50 · Part 3・5・7（第10章完結：50億ドル放映権分割とストリーミング戦争の幕開け）",
+      "title": "The Broadcast Split",
       "file": "day_050.json"
     },
     {
       "day": 51,
       "level": 900,
-      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-      "partFocus": "Part 3・4（意図問題・株主総会および取締役会ガバナンス）",
-      "title": "Corporate Governance: Proxy Voting & Audit Committee Charter",
+      "stageLabel": "Season 4 · 第11章 メディア＆AI：配信独占権と著作権（Lv.900）",
+      "partFocus": "Ep.51 · Part 3・5・7（AI音声クローンの音響透かし検出と著作権侵害の立証）",
+      "title": "The Synthetic Voice",
       "file": "day_051.json"
     },
     {
       "day": 52,
       "level": 900,
-      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-      "partFocus": "Part 2・5・7（知的財産・特許ライセンスとロイヤリティ監査）",
-      "title": "Patent Cross-Licensing & Royalty Audit Reconciliation",
+      "stageLabel": "Season 4 · 第11章 メディア＆AI：配信独占権と著作権（Lv.900）",
+      "partFocus": "Ep.52 · Part 3・5・7（欧州著作権指令TDMオプトアウト違反と下請け開発元の証言）",
+      "title": "The Licensing Wall",
       "file": "day_052.json"
     },
     {
       "day": 53,
       "level": 900,
-      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-      "partFocus": "Part 3・4（意図問題・事業継続計画BCPと災害復旧訓練）",
-      "title": "Disaster Recovery (DR) Failover Drill & RTO/RPO Targets",
+      "stageLabel": "Season 4 · 第11章 メディア＆AI：配信独占権と著作権（Lv.900）",
+      "partFocus": "Ep.53 · Part 3・5・7（生中継の意図的遅延操作とライブ賭博市場の不正利益）",
+      "title": "The Latency Edge",
       "file": "day_053.json"
     },
     {
       "day": 54,
       "level": 900,
-      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-      "partFocus": "Part 2・6・7（サプライヤー倫理規定・内部通報と監査是正措置）",
-      "title": "Supplier Code of Conduct Audit & Corrective Action Plan (CAP)",
+      "stageLabel": "Season 4 · 第11章 メディア＆AI：配信独占権と著作権（Lv.900）",
+      "partFocus": "Ep.54 · Part 2・5・7（ジュネーブ国際メディア仲裁：緊急差止命令の審理）",
+      "title": "The Geneva Injunction",
       "file": "day_054.json"
     },
     {
       "day": 55,
       "level": 900,
-      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-      "partFocus": "Part 3・4（意図問題・国際税務・移転価格と源泉徴収税）",
-      "title": "Cross-Border SaaS Licensing & Withholding Tax Treaties",
+      "stageLabel": "Season 4 · 第11章 メディア＆AI：配信独占権と著作権（Lv.900）",
+      "partFocus": "Ep.55 · Part 3・5・7（第11章完結：バレンシアの契約破棄とEvelyn Thorneの最後の賭け）",
+      "title": "The Withdrawal",
       "file": "day_055.json"
     },
     {
       "day": 56,
       "level": 900,
-      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-      "partFocus": "Part 2・5・7（新規市場参入・現地パートナー販売代理店契約）",
-      "title": "APAC Channel Partner Agreement & Minimum Quota Clauses",
+      "stageLabel": "Season 4 · 第12章 世界情勢：ロンドン最終決着（Lv.900）",
+      "partFocus": "Ep.56 · Part 3・5・7（ギルドホール最終プレゼンと直前の妨害動議）",
+      "title": "The Final Pitch",
       "file": "day_056.json"
     },
     {
       "day": 57,
       "level": 900,
-      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-      "partFocus": "Part 3・4（意図問題・株主アクティビズムと自社株買い・配当政策）",
-      "title": "Capital Allocation Briefing: Share Buyback vs. R&D Reinvestment",
+      "stageLabel": "Season 4 · 第12章 世界情勢：ロンドン最終決着（Lv.900）",
+      "partFocus": "Ep.57 · Part 3・5・7（4シーズン全資金ルートの完全包囲と最終口座の凍結）",
+      "title": "The Sovereign Trail",
       "file": "day_057.json"
     },
     {
       "day": 58,
       "level": 900,
-      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-      "partFocus": "Part 2・6・7（雇用契約・競業避止義務と知的財産帰属）",
-      "title": "Executive Employment Agreement: Garden Leave & Non-Solicitation",
+      "stageLabel": "Season 4 · 第12章 世界情勢：ロンドン最終決着（Lv.900）",
+      "partFocus": "Ep.58 · Part 3・5・7（ギルドホール公聴会：MiaとEvelyn Thorneの直接対決）",
+      "title": "The Standoff",
       "file": "day_058.json"
     },
     {
       "day": 59,
       "level": 900,
-      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-      "partFocus": "Part 3・4（意図問題・顧客価格改定とインフレ条項の適用）",
-      "title": "Annual SaaS Price Indexation & Multi-Year Renewal Outreach",
+      "stageLabel": "Season 4 · 第12章 世界情勢：ロンドン最終決着（Lv.900）",
+      "partFocus": "Ep.59 · Part 2・5・7（2030年大会開催都市決定と50億ドル放映権の公正落札）",
+      "title": "The Verdict",
       "file": "day_059.json"
     },
     {
       "day": 60,
       "level": 900,
-      "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-      "partFocus": "Part 2・3・4・5・7（60日達成・2ヶ月目総合実戦パック）",
-      "title": "Day 60 Milestone: Cross-Regional Product Launch & Regulatory Clearance",
+      "stageLabel": "Season 4 · 第12章 世界情勢：ロンドン最終決着（Lv.900）",
+      "partFocus": "Ep.60 · Part 3・4・5・7（60話大団円：900点突破達成とSeason 5・900点維持編への伏線）",
+      "title": "The New Mandate",
       "file": "day_060.json"
+    },
+    {
+      "day": 61,
+      "level": 900,
+      "stageLabel": "Season 5 · 第13章 エネルギー防衛：北海送電網の周波数異常（Lv.900+）",
+      "partFocus": "Ep.61 · Part 3・5・7（北海海底送電網の微小周波数振動と電力卸売市場の異変）",
+      "title": "Fifty Hertz",
+      "file": "day_061.json"
+    },
+    {
+      "day": 62,
+      "level": 900,
+      "stageLabel": "Season 5 · 第13章 エネルギー防衛：北海送電網の周波数異常（Lv.900+）",
+      "partFocus": "Ep.62 · Part 3・5・7（洋上風力インバーターのファームウェア改ざん発見）",
+      "title": "The Rogue Inverter",
+      "file": "day_062.json"
+    },
+    {
+      "day": 63,
+      "level": 900,
+      "stageLabel": "Season 5 · 第13章 エネルギー防衛：北海送電網の周波数異常（Lv.900+）",
+      "partFocus": "Ep.63 · Part 3・5・7（北欧VPP業者の正体と電力網サイバー保険の危機）",
+      "title": "The Virtual Plant",
+      "file": "day_063.json"
+    },
+    {
+      "day": 64,
+      "level": 900,
+      "stageLabel": "Season 5 · 第13章 エネルギー防衛：北海送電網の周波数異常（Lv.900+）",
+      "partFocus": "Ep.64 · Part 2・5・7（送電網の緊急キルスイッチ封鎖とBorealへの逆包囲）",
+      "title": "Phase Lock",
+      "file": "day_064.json"
+    },
+    {
+      "day": 65,
+      "level": 900,
+      "stageLabel": "Season 5 · 第13章 エネルギー防衛：北海送電網の周波数異常（Lv.900+）",
+      "partFocus": "Ep.65 · Part 3・5・7（第13章完結：ウィーン文化遺産トラストの謎とElenaの再登場）",
+      "title": "The Vienna Key",
+      "file": "day_065.json"
+    },
+    {
+      "day": 66,
+      "level": 900,
+      "stageLabel": "Season 5 · 第14章 文化外交：ウィーンの文化財返還と来歴鑑定（Lv.900+）",
+      "partFocus": "Ep.66 · Part 3・5・7（ホーフブルク宮殿の外交摩擦と水増し鑑定額の謎）",
+      "title": "The Astrolabe",
+      "file": "day_066.json"
+    },
+    {
+      "day": 67,
+      "level": 900,
+      "stageLabel": "Season 5 · 第14章 文化外交：ウィーンの文化財返還と来歴鑑定（Lv.900+）",
+      "partFocus": "Ep.67 · Part 3・5・7（来歴ブロックチェーン改ざんと本物の行方）",
+      "title": "The Missing Originals",
+      "file": "day_067.json"
+    },
+    {
+      "day": 68,
+      "level": 900,
+      "stageLabel": "Season 5 · 第14章 文化外交：ウィーンの文化財返還と来歴鑑定（Lv.900+）",
+      "partFocus": "Ep.68 · Part 2・5・7（文化省外交団の緊急会議と返還条約の修正交渉）",
+      "title": "Diplomatic Immunity",
+      "file": "day_068.json"
+    },
+    {
+      "day": 69,
+      "level": 900,
+      "stageLabel": "Season 5 · 第14章 文化外交：ウィーンの文化財返還と来歴鑑定（Lv.900+）",
+      "partFocus": "Ep.69 · Part 3・5・7（ジュネーブ倉庫の開錠とDr. Viktor Novakの拘束）",
+      "title": "Vault G-114",
+      "file": "day_069.json"
+    },
+    {
+      "day": 70,
+      "level": 900,
+      "stageLabel": "Season 5 · 第14章 文化外交：ウィーンの文化財返還と来歴鑑定（Lv.900+）",
+      "partFocus": "Ep.70 · Part 3・5・7（第14章完結：文化財の本国返還完了とフランクフルトECBへの急行）",
+      "title": "Return to Origin",
+      "file": "day_070.json"
+    },
+    {
+      "day": 71,
+      "level": 900,
+      "stageLabel": "Season 5 · 第15章 金融主権：中央銀行デジタル通貨と為替介入（Lv.900+）",
+      "partFocus": "Ep.71 · Part 3・5・7（フランクフルトECB司令室：原子時計同期による防御構築）",
+      "title": "Project Aurora",
+      "file": "day_071.json"
+    },
+    {
+      "day": 72,
+      "level": 900,
+      "stageLabel": "Season 5 · 第15章 金融主権：中央銀行デジタル通貨と為替介入（Lv.900+）",
+      "partFocus": "Ep.72 · Part 3・5・7（月曜午前9時の決戦：偽為替フラッシュと自動罠の発動）",
+      "title": "The Atomic Swap",
+      "file": "day_072.json"
+    },
+    {
+      "day": 73,
+      "level": 900,
+      "stageLabel": "Season 5 · 第15章 金融主権：中央銀行デジタル通貨と為替介入（Lv.900+）",
+      "partFocus": "Ep.73 · Part 2・5・7（為替市場の偽介入噂と3中央銀行の協調声明）",
+      "title": "Coordinated Defense",
+      "file": "day_073.json"
+    },
+    {
+      "day": 74,
+      "level": 900,
+      "stageLabel": "Season 5 · 第15章 金融主権：中央銀行デジタル通貨と為替介入（Lv.900+）",
+      "partFocus": "Ep.74 · Part 3・5・7（欧州金融主権新基準の採択とBorealコンソーシアムの正体）",
+      "title": "The Sovereign Standard",
+      "file": "day_074.json"
+    },
+    {
+      "day": 75,
+      "level": 900,
+      "stageLabel": "Season 5 · 第15章 金融主権：中央銀行デジタル通貨と為替介入（Lv.900+）",
+      "partFocus": "Ep.75 · Part 3・4・5・7（Season 5 完結：900点維持の実力定着と最終Season 6への序章）",
+      "title": "Northern Horizon",
+      "file": "day_075.json"
+    },
+    {
+      "day": 76,
+      "level": 900,
+      "stageLabel": "Season 6 · 第16章 国際海事仲裁：北極海航路の通行料独占（Lv.900+）",
+      "partFocus": "Ep.76 · Part 3・5・7（ハーグ平和宮開廷：18億ドル北極海航路独占請求の応酬）",
+      "title": "The Peace Palace",
+      "file": "day_076.json"
+    },
+    {
+      "day": 77,
+      "level": 900,
+      "stageLabel": "Season 6 · 第16章 国際海事仲裁：北極海航路の通行料独占（Lv.900+）",
+      "partFocus": "Ep.77 · Part 3・5・7（公的観測データの盗用証明と水深データの意図的誇張）",
+      "title": "Ice Charts",
+      "file": "day_077.json"
+    },
+    {
+      "day": 78,
+      "level": 900,
+      "stageLabel": "Season 6 · 第16章 国際海事仲裁：北極海航路の通行料独占（Lv.900+）",
+      "partFocus": "Ep.78 · Part 2・5・7（流氷に閉じ込められたコンテナ船団と海難救助義務の駆け引き）",
+      "title": "The Stranded Convoy",
+      "file": "day_078.json"
+    },
+    {
+      "day": 79,
+      "level": 900,
+      "stageLabel": "Season 6 · 第16章 国際海事仲裁：北極海航路の通行料独占（Lv.900+）",
+      "partFocus": "Ep.79 · Part 3・5・7（コンテナ船団救出と海運ブローカーとの違法リベート発覚）",
+      "title": "The Cartel Toll",
+      "file": "day_079.json"
+    },
+    {
+      "day": 80,
+      "level": 900,
+      "stageLabel": "Season 6 · 第16章 国際海事仲裁：北極海航路の通行料独占（Lv.900+）",
+      "partFocus": "Ep.80 · Part 3・5・7（第16章完結：北極海航路の勝利とオランダ半導体輸出規制の急報）",
+      "title": "The Silicon Pivot",
+      "file": "day_080.json"
+    },
+    {
+      "day": 81,
+      "level": 900,
+      "stageLabel": "Season 6 · 第17章 技術覇権：量子暗号と半導体輸出規制（Lv.900+）",
+      "partFocus": "Ep.81 · Part 3・5・7（アイントホーフェン半導体ラボの抜き打ち監査と品目偽装）",
+      "title": "The Eindhoven Wafer",
+      "file": "day_081.json"
+    },
+    {
+      "day": 82,
+      "level": 900,
+      "stageLabel": "Season 6 · 第17章 技術覇権：量子暗号と半導体輸出規制（Lv.900+）",
+      "partFocus": "Ep.82 · Part 3・5・7（「みなし輸出」違反とシリコン内部のハードウェア・トロイ）",
+      "title": "Deemed Export",
+      "file": "day_082.json"
+    },
+    {
+      "day": 83,
+      "level": 900,
+      "stageLabel": "Season 6 · 第17章 技術覇権：量子暗号と半導体輸出規制（Lv.900+）",
+      "partFocus": "Ep.83 · Part 3・5・7（140億ドルM&Aの真の狙い：ドイツ半導体装置大手との危険な結合）",
+      "title": "The Trojan Gate",
+      "file": "day_083.json"
+    },
+    {
+      "day": 84,
+      "level": 900,
+      "stageLabel": "Season 6 · 第17章 技術覇権：量子暗号と半導体輸出規制（Lv.900+）",
+      "partFocus": "Ep.84 · Part 2・5・7（欧州委員会の緊急輸出停止命令とBorealの法的反撃）",
+      "title": "Export Freeze",
+      "file": "day_084.json"
+    },
+    {
+      "day": 85,
+      "level": 900,
+      "stageLabel": "Season 6 · 第17章 技術覇権：量子暗号と半導体輸出規制（Lv.900+）",
+      "partFocus": "Ep.85 · Part 3・5・7（第17章完結：RheinLitho AG取締役会の買収推奨と時間切れの危機）",
+      "title": "The Merger Clock",
+      "file": "day_085.json"
+    },
+    {
+      "day": 86,
+      "level": 900,
+      "stageLabel": "Season 6 · 第18章 最終決戦：グローバルM&A公聴会と大団円（Lv.900+）",
+      "partFocus": "Ep.86 · Part 3・5・7（ブリュッセルDG COMP公聴会：偽りの「欧州半導体主権」演説の論破）",
+      "title": "The Brussels Hearing",
+      "file": "day_086.json"
+    },
+    {
+      "day": 87,
+      "level": 900,
+      "stageLabel": "Season 6 · 第18章 最終決戦：グローバルM&A公聴会と大団円（Lv.900+）",
+      "partFocus": "Ep.87 · Part 3・5・7（見せかけの事業分離案＝Remedy Package の見破り）",
+      "title": "The Remedy Package",
+      "file": "day_087.json"
+    },
+    {
+      "day": 88,
+      "level": 900,
+      "stageLabel": "Season 6 · 第18章 最終決戦：グローバルM&A公聴会と大団円（Lv.900+）",
+      "partFocus": "Ep.88 · Part 2・5・7（フランクフルト臨時株主総会：機関投資家の造反と買収否決）",
+      "title": "The Shareholder Revolt",
+      "file": "day_088.json"
+    },
+    {
+      "day": 89,
+      "level": 900,
+      "stageLabel": "Season 6 · 第18章 最終決戦：グローバルM&A公聴会と大団円（Lv.900+）",
+      "partFocus": "Ep.89 · Part 3・5・7（ハーグ最終仲裁裁定＆ブリュッセルM&A正式禁止決定）",
+      "title": "The Final Award",
+      "file": "day_089.json"
+    },
+    {
+      "day": 90,
+      "level": 900,
+      "stageLabel": "Season 6 · 第18章 最終決戦：グローバルM&A公聴会と大団円（Lv.900+）",
+      "partFocus": "Ep.90 · Part 3・4・5・7（全90話グランドフィナーレ：ロンドンでの再会と新たな地平）",
+      "title": "Ninety Days, Ninety Horizons",
+      "file": "day_090.json"
     }
   ]
 }

@@ -1,170 +1,157 @@
 {
   "day": 51,
   "level": 900,
-  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-  "partFocus": "Part 3・4（意図問題・株主総会および取締役会ガバナンス）",
-  "title": "Corporate Governance: Proxy Voting & Audit Committee Charter",
+  "stageLabel": "Season 4 · 第11章 メディア＆AI：配信独占権と著作権（Lv.900）",
+  "partFocus": "Ep.51 · Part 3・5・7（AI音声クローンの音響透かし検出と著作権侵害の立証）",
+  "title": "The Synthetic Voice",
   "listening": {
-    "title": "Company Secretary Briefing: Preparing for the Annual General Meeting",
+    "title": "Episode 51: The Synthetic Voice (BBC Audio Forensics Lab, London)",
     "accent": "en-GB",
-    "summaryJa": "カンパニーセクレタリー（会社秘書役）が、年次株主総会（AGM）の招集通知発送期限と、議決権行使書（proxy forms）の集計手順について取締役会事務局へ指示する英国ビジネス音声。",
-    "script": "Good morning, everyone. Under our articles of association, notice of our Annual General Meeting must be dispatched to all registered shareholders at least twenty-one clear days prior to the meeting date. That means our printed proxy forms and annual report packets must go out no later than February 3. Please double-check that the registrar's digital voting portal is live on the same morning so institutional investors can cast their ballots electronically. As for the executive remuneration resolution, let's make sure the Audit Committee chair is prepared to field questions from the floor.",
+    "summaryJa": "ロンドンのBBC音響鑑識ラボで、Kenと音響専門家がApexの『VoxGlobal AI』デモ音声をスペクトル解析すると、BBCとNHKが過去大会の中継音源に埋め込んでいた不可聴の電子透かし（audio watermark）の痕跡がそのまま再現されていた。",
+    "script": "Mia, listen closely to this spectrographic comparison from the BBC audio lab. Apex Civic Media insists its VoxGlobal AI model was trained exclusively on licensed, royalty-free voice actors. Yet when we ran their Geneva demo track through our acoustic decoder, we detected faint harmonic echoes of two proprietary digital watermarks—the exact inaudible signatures BBC Sport and NHK embed into their archival Olympic commentary feeds! A clean voice model doesn't accidentally hallucinate a broadcaster's cryptographic watermark. That proves beyond a shadow of a doubt that Apex scraped thousands of hours of copyrighted live commentary without authorization.",
     "phoneticNotes": [
       {
-        "phrase": "articles of association",
-        "note": "定款（英国会社法における定款。米国では bylaws）。"
+        "phrase": "trained exclusively on licensed",
+        "note": "exclusively on（〜のみを用いて・専ら〜だけで）。"
       },
       {
-        "phrase": "twenty-one clear days",
-        "note": "clear days（発送日と当日を除いた丸21日間・法務用語）。"
+        "phrase": "faint harmonic echoes of",
+        "note": "inaudible（耳には聞こえない・不可聴の）。"
       },
       {
-        "phrase": "cast their ballots electronically",
-        "note": "cast a ballot（投票する・議決権を行使する）。"
+        "phrase": "accidentally hallucinate a broadcaster's",
+        "note": "hallucinate（AIが事実無根の出力・幻覚を生成する）。"
       },
       {
-        "phrase": "field questions from the floor",
-        "note": "field questions（質問をさばく・的確に答える）。the floor（会場の出席者）。"
+        "phrase": "beyond a shadow of a doubt",
+        "note": "「微塵の疑いもなく・完全に確実に」（法廷・監査の定番強調句）。"
       }
     ]
   },
   "reading": {
-    "docType": "複数文書形式（AGM準備タイムライン＋機関投資家からの質問状：Lv.900）",
-    "title": "Annual General Meeting (AGM) Schedule & Shareholder Inquiry",
-    "text": "[Document 1: Office of the Company Secretary – AGM Statutory Timetable]\nAGM Date: Thursday, February 25, 2027 at 11:00 GMT (Guildhall, London)\n- February 3: Latest date to dispatch Notice of AGM and Proxy Forms (21 clear days' statutory notice).\n- February 23 (11:00 GMT): Proxy voting deadline (48 hours prior to AGM start time).\n- February 25: Live AGM; Resolutions 1–6 voted by poll; Resolution 7 (Special Resolution on Share Buyback Authority) requires a 75% supermajority to pass.\n\n[Document 2: Inquiry from Albion Institutional Asset Management]\nFrom: Eleanor Vance, Stewardship Director\nTo: Company Secretary <cosec@thamesglobal.co.uk>\nDate: February 22\nSubject: AGM Proxy Submission & Resolution 7\n\nWe hold 4.2% of Thames Global's ordinary shares and intend to submit our electronic proxy votes tomorrow morning at 09:30 GMT. Could you confirm whether Resolution 7 passes with a simple 50% majority or requires a higher threshold?",
+    "docType": "音響鑑識レポート＋AI学習データ開示要求書（複数文書・Lv.900）",
+    "title": "Acoustic Watermark Detection Report & EU AI Act Article 53 Notice",
+    "text": "[Document 1: Joint Audio Forensics Report – BBC & NHK Engineering (April 5)]\nSample Tested: VoxGlobal AI Live Demo (English & Japanese Athletics Commentary)\nFinding: Spectral correlation confirmed 99.4% match with proprietary inaudible watermark patterns embedded in 2016–2024 Olympic archival broadcasts (BBC Archive ID #UK-OLY-88; NHK Archive ID #JP-OLY-41). In addition, vocal cadence matches retired BBC lead anchor Alistair Reed, who never licensed his voice to Apex.\n\n[Document 2: Legal Demand Letter under EU AI Act Article 53]\nTo: Apex Civic Media S.à r.l. (Luxembourg)\nPursuant to EU AI Act Article 53(1)(d), providers of general-purpose AI models deployed in the European Union must publish a sufficiently detailed training-data summary and respect machine-readable copyright opt-out reservations. Apex must produce full voice-actor consent records within 72 hours or face immediate injunctive relief.",
     "model3Points": {
-      "p1": "2月25日開催の年次株主総会（AGM）法定スケジュールと、機関投資家（持株比率4.2%）からの議決権行使・第7号議案に関する照会。",
-      "p2": "2月23日11:00 GMTの締切までに電子投票を完了させ、第7号議案（自社株買い権限の特別決議）は75%以上の賛成が必要である旨回答すること。",
-      "p3": "投資家の投票予定時刻（2月23日09:30 GMT）は締切（11:00 GMT）の1時間半前であり期限内に有効受理される。"
+      "p1": "BBCとNHKの合同音響鑑識により、VoxGlobal AIのデモ音声から2016〜2024年五輪中継に埋め込まれていた不可聴の電子透かしが99.4%一致で検出された。",
+      "p2": "「著作権フリーの声優のみで学習した」というApexの主張は完全に虚偽であり、無断スクレイピング（scrape）が微塵の疑いもなく（beyond a shadow of a doubt）立証された。",
+      "p3": "欧州AI法第53条に基づき、72時間以内に声優の同意記録を開示しなければ配信差止命令（injunctive relief）を申し立てる法務警告を発出した。"
     }
   },
   "vocab": [
     {
-      "term": "field questions",
-      "meaning": "（会場や記者からの質問を）さばく・的確に応答する",
-      "category": "会議・交渉",
-      "scene": "株主総会・会見",
-      "example": "The committee chair will field questions from shareholders."
+      "term": "beyond a shadow of a doubt",
+      "meaning": "微塵の疑いもなく・完全に確実に",
+      "category": "ビジネス",
+      "scene": "法務・証明・プレゼン",
+      "example": "Watermark echoes proved copyright theft beyond a shadow of a doubt."
     },
     {
-      "term": "proxy",
-      "meaning": "代理人・議決権行使書（proxy vote＝委任状投票）",
-      "category": "ビジネス",
-      "scene": "株主総会・法務",
-      "example": "Institutional investors submitted electronic proxy votes."
+      "term": "scrape",
+      "meaning": "（ウェブや放送からデータを）自動収集・スクレイピングする",
+      "category": "IT・デジタル",
+      "scene": "AI開発・著作権",
+      "example": "Apex scraped thousands of hours of copyrighted sports feeds."
     },
     {
-      "term": "remuneration",
-      "meaning": "報酬・役員報酬（英国ビジネス・コーポレートガバナンス頻出語）",
-      "category": "ビジネス",
-      "scene": "経営・人事",
-      "example": "Shareholders voted on the executive remuneration report."
+      "term": "watermark",
+      "meaning": "電子透かし（不正コピーを検出する不可聴・不可視の識別信号）",
+      "category": "IT・デジタル",
+      "scene": "著作権・AIガバナンス",
+      "example": "Broadcasters embed cryptographic watermarks into live archives."
     },
     {
-      "term": "resolution",
-      "meaning": "（総会・会議の）決議・議案（問題解決の意味も）",
+      "term": "injunctive relief",
+      "meaning": "差止命令による救済（違法行為の即時停止を裁判所に求めること）",
       "category": "ビジネス",
-      "scene": "取締役会・総会",
-      "example": "Special resolutions require a 75% supermajority to pass."
+      "scene": "知財訴訟・法務",
+      "example": "GBU threatened immediate injunctive relief in Geneva."
     },
     {
-      "term": "cast a ballot",
-      "meaning": "投票する・議決権を行使する",
-      "category": "ビジネス",
-      "scene": "選挙・総会",
-      "example": "Shareholders can cast their ballots via the online portal."
+      "term": "inaudible",
+      "meaning": "人間の耳には聞こえない・不可聴の",
+      "category": "IT・デジタル",
+      "scene": "音響・セキュリティ",
+      "example": "Inaudible signatures survived AI voice-cloning compression."
     },
     {
-      "term": "supermajority",
-      "meaning": "特別多数（過半数ではなく3分の2や75%以上の賛成）",
+      "term": "cadence",
+      "meaning": "（話し方や声の）抑揚・リズム・イントネーション",
       "category": "ビジネス",
-      "scene": "会社法・ガバナンス",
-      "example": "Amending the articles requires a 75% supermajority."
+      "scene": "音声AI・プレゼン",
+      "example": "The synthetic voice mimicked the veteran anchor's cadence."
     },
     {
-      "term": "registrar",
-      "meaning": "株主名簿管理人・登録官",
-      "category": "ビジネス",
-      "scene": "株式・法務",
-      "example": "The share registrar manages the digital voting platform."
+      "term": "hallucinate",
+      "meaning": "（AIが）ハルシネーションを起こす・存在しない情報を生成する",
+      "category": "IT・デジタル",
+      "scene": "生成AI・リスク",
+      "example": "An AI model cannot randomly hallucinate a cryptographic ID."
     },
     {
-      "term": "articles of association",
-      "meaning": "定款（英国会社法における基本定款）",
-      "category": "ビジネス",
-      "scene": "英国法務",
-      "example": "Notice periods are defined in our articles of association."
-    },
-    {
-      "term": "stewardship",
-      "meaning": "スチュワードシップ（機関投資家の受託者責任・企業との対話）",
-      "category": "ビジネス",
-      "scene": "金融・ESG",
-      "example": "The stewardship director reviewed all governance resolutions."
-    },
-    {
-      "term": "poll",
-      "meaning": "（総会での持株数に応じた）正式投票・世論調査",
-      "category": "ビジネス",
-      "scene": "総会・調査",
-      "example": "All AGM resolutions are decided by a formal poll."
+      "term": "opt-out",
+      "meaning": "オプトアウト（AI学習等への利用を拒否・除外宣言すること）",
+      "category": "IT・デジタル",
+      "scene": "プライバシー・AI法",
+      "example": "Broadcasters placed machine-readable opt-out tags on all archives."
     }
   ],
   "questions": [
     {
-      "id": "d51_q1",
-      "part": "Part 4",
+      "id": "s4d51_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "What does the speaker say the Audit Committee chair should be ready to do?",
+      "prompt": "How did audio engineers disprove Apex Civic Media's claim about its AI training data?",
       "choices": [
-        "A) Answer inquiries from attendees during the meeting.",
-        "B) Mail printed annual reports to institutional investors.",
-        "C) Certify the company's articles of association."
+        "A) By locating hidden broadcaster watermarks inside the AI demo audio.",
+        "B) By interviewing forty licensed voice actors in Luxembourg.",
+        "C) By proving that VoxGlobal AI cannot translate Japanese.",
+        "D) By hacking into Apex Civic Media's GPU servers."
       ],
       "answerIndex": 0,
-      "explanation": "prepared to field questions from the floor と一致する A が正解です。"
+      "explanation": "BBCとNHKが過去の中継アーカイブに埋め込んでいた不可聴の電子透かし（inaudible signatures/watermarks）がデモ音声から検出されたためAが正解です。"
     },
     {
-      "id": "d51_q2",
+      "id": "s4d51_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "During the press briefing, the chief financial officer smoothly _______ several complex questions regarding overseas tax credits.",
+      "prompt": "Following the copyright directive, publishers embedded machine-readable _______ tags across their online archives to block unauthorized AI training.",
       "choices": [
-        "A) fielded",
-        "B) waived",
-        "C) elapsed",
-        "D) incurred"
+        "A) buyout",
+        "B) opt-out",
+        "C) scale-up",
+        "D) turnkey"
       ],
-      "answerIndex": 0,
-      "explanation": "複雑な質問を巧みにさばいた・応答した（fielded）が正解です。"
+      "answerIndex": 1,
+      "explanation": "無断AI学習を拒否する機械可読なオプトアウトタグ（opt-out tags）を埋め込んだためBが正解です。"
     },
     {
-      "id": "d51_q3",
+      "id": "s4d51_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Shareholders unable to attend the annual meeting in person may appoint a _______ to vote on their behalf.",
+      "prompt": "Independent laboratory testing established _______ that the industrial leak originated from the neighboring refinery.",
       "choices": [
-        "A) proxy",
-        "B) tenure",
-        "C) surcharge",
-        "D) backlog"
+        "A) on short notice",
+        "B) off the record",
+        "C) beyond a shadow of a doubt",
+        "D) down to the wire"
       ],
-      "answerIndex": 0,
-      "explanation": "代わりに投票する代理人（proxy）を指名できるという文脈に適合します。"
+      "answerIndex": 2,
+      "explanation": "微塵の疑いもなく（beyond a shadow of a doubt）隣接製油所が原因と証明されたためCが正解です。"
     },
     {
-      "id": "d51_q4",
+      "id": "s4d51_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Cross-referencing both documents, what percentage of votes is required to approve Resolution 7?",
+      "prompt": "Cross-referencing both documents, what deadline did GBU counsel give Apex Civic Media to produce voice-actor consent records?",
       "choices": [
-        "A) At least 75%.",
-        "B) Over 50%.",
-        "C) Exactly 48%.",
-        "D) 100% unanimous approval."
+        "A) Sixteen days.",
+        "B) Within 72 hours.",
+        "C) Prior to the 2030 Games opening ceremony.",
+        "D) Within thirty business days."
       ],
-      "answerIndex": 0,
-      "explanation": "文書1の 'Resolution 7 (Special Resolution on Share Buyback Authority) requires a 75% supermajority to pass' と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "Document 2末尾の 'produce full voice-actor consent records within 72 hours or face immediate injunctive relief' と一致するBが正解です。"
     }
   ]
 }

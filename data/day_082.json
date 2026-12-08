@@ -1,0 +1,157 @@
+{
+  "day": 82,
+  "level": 900,
+  "stageLabel": "Season 6 · 第17章 技術覇権：量子暗号と半導体輸出規制（Lv.900+）",
+  "partFocus": "Ep.82 · Part 3・5・7（「みなし輸出」違反とシリコン内部のハードウェア・トロイ）",
+  "title": "Deemed Export",
+  "listening": {
+    "title": "Episode 82: Deemed Export (Eindhoven Verification Chamber)",
+    "accent": "en-US",
+    "summaryJa": "さらに恐ろしい発見が続く。Eindhovenのサーバーログから、EU域外の技術者40名にリモート閲覧権限を与える「みなし輸出（deemed export）」が行われていただけでなく、チップ回路の深部に「特定のマスター鍵で暗号を無力化できるハードウェア・トロイ」が埋め込まれていた。",
+    "script": "Mia, Inspector De Vries—I've got two more bombshells from the Eindhoven server audit. First, even before uploading that file to Singapore, Nordic Quantum Foundry granted remote VPN repository access to forty non-EU engineers in offshore tax havens. Under European export law, releasing controlled source code to foreign nationals via remote login counts as a 'deemed export'—carrying the exact same criminal penalties as shipping crates out of Rotterdam! Second, when I simulated the 512-bit lattice engine under stress, I found a hardware Trojan wired directly into the random-number generator. Whenever the chip receives a specific 32-bit radio pulse, it silently outputs predictable encryption keys—giving whoever holds the master key a skeleton key into every bank and power grid using that silicon.",
+    "phoneticNotes": [
+      {
+        "phrase": "I've got two more bombshells from",
+        "note": "bombshell（衝撃的な新事実・大ニュース）。"
+      },
+      {
+        "phrase": "counts as a 'deemed export'",
+        "note": "deemed export（みなし輸出＝外国籍者への技術開示やリモート閲覧許可を輸出とみなす規制概念）。"
+      },
+      {
+        "phrase": "wired directly into the random-number",
+        "note": "wire into（回路・システムに直接組み込む・配線する）。"
+      },
+      {
+        "phrase": "a skeleton key into every bank",
+        "note": "skeleton key（あらゆる錠前を開けられるマスターキー・万能鍵）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "オランダ経済省みなし輸出違反通知＋ハードウェア・トロイ技術報告書（複数文書・Lv.900+）",
+    "title": "Deemed Export Violation Notice & Hardware Trojan Circuit Analysis",
+    "text": "[Document 1: Dutch Export Control Directorate – Criminal Referral #DEC-82]\nViolation: Unlicensed 'Deemed Export' under EU Regulation 2021/821 Article 2(2)(d).\nDetails: Between March 10 and May 20, 41 offshore contractors located outside the European Economic Area (EEA) accessed and downloaded controlled PQC source code from Eindhoven servers without prior end-user clearances.\n\n[Document 2: EIRC Silicon Security Lab – Hardware Trojan Finding #HT-01]\nCircuit Defect: Undocumented 140-gate comparator ('Master_Override_Gate') embedded inside the True Random Number Generator (TRNG). Upon detecting a 32-bit side-channel trigger sequence, the TRNG collapses entropy from 512 bits to a deterministic 16-bit seed—allowing external decryption of encrypted financial, satellite, or power-grid traffic in under two seconds.",
+    "model3Points": {
+      "p1": "物理的輸出だけでなく、EU域外の契約技術者41名にリモートアクセスでソースコードを閲覧・ダウンロードさせた「みなし輸出（deemed export）」違反が確定。",
+      "p2": "さらにチップの真性乱数生成器（TRNG）内部に140ゲートの『ハードウェア・トロイ（Master_Override_Gate）』が埋め込まれていた。",
+      "p3": "特定の32ビット信号を受けると512ビット暗号の乱数性が崩壊し、マスター鍵を持つ者が世界中の銀行・衛星・送電網通信を2秒未満で解読できる万能鍵（skeleton key）になっていた。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "deemed export",
+      "meaning": "みなし輸出（国外拠点や外国籍者への技術データ開示・リモート閲覧を輸出とみなす規制）",
+      "category": "ビジネス",
+      "scene": "輸出管理・半導体法務",
+      "example": "Granting offshore contractors VPN access constituted a deemed export."
+    },
+    {
+      "term": "bombshell",
+      "meaning": "衝撃的なニュース・驚くべき新事実",
+      "category": "日常会話",
+      "scene": "報道・会議",
+      "example": "Ken dropped two major bombshells during the Eindhoven briefing."
+    },
+    {
+      "term": "skeleton key",
+      "meaning": "マスターキー・あらゆるシステムに侵入できる万能鍵",
+      "category": "IT・デジタル",
+      "scene": "セキュリティ・暗号",
+      "example": "The hardware Trojan acted as a skeleton key to encrypted networks."
+    },
+    {
+      "term": "hardware Trojan",
+      "meaning": "ハードウェア・トロイ（半導体チップ製造・設計時に密かに組み込まれる悪意ある回路）",
+      "category": "IT・デジタル",
+      "scene": "半導体セキュリティ",
+      "example": "Silicon inspection uncovered a hardware Trojan in the RNG block."
+    },
+    {
+      "term": "entropy",
+      "meaning": "エントロピー（暗号鍵生成に必要な予測不可能性・乱雑さ）",
+      "category": "IT・デジタル",
+      "scene": "暗号技術",
+      "example": "The trigger collapsed key entropy from 512 bits to 16 bits."
+    },
+    {
+      "term": "deterministic",
+      "meaning": "決定論的な・予測可能な（暗号においては脆弱性を意味する）",
+      "category": "IT・デジタル",
+      "scene": "情報セキュリティ",
+      "example": "Deterministic encryption keys can be cracked in under two seconds."
+    },
+    {
+      "term": "foreign national",
+      "meaning": "外国籍の人物（輸出管理上の国籍区分）",
+      "category": "ビジネス",
+      "scene": "貿易規制・人事",
+      "example": "Sharing controlled blueprints with foreign nationals requires vetting."
+    },
+    {
+      "term": "side-channel",
+      "meaning": "サイドチャネル（正規の通信経路以外の電磁波・電力変動・特殊パルス等の経路）",
+      "category": "IT・デジタル",
+      "scene": "ハードウェア保安",
+      "example": "A 32-bit side-channel trigger activated the hidden override."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s6d82_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What does Ken explain about granting remote server access to forty engineers outside the European Union?",
+      "choices": [
+        "A) It is legally treated the same as physically shipping restricted goods abroad.",
+        "B) It is permitted as long as the engineers work in tax havens.",
+        "C) It automatically invalidates the chip's 512-bit encryption.",
+        "D) It requires approval only from the Rotterdam port authority."
+      ],
+      "answerIndex": 0,
+      "explanation": "リモートログインで規制ソースコードを外国籍者へ開示することは「みなし輸出（deemed export）」にあたり、ロッテルダムから木箱を物理輸出するのと同じ刑事罰の対象になる（carrying the exact same criminal penalties as shipping crates out of Rotterdam）ためAが正解です。"
+    },
+    {
+      "id": "s6d82_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Sharing controlled aerospace propulsion blueprints via cloud folders with overseas partners constitutes a _______ under national security laws.",
+      "choices": [
+        "A) deemed export",
+        "B) protection racket",
+        "C) buyer's premium",
+        "D) dry run"
+      ],
+      "answerIndex": 0,
+      "explanation": "海外パートナーへのクラウド共有による技術開示はみなし輸出（deemed export）に該当するためAが正解です。"
+    },
+    {
+      "id": "s6d82_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Just days before the annual shareholders' meeting, an investigative newspaper dropped a _______ revealing undisclosed executive loans.",
+      "choices": [
+        "A) layover",
+        "B) bombshell",
+        "C) clearance",
+        "D) watermark"
+      ],
+      "answerIndex": 1,
+      "explanation": "未公開の役員融資を暴露する衝撃的な報道（dropped a bombshell）が出たためBが正解です。"
+    },
+    {
+      "id": "s6d82_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, what happens inside the chip when the 32-bit side-channel trigger sequence is received?",
+      "choices": [
+        "A) All 41 offshore VPN accounts are permanently locked.",
+        "B) The chip shuts down power grids within two seconds.",
+        "C) Key entropy drops from 512 bits to a predictable 16-bit seed, enabling rapid decryption.",
+        "D) The circuit physically melts inside the cleanroom."
+      ],
+      "answerIndex": 2,
+      "explanation": "Document 2の 'collapses entropy from 512 bits to a deterministic 16-bit seed—allowing external decryption ... in under two seconds' と一致するCが正解です。"
+    }
+  ]
+}

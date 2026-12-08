@@ -1,170 +1,157 @@
 {
   "day": 46,
-  "level": 850,
-  "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
-  "partFocus": "Part 3・6・7（社内データ分析・顧客解約率の要因特定）",
-  "title": "Customer Churn Analysis & Proactive Retention Outreach",
+  "level": 900,
+  "stageLabel": "Season 4 · 第10章 スポーツ＆放映権：国際大会の都市招致（Lv.900）",
+  "partFocus": "Ep.46 · Part 3・5・7（ローザンヌ本部：50億ドル放映権入札と「無料AI翻訳」の罠）",
+  "title": "The Lausanne Briefing",
   "listening": {
-    "title": "Analytics Review: Why Mid-Market Accounts Churn",
-    "accent": "en-US",
-    "summaryJa": "データアナリストとカスタマーサクセス責任者が、中堅顧客（mid-market）の解約率上昇データを分析し、契約後60日以内に主要機能を使わなかった顧客へ早期支援を行う施策を決める会話。",
-    "script": "I dug into our Q4 subscription renewal numbers, and one pattern jumped out immediately. Enterprise retention is sitting at ninety-six percent, but churn among mid-market accounts ticked up by three points last quarter. When we correlated usage logs with cancellations, we found that accounts failing to connect at least two data integrations within their first sixty days were four times more likely to cancel. Let's set up an automated health-score alert at day thirty so our specialists can reach out and help them configure those integrations early.",
+    "title": "Episode 46: The Lausanne Briefing (International Games Federation HQ)",
+    "accent": "en-GB",
+    "summaryJa": "スイス・ローザンヌの国際競技連盟本部へ招かれたMia。ロンドン2030招致委員会の倫理委員長Sir Geoffreyから、競合都市バレンシアの入札にルクセンブルク法人Apex Civic Mediaが食い込み、「無料AI同時翻訳」を餌に50億ドル放映権のデジタル広告枠を握ろうとしている実態を聞く。",
+    "script": "Welcome to Lausanne, Ms. Vance. With the 2030 Host City vote just three weeks away, our race against Valencia has come down to the wire. On paper, London leads on existing stadiums and rail connectivity. However, last Tuesday, Valencia unveiled an eye-catching technical annex backed by Apex Civic Media: a zero-fee, forty-language AI live-translation hub for all global broadcasters. Because smaller regional networks struggle with on-site commentary costs, several voting delegates are already leaning toward Valencia. Yet when my legal team combed through the fine print, we saw a glaring red flag: in exchange for waiving technical fees, Apex Civic Media secures exclusive programmatic ad-insertion rights across every international stream. There is no such thing as a free lunch in a five-billion-dollar tender.",
     "phoneticNotes": [
       {
-        "phrase": "dug into our Q4",
-        "note": "dig into（徹底的に調査・掘り下げる）。dug-into-our が連結します。"
+        "phrase": "has come down to the wire",
+        "note": "come down to the wire（土壇場・ゴール直前の大接戦にもつれ込む）。"
       },
       {
-        "phrase": "jumped out immediately",
-        "note": "jump out（すぐ目に飛び込んでくる・明白である）。"
+        "phrase": "combed through the fine print",
+        "note": "comb through（隅々まで徹底的に調べる）。fine print（契約書の細かい但し書き）。"
       },
       {
-        "phrase": "ticked up by three points",
-        "note": "tick up（数値がわずかに上昇する）。ticked-up の t がフラップTになります。"
+        "phrase": "exclusive programmatic ad-insertion",
+        "note": "programmatic ad（自動配信型デジタル広告）。"
       },
       {
-        "phrase": "four times more likely to",
-        "note": "倍数比較表現（4倍〜しやすい）。"
+        "phrase": "no such thing as a free lunch",
+        "note": "「ただ飯はない（無料の裏には必ず見返りや罠がある）」という経済学・ビジネス定番表現。"
       }
     ]
   },
   "reading": {
-    "docType": "カスタマーサクセス分析レポート（Lv.850 中長文）",
-    "title": "Retention Initiative: Early Adoption Triggers for Mid-Market Clients",
-    "text": "To: Customer Success & Product Onboarding Teams\nFrom: Daniel Mercer, Senior Data Analyst\nSubject: Q1 Churn Reduction Playbook – 30-Day Integration Milestone\n\nCohort analysis of 2026 subscription renewals reveals a strong link between early product integration and long-term customer retention:\n\nKey Findings:\n- Accounts connecting 2 or more automated data connectors within 60 days achieved a 95.4% annual renewal rate.\n- Accounts with zero active connectors at Day 60 experienced a 28% cancellation rate.\n\nNew Retention Workflow:\n1. Day-30 Health Check: Automated CRM alert triggers whenever a new account still has fewer than two active connectors 30 days post-kickoff.\n2. Guided Configuration Call: Assigned Customer Success Managers (CSMs) must schedule a 30-minute technical setup call within 5 business days of the alert.\n3. Executive Check-In: Accounts remaining unintegrated at Day 45 will be escalated to Regional CS Leads.",
+    "docType": "招致技術付属書抜粋＋連盟放映権規約（複数文書・Lv.900）",
+    "title": "Valencia Bid Technical Annex #9 & Federation Broadcast Charter",
+    "text": "[Document 1: Valencia 2030 Bid – Technical Annex #9 (Submitted via Apex Civic Media)]\nService Offered: Turnkey 40-Language Real-Time AI Commentary & Subtitling Cloud.\nHost City Fee: €0 (Underwritten entirely by Apex Civic Media S.à r.l., Luxembourg).\nCommercial Offset (Schedule C, Clause 7): 'In consideration for zero infrastructure billing, participating broadcasters utilizing the AI translation feed grant Apex Civic Media sole monetization control over all dynamic pre-roll and mid-roll digital ad inventory across non-domestic streaming feeds for the 16-day Games window.'\n\n[Document 2: International Games Federation – Broadcast Integrity Charter (Article 19)]\n'All global media and digital advertising rights valued above $50M must be awarded exclusively through the Federation's open, competitive Global Media Tender. Host-city bid committees are strictly barred from bundling third-party commercial ad monopolies into municipal infrastructure proposals.'",
     "model3Points": {
-      "p1": "コホート分析に基づく中堅顧客の解約率低減プレイブック（契約後30日・45日時点での早期データ連携支援ルール）。",
-      "p2": "契約30日時点でデータ連携が2件未満の顧客にアラートが出たら、CSMが5営業日以内に30分の技術設定支援を設定すること。",
-      "p3": "60日以内に2件以上連携した顧客の更新率は95.4%であるのに対し、連携ゼロの顧客は28%が解約に至っている。"
+      "p1": "競合都市バレンシアがApex Civic Mediaの後援で「40言語AI同時翻訳ハブ無料提供」を打ち出し、投票委員の支持を集めている。",
+      "p2": "しかし付属書の細かい但し書き（Clause 7）には、その見返りとして全海外配信のデジタル広告枠をApex側が独占収益化する条項が潜んでいた。",
+      "p3": "連盟規約第19条は5,000万ドル超の広告・放映権を都市招致案に抱き合わせることを禁じており、規約違反の疑いが極めて濃厚。"
     }
   },
   "vocab": [
     {
-      "term": "dig into",
-      "meaning": "（データ・問題・調査に）深く入り込む・徹底的に調べる",
-      "category": "ビジネス",
-      "scene": "データ分析",
-      "example": "Daniel dug into Q4 renewal figures to identify churn drivers."
-    },
-    {
-      "term": "jump out",
-      "meaning": "（データや特徴が）すぐ目に飛び込んでくる・際立つ",
+      "term": "come down to the wire",
+      "meaning": "土壇場の大接戦になる・締切ギリギリまで勝敗がもつれ込む",
       "category": "日常会話",
-      "scene": "分析・レビュー",
-      "example": "One correlation jumped out immediately from the cohort chart."
+      "scene": "競争・入札・スポーツ",
+      "example": "The 2030 Host City race has come down to the wire."
     },
     {
-      "term": "tick up",
-      "meaning": "（数値・率・価格が）わずかに上昇する",
+      "term": "comb through",
+      "meaning": "（契約書・データ・記録を）隅々まで徹底的に精査する",
       "category": "ビジネス",
-      "scene": "業績・指標",
-      "example": "Mid-market churn ticked up by three percentage points."
+      "scene": "法務・監査",
+      "example": "Legal counsel combed through forty pages of technical fine print."
     },
     {
-      "term": "churn",
-      "meaning": "顧客離れ・解約率（churn rate）",
+      "term": "fine print",
+      "meaning": "（契約書や規約の）細かい但し書き・小さな文字の重要条件",
       "category": "ビジネス",
-      "scene": "SaaS・サブスク",
-      "example": "Early onboarding support significantly reduces customer churn."
+      "scene": "契約・交渉",
+      "example": "Always read the fine print before signing a zero-fee offer."
     },
     {
-      "term": "cohort",
-      "meaning": "コホート（同時期契約や共通属性を持つ分析グループ）",
+      "term": "turnkey",
+      "meaning": "一括納入の・鍵を回せばすぐ使える完成引き渡し方式の",
       "category": "IT・デジタル",
-      "scene": "データ分析",
-      "example": "Cohort analysis tracks user retention over twelve months."
+      "scene": "システム・インフラ受注",
+      "example": "Apex offered a turnkey AI broadcast hub at zero upfront cost."
     },
     {
-      "term": "correlate",
-      "meaning": "相関関係を示す・関連付ける",
-      "category": "ビジネス",
-      "scene": "統計・分析",
-      "example": "Usage logs strongly correlate with annual renewal rates."
-    },
-    {
-      "term": "playbook",
-      "meaning": "標準対応手順書・戦略マニュアル",
-      "category": "ビジネス",
-      "scene": "営業・カスタマーサクセス",
-      "example": "Follow the new churn-reduction playbook for at-risk accounts."
-    },
-    {
-      "term": "health score",
-      "meaning": "顧客健全度スコア（利用頻度から継続見込みを測る指標）",
+      "term": "monetization",
+      "meaning": "収益化（デジタル広告やデータから利益を生み出すこと）",
       "category": "IT・デジタル",
-      "scene": "CRM・顧客管理",
-      "example": "A drop in health score triggers a proactive outreach task."
+      "scene": "メディア・プラットフォーム",
+      "example": "The clause handed sole ad monetization rights to a Luxembourg firm."
     },
     {
-      "term": "mid-market",
-      "meaning": "中堅企業向けの（中小と大企業の中間層）",
+      "term": "bundle",
+      "meaning": "（複数の商品や権利を）抱き合わせにする・一括販売する",
       "category": "ビジネス",
-      "scene": "市場区分",
-      "example": "Mid-market accounts represent our fastest-growing segment."
+      "scene": "独禁法・営業",
+      "example": "Article 19 bars cities from bundling ad monopolies into bids."
     },
     {
-      "term": "connector",
-      "meaning": "データ連携コネクタ・接続プラグイン",
-      "category": "IT・デジタル",
-      "scene": "システム統合",
-      "example": "Clients can enable pre-built ERP connectors in minutes."
+      "term": "annex",
+      "meaning": "（条約・契約書・入札書の）付属書・別添資料",
+      "category": "ビジネス",
+      "scene": "国際会議・入札",
+      "example": "Valencia filed a revised technical annex last Tuesday."
+    },
+    {
+      "term": "delegate",
+      "meaning": "代表委員・投票権を持つ派遣団員（動詞：権限を委譲する）",
+      "category": "ビジネス",
+      "scene": "国際会議・投票",
+      "example": "Several regional delegates welcomed lower commentary costs."
     }
   ],
   "questions": [
     {
-      "id": "d46_q1",
+      "id": "s4d46_q1",
       "part": "Part 3",
       "isAudio": true,
-      "prompt": "What did the data analysis reveal about customers who canceled their subscriptions?",
+      "prompt": "Why are some voting delegates beginning to favor Valencia's host-city proposal?",
       "choices": [
-        "A) They had not connected enough data integrations early on.",
-        "B) They were dissatisfied with annual price increases.",
-        "C) They preferred working with enterprise account managers."
+        "A) Valencia already has better rail links than London.",
+        "B) Smaller broadcasters see huge cost savings in a free AI translation hub.",
+        "C) London withdrew from the five-billion-dollar broadcast tender.",
+        "D) Apex Civic Media offered cash grants to European stadiums."
       ],
-      "answerIndex": 0,
-      "explanation": "failing to connect at least two data integrations within their first sixty days were four times more likely to cancel と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "小規模な地域放送局が現地実況コストに悩んでおり、無料AI翻訳ハブに魅力を感じている（smaller regional networks struggle with on-site commentary costs）ためBが正解です。"
     },
     {
-      "id": "d46_q2",
+      "id": "s4d46_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Before proposing budget cuts, the finance committee _______ three years of departmental expense logs.",
+      "prompt": "Before finalizing the software acquisition, external attorneys _______ five years of open-source licensing records.",
       "choices": [
-        "A) dug into",
-        "B) gave away",
-        "C) turned off",
-        "D) fell behind"
+        "A) combed through",
+        "B) stood down",
+        "C) blew past",
+        "D) handed in"
       ],
       "answerIndex": 0,
-      "explanation": "3年分の経費ログを徹底的に調査した（dug into）が正解です。"
+      "explanation": "5年分のライセンス記録を隅々まで精査した（combed through）ためAが正解です。"
     },
     {
-      "id": "d46_q3",
+      "id": "s4d46_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Higher employee engagement scores strongly _______ with lower staff turnover across regional branches.",
+      "prompt": "Competition regulators fined the telecommunications group for illegally _______ mandatory streaming subscriptions with home fiber plans.",
       "choices": [
-        "A) correlate",
-        "B) reimburse",
-        "C) stipulate",
-        "D) vacate"
+        "A) rescinding",
+        "B) apprehending",
+        "C) bundling",
+        "D) thawing"
       ],
-      "answerIndex": 0,
-      "explanation": "離職率の低さと強く相関している（correlate）が文脈に適合します。"
+      "answerIndex": 2,
+      "explanation": "光回線プランに配信契約を違法に抱き合わせ販売した（bundling）ためCが正解です。"
     },
     {
-      "id": "d46_q4",
+      "id": "s4d46_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "What happens if an account still has zero active connectors 45 days after kickoff?",
+      "prompt": "Cross-referencing both documents, why does Schedule C, Clause 7 appear to violate Article 19 of the Federation's Charter?",
       "choices": [
-        "A) The issue is escalated to Regional Customer Success Leads.",
-        "B) The subscription is automatically canceled.",
-        "C) The client receives a 28% discount on renewal.",
-        "D) Engineering manually builds a custom connector."
+        "A) It requires broadcasters to support forty languages simultaneously.",
+        "B) It bundles a third-party digital ad monopoly into a city's infrastructure bid.",
+        "C) It charges Valencia's municipal government over $50M in upfront fees.",
+        "D) It prohibits domestic Spanish television channels from airing the Games."
       ],
-      "answerIndex": 0,
-      "explanation": "Accounts remaining unintegrated at Day 45 will be escalated to Regional CS Leads の言い換え A が正解です。"
+      "answerIndex": 1,
+      "explanation": "Document 1のClause 7（無料インフラの対価としてデジタル広告独占権を付与）とDocument 2の第19条（都市招致案への第三者広告独占の抱き合わせ禁止）が直接抵触するためBが正解です。"
     }
   ]
 }

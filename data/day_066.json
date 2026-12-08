@@ -1,0 +1,157 @@
+{
+  "day": 66,
+  "level": 900,
+  "stageLabel": "Season 5 · 第14章 文化外交：ウィーンの文化財返還と来歴鑑定（Lv.900+）",
+  "partFocus": "Ep.66 · Part 3・5・7（ホーフブルク宮殿の外交摩擦と水増し鑑定額の謎）",
+  "title": "The Astrolabe",
+  "listening": {
+    "title": "Episode 66: The Astrolabe (Hofburg Palace, Vienna)",
+    "accent": "en-GB",
+    "summaryJa": "ウィーンのホーフブルク宮殿で開かれた文化財返還外交サミット。Elenaが返還対象の「18世紀真鍮製アストロラーベ（天体観測儀）」を実地鑑定すると、トラストが1.2億ユーロと査定したコレクションの中に、精密な現代の3D金属プリントによる複製品が紛れ込んでいた。",
+    "script": "Mia, step over to display case four—and keep your voice down. The Danube Trust's appraisal dossier values this 1740 Lisbon brass astrolabe and its companion navigation charts at one hundred and twenty million euros—roughly triple what European auction records would support. At first I thought it was just routine vanity pricing to flatter museum donors. Then I examined the engraved degree markings under an ultraviolet loupe. Genuine 18th-century Lisbon brass shows hand-chiseled tool marks and uneven zinc patina. This piece has microscopic laser-sintering striations—it's a museum-grade modern replica! If the Trust issues one hundred and twenty million euros in digital collateral tokens backed by inflated valuations and modern replicas, the central bank pilot in Frankfurt will be accepting hollow paper.",
+    "phoneticNotes": [
+      {
+        "phrase": "keep your voice down",
+        "note": "声を潜める・小声で話す。"
+      },
+      {
+        "phrase": "roughly triple what European auction records",
+        "note": "倍数比較（欧州オークション実績の約3倍）。"
+      },
+      {
+        "phrase": "routine vanity pricing to flatter",
+        "note": "vanity pricing（見栄や体面のための水増し評価額）。flatter（お世辞を言う・喜ばせる）。"
+      },
+      {
+        "phrase": "accepting hollow paper",
+        "note": "hollow paper（裏付け価値のない空っぽの証券・紙くず）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "鑑定比較表＋外交返還合意書ドラフト（複数文書・Lv.900+）",
+    "title": "Appraisal Discrepancy Table & Draft Cultural Escrow Agreement",
+    "text": "[Document 1: Independent Material & Valuation Check – Elena Costa (May 12)]\nCollection: Habsburg Maritime & Astronomical Lot (42 Artifacts)\n- Danube Trust Declared Collateral Value: €120,000,000\n- Sotheby's / Christie's Comparable Benchmark (Genuine Pieces Only): €36,000,000 – €42,000,000\n- Metallurgical Scan (Cases 4, 9, and 17): 9 of 42 brass instruments exhibit modern laser-sintered alloy composition (post-2020 fabrication), reducing true liquid market value to under €28,000,000.\n\n[Document 2: Draft Hofburg Diplomatic Escrow Protocol – Clause 5]\n'Upon ratification by cultural ministries, the Danube Trust shall retain legal title to the Digital Twin & Tokenized Collateral Rights for 10 years, while sovereign signatories assume joint backstop liability for any valuation shortfall exceeding 15%.'",
+    "model3Points": {
+      "p1": "トラストが1.2億ユーロと査定した42点の文化財コレクションは、本来の市場相場でも約4,000万ユーロに過ぎず、さらに9点が2020年以降の最新3D金属プリント製レプリカだった（実質価値2,800万ユーロ未満）。",
+      "p2": "しかも外交合意書ドラフト第5条には「査定額が15%超下回った場合、署名国政府が共同で損失補填（backstop liability）を負う」という極めて危険な条項が紛れ込んでいた。",
+      "p3": "水増しされた空のトークン（hollow paper）を中央銀行の担保へ差し入れ、最終的に欧州各国の納税者へツケを回す巧妙な罠が露見した。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "hollow paper",
+      "meaning": "裏付け価値のない空っぽの証券・実体のない債券",
+      "category": "ビジネス",
+      "scene": "金融・担保評価",
+      "example": "Inflated art tokens amount to hollow paper at the central bank."
+    },
+    {
+      "term": "backstop",
+      "meaning": "（損失・債務の）最終保証・セーフティネット（backstop liability＝補填責任）",
+      "category": "ビジネス",
+      "scene": "金融・外交・公的保証",
+      "example": "Clause 5 quietly shifted backstop liability onto national ministries."
+    },
+    {
+      "term": "ratification",
+      "meaning": "（条約・国際合意の）批准・正式承認",
+      "category": "ビジネス",
+      "scene": "外交・国際法",
+      "example": "The cultural treaty enters into force upon parliamentary ratification."
+    },
+    {
+      "term": "inflated",
+      "meaning": "水増しされた・不当に吊り上げられた",
+      "category": "ビジネス",
+      "scene": "査定・財務・見積もり",
+      "example": "Auditors rejected the trust's inflated €120M collateral appraisal."
+    },
+    {
+      "term": "replica",
+      "meaning": "複製品・レプリカ",
+      "category": "ビジネス",
+      "scene": "文化・真贋鑑定",
+      "example": "Metallurgical scans exposed nine modern laser-sintered replicas."
+    },
+    {
+      "term": "comparable",
+      "meaning": "比較可能な・同種の（comparables＝類似取引事例）",
+      "category": "ビジネス",
+      "scene": "査定・不動産・M&A",
+      "example": "Auction comparables placed the genuine lot near €40 million."
+    },
+    {
+      "term": "legal title",
+      "meaning": "法的所有権・権原",
+      "category": "ビジネス",
+      "scene": "不動産・知財・文化外交",
+      "example": "Repatriation transfers full legal title back to origin countries."
+    },
+    {
+      "term": "keep one's voice down",
+      "meaning": "声を潜める・小声で話す",
+      "category": "日常会話",
+      "scene": "現場会話・秘密会議",
+      "example": "Elena warned Mia to keep her voice down near the delegates."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s5d66_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "How did Elena realize the 1740 Lisbon astrolabe in display case four was a modern replica?",
+      "choices": [
+        "A) The brass plaque showed a 2024 manufacturing date.",
+        "B) Under a loupe, she spotted microscopic laser-sintering lines instead of hand-chiseled marks.",
+        "C) The Portuguese ambassador admitted sending a copy from Lisbon.",
+        "D) Its weight was three times heavier than genuine 18th-century brass."
+      ],
+      "answerIndex": 1,
+      "explanation": "ルーペで観察したところ、手彫りの跡ではなく微細なレーザー焼結の筋（microscopic laser-sintering striations）が見えたためBが正解です。"
+    },
+    {
+      "id": "s5d66_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "To stabilize regional credit markets during the crisis, the treasury agreed to provide a temporary liquidity _______ for mid-sized banks.",
+      "choices": [
+        "A) replica",
+        "B) backstop",
+        "C) honeypot",
+        "D) wobble"
+      ],
+      "answerIndex": 1,
+      "explanation": "中堅銀行への一時的な流動性最終保証（liquidity backstop）を提供したためBが正解です。"
+    },
+    {
+      "id": "s5d66_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The bilateral trade treaty will not take legal effect until formal _______ by both national parliaments.",
+      "choices": [
+        "A) ratification",
+        "B) oscillation",
+        "C) disbarment",
+        "D) replenishment"
+      ],
+      "answerIndex": 0,
+      "explanation": "両国議会による正式な批准（formal ratification）まで法的効力を生じないためAが正解です。"
+    },
+    {
+      "id": "s5d66_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, who would absorb the massive financial loss under Clause 5 if the €120M tokens prove worth under €28M?",
+      "choices": [
+        "A) Sotheby's and Christie's auction houses.",
+        "B) The Zurich custodian bank exclusively.",
+        "C) The sovereign signatory governments who ratified the protocol.",
+        "D) Dr. Viktor Novak's Austrian cloud contractor."
+      ],
+      "answerIndex": 2,
+      "explanation": "Document 2の第5条 'sovereign signatories assume joint backstop liability for any valuation shortfall exceeding 15%'（署名国政府が共同補填責任を負う）と一致するCが正解です。"
+    }
+  ]
+}

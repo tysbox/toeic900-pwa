@@ -1,0 +1,157 @@
+{
+  "day": 64,
+  "level": 900,
+  "stageLabel": "Season 5 · 第13章 エネルギー防衛：北海送電網の周波数異常（Lv.900+）",
+  "partFocus": "Ep.64 · Part 2・5・7（送電網の緊急キルスイッチ封鎖とBorealへの逆包囲）",
+  "title": "Phase Lock",
+  "listening": {
+    "title": "Episode 64: Phase Lock (Blyth–Stavanger Joint Emergency Patch)",
+    "accent": "en-GB",
+    "summaryJa": "夕方のピーク負荷時刻（18:00 CET）に第2波の周波数攻撃が仕掛けられることを察知したKenとMia。英国・ノルウェー・ドイツの送電運用者と連携し、ウィーン証明書の即時失効（revocation）とハードウェア位相ロックを同時実行して攻撃を未然に封じる。",
+    "script": "Attention Blyth, Stavanger, and TenneT Frankfurt—we have ninety minutes before evening peak load hits 18:00 CET, and our honeypot monitor just caught a second dormant trigger queued up across sixty additional offshore turbines. If Boreal fires that phase-inversion pulse at six o'clock, Germany's industrial grid will shed load within seconds. Here is our countermeasure: at 17:00 sharp, European Trust Services will revoke the compromised Vienna museum certificate across every North Sea substation, while NordWind engineers push a hardware-enforced phase lock that rejects remote reactive-power overrides. That stops tonight's attack dead in its tracks—and leaves Boreal Sovereign holding sixty million euros in unhedged peak-power shorts.",
+    "phoneticNotes": [
+      {
+        "phrase": "our honeypot monitor just caught",
+        "note": "honeypot（攻撃者を誘い込んで挙動を監視するおとりシステム）。"
+      },
+      {
+        "phrase": "will shed load within seconds",
+        "note": "shed load（大停電を防ぐため一部地域の電力供給を強制遮断＝計画外停電させる）。"
+      },
+      {
+        "phrase": "stops tonight's attack dead in its tracks",
+        "note": "stop [物] dead in its tracks（進行中の攻撃や動きをその場でピタリと完全に止める）。"
+      },
+      {
+        "phrase": "unhedged peak-power shorts",
+        "note": "unhedged（ヘッジされていない・損失が青天井の無防備な）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "3カ国送電網緊急防御指令＋市場損失速報（複数文書・Lv.900+）",
+    "title": "Trilateral Grid Defense Order #EIRC-64 & Evening Settlement Result",
+    "text": "[Document 1: EIRC Trilateral Cyber Defense Directive – May 6, 16:45 CET]\nSignatories: National Grid ESO (UK), Statnett (Norway), TenneT (Germany)\n1. Certificate Revocation: Certificate #CERT-AT-909 (Danube Heritage Trust) added to Emergency Global Revocation List at 17:00 CET.\n2. Firmware Phase Lock: Hardware-level inverter firmware lock deployed across all 100 North Sea turbines; remote reactive-power overrides disabled.\n3. Legal Notice: German regional utilities formally advised to suspend all negotiations on Boreal Sovereign's 'GridShield' parametric hedge.\n\n[Document 2: Frankfurt Energy Desk Flash – 18:30 CET]\nNorth Sea Interconnector frequency held steady at 50.00 ±0.02 Hz throughout evening peak load. With anticipated reserve spikes failing to materialize, Boreal Grid Solutions suffered an estimated €11.4M loss on unfulfilled intraday balancing commitments—and all three German utilities walked away from Boreal's €42M parametric hedge pitches.",
+    "model3Points": {
+      "p1": "英・諾・独3カ国の送電運用者が17:00にウィーン証明書を一斉失効し、100基すべての洋上タービンにハードウェア位相ロックを適用して18:00の第2波攻撃を完全に阻止した。",
+      "p2": "北海送電網は50.00±0.02Hzの完全安定を維持し、価格急騰を当て込んだBoreal社は1,140万ユーロの損失を出した上、ドイツ電力3社との総額4,200万ユーロの契約も白紙になった。",
+      "p3": "エネルギー防衛戦は完勝したが、なぜウィーンの文化遺産トラストの電子証明書が流出したのか——第14章（ウィーンの文化財返還外交）へ舞台が移る。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "stop dead in its tracks",
+      "meaning": "（攻撃・計画・動きを）その場でピタリと完全に食い止める",
+      "category": "日常会話",
+      "scene": "危機防衛・セキュリティ",
+      "example": "Revoking the certificate stopped the peak-load attack dead in its tracks."
+    },
+    {
+      "term": "shed load",
+      "meaning": "（電力網崩壊を防ぐため一部地域の送電を）緊急遮断する・負荷制限する",
+      "category": "ビジネス",
+      "scene": "電力インフラ",
+      "example": "Without the phase lock, regional grids would have shed load."
+    },
+    {
+      "term": "honeypot",
+      "meaning": "ハニーポット（サイバー攻撃者を誘い込み挙動を観測するおとりサーバー）",
+      "category": "IT・デジタル",
+      "scene": "サイバー防衛",
+      "example": "Ken's honeypot sensor caught the second dormant firmware trigger."
+    },
+    {
+      "term": "materialize",
+      "meaning": "（予想された利益・危機・計画が）実現する・現実化する",
+      "category": "ビジネス",
+      "scene": "財務・予測",
+      "example": "The anticipated evening price spike failed to materialize."
+    },
+    {
+      "term": "trilateral",
+      "meaning": "3者間の・3カ国間の（2者間は bilateral、多国間は multilateral）",
+      "category": "ビジネス",
+      "scene": "国際外交・提携",
+      "example": "UK, Norwegian, and German operators signed a trilateral defense order."
+    },
+    {
+      "term": "unhedged",
+      "meaning": "リスクヘッジされていない・無防備な",
+      "category": "ビジネス",
+      "scene": "金融・コモディティ",
+      "example": "Boreal was left exposed on unhedged intraday power positions."
+    },
+    {
+      "term": "countermeasure",
+      "meaning": "対抗措置・防御策",
+      "category": "IT・デジタル",
+      "scene": "セキュリティ・危機管理",
+      "example": "Engineers deployed hardware countermeasures before peak hours."
+    },
+    {
+      "term": "signatory",
+      "meaning": "署名国・署名当事者",
+      "category": "ビジネス",
+      "scene": "条約・国際契約",
+      "example": "All three national grid operators acted as formal signatories."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s5d64_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "How did Ken's team learn that a second attack was planned for 18:00 CET?",
+      "choices": [
+        "A) A honeypot monitoring system detected a dormant trigger on sixty turbines.",
+        "B) Dr. Viktor Novak emailed Brussels to cancel the phase shift.",
+        "C) German utilities reported a blackout at 16:45 CET.",
+        "D) European Trust Services refused to issue new certificates."
+      ],
+      "answerIndex": 0,
+      "explanation": "ハニーポット監視網が追加60基のタービンに待機中の第2トリガーを捕捉した（honeypot monitor just caught a second dormant trigger）ためAが正解です。"
+    },
+    {
+      "id": "s5d64_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Because the projected autumn surge in consumer electronics orders failed to _______, the factory scaled back overtime shifts.",
+      "choices": [
+        "A) probe",
+        "B) materialize",
+        "C) cross-sign",
+        "D) skim"
+      ],
+      "answerIndex": 1,
+      "explanation": "予測された秋の注文急増が現実化しなかった（failed to materialize）ためBが正解です。"
+    },
+    {
+      "id": "s5d64_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Trade ministers from Japan, the United Kingdom, and Italy signed a _______ agreement covering joint aerospace standards.",
+      "choices": [
+        "A) unilateral",
+        "B) exorbitant",
+        "C) trilateral",
+        "D) dormant"
+      ],
+      "answerIndex": 2,
+      "explanation": "日・英・伊の3カ国間合意（trilateral agreement）のためCが正解です。"
+    },
+    {
+      "id": "s5d64_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, what total value of parametric hedge pitches did the three German utilities walk away from?",
+      "choices": [
+        "A) €11.4 million.",
+        "B) €14 million.",
+        "C) €50 million.",
+        "D) €42 million."
+      ],
+      "answerIndex": 3,
+      "explanation": "Document 2末尾の 'all three German utilities walked away from Boreal's €42M parametric hedge pitches'（€14M × 3社 = €42M）と一致するDが正解です。"
+    }
+  ]
+}

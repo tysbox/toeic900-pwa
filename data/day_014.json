@@ -1,170 +1,157 @@
 {
   "day": 14,
-  "level": 800,
-  "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
-  "partFocus": "Part 3・4・7（Stage 1 総仕上げ・プロジェクト進捗確認）",
-  "title": "Stage 1 Milestone: Website Redesign Launch Check",
+  "level": 850,
+  "stageLabel": "Season 1 · 第3章 経済・世界情勢：封鎖された海峡（Lv.850）",
+  "partFocus": "Ep.14 · Part 3・5・7（緊迫の緊急取締役会：全面対決と逆転の証拠）",
+  "title": "The Boardroom",
   "listening": {
-    "title": "Team Stand-Up: Website Redesign Readiness",
-    "accent": "en-US",
-    "summaryJa": "ウェブサイト刷新プロジェクトの公開直前ミーティング。品質テスト（QA）の完了状況、残課題の切り分け、公開後のアクセス監視体制を確認する音声。",
-    "script": "Morning team, thanks for hopping on our final stand-up before tonight's website launch. Let's do a quick round-robin check. Design and content teams signed off on all landing pages last night. How are things looking on the engineering side? We finished running automated quality checks an hour ago, and all checkout links are working smoothly. The only minor item left is optimizing image load speed on older mobile browsers, which won't hold up tonight's release. Great. Let's go ahead with the launch at 9:00 p.m. as planned, and I'll stay online for an hour afterward to monitor live traffic.",
+    "title": "Episode 14: The Boardroom (Emergency Board Session, London)",
+    "accent": "en-GB",
+    "summaryJa": "緊急取締役会で、Richardは「海峡封鎖で自社復旧は絶望的だ、今すぐNorthlight社と長期契約を結び、Meridian Horizonからの買収提案を受け入れよ」と迫る。そこへMiaが全証拠とFCA通報書を机に並べる。",
+    "script": "Thank you for convening this emergency board session, Chairwoman. Before we vote on Richard's motion to sign a five-year emergency lease with Northlight Telecom—and entertain Meridian Horizon's hostile takeover bid—the board needs to see four exhibits. First, the February 27 AI sensor edit pushed using parameters authored by Arthur Sterling. Second, the FCA market-surveillance filing showing Meridian Horizon shorted our shares twenty-four hours later. Third, the outbound mail log from Richard's board account leaking our repair-ship timetable to Zurich. And fourth, Elena Costa's acoustic restoration proving why Sterling's prized 1894 seabed route is geologically unusable. Richard, would you care to explain, or shall we invite the FCA investigators waiting in the reception lobby?",
     "phoneticNotes": [
       {
-        "phrase": "signed off on",
-        "note": "「最終承認する」。signed-off-on がすべて連結します。"
+        "phrase": "vote on Richard's motion to",
+        "note": "motion（会議・取締役会での動議・提案）。"
       },
       {
-        "phrase": "running automated",
-        "note": "running の語尾 g が弱く、automated と滑らかにつながります。"
+        "phrase": "entertain Meridian Horizon's hostile",
+        "note": "entertain a bid/proposal（提案を検討する・受け入れる余地を持つ）。"
       },
       {
-        "phrase": "hold up tonight's release",
-        "note": "hold up（遅らせる・足止めする）。hold-up が連結します。"
+        "phrase": "hostile takeover bid",
+        "note": "敵対的買収提案（経営陣の合意なしに仕掛ける買収）。"
       },
       {
-        "phrase": "go ahead with",
-        "note": "「計画通り進める」。go-ahead-with が一息で読まれます。"
+        "phrase": "would you care to explain",
+        "note": "「ご説明いただけますか」（極めて丁寧だが逃げ場を塞ぐ英国式の強烈な皮肉・追及）。"
       }
     ]
   },
   "reading": {
-    "docType": "プロジェクト完了報告書（Lv.800 仕上げ長文）",
-    "title": "Launch Readiness Summary: Corporate Website v3.0",
-    "text": "To: Executive Steering Committee\nFrom: Digital Product Team\nDate: Friday, November 22\nSubject: Go-Live Approval – Corporate Website v3.0\n\nWe are pleased to report that all pre-launch milestones for our redesigned corporate website have been achieved. Both the Marketing and Legal departments have formally signed off on all product pages and updated privacy disclosures.\n\nLaunch Schedule & Post-Release Support:\n- Deployment Window: Tonight, November 22 at 21:00 GMT (zero expected downtime).\n- Hypercare Monitoring: Our lead developers will monitor server response times and checkout conversions continuously for 48 hours post-launch.\n- Phase 2 Enhancement: Minor image compression tweaks for legacy mobile browsers have been scheduled for next Tuesday's routine maintenance patch so as not to hold up tonight's rollout.\n\nPlease direct any post-launch feedback to the '#web-launch-support' channel.",
+    "docType": "緊急取締役会議事録抜粋（Lv.850）",
+    "title": "Minutes of Emergency Board Meeting – Thames Global plc (March 6)",
+    "text": "THAMES GLOBAL PLC – BOARD OF DIRECTORS (EMERGENCY SESSION)\nLocation: Bishopsgate HQ, London | Chair: Victoria Vance\n\nAgenda Item 1 (Proposed by R. Vance): Approve 5-year capacity lease with Northlight Telecom (£18M/yr) and form special committee to evaluate Meridian Horizon Fund's indicative acquisition offer.\n\nBoard Action Following Evidence Presentation by M. Vance:\n1. Motion Defeated: Agenda Item 1 was unanimously rejected (8–0, with R. Vance recused).\n2. Immediate Suspension: The Board resolved to suspend Richard Vance from all committee duties pending formal FCA criminal and civil inquiries.\n3. Exoneration: Senior AI Architect Leo Mercer was cleared of malicious intent, receiving a formal warning solely for bypassing peer-review protocol.\n4. Diplomatic Notice: Copies of the 1894 hydrothermal vent survey were transmitted to Meridian Strait coastal regulators.",
     "model3Points": {
-      "p1": "刷新版コーポレートサイトv3.0の公開準備完了報告（今夜21:00 GMTにダウンタイムなしでリリース）。",
-      "p2": "公開後48時間は開発リードがサーバー応答と決済動線を継続監視し、フィードバックは専用チャンネルへ集約する。",
-      "p3": "旧型モバイルブラウザ向けの画像圧縮改善は、今夜の公開を遅らせないよう来週火曜の定期パッチで対応する。"
+      "p1": "緊急取締役会でRichardが提案したNorthlight社5年契約とMeridian Horizonの買収検討動議が、Miaの4つの証拠提示により8対0で否決された議事録。",
+      "p2": "RichardはFCA捜査完了まで職務停止となり、Leoは悪意なしと潔白証明（手順違反の正式注意のみ）。",
+      "p3": "1894年の熱水噴出孔データも沿岸2国の規制当局へ提出され、海峡封鎖の根拠そのものが覆る局面に入った。"
     }
   },
   "vocab": [
     {
-      "term": "sign off on",
-      "meaning": "（計画・書類・成果物を）最終承認する",
-      "category": "ビジネス",
-      "scene": "承認プロセス",
-      "example": "Marketing and Legal formally signed off on all landing pages."
-    },
-    {
-      "term": "hold up",
-      "meaning": "（進行を）遅らせる・足止めする",
-      "category": "ビジネス",
-      "scene": "スケジュール管理",
-      "example": "The minor browser tweak will not hold up tonight's release."
-    },
-    {
-      "term": "go ahead with",
-      "meaning": "（計画・提案を）進める・着手する",
+      "term": "motion",
+      "meaning": "（会議・取締役会・議会での）動議・発議",
       "category": "会議・交渉",
-      "scene": "意思決定",
-      "example": "We decided to go ahead with the launch at 9:00 p.m."
+      "scene": "取締役会・総会",
+      "example": "The board voted unanimously to reject Richard's motion."
     },
     {
-      "term": "stand-up",
-      "meaning": "短時間の定例進捗確認ミーティング（朝会など）",
-      "category": "IT・デジタル",
-      "scene": "アジャイル開発",
-      "example": "Thanks for joining our final stand-up before the launch."
+      "term": "entertain",
+      "meaning": "（提案・買収案・疑問を）検討する・心に抱く",
+      "category": "会議・交渉",
+      "scene": "M&A・交渉",
+      "example": "Directors refused to entertain the hostile takeover bid."
     },
     {
-      "term": "downtime",
-      "meaning": "（システムや機械の）稼働停止時間",
-      "category": "IT・デジタル",
-      "scene": "システム運用",
-      "example": "The website upgrade will occur with zero expected downtime."
-    },
-    {
-      "term": "milestone",
-      "meaning": "（プロジェクトの）重要な節目・達成目標",
+      "term": "hostile takeover",
+      "meaning": "敵対的買収（対象企業の同意を得ない買収）",
       "category": "ビジネス",
-      "scene": "案件管理",
-      "example": "All pre-launch milestones have been achieved on schedule."
+      "scene": "M&A・金融",
+      "example": "The fund used the outage to launch a hostile takeover."
     },
     {
-      "term": "disclosure",
-      "meaning": "情報開示・公表事項",
+      "term": "exhibit",
+      "meaning": "（法廷や会議で提示する）証拠物件・提出資料",
       "category": "ビジネス",
-      "scene": "法務・コンプラ",
-      "example": "Legal reviewed all updated privacy disclosures."
+      "scene": "法務・調査",
+      "example": "Mia placed four decisive exhibits on the boardroom table."
     },
     {
-      "term": "tweak",
-      "meaning": "微調整・小さな修正",
-      "category": "IT・デジタル",
-      "scene": "開発・デザイン",
-      "example": "Minor image compression tweaks will be deployed next Tuesday."
-    },
-    {
-      "term": "conversion",
-      "meaning": "（ウェブサイト訪問者の）購入・成約への転換",
+      "term": "recuse",
+      "meaning": "（利害関係のある当事者を採決から）除斥する・退席させる",
       "category": "ビジネス",
-      "scene": "デジタルマーケ",
-      "example": "Developers will monitor checkout conversions after launch."
+      "scene": "ガバナンス・法務",
+      "example": "Richard was recused from voting on the motion."
     },
     {
-      "term": "steering committee",
-      "meaning": "運営委員会・推進委員会",
+      "term": "exoneration",
+      "meaning": "潔白の証明・無罪放免・免責",
       "category": "ビジネス",
-      "scene": "経営・プロジェクト",
-      "example": "The report was sent to the Executive Steering Committee."
+      "scene": "法務・人事調査",
+      "example": "The audit led to Leo's exoneration from sabotage charges."
+    },
+    {
+      "term": "indicative",
+      "meaning": "（買収提案や見積もりが）参考提示の・法的拘束力のない仮の",
+      "category": "ビジネス",
+      "scene": "M&A・金融",
+      "example": "The fund submitted an indicative acquisition offer."
+    },
+    {
+      "term": "prized",
+      "meaning": "珍重された・垂涎の・価値ある",
+      "category": "日常会話",
+      "scene": "評価・描写",
+      "example": "Sterling's prized 1894 shortcut turned out to be unusable."
     }
   ],
   "questions": [
     {
-      "id": "d14_q1",
+      "id": "s1d14_q1",
       "part": "Part 3",
       "isAudio": true,
-      "prompt": "What do the speakers say about mobile browser optimization?",
+      "prompt": "What does Mia imply when she asks Richard, 'would you care to explain, or shall we invite the FCA investigators waiting in the reception lobby?'",
       "choices": [
-        "A) It will not delay tonight's scheduled launch.",
-        "B) It caused the automated checks to fail.",
-        "C) It was completed by the design team last night."
+        "A) She wants Richard to greet guests in the lobby.",
+        "B) She has undeniable proof and regulators are ready to question him.",
+        "C) She hopes to postpone the board vote until next week.",
+        "D) She is asking Richard to negotiate directly with Northlight Telecom."
       ],
-      "answerIndex": 0,
-      "explanation": "which won't hold up tonight's release と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "900点頻出の「話者の意図（imply）」問題。逃げ場のない証拠が揃っており規制当局もロビーで待機していることを突きつけているためBが正解です。"
     },
     {
-      "id": "d14_q2",
+      "id": "s1d14_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "The finance director must _______ all departmental budgets before funds are released.",
+      "prompt": "Because the retail chain's turnaround plan is ahead of schedule, management declined to _______ any unsolicited buyout offers.",
       "choices": [
-        "A) sign off on",
-        "B) look up to",
-        "C) run out of",
-        "D) put up with"
+        "A) incur",
+        "B) divert",
+        "C) entertain",
+        "D) subside"
       ],
-      "answerIndex": 0,
-      "explanation": "予算を最終承認する（sign off on）が正解です。"
+      "answerIndex": 2,
+      "explanation": "一方的な買収提案を検討すること（entertain）を断ったためCが正解です。"
     },
     {
-      "id": "d14_q3",
+      "id": "s1d14_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Unexpected customs inspections _______ the delivery of raw materials by three days.",
+      "prompt": "To avoid any appearance of a conflict of interest, the committee chair _______ herself from the vendor selection vote.",
       "choices": [
-        "A) held up",
-        "B) turned out",
-        "C) gave in",
-        "D) took off"
+        "A) recused",
+        "B) fast-tracked",
+        "C) snapped up",
+        "D) posed as"
       ],
       "answerIndex": 0,
-      "explanation": "配送を3日遅らせた（held up）が文脈に適合します。"
+      "explanation": "利益相反を避けるため採決から自ら退いた・除斥した（recused herself）ためAが正解です。"
     },
     {
-      "id": "d14_q4",
+      "id": "s1d14_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "How long will developers closely track server performance after the website goes live?",
+      "prompt": "According to the board minutes, what was the outcome for Senior AI Architect Leo Mercer?",
       "choices": [
-        "A) For two full days.",
-        "B) For one hour.",
-        "C) Until next Tuesday's maintenance.",
-        "D) Throughout the entire month."
+        "A) He was dismissed for leaking repair schedules to Zurich.",
+        "B) He was promoted to replace Richard Vance on the board.",
+        "C) He was cleared of intentional sabotage but warned for skipping peer review.",
+        "D) He was assigned to lead negotiations with coastal regulators."
       ],
-      "answerIndex": 0,
-      "explanation": "continuously for 48 hours post-launch（48時間＝丸2日間）の言い換え A が正解です。"
+      "answerIndex": 2,
+      "explanation": "Item 3の 'cleared of malicious intent, receiving a formal warning solely for bypassing peer-review protocol' と一致するCが正解です。"
     }
   ]
 }

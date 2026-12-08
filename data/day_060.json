@@ -1,170 +1,157 @@
 {
   "day": 60,
   "level": 900,
-  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-  "partFocus": "Part 2・3・4・5・7（60日達成・2ヶ月目総合実戦パック）",
-  "title": "Day 60 Milestone: Cross-Regional Product Launch & Regulatory Clearance",
+  "stageLabel": "Season 4 · 第12章 世界情勢：ロンドン最終決着（Lv.900）",
+  "partFocus": "Ep.60 · Part 3・4・5・7（60話大団円：900点突破達成とSeason 5・900点維持編への伏線）",
+  "title": "The New Mandate",
   "listening": {
-    "title": "Global Launch War Room: Final Go/No-Go Decision",
+    "title": "Episode 60: The New Mandate (Season 4 Grand Finale – Thames Riverside)",
     "accent": "en-GB",
-    "summaryJa": "グローバル製品統括VPが、日・英・欧3地域同時リリースの最終Go/No-Go会議で、欧州のデータローカライゼーション認証完了と東京・ロンドンサポート体制の最終確認を行い、予定通りローンチを決定する60日目総仕上げ音声。",
-    "script": "Good afternoon, everyone, and thank you for joining our final Go/No-Go readiness call for Thames AI Enterprise 4.0. Over the past sixty days, every workstream has pulled together under tight regulatory deadlines. Legal confirmed this morning that our Frankfurt sovereign-cloud data residency certification has been officially granted, clearing the final hurdle for European enterprise rollouts. Meanwhile, Tokyo and London support hubs have completed load testing at three times projected peak traffic. Everything checks out across engineering, compliance, and field sales—so we are officially a 'Go' for Monday's global launch.",
+    "summaryJa": "全60話（Season 1〜4）の大団円。ロンドンのテムズ川沿いで祝杯を挙げるMia、Ken、Claire、そして駆けつけたElenaとPriya。4つの世界的危機を乗り越えたMiaには欧州インフラ・市場保全顧問の新たな大役（mandate）が託され、物語は900点以上維持編『Season 5: The Sovereign Grid』へ繋がる。",
+    "script": "Sixty days ago, Mia, we were just trying to figure out why a single undersea cable went dark at three in the morning. Look how far we've come: we saved a maritime corridor, kept a satellite in orbit, protected four hundred Brazilian coffee farms, safeguarded a breakthrough Alzheimer's therapy, and secured a clean five-point-three-billion-dollar global broadcast tender. You've set a new gold standard for corporate and regulatory risk management. That's why the European Infrastructure Resilience Council just invited you to chair their new cross-border advisory taskforce. Before you accept, though, take a look at the first dossier waiting in your inbox from Brussels: an unexplained frequency anomaly hit Northern Europe's interconnected power grid last night—right as central banks prepare to trial cross-border digital currency settlements. Shall we take a look?",
     "phoneticNotes": [
       {
-        "phrase": "every workstream has pulled together",
-        "note": "pull together（全員が力を合わせる・結束して協力する）。"
+        "phrase": "Look how far we've come",
+        "note": "how far we've come（私たちがどれだけ遠くまで・大きく成長してきたか）。"
       },
       {
-        "phrase": "sovereign-cloud data residency",
-        "note": "データレジデンシー（データを特定国・地域内のサーバーに保管する法規制要件）。"
+        "phrase": "set a new gold standard for",
+        "note": "gold standard（最高基準・業界の模範となる絶対的基準）。"
       },
       {
-        "phrase": "clearing the final hurdle",
-        "note": "clear a hurdle（最後の障壁・ハードルを乗り越える）。"
+        "phrase": "cross-border advisory taskforce",
+        "note": "国境を越えた諮問特別対策チーム。"
       },
       {
-        "phrase": "Everything checks out across",
-        "note": "check out（調査・点検の結果、問題ないことが確認される）。"
+        "phrase": "interconnected power grid",
+        "note": "広域連系送電網。900点以上維持編 Season 5『The Sovereign Grid』への伏線。"
       }
     ]
   },
   "reading": {
-    "docType": "複数文書形式（グローバル製品ローンチ最終承認書＋地域別展開スケジュール：Lv.900 総合）",
-    "title": "Global Release Sign-Off: Thames AI Enterprise 4.0 (GA Rollout)",
-    "text": "[Document 1: Executive Go/No-Go Approval Memorandum]\nFrom: Victoria Vance, CEO & Global Product Steering Committee\nSubject: Final Launch Authorization – Thames AI Enterprise 4.0\n\nFollowing formal clearance of our EU Sovereign-Cloud Data Residency audit in Frankfurt and 300% stress-testing across London and Tokyo availability zones, Thames AI Enterprise 4.0 is hereby authorized for General Availability (GA) release.\n\nOperational Guardrails:\n- Phased Traffic Ramp: Enable feature flags for 25% of enterprise accounts on Monday, March 1 at 08:00 GMT, scaling to 100% by Wednesday, March 3 at 14:00 GMT provided error rates remain below 0.05%.\n- Hypercare Command Center: Cross-functional engineering and compliance leads will staff the virtual bridge continuously for 72 hours post-launch.\n\n[Document 2: Regional Launch & Press Embargo Timetable]\n- Monday, March 1 (07:30 GMT): Global press embargo lifts; London & Tokyo stock exchange announcements published.\n- Monday, March 1 (08:00 GMT): Wave 1 GA activation (UK, Germany, France, and Japan enterprise clients).\n- Monday, March 8 (08:00 GMT): Wave 2 GA activation (North America & APAC commercial accounts).",
+    "docType": "欧州インフラ強靭化評議会・任命書＋ブリュッセル第一号案件メモ（複数文書・60話大団円）",
+    "title": "Appointment Mandate & Brussels Priority Dossier #EIRC-01",
+    "text": "[Document 1: European Infrastructure Resilience Council (Brussels) – Appointment Letter]\nTo: Mia Vance | CC: Ken Takahashi, Claire Ashford\nSubject: Chairmanship – Cross-Border Critical Infrastructure & Market Integrity Taskforce\n\nIn recognition of your decisive leadership dismantling the Crown Meridian information-blackout network across telecommunications, aerospace, pharmaceuticals, and international media, the Council formally invites you to assume a two-year mandate as Independent Chair, with full technical liaison authority across London, Frankfurt, Zurich, and Tokyo.\n\n[Document 2: Priority Briefing #EIRC-01 – Attached for Immediate Review]\n1. Energy Cyber Defense: Unexplained sub-second frequency oscillations detected across the North Sea subsea power interconnector linking the UK, Norway, and Germany.\n2. Cultural & Diplomatic Note: Parallel inquiry into contested museum repatriation claims in Vienna.\n3. Monetary Markets: Pilot launch of wholesale Central Bank Digital Currency (CBDC) FX settlement next month.",
     "model3Points": {
-      "p1": "Thames AI Enterprise 4.0の一般提供開始（GA）最終承認メモと、日・英・欧・北米の地域別段階リリース時間表。",
-      "p2": "3月1日07:30 GMTに報道解禁後、08:00 GMTにWave 1（日・英・独・仏）で25%から段階展開し、エラー率0.05%未満なら3月3日14:00 GMTに100%へ拡大すること。",
-      "p3": "北米およびその他APAC商用顧客向けのWave 2リリースは1週間後の3月8日08:00 GMTに実施される。"
+      "p1": "全4シーズン（通信・宇宙・医療・メディア）の功績が認められ、Miaが欧州インフラ強靭化評議会の独立委員長（2年任期）に任命された60話大団円。",
+      "p2": "ブリュッセルから届いた第1号案件には「北海海底送電網の謎の周波数振動」「ウィーンの文化財返還外交」「中央銀行デジタル通貨（CBDC）の国際為替決済試験」の3つの火種が記されている。",
+      "p3": "TOEIC 900点突破の60話カリキュラムがここに完結し、900点以上維持・さらなる高みを目指す第5弾（Season 5: Day 61〜75 *The Sovereign Grid*）へ物語は続く。"
     }
   },
   "vocab": [
     {
-      "term": "pull together",
-      "meaning": "（チームや組織が）力を合わせる・協力してやり遂げる",
+      "term": "gold standard",
+      "meaning": "最高基準・最も信頼される模範基準",
       "category": "ビジネス",
-      "scene": "チームワーク・達成",
-      "example": "Every department pulled together to meet the regulatory deadline."
+      "scene": "品質・業界評価",
+      "example": "Their forensic protocol set a new gold standard in risk management."
     },
     {
-      "term": "check out",
-      "meaning": "（調査・点検の結果）正しい・問題ないと確認される",
-      "category": "日常会話",
-      "scene": "品質確認・監査",
-      "example": "All security logs and load-test figures check out."
-    },
-    {
-      "term": "clear a hurdle",
-      "meaning": "（最後の）難関・障壁を乗り越える",
+      "term": "mandate",
+      "meaning": "（公的機関・取締役会からの）公式な権限付与・任期・使命",
       "category": "ビジネス",
-      "scene": "承認・プロジェクト",
-      "example": "Frankfurt certification cleared the final regulatory hurdle."
+      "scene": "国際機関・経営",
+      "example": "Mia accepted a two-year mandate to chair the European council."
     },
     {
-      "term": "embargo",
-      "meaning": "報道解禁日時指定・情報解禁制限（禁輸措置の意味も）",
+      "term": "dismantle",
+      "meaning": "（組織・不正網・設備を）解体する・取り壊す",
       "category": "ビジネス",
-      "scene": "広報・プレス発表",
-      "example": "The global press embargo lifts at 07:30 GMT on Monday."
+      "scene": "捜査・組織改革",
+      "example": "Coordinated audits dismantled the entire offshore syndicate."
     },
     {
-      "term": "General Availability (GA)",
-      "meaning": "一般提供開始（製品やソフトの正式版リリース）",
+      "term": "in recognition of",
+      "meaning": "〜の功績を認めて・〜に敬意を表して",
+      "category": "ビジネス",
+      "scene": "表彰・任命書",
+      "example": "In recognition of her leadership, the board extended her tenure."
+    },
+    {
+      "term": "oscillation",
+      "meaning": "振動・周期的な変動（周波数や相場の揺れ）",
       "category": "IT・デジタル",
-      "scene": "製品リリース",
-      "example": "Thames AI 4.0 is approved for General Availability next week."
+      "scene": "電力・工学・経済",
+      "example": "Grid sensors logged unexplained frequency oscillations overnight."
     },
     {
-      "term": "data residency",
-      "meaning": "データレジデンシー（データを特定国内・域内に保管する要件）",
-      "category": "IT・デジタル",
-      "scene": "クラウド・GDPR",
-      "example": "European banks require strict EU data residency guarantees."
-    },
-    {
-      "term": "guardrail",
-      "meaning": "（安全運用のための）制限基準・ガードレール規定",
-      "category": "IT・デジタル",
-      "scene": "ガバナンス・運用",
-      "example": "Phased rollout guardrails cap error rates below 0.05%."
-    },
-    {
-      "term": "hereby",
-      "meaning": "これにより・本状をもって（公式承認・契約書の定型副詞）",
+      "term": "repatriation",
+      "meaning": "（文化財・資産・駐在員の）本国返還・帰国",
       "category": "ビジネス",
-      "scene": "公式文書・辞令",
-      "example": "The software release is hereby authorized for Monday morning."
+      "scene": "外交・文化・国際人事",
+      "example": "Museums are negotiating several contested repatriation claims."
     },
     {
-      "term": "workstream",
-      "meaning": "（大規模プロジェクト内の）分科会・業務ストリーム",
+      "term": "interconnector",
+      "meaning": "（国境を越える）国際連系送電線・インターコネクタ",
       "category": "ビジネス",
-      "scene": "プロジェクト管理",
-      "example": "All six launch workstreams reported green status."
+      "scene": "エネルギー・インフラ",
+      "example": "The North Sea interconnector links UK and Norwegian power grids."
     },
     {
-      "term": "ramp",
-      "meaning": "（生産量・アクセス割合を）段階的に引き上げること（ramp up）",
-      "category": "IT・デジタル",
-      "scene": "リリース・製造",
-      "example": "We will execute a phased traffic ramp over forty-eight hours."
+      "term": "assume",
+      "meaning": "（重要な役職・責任・権限を）引き受ける・就任する",
+      "category": "ビジネス",
+      "scene": "人事・任命",
+      "example": "She was invited to assume chairmanship of the advisory taskforce."
     }
   ],
   "questions": [
     {
-      "id": "d60_q1",
-      "part": "Part 2",
+      "id": "s4d60_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "What final approval was granted earlier this morning?",
+      "prompt": "What new role has the European Infrastructure Resilience Council offered Mia?",
       "choices": [
-        "A) Data residency certification in Frankfurt.",
-        "B) Additional hiring for the Tokyo sales office.",
-        "C) A thirty-million-pound research budget."
+        "A) Leading a new cross-border advisory taskforce as chair.",
+        "B) Managing Brazil's national coffee export cooperative.",
+        "C) Serving as chief executive of London's 2030 stadium committee.",
+        "D) Directing television broadcasts for the BBC in Geneva."
       ],
       "answerIndex": 0,
-      "explanation": "Frankfurt sovereign-cloud data residency certification has been officially granted と一致する A が正解です。"
+      "explanation": "invited you to chair their new cross-border advisory taskforce と一致するAが正解です。"
     },
     {
-      "id": "d60_q2",
+      "id": "s4d60_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "After forensic accountants reviewed the vendor's tax filings and bank statements, every figure _______ without discrepancy.",
+      "prompt": "_______ her fifteen years of distinguished service in European regulatory compliance, Dr. Lin received the annual industry medal.",
       "choices": [
-        "A) checked out",
-        "B) gave in",
-        "C) fell behind",
-        "D) turned down"
+        "A) Under the pretext of",
+        "B) In recognition of",
+        "C) Beyond a shadow of",
+        "D) By a narrow margin of"
       ],
-      "answerIndex": 0,
-      "explanation": "すべての数字が食い違いなく問題ないと確認された（checked out）が正解です。"
+      "answerIndex": 1,
+      "explanation": "15年間の功績を認めて（In recognition of）表彰されたためBが正解です。"
     },
     {
-      "id": "d60_q3",
+      "id": "s4d60_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Journalists receiving advance copies of the annual earnings report must honor the strict 7:00 a.m. media _______.",
+      "prompt": "Effective April 1, Ms. Takahashi will _______ full operational responsibility for all Asia-Pacific cloud data centers.",
       "choices": [
-        "A) embargo",
-        "B) surcharge",
-        "C) vacancy",
-        "D) forfeiture"
+        "A) dismantle",
+        "B) assume",
+        "C) derail",
+        "D) tally"
       ],
-      "answerIndex": 0,
-      "explanation": "午前7時の報道解禁制限（media embargo）を遵守しなければならないというTOEIC高得点帯の語彙です。"
+      "answerIndex": 1,
+      "explanation": "アジア太平洋データセンターの全運用責任を引き受ける・就任する（assume）ためBが正解です。"
     },
     {
-      "id": "d60_q4",
+      "id": "s4d60_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Cross-referencing both documents, when will enterprise customers in Japan gain full 100% access to Thames AI Enterprise 4.0?",
+      "prompt": "Cross-referencing both documents, which three sectors appear in Brussels Priority Dossier #EIRC-01?",
       "choices": [
-        "A) Wednesday, March 3 at 14:00 GMT.",
-        "B) Monday, March 1 at 07:30 GMT.",
-        "C) Monday, March 1 at 08:00 GMT.",
-        "D) Monday, March 8 at 08:00 GMT."
+        "A) Subsea telecoms, coffee futures, and Alzheimer's clinical trials.",
+        "B) Stadium construction, AI voice cloning, and sports betting.",
+        "C) Power-grid cyber defense, cultural repatriation diplomacy, and central bank digital currencies.",
+        "D) Airline fuel mandates, solid-state batteries, and semiconductor packaging."
       ],
-      "answerIndex": 0,
-      "explanation": "文書2で日本はWave 1（3月1日08:00 GMT開始）に含まれ、文書1でWave 1は25%から開始しエラー率0.05%未満なら3月3日14:00 GMTに100%へ拡大する、と照合する60日目総仕上げ問題です。"
+      "answerIndex": 2,
+      "explanation": "Document 2の3項目（Energy Cyber Defense / Cultural & Diplomatic Note / Monetary Markets CBDC）と一致するCが正解です。"
     }
   ]
 }

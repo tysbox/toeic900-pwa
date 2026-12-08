@@ -1,170 +1,157 @@
 {
   "day": 13,
-  "level": 800,
-  "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
-  "partFocus": "Part 2・5・7（出張手配・宿泊規定）",
-  "title": "Corporate Travel Booking & Policy Compliance",
+  "level": 850,
+  "stageLabel": "Season 1 · 第3章 経済・世界情勢：封鎖された海峡（Lv.850）",
+  "partFocus": "Ep.13 · Part 2・5・7（社内の真の内通者：取締役会への極秘情報漏洩）",
+  "title": "The Insider",
   "listening": {
-    "title": "Conversation: Booking Flights to Frankfurt",
+    "title": "Episode 13: The Insider (Late-Night Audit Discovery)",
     "accent": "en-GB",
-    "summaryJa": "フランクフルト出張の航空券とホテル手配について、社内予約ポータル（TravelDesk）を使うルールと直前予約の承認手順を確認する会話。",
-    "script": "Hi Oliver, have you booked your flights for next week's Frankfurt trade show yet? Not yet—I found a direct flight on an airline website that's slightly cheaper than our internal portal. Can I book it on my personal card and claim it back? Actually, company policy requires all flights and hotels to be booked through the TravelDesk portal so our insurance covers the trip. If you see a lower fare elsewhere, just take a screenshot and upload it inside the portal—our travel agency will match the price within two hours. Oh, that's really helpful. I'll sort that out this afternoon.",
+    "summaryJa": "しかしMiaは疑問に気づく。Sterlingが「誰に紹介されて」Thames Globalの顧問になったのか？取締役会記録を遡ると、財務委員会のある社外取締役がSterlingを推薦し、さらに社内の修理船スケジュールを外部へ転送していた。",
+    "script": "Wait a minute, Ken—something still doesn't add up. Leo didn't hire Arthur Sterling; he was brought in by a member of our own Board of Directors. I just pulled the vendor onboarding paperwork from last January, and Sterling Maritime Advisory was fast-tracked without competitive bidding by Richard Vance—no relation—our non-executive director on the Finance Committee. Even more damning: the automated email-gateway log shows Richard's corporate account forwarded our confidential subsea repair-ship dispatch times to an encrypted Swiss address on March 1. Leo was just the fall guy. The real leak has been sitting at our board table.",
     "phoneticNotes": [
       {
-        "phrase": "claim it back",
-        "note": "「経費精算して払い戻しを受ける」（英国ビジネス頻出）。claim-it-back が連結します。"
+        "phrase": "something still doesn't add up",
+        "note": "not add up（つじつまが合わない・計算が合わない）。"
       },
       {
-        "phrase": "covers the trip",
-        "note": "「（保険が）旅行を補償する」。cover のビジネス用法に注意。"
+        "phrase": "was fast-tracked without competitive",
+        "note": "fast-track（通常手続きを省いて異例の速さで承認・推進する）。"
       },
       {
-        "phrase": "match the price",
-        "note": "「他社と同じ最安値に合わせる（価格対抗する）」。"
+        "phrase": "Even more damning",
+        "note": "damning（言い逃れできないほど決定的に不利な・有罪を裏付ける）。"
       },
       {
-        "phrase": "sort that out",
-        "note": "「解決する・片付ける・手配する」（英国超頻出句動詞）。sort-that-out が連結します。"
+        "phrase": "was just the fall guy",
+        "note": "fall guy（スケープゴート・身代わり・濡れ衣を着せられる役）。"
       }
     ]
   },
   "reading": {
-    "docType": "出張規定案内（Lv.800 標準長）",
-    "title": "Reminder: Corporate Travel Booking & Price-Match Guarantee",
-    "text": "From: Corporate Travel Desk <travel@thamesglobal.co.uk>\nTo: All Staff\nSubject: Booking Business Travel Through TravelDesk\n\nDear Colleagues,\n\nAs international client visits pick up this quarter, please remember that all air, rail, and hotel reservations must be arranged via our approved TravelDesk platform. Booking through the central portal ensures automatic travel insurance coverage and 24/7 emergency assistance.\n\nAdvance Booking & Price Match:\n- Domestic rail tickets should be booked at least 7 days prior to departure; international flights require 14 days' advance notice.\n- Found a lower public rate? Click 'Submit Price Match' in TravelDesk with a screenshot of the fare, and our partner agency will honor the lower rate.\n\nReservations made outside the portal without prior written approval from a department VP will not be eligible for reimbursement.",
+    "docType": "ベンダー登録承認書＋メール送信監査ログ（複数文書）",
+    "title": "Vendor Fast-Track Waiver & Outbound Gateway Audit",
+    "text": "[Document 1: Procurement Exception Waiver – January 14]\nVendor: Sterling Maritime Advisory Ltd. (Fee: £45,000 retainer)\nStandard Policy: External consulting contracts over £25,000 require three competitive quotes.\nWaiver Authorized By: Richard Vance, Non-Executive Director (Finance Committee)\nStated Justification: 'Urgent specialist expertise required ahead of Q1 marine insurance renewal; competitive tender waived.'\n\n[Document 2: InfoSec Outbound Mail Log – March 1, 22:14 GMT]\nSender: r.vance@thamesglobal-board.co.uk\nRecipient: vault-77@alpinemail.ch (External Encrypted Relay)\nAttachment: 'Thames_Repair_Vessel_Schedule_Q1.pdf' (1.4 MB)\nNote: Transmitted 4 hours and 46 minutes prior to Trunk Line #4 severance.",
     "model3Points": {
-      "p1": "出張の航空券・鉄道・ホテルはすべて社内承認ポータル（TravelDesk）経由で予約するルールの再周知。",
-      "p2": "国内鉄道は7日前、国際線は14日前までに予約し、他サイトの方が安い場合はスクリーンショットで価格対抗を申請すること。",
-      "p3": "部門VPの事前書面承認なしにポータル外で予約した費用は経費精算の対象外となる。"
+      "p1": "社外取締役Richard Vanceが1月14日に競争見積もり規定を特例免除（waiver）してSterlingを雇い入れていた事実。",
+      "p2": "さらにケーブル切断の4時間46分前（3月1日22:14）、Richardの役員アカウントからスイスの暗号メール宛に修理船スケジュールが送信されていた。",
+      "p3": "Leoは単なる身代わり（fall guy）に過ぎず、取締役会内部に真の内通者がいたことが決定的な証拠で裏付けられた。"
     }
   },
   "vocab": [
     {
-      "term": "sort out",
-      "meaning": "（問題・手配を）片付ける・整理して解決する",
+      "term": "not add up",
+      "meaning": "つじつまが合わない・筋が通らない",
       "category": "日常会話",
-      "scene": "英国ビジネス全般",
-      "example": "I will sort out my Frankfurt flight booking this afternoon."
+      "scene": "調査・監査・推理",
+      "example": "Something about Sterling's hiring still didn't add up."
     },
     {
-      "term": "pick up",
-      "meaning": "（勢い・活動・件数が）増える・活発になる",
+      "term": "fast-track",
+      "meaning": "（手続き・承認・案件を）異例の速さで優先処理する",
       "category": "ビジネス",
-      "scene": "業績・業務動向",
-      "example": "International client visits have picked up this quarter."
+      "scene": "購買・規制承認",
+      "example": "The consulting contract was fast-tracked without three quotes."
     },
     {
-      "term": "claim back",
-      "meaning": "（立て替えた経費などを）請求して取り戻す",
-      "category": "ビジネス",
-      "scene": "経費精算",
-      "example": "Can I pay on my personal card and claim it back later?"
+      "term": "fall guy",
+      "meaning": "身代わり・スケープゴート（罪をかぶせられる人物）",
+      "category": "日常会話",
+      "scene": "企業ドラマ・不祥事",
+      "example": "Leo was set up as the fall guy to hide the boardroom leak."
     },
     {
-      "term": "price match",
-      "meaning": "他社と同額への値下げ対応（価格対抗）",
+      "term": "damning",
+      "meaning": "（証拠・証言が）決定的に不利な・言い逃れできない",
       "category": "ビジネス",
-      "scene": "購買・予約",
-      "example": "Our partner agency offers a two-hour price match guarantee."
+      "scene": "法務・監査・報道",
+      "example": "The outbound mail log provided damning proof of the leak."
     },
     {
-      "term": "eligible",
-      "meaning": "資格がある・対象となる",
+      "term": "non-executive director",
+      "meaning": "社外取締役（英国コーポレートガバナンス定番用語）",
       "category": "ビジネス",
-      "scene": "規定・福利厚生",
-      "example": "Unauthorized bookings are not eligible for reimbursement."
+      "scene": "取締役会・英国企業",
+      "example": "A non-executive director waived the competitive tender rule."
     },
     {
-      "term": "prior to",
-      "meaning": "〜より前に（before のフォーマル表現）",
+      "term": "retainer",
+      "meaning": "（顧問弁護士やコンサルへの）着手金・定額顧問料",
       "category": "ビジネス",
-      "scene": "期限・契約",
-      "example": "Book rail tickets at least seven days prior to departure."
+      "scene": "契約・法務",
+      "example": "The firm paid a £45,000 retainer to the advisory entity."
     },
     {
-      "term": "honor",
-      "meaning": "（約束・割引・条件を）履行する・受け入れる",
+      "term": "waiver",
+      "meaning": "（規定・手数料・権利の）免除・特例承認書",
       "category": "ビジネス",
-      "scene": "契約・サービス",
-      "example": "The travel agency will honor the lower published fare."
+      "scene": "購買・契約",
+      "example": "He signed a procurement waiver bypassing standard bidding."
     },
     {
-      "term": "coverage",
-      "meaning": "（保険の）補償範囲・適用",
+      "term": "justification",
+      "meaning": "正当な理由・根拠",
       "category": "ビジネス",
-      "scene": "保険・契約",
-      "example": "Portal bookings include automatic travel insurance coverage."
-    },
-    {
-      "term": "fare",
-      "meaning": "運賃・航空券料金",
-      "category": "ビジネス",
-      "scene": "出張・交通",
-      "example": "Upload a screenshot showing the lower airline fare."
-    },
-    {
-      "term": "trade show",
-      "meaning": "見本市・業界展示会",
-      "category": "ビジネス",
-      "scene": "営業・マーケ",
-      "example": "Three engineers are attending the Frankfurt trade show."
+      "scene": "申請・監査",
+      "example": "Auditors questioned the justification for skipping three quotes."
     }
   ],
   "questions": [
     {
-      "id": "d13_q1",
+      "id": "s1d13_q1",
       "part": "Part 2",
       "isAudio": true,
-      "prompt": "Why does the company require staff to book flights through TravelDesk?",
+      "prompt": "Who actually brought Arthur Sterling into Thames Global?",
       "choices": [
-        "A) So the trip is covered by corporate insurance.",
-        "B) Because direct flights are unavailable elsewhere.",
-        "C) To earn personal airline miles."
+        "A) Leo Mercer from the AI group.",
+        "B) A non-executive director on the Finance Committee.",
+        "C) The head of the Cornwall landing station.",
+        "D) An external auditor from the London Stock Exchange."
       ],
-      "answerIndex": 0,
-      "explanation": "so our insurance covers the trip と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "財務委員会の社外取締役Richard Vanceが競争入札なしで招き入れた（fast-tracked）ためBが正解です。"
     },
     {
-      "id": "d13_q2",
+      "id": "s1d13_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Retail sales typically _______ significantly during the final two weeks of November.",
+      "prompt": "When the auditor compared warehouse inventory with shipping receipts, the numbers simply did not _______.",
       "choices": [
-        "A) pick up",
-        "B) turn down",
-        "C) fall apart",
-        "D) give out"
+        "A) kick in",
+        "B) stand down",
+        "C) drop out",
+        "D) add up"
       ],
-      "answerIndex": 0,
-      "explanation": "売上が活発になる・増える（pick up）が文脈に適合します。"
+      "answerIndex": 3,
+      "explanation": "在庫と発送伝票の数字のつじつまが合わなかった（did not add up）ためDが正解です。"
     },
     {
-      "id": "d13_q3",
+      "id": "s1d13_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Full-time employees become _______ for annual health checkup benefits after three months of service.",
+      "prompt": "Health regulators agreed to _______ approval of the emergency vaccine due to promising clinical data.",
       "choices": [
-        "A) eligible",
-        "B) adjacent",
-        "C) tentative",
-        "D) manual"
+        "A) fast-track",
+        "B) rule out",
+        "C) cut corners",
+        "D) shy away"
       ],
       "answerIndex": 0,
-      "explanation": "be eligible for（〜の資格・対象がある）はTOEIC最頻出の語彙です。"
+      "explanation": "緊急ワクチンの承認を異例の速さで優先処理する（fast-track）ためAが正解です。"
     },
     {
-      "id": "d13_q4",
+      "id": "s1d13_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Under what condition can an employee be reimbursed for a booking made outside TravelDesk?",
+      "prompt": "Cross-referencing both documents, why should Sterling's £45,000 contract normally have required three quotes?",
       "choices": [
-        "A) If a department vice president approved it in writing beforehand.",
-        "B) If the ticket was purchased less than 24 hours before departure.",
-        "C) If the TravelDesk website was undergoing maintenance.",
-        "D) If the trip lasted fewer than two business days."
+        "A) Because all Swiss consulting firms require board tenders.",
+        "B) Because any consulting contract above £25,000 requires competitive bidding.",
+        "C) Because the contract was signed after March 1.",
+        "D) Because marine insurance renewals are regulated by the FCA."
       ],
-      "answerIndex": 0,
-      "explanation": "without prior written approval from a department VP will not be eligible の逆条件である A が正解です。"
+      "answerIndex": 1,
+      "explanation": "Document 1の 'External consulting contracts over £25,000 require three competitive quotes' と一致するBが正解です。"
     }
   ]
 }

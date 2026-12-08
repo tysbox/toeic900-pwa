@@ -1,0 +1,157 @@
+{
+  "day": 74,
+  "level": 900,
+  "stageLabel": "Season 5 · 第15章 金融主権：中央銀行デジタル通貨と為替介入（Lv.900+）",
+  "partFocus": "Ep.74 · Part 3・5・7（欧州金融主権新基準の採択とBorealコンソーシアムの正体）",
+  "title": "The Sovereign Standard",
+  "listening": {
+    "title": "Episode 74: The Sovereign Standard (Basel BIS Policy Forum)",
+    "accent": "en-GB",
+    "summaryJa": "スイスのバーゼルにある国際決済銀行（BIS）での緊急政策フォーラム。Mia、Claire、Kenが提言した「エネルギー・金融・文化インフラを横断する時刻・来歴認証標準」が採択される一方、ムルマンスク沖の耐氷船の所有者が『北極海航路（Northern Sea Route）』の独占を狙う巨大資源コンソーシアムであることが判明する。",
+    "script": "Thank you all for joining us at the Bank for International Settlements in Basel. Over the past two weeks, our joint taskforce demonstrated a crucial lesson for twenty-first-century sovereignty: power grids, cultural-asset registries, and central bank settlement ledgers are no longer isolated silos. An attacker who compromises a museum certificate in Vienna can rattle a wind farm in the North Sea and probe an ECB currency switch in Frankfurt. Today, twenty-two European central banks and grid operators are adopting our unified 'Sovereign Timing & Provenance Charter.' Yet before we adjourn, intelligence from Oslo just identified the beneficial owner of that ice-class vessel off Murmansk—it belongs to Boreal Sovereign's parent mining group, which just filed a surprise international arbitration claim to monopolize shipping tolls along the newly thawed Arctic passage.",
+    "phoneticNotes": [
+      {
+        "phrase": "Bank for International Settlements",
+        "note": "BIS（国際決済銀行＝世界の中央銀行の中央銀行、バーゼル本部）。"
+      },
+      {
+        "phrase": "can rattle a wind farm in the North Sea",
+        "note": "rattle（揺さぶる・動揺させる）。"
+      },
+      {
+        "phrase": "Yet before we adjourn",
+        "note": "adjourn（会議を散会する・閉会する）。"
+      },
+      {
+        "phrase": "monopolize shipping tolls along the newly thawed Arctic",
+        "note": "toll（通行料・航行料）。Season 6『The Last Arbitration』への伏線。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "BIS政策採択要旨＋オスロ海事情報メモ（複数文書・Lv.900+）",
+    "title": "BIS Sovereign Charter Adoption & Oslo Arctic Maritime Intelligence",
+    "text": "[Document 1: Bank for International Settlements (Basel) – Policy Release (May 19)]\nTwenty-two European central banks, energy regulators, and museum accreditation boards have signed the 'Sovereign Timing & Provenance Charter', establishing: (1) Mandatory optical atomic-clock verification for all wholesale CBDC nodes, (2) Strict domain isolation prohibiting non-energy certificates from cross-signing onto power-grid portals, and (3) Multi-curator cryptographic sign-off for cultural-property registries.\n\n[Document 2: Norwegian Maritime Directorate – Intelligence Flash to Mia Vance]\nVessel Identified: MV 'Boreal Vanguard' (Ice-Class PC-4 Cargo & Research Vessel, flagged in Marshall Islands; linked to May 18 NTP attack).\nUltimate Owner: Boreal Sovereign Resources Group. Yesterday, Boreal Sovereign filed a $1.8 billion international arbitration claim in The Hague seeking exclusive icebreaker-escort toll rights along Sector 3 of the Trans-Arctic Corridor—backed by a newly acquired semiconductor firm holding critical quantum-encryption patents.",
+    "model3Points": {
+      "p1": "バーゼルの国際決済銀行（BIS）で、欧州22の中央銀行・電力規制当局・博物館認定機関が「主権時刻・来歴憲章」を正式採択した。",
+      "p2": "公衆NTP遮断・異業種証明書の連鎖署名禁止・複数キュレーター署名の3原則が欧州標準となった。",
+      "p3": "一方、ムルマンスク沖の耐氷船は『Boreal Sovereign Resources』の所有で、同社はハーグ国際仲裁へ18億ドルの北極海航路通行料独占を提訴し、さらに量子暗号特許を持つ半導体企業を買収したことが判明。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "adjourn",
+      "meaning": "（会議・審理を）閉会する・散会する・休会する",
+      "category": "会議・交渉",
+      "scene": "国際会議・法廷",
+      "example": "Before we adjourn, please review the intelligence flash from Oslo."
+    },
+    {
+      "term": "rattle",
+      "meaning": "（市場・施設・相手を）揺さぶる・動揺させる",
+      "category": "ビジネス",
+      "scene": "金融・危機報道",
+      "example": "A single forged certificate rattled wind farms across the North Sea."
+    },
+    {
+      "term": "toll",
+      "meaning": "（航路・高速道路・橋の）通行料・使用料（被害・代償の意味も）",
+      "category": "ビジネス",
+      "scene": "海運・インフラ",
+      "example": "Boreal seeks exclusive icebreaker toll rights along the Arctic route."
+    },
+    {
+      "term": "domain isolation",
+      "meaning": "ドメイン分離（異業種・別系統のシステム間で認証や権限が波及しないよう隔離する設計）",
+      "category": "IT・デジタル",
+      "scene": "サイバーセキュリティ",
+      "example": "Domain isolation bars museum keys from accessing power portals."
+    },
+    {
+      "term": "accreditation",
+      "meaning": "公的認定・認証取得（accreditation board＝認定機関）",
+      "category": "ビジネス",
+      "scene": "教育・博物館・品質",
+      "example": "Museum accreditation boards endorsed multi-curator sign-off."
+    },
+    {
+      "term": "icebreaker",
+      "meaning": "砕氷船（北極海等の氷海を切り開く船。会議冒頭の緊張ほぐしの意味も）",
+      "category": "ビジネス",
+      "scene": "北極海海運・会議",
+      "example": "Arctic transit requires specialized icebreaker escort services."
+    },
+    {
+      "term": "monopolize",
+      "meaning": "独占する・独り占めする",
+      "category": "ビジネス",
+      "scene": "独禁法・貿易",
+      "example": "No private syndicate may monopolize international sea lanes."
+    },
+    {
+      "term": "sovereignty",
+      "meaning": "主権・独立権限（monetary sovereignty＝金融主権）",
+      "category": "ビジネス",
+      "scene": "外交・中央銀行",
+      "example": "Resilient infrastructure is the backbone of economic sovereignty."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s5d74_q1",
+      "part": "Part 4",
+      "isAudio": true,
+      "prompt": "What central lesson does the speaker emphasize to the BIS policy forum?",
+      "choices": [
+        "A) Energy grids, cultural registries, and financial systems are interconnected and must be defended together.",
+        "B) Museums should never digitize 18th-century brass instruments.",
+        "C) European central banks should abandon wholesale CBDC projects.",
+        "D) Only Norway has the technical capability to monitor subsea cables."
+      ],
+      "answerIndex": 0,
+      "explanation": "電力網・文化資産台帳・中銀決済台帳はもはや独立したサイロではない（are no longer isolated silos）ため横断的に守る必要があるというAが正解です。"
+    },
+    {
+      "id": "s5d74_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "With all twelve agenda items voted on unanimously, the committee chair thanked the delegates and moved to _______ the afternoon session.",
+      "choices": [
+        "A) adjourn",
+        "B) rattle",
+        "C) decouple",
+        "D) mint"
+      ],
+      "answerIndex": 0,
+      "explanation": "全12議題の採決が終わり午後の部を閉会・散会する（adjourn）動議を出したためAが正解です。"
+    },
+    {
+      "id": "s5d74_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Unexpected trade-tariff threats briefly _______ Asian semiconductor equities before diplomatic talks calmed investors.",
+      "choices": [
+        "A) authenticated",
+        "B) rattled",
+        "C) ratified",
+        "D) enjoined"
+      ],
+      "answerIndex": 1,
+      "explanation": "予想外の関税脅威がアジア半導体株を一時揺さぶった（rattled）ためBが正解です。"
+    },
+    {
+      "id": "s5d74_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, where did Boreal Sovereign Resources Group file its $1.8 billion Arctic corridor claim?",
+      "choices": [
+        "A) At the Bank for International Settlements in Basel.",
+        "B) At the European Central Bank in Frankfurt.",
+        "C) At Hofburg Palace in Vienna.",
+        "D) At an international arbitration venue in The Hague."
+      ],
+      "answerIndex": 3,
+      "explanation": "Document 2の 'filed a $1.8 billion international arbitration claim in The Hague' と一致するDが正解です。"
+    }
+  ]
+}

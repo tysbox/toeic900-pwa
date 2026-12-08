@@ -1,0 +1,157 @@
+{
+  "day": 77,
+  "level": 900,
+  "stageLabel": "Season 6 · 第16章 国際海事仲裁：北極海航路の通行料独占（Lv.900+）",
+  "partFocus": "Ep.77 · Part 3・5・7（公的観測データの盗用証明と水深データの意図的誇張）",
+  "title": "Ice Charts",
+  "listening": {
+    "title": "Episode 77: Ice Charts (The Hague Technical Verification Room)",
+    "accent": "en-US",
+    "summaryJa": "Kenがノルウェー・フィンランド極地研究所の公開衛星・ブイ観測網とBoreal提出の「独自ソナーデータ」を照合すると、92%が公的データの丸写しであり、さらに安全な水路に「架空の氷山塊」を描き加えて高額な砕氷船護衛を強制する細工が暴かれる。",
+    "script": "Mia, I just finished cross-checking Boreal's 'proprietary' Arctic sonar dataset against public telemetry from the Norwegian and Finnish Polar Institutes, and their whole justification falls apart. Ninety-two percent of Boreal's ice-thickness coordinates are lifted word-for-word from free European Copernicus satellite feeds! Worse still, on the remaining eight percent—right along the deep-water channel—Boreal's engineers manually inserted phantom multi-year ice ridges onto the navigation charts they distributed to shipping brokers. By exaggerating ice hazards in navigable water, they scared cargo captains into paying four hundred thousand dollars per transit for unnecessary icebreaker escorts. It's the exact same playbook Evelyn used in Brazil—manufactured scarcity dressed up as technical expertise.",
+    "phoneticNotes": [
+      {
+        "phrase": "their whole justification falls apart",
+        "note": "fall apart（主張・計画・組織がバラバラに崩壊する・破綻する）。"
+      },
+      {
+        "phrase": "are lifted word-for-word from",
+        "note": "lift from（他者の文章やデータを無断拝借・盗用する）。"
+      },
+      {
+        "phrase": "scared cargo captains into paying",
+        "note": "scare [人] into ~ing（恐怖心を煽って〜させる）。"
+      },
+      {
+        "phrase": "dressed up as technical expertise",
+        "note": "dress up as（〜らしく見せかける・体裁を繕う）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "極地海洋研究所の共同鑑定書＋砕氷護衛料金表（複数文書・Lv.900+）",
+    "title": "Joint Polar Institute Audit #ARC-77 & Boreal Escort Tariff Schedule",
+    "text": "[Document 1: Joint Technical Audit – Norwegian & Finnish Polar Institutes]\nDataset Evaluated: Boreal Sovereign Exhibit B-14 ('Proprietary Sector 3 Sonar Survey')\n1. Data Plagiarism: 92.4% of grid data points match open-access Copernicus Sentinel-1 SAR ice maps published 6 hours prior.\n2. Synthetic Hazard Injection: In Sector 3's 45-meter-deep central shipping lane, Exhibit B-14 displays 14 impassable 'multi-year pressure ridges' (draft > 18m). Independent bathymetrical passes confirm open water with < 0.6m seasonal drift ice—easily transited unescorted by modern PC-6 cargo vessels.\n\n[Document 2: Boreal Arctic Pilotage Tariff – Effective Spring 2027]\n- Mandatory Icebreaker Escort Fee (for ships lacking Boreal's 'Clear-Channel Certificate'): $410,000 per single-voyage transit.\n- Estimated Extra Cost Imposed on 65 Spring Asia–Europe Sailings: $26,650,000.",
+    "model3Points": {
+      "p1": "ノルウェー・フィンランド極地研究所の鑑定により、Boreal提出の独自ソナーデータの92.4%が無料公開されているCopernicus衛星データの丸写し（plagiarism）であることが判明。",
+      "p2": "残り8%の深水航路には、実際には0.6m未満の薄い季節氷しかないのに「通過不能な18m超の多年氷脈」が意図的に描き加えられていた。",
+      "p3": "船長の恐怖心を煽って1航海41万ドルの不要な砕氷船護衛料を強制し、春だけで65隻・計2,665万ドルを搾り取っていた手口が暴かれた。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "fall apart",
+      "meaning": "（主張・計画・交渉が）崩壊する・破綻する",
+      "category": "日常会話",
+      "scene": "議論・交渉・危機",
+      "example": "Boreal's legal justification fell apart under polar institute review."
+    },
+    {
+      "term": "dress up as",
+      "meaning": "（不正や値上げを）〜らしく見せかける・体裁を繕う",
+      "category": "日常会話",
+      "scene": "広報・金融分析",
+      "example": "The scheme was price gouging dressed up as environmental safety."
+    },
+    {
+      "term": "lift from",
+      "meaning": "（文章・データ・アイデアを他から）無断拝借する・盗用する",
+      "category": "ビジネス",
+      "scene": "知財・学術・監査",
+      "example": "Over ninety percent of the dataset was lifted from public satellites."
+    },
+    {
+      "term": "plagiarism",
+      "meaning": "盗用・剽窃（データや文章の無断流用）",
+      "category": "ビジネス",
+      "scene": "知財・コンプラ",
+      "example": "Auditors documented widespread data plagiarism in Exhibit B-14."
+    },
+    {
+      "term": "impassable",
+      "meaning": "通行不能な・通過できない",
+      "category": "ビジネス",
+      "scene": "物流・交通・海運",
+      "example": "The altered maps falsely depicted impassable ice ridges."
+    },
+    {
+      "term": "scare ... into",
+      "meaning": "（人を）脅して〜させる・恐怖心を煽って〜に追い込む",
+      "category": "日常会話",
+      "scene": "営業・交渉",
+      "example": "Fake hazard alerts scared captains into buying costly escorts."
+    },
+    {
+      "term": "bathymetrical",
+      "meaning": "水深測量の・海底地形の",
+      "category": "ビジネス",
+      "scene": "海洋・インフラ",
+      "example": "Bathymetrical surveys confirmed a clear 45-meter shipping lane."
+    },
+    {
+      "term": "unescorted",
+      "meaning": "護衛なしの・単独航行の",
+      "category": "ビジネス",
+      "scene": "海運・輸送",
+      "example": "Modern ice-strengthened ships can transit the lane unescorted."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s6d77_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "How did Boreal Sovereign convince cargo ship captains to pay $400,000 for icebreaker escorts?",
+      "choices": [
+        "A) By offering a fifty-percent discount on Rotterdam port fees.",
+        "B) By adding fake ice hazards onto navigation charts to frighten captains.",
+        "C) By proving that Copernicus satellites were offline all spring.",
+        "D) By blocking the Suez Canal with commercial container vessels."
+      ],
+      "answerIndex": 1,
+      "explanation": "航海図に架空の多年氷脈を描き加えて危険を誇張し、船長たちの恐怖心を煽って（scared cargo captains into paying）高額な護衛料を払わせたためBが正解です。"
+    },
+    {
+      "id": "s6d77_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Once external auditors uncovered three undisclosed offshore bank accounts, the borrower's restructuring proposal completely _______.",
+      "choices": [
+        "A) fell apart",
+        "B) blew past",
+        "C) cleared the bar",
+        "D) breathed easy"
+      ],
+      "answerIndex": 0,
+      "explanation": "未公開のオフショア口座3つが発覚したことで債務再編案が完全に破綻した（fell apart）ためAが正解です。"
+    },
+    {
+      "id": "s6d77_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Heavy landslides following three days of torrential rain rendered the mountain railway corridor completely _______.",
+      "choices": [
+        "A) impassable",
+        "B) inaugural",
+        "C) fractional",
+        "D) admissible"
+      ],
+      "answerIndex": 0,
+      "explanation": "土砂崩れにより山岳鉄道区間が完全に通行不能（impassable）になったためAが正解です。"
+    },
+    {
+      "id": "s6d77_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, why did modern PC-6 cargo vessels actually NOT require Boreal's $410,000 escort in Sector 3?",
+      "choices": [
+        "A) Because Sector 3 is closed to all commercial ships until autumn.",
+        "B) Because independent surveys confirmed open water with less than 0.6m of thin seasonal ice.",
+        "C) Because the Norwegian Polar Institute provides free fuel to all vessels.",
+        "D) Because PC-6 cargo vessels carry onboard sonar buoys."
+      ],
+      "answerIndex": 1,
+      "explanation": "Document 1のItem 2 'confirm open water with < 0.6m seasonal drift ice—easily transited unescorted by modern PC-6 cargo vessels' と一致するBが正解です。"
+    }
+  ]
+}

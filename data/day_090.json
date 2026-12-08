@@ -1,0 +1,157 @@
+{
+  "day": 90,
+  "level": 900,
+  "stageLabel": "Season 6 · 第18章 最終決戦：グローバルM&A公聴会と大団円（Lv.900+）",
+  "partFocus": "Ep.90 · Part 3・4・5・7（全90話グランドフィナーレ：ロンドンでの再会と新たな地平）",
+  "title": "Ninety Days, Ninety Horizons",
+  "listening": {
+    "title": "Episode 90: Ninety Days, Ninety Horizons (Grand Finale – Thames Rooftop, London)",
+    "accent": "en-GB",
+    "summaryJa": "全90話のグランドフィナーレ。初夏のロンドン・テムズ川を見下ろす屋上テラスに、Ken、Claire、リスボンのElena、ケンブリッジのPriya、そしてLeoが集結。90日間にわたる6つの世界的危機を乗り越えた誇りと、英語・ビジネス・国際感覚を極めた達成を祝して乾杯する。",
+    "script": "Look at that view across the Thames, everyone—from St. Paul's Cathedral all the way to Canary Wharf. Ninety days ago, at three o'clock in the morning, a single dark fiber cable off Cornwall set this whole journey in motion. Since then, we've sailed through the Meridian Strait, decoded nineteenth-century wax cylinders in Lisbon, saved a satellite from collision, defended Brazilian coffee growers, safeguarded a breakthrough Alzheimer's drug, protected European power grids and central bank currencies, and kept Arctic shipping and global silicon free from monopoly. Every one of you—Ken, Claire, Elena, Priya, and Leo—proved that integrity, sharp analysis, and steady nerve can outsmart any syndicate on Earth. Raise your glasses: to ninety days completed, and to every horizon still ahead of us!",
+    "phoneticNotes": [
+      {
+        "phrase": "set this whole journey in motion",
+        "note": "set [物] in motion（物語・計画・一連の動きを始動させる・きっかけを作る）。"
+      },
+      {
+        "phrase": "and steady nerve can outsmart",
+        "note": "steady nerve（動じない胆力・冷静な精神力）。outsmart（知恵で出し抜く・裏をかく）。"
+      },
+      {
+        "phrase": "Raise your glasses: to ninety days completed",
+        "note": "Raise your glasses: to ~（グラスを掲げて、〜に乾杯！）。"
+      },
+      {
+        "phrase": "to every horizon still ahead of us",
+        "note": "ahead of us（私たちの目の前に広がる・これから先の）。全90話完結の祝辞。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "欧州インフラ強靭化評議会・年次総括宣言＋ロンドン再会記念プログラム（複数文書・全90話完結）",
+    "title": "The Thames Accord on Global Infrastructure & Market Resilience",
+    "text": "[Document 1: European Infrastructure Resilience Council – Annual Declaration (London)]\nSigned by Representatives from London, Brussels, Frankfurt, Zurich, Lisbon, Oslo, and Tokyo.\nPreamble: 'Over ninety days of unprecedented cross-border challenges spanning subsea telecommunications, orbital spaceflight, agricultural commodities, clinical biotechnology, global sports media, sovereign energy grids, cultural heritage, central bank digital currencies, Arctic navigation, and post-quantum semiconductors, international cooperation has demonstrated that transparent governance and rigorous technical verification always prevail over opaque manipulation.'\n\n[Document 2: Evening Toast & Milestone Note – Mia Vance to All Team Members]\nThank you for staying the course across all ninety episodes. Whether navigating rapid-fire UK briefings, decoding dense multi-document contracts, or mastering modern idioms under pressure, you have built lasting global fluency. Wherever your next international journey leads, remember: clear thinking and steady nerve always carry the day.",
+    "model3Points": {
+      "p1": "全90話（Season 1〜6）のグランドフィナーレ。90日前の深夜3時の海底ケーブル切断から始まった壮大な旅路のすべてが、ロンドンのテムズ川を望む再会の席で結びついた。",
+      "p2": "通信・宇宙・食料・医療・メディア・電力・文化財・CBDC・北極海航路・量子半導体の10分野を横断する国際協調憲章『The Thames Accord』が採択された。",
+      "p3": "90日間の特訓を完走した学習者への祝辞とともに、冷静な思考と揺るぎない胆力が常に勝利をもたらす（carry the day）というメッセージで幕を閉じる。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "set ... in motion",
+      "meaning": "（一連の出来事・計画・調査を）始動させる・動かすきっかけを作る",
+      "category": "ビジネス",
+      "scene": "プロジェクト開始・物語",
+      "example": "A single broken cable at 3:00 a.m. set this entire journey in motion."
+    },
+    {
+      "term": "outsmart",
+      "meaning": "（相手を）知恵で出し抜く・裏をかく",
+      "category": "日常会話",
+      "scene": "戦略・競争",
+      "example": "Rigorous forensic analysis outsmarted a multi-billion-euro syndicate."
+    },
+    {
+      "term": "stay the course",
+      "meaning": "最後までやり抜く・初志を貫徹する",
+      "category": "ビジネス",
+      "scene": "継続・達成",
+      "example": "Congratulations on staying the course through all ninety days."
+    },
+    {
+      "term": "carry the day",
+      "meaning": "勝利を収める・最終的に成功する・大勢を決する",
+      "category": "ビジネス",
+      "scene": "交渉・競争・総括",
+      "example": "Clear evidence and steady nerve always carry the day."
+    },
+    {
+      "term": "prevail",
+      "meaning": "打ち勝つ・普及する・優勢となる（prevail over〜）",
+      "category": "ビジネス",
+      "scene": "法務・外交・宣言",
+      "example": "Transparent governance prevailed over opaque market manipulation."
+    },
+    {
+      "term": "steady nerve",
+      "meaning": "動じない胆力・冷静な精神力",
+      "category": "日常会話",
+      "scene": "リーダーシップ・危機",
+      "example": "Complex negotiations demand sharp analysis and steady nerve."
+    },
+    {
+      "term": "preamble",
+      "meaning": "（条約・憲章・宣言の）前文・序文",
+      "category": "ビジネス",
+      "scene": "国際条約・公式文書",
+      "example": "The accord's preamble summarizes ninety days of joint reform."
+    },
+    {
+      "term": "fluency",
+      "meaning": "流暢さ・自在に使いこなす力（global fluency）",
+      "category": "ビジネス",
+      "scene": "語学・コミュニケーション",
+      "example": "Daily practice builds lasting fluency in modern business English."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s6d90_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What event ninety days earlier started the team's entire international investigation?",
+      "choices": [
+        "A) A sudden drop in Brazilian coffee prices.",
+        "B) An undersea fiber cable going dark off Cornwall at 3:00 a.m.",
+        "C) A patent dispute at the European Patent Office in Munich.",
+        "D) An extraordinary general meeting in Frankfurt."
+      ],
+      "answerIndex": 1,
+      "explanation": "90日前の深夜3時にコーンウォール沖の海底光ファイバーケーブルが不通になったこと（a single dark fiber cable off Cornwall set this whole journey in motion）がすべての始まりだったためBが正解です。"
+    },
+    {
+      "id": "s6d90_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Despite severe economic headwinds during the three-year restructuring, the leadership team _______ and returned the manufacturer to profitability.",
+      "choices": [
+        "A) stayed the course",
+        "B) cried foul",
+        "C) went down in flames",
+        "D) broke ranks"
+      ],
+      "answerIndex": 0,
+      "explanation": "3年間の構造改革の逆風の中でも最後まで初志を貫徹してやり抜き（stayed the course）黒字化させたためAが正解です。"
+    },
+    {
+      "id": "s6d90_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Although both architectural proposals had strong merits, the Tokyo studio's sustainable timber design ultimately _______ with the selection committee.",
+      "choices": [
+        "A) carried the day",
+        "B) fell apart",
+        "C) weighed anchor",
+        "D) ticked down"
+      ],
+      "answerIndex": 0,
+      "explanation": "選考委員会で最終的に勝利を収めた・選ばれた（carried the day）ためAが正解です。"
+    },
+    {
+      "id": "s6d90_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, what core principle does the Preamble of 'The Thames Accord' affirm?",
+      "choices": [
+        "A) That private offshore syndicates should manage Arctic shipping lanes.",
+        "B) That transparent governance and rigorous technical verification always prevail over opaque manipulation.",
+        "C) That automated algorithms should replace human curators and regulators.",
+        "D) That international treaties no longer apply to digital currencies."
+      ],
+      "answerIndex": 1,
+      "explanation": "Document 1のPreamble 'transparent governance and rigorous technical verification always prevail over opaque manipulation' と一致するBが正解です。"
+    }
+  ]
+}

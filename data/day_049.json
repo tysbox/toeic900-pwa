@@ -1,170 +1,157 @@
 {
   "day": 49,
   "level": 900,
-  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-  "partFocus": "Part 3・4（意図問題・M&Aデューデリジェンスと知財監査）",
-  "title": "M&A Due Diligence: Open-Source Licensing Audit",
+  "stageLabel": "Season 4 · 第10章 スポーツ＆放映権：国際大会の都市招致（Lv.900）",
+  "partFocus": "Ep.49 · Part 2・5・7（競合都市スタジアム契約に潜む架空見積もりと資金還流）",
+  "title": "The Phantom Stadium",
   "listening": {
-    "title": "M&A Committee Call: Software Codebase Audit Findings",
+    "title": "Episode 49: The Phantom Stadium (Valencia Municipal Audit)",
     "accent": "en-GB",
-    "summaryJa": "企業買収の法務・技術デューデリジェンス責任者が、買収対象企業のソフトウェアコード内に制限の強いオープンソースライセンス（GPL）が混入している問題と、取引完了前の修正条件（condition precedent）を報告する900点音声。",
-    "script": "Good morning, deal team. Our external code auditors just delivered their findings on NovaTech's core analytics repository. Overall, the architecture is clean, but the scan flagged three legacy modules governed by copyleft open-source licenses that would require us to disclose proprietary source code if integrated into our commercial cloud suite. We've notified NovaTech's founders that refactoring those three components is a non-negotiable condition precedent to closing. Their engineers estimate it will take ten days, which means our target closing date will likely slip from January 31 to mid-February.",
+    "summaryJa": "評価書改ざんを突き止めたMiaは、バレンシア市議会の独立監査官と接触。バレンシアの招致計画にある「次世代スマートスタジアム改修費」の見積もりが意図的に過小計上され、不足分をApex Civic Mediaの関連会社が高金利で融資する罠が仕組まれていた。",
+    "script": "Thank you for sharing the Lausanne portal audit, Mia. As Valencia's independent municipal auditor, I had no idea Apex Civic Media was tampering with Federation scores—and frankly, I've been worried about their numbers right here at home. Look at our stadium-modernization budget: Apex's engineering affiliate promised to retrofit our main athletics arena with 5G broadcast masts and solar roofing for just thirty-five million euros, half of what Spanish contractors quoted. When I dug into the subcontractor schedules, the lowball bid omitted structural steel reinforcement and grid transformers entirely! Once construction starts, change orders would balloon the cost past ninety million—locking Valencia taxpayers into a high-interest bridge loan from Apex's Luxembourg syndicate.",
     "phoneticNotes": [
       {
-        "phrase": "governed by copyleft open-source",
-        "note": "copyleft（派生ソフトにも同一ライセンス継承を求める規定）。"
+        "phrase": "promised to retrofit our main",
+        "note": "retrofit（既存建物・設備に最新技術や省エネ設備を後付け改修する）。"
       },
       {
-        "phrase": "condition precedent to closing",
-        "note": "condition precedent（契約発効・取引完了の前提条件、M&A・法務の超重要専門用語）。"
+        "phrase": "the lowball bid omitted structural",
+        "note": "lowball bid（受注を取るために意図的に採算度外視で安く出した見積もり）。"
       },
       {
-        "phrase": "refactoring those three components",
-        "note": "refactor（外部仕様を変えずにプログラム内部構造を書き直すこと）。"
+        "phrase": "change orders would balloon the cost",
+        "note": "change order（着工後の仕様変更・追加工事請求）。balloon（費用が風船のように急膨張する）。"
       },
       {
-        "phrase": "will likely slip from",
-        "note": "slip（日程・期限が後ろへずれ込む）。"
+        "phrase": "locking Valencia taxpayers into",
+        "note": "lock [人] into（不利な長期契約や債務に縛り付ける）。"
       }
     ]
   },
   "reading": {
-    "docType": "複数文書形式（M&A技術監査サマリー＋売買契約修正条項：Lv.900）",
-    "title": "NovaTech Acquisition – IP Remediation Schedule & SPA Clause 6.4",
-    "text": "[Document 1: Technical Due Diligence Summary – NovaTech Ltd.]\nPrepared by: Verity Code Audits LLP\nFinding #IP-03 (High Severity): Three authentication sub-modules in NovaTech v2.8 incorporate AGPL-3.0 licensed libraries. Incorporating AGPL libraries into Thames Global's hosted SaaS platform creates an unacceptable copyleft disclosure obligation.\nRemediation Plan: NovaTech engineering must replace the three libraries with permissive MIT-licensed alternatives and pass a clean re-scan prior to deal closing.\n\n[Document 2: Share Purchase Agreement (SPA) – Addendum Clause 6.4]\n'6.4 Conditions Precedent to Closing: Seller shall, at Seller's sole expense, complete the Open-Source Remediation Plan set forth in Finding #IP-03 and deliver an unqualified Clean Scan Certificate from Verity Code Audits LLP no later than February 12, 2027. If Seller fails to deliver such certificate by February 12, Buyer may either extend the Long-Stop Date or terminate this Agreement without penalty.'",
+    "docType": "バレンシア市独立監査メモ＋追加工事条項抜粋（複数文書・Lv.900）",
+    "title": "Municipal Stadium Budget Review & Apex Financing Clause",
+    "text": "[Document 1: Office of the Municipal Auditor, Valencia – Confidential Review]\nProject: Estadio Mediterráneo 2030 Broadcast & Solar Retrofit\n- Competitive Domestic Quotes (3 Spanish Engineering Firms): €72M – €79M (all-inclusive).\n- Winning Bid (Apex Civic Infrastructure Partners): €35M headline cap.\nAudit Exception: Apex's €35M scope explicitly excludes roof-truss reinforcement (€24M) and high-voltage broadcast substations (€18M) as 'Municipal Site Prerequisites', meaning actual taxpayer liability reaches €77M–€92M post-award.\n\n[Document 2: Standby Municipal Credit Facility – Clause 6.1]\nShould stadium retrofit expenses exceed €40M due to 'Site Prerequisites', Apex Civic Media's Luxembourg credit arm holds an exclusive right of first refusal to finance all cost overruns at EURIBOR + 6.5%—secured by a 15-year lien on stadium naming and ticketing revenues.",
     "model3Points": {
-      "p1": "NovaTech社買収のデューデリジェンスで判明したオープンソースライセンス（AGPL-3.0）混入問題と売買契約（SPA）前提条件の文書。",
-      "p2": "売り手側（NovaTech）の単独費用負担で3モジュールをMITライセンス代替品へ置換し、2月12日までに監査法人の合格証明書を提出すること。",
-      "p3": "期限の2月12日までに証明書が提出されない場合、買い手（Thames Global）は最終期限延長または違約金なしでの契約解除を選択できる。"
+      "p1": "バレンシア市の独立監査官が調査した結果、Apex関連会社が出した3,500万ユーロの格安改修見積もり（国内他社相場の半額）は、必須の鉄骨補強と変電設備を意図的に除外した『lowball bid』だった。",
+      "p2": "着工後の追加工事（change orders）で総工費は7,700万〜9,200万ユーロへ急膨張し、4,000万ユーロ超過分にはApexのルクセンブルク金融部門が「EURIBOR+6.5%」の高利融資を独占提供する条項（right of first refusal）が仕込まれていた。",
+      "p3": "バレンシア市自身もEvelynの罠の被害者であることが明らかになり、ロンドンとバレンシアが手を組んでApexの不正を暴く展開へ。"
     }
   },
   "vocab": [
     {
-      "term": "condition precedent",
-      "meaning": "（契約発効・買収完了のための）停止条件・前提条件",
+      "term": "lowball",
+      "meaning": "（見積もり・査定を）意図的に不当に安く提示する",
       "category": "ビジネス",
-      "scene": "M&A・法務契約",
-      "example": "Code remediation is a strict condition precedent to closing."
+      "scene": "入札・価格交渉",
+      "example": "The lowball €35M quote omitted essential steel reinforcement."
     },
     {
-      "term": "slip",
-      "meaning": "（日程・締切・業績が）後ろへずれ込む・低下する",
+      "term": "balloon",
+      "meaning": "（費用・債務・赤字が）風船のように急膨張する",
       "category": "ビジネス",
-      "scene": "スケジュール管理",
-      "example": "The target closing date will slip to mid-February."
+      "scene": "財務・プロジェクト管理",
+      "example": "Unplanned change orders caused stadium costs to balloon."
     },
     {
-      "term": "refactor",
-      "meaning": "（動作を変えずにソフトウェアのコードを）再構築・書き直す",
-      "category": "IT・デジタル",
-      "scene": "ソフトウェア開発",
-      "example": "Engineers need ten days to refactor the legacy modules."
-    },
-    {
-      "term": "repository",
-      "meaning": "（ソースコードやデータの）保管庫・リポジトリ",
-      "category": "IT・デジタル",
-      "scene": "開発管理",
-      "example": "Auditors scanned NovaTech's core software repository."
-    },
-    {
-      "term": "permissive",
-      "meaning": "許容度の高い・制限の緩やかな（MITライセンス等）",
-      "category": "IT・デジタル",
-      "scene": "知財・ライセンス",
-      "example": "Replace restricted code with permissive open-source libraries."
-    },
-    {
-      "term": "unqualified",
-      "meaning": "無条件の・留保なしの（unqualified certificate＝無限定適正証明書）",
+      "term": "retrofit",
+      "meaning": "（既存施設・機器に）新設備を後付け改修する",
       "category": "ビジネス",
-      "scene": "監査・法務",
-      "example": "Seller must deliver an unqualified audit certificate by February 12."
+      "scene": "建設・インフラ・ESG",
+      "example": "Engineers will retrofit the arena with solar roofing and 5G."
     },
     {
-      "term": "sole expense",
-      "meaning": "単独の費用負担（at Seller's sole expense＝売り手全額負担で）",
+      "term": "change order",
+      "meaning": "設計変更指示書・着工後の追加工事請求",
       "category": "ビジネス",
-      "scene": "契約条件",
-      "example": "Repairs shall be completed at the contractor's sole expense."
+      "scene": "建設・IT受託開発",
+      "example": "Contractors used change orders to double the initial budget."
     },
     {
-      "term": "incorporate",
-      "meaning": "組み込む・取り入れる・法人化する",
+      "term": "right of first refusal",
+      "meaning": "優先交渉権・先買権（他社より先に条件を引き受ける権利）",
       "category": "ビジネス",
-      "scene": "技術・契約",
-      "example": "The sub-modules incorporate third-party open-source code."
+      "scene": "M&A・金融・不動産",
+      "example": "Clause 6 gave Apex an exclusive right of first refusal on loans."
     },
     {
-      "term": "due diligence",
-      "meaning": "デューデリジェンス（買収・投資前の適正評価手続き）",
+      "term": "cost overrun",
+      "meaning": "予算超過・工費オーバー",
       "category": "ビジネス",
-      "scene": "M&A・金融",
-      "example": "Technical due diligence uncovered a licensing conflict."
+      "scene": "インフラ・プロジェクト",
+      "example": "Taxpayers would bear the brunt of €50M in cost overruns."
     },
     {
-      "term": "Long-Stop Date",
-      "meaning": "（M&A等の前提条件充足の）最終期限日",
+      "term": "prerequisite",
+      "meaning": "前提条件・必須要件",
       "category": "ビジネス",
-      "scene": "M&A契約",
-      "example": "Buyer may terminate the deal if conditions miss the Long-Stop Date."
+      "scene": "契約・プロジェクト",
+      "example": "High-voltage substations were classified as site prerequisites."
+    },
+    {
+      "term": "all-inclusive",
+      "meaning": "すべて込みの・追加費用なしの",
+      "category": "ビジネス",
+      "scene": "見積もり・契約",
+      "example": "Domestic firms submitted transparent, all-inclusive quotes."
     }
   ],
   "questions": [
     {
-      "id": "d49_q1",
-      "part": "Part 4",
+      "id": "s4d49_q1",
+      "part": "Part 2",
       "isAudio": true,
-      "prompt": "What does the speaker imply about the January 31 target closing date?",
+      "prompt": "Why was Apex's €35 million stadium bid half the price of Spanish contractors' quotes?",
       "choices": [
-        "A) It will likely be postponed by about two weeks.",
-        "B) It remains firmly unchanged despite the audit.",
-        "C) It has been brought forward to next Friday."
+        "A) Apex uses cheaper solar panels manufactured in Luxembourg.",
+        "B) The bid left out major required steel and electrical work.",
+        "C) Valencia's municipal government agreed to subsidize half the labor.",
+        "D) Spanish contractors inflated their quotes by fifty percent."
       ],
-      "answerIndex": 0,
-      "explanation": "target closing date will likely slip from January 31 to mid-February と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "構造鉄骨補強と変電設備を意図的に除外した格安見積もり（lowball bid omitted structural steel reinforcement and grid transformers）であるためBが正解です。"
     },
     {
-      "id": "d49_q2",
+      "id": "s4d49_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Securing regulatory clearance from European antitrust authorities is a mandatory _______ to completing the merger.",
+      "prompt": "Because of repeated software scope additions, the municipal transit upgrade budget _______ from twelve million to twenty-nine million euros.",
       "choices": [
-        "A) condition precedent",
-        "B) gross margin",
-        "C) price match",
-        "D) dry run"
+        "A) ballooned",
+        "B) rescinded",
+        "C) thawed",
+        "D) subsided"
       ],
       "answerIndex": 0,
-      "explanation": "合併完了の必須前提条件（condition precedent）が正解です。"
+      "explanation": "仕様追加により予算が1,200万から2,900万ユーロへ急膨張した（ballooned）ためAが正解です。"
     },
     {
-      "id": "d49_q3",
+      "id": "s4d49_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Because the shipping schedule _______ by four days due to port congestion, the retail launch was pushed back.",
+      "prompt": "Under the commercial lease, existing tenants hold a _______ whenever adjacent office space on the fourth floor becomes vacant.",
       "choices": [
-        "A) slipped",
-        "B) waived",
-        "C) convened",
-        "D) entitled"
+        "A) lowball bid",
+        "B) right of first refusal",
+        "C) red herring",
+        "D) blind spot"
       ],
-      "answerIndex": 0,
-      "explanation": "配送スケジュールが4日後ろへずれ込んだ（slipped）が文脈に適合します。"
+      "answerIndex": 1,
+      "explanation": "隣室が空いた際の優先交渉権・先買権（right of first refusal）を既存テナントが持つためBが正解です。"
     },
     {
-      "id": "d49_q4",
+      "id": "s4d49_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Cross-referencing both documents, who is financially responsible for replacing the AGPL-3.0 libraries?",
+      "prompt": "Cross-referencing both documents, what collateral would Apex Civic Media seize to secure its high-interest cost-overrun loan?",
       "choices": [
-        "A) NovaTech Ltd.",
-        "B) Thames Global.",
-        "C) Verity Code Audits LLP.",
-        "D) Both companies will split the cost equally."
+        "A) Ownership of Valencia's municipal power grid.",
+        "B) A 15-year lien on the stadium's naming and ticket revenues.",
+        "C) Exclusive broadcasting rights for London's 2030 venues.",
+        "D) All 5G broadcast masts built by Spanish contractors."
       ],
-      "answerIndex": 0,
-      "explanation": "文書2の 'Seller shall, at Seller's sole expense, complete the Open-Source Remediation Plan'（売り手＝NovaTechの単独費用負担）と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "Document 2の 'secured by a 15-year lien on stadium naming and ticketing revenues' と一致するBが正解です。"
     }
   ]
 }

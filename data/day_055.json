@@ -1,170 +1,157 @@
 {
   "day": 55,
   "level": 900,
-  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-  "partFocus": "Part 3・4（意図問題・国際税務・移転価格と源泉徴収税）",
-  "title": "Cross-Border SaaS Licensing & Withholding Tax Treaties",
+  "stageLabel": "Season 4 · 第11章 メディア＆AI：配信独占権と著作権（Lv.900）",
+  "partFocus": "Ep.55 · Part 3・5・7（第11章完結：バレンシアの契約破棄とEvelyn Thorneの最後の賭け）",
+  "title": "The Withdrawal",
   "listening": {
-    "title": "Tax & Treasury Sync: Avoiding Double Withholding Tax",
+    "title": "Episode 55: The Withdrawal (Valencia Pulls the Plug on Apex)",
     "accent": "en-GB",
-    "summaryJa": "国際税務マネージャーと財務担当者が、日本およびシンガポール子会社からのソフトウェアロイヤリティ送金にあたり、租税条約に基づく免税届出書を事前提出して二重課税を防ぐ会話。",
-    "script": "Hi David, before our Tokyo subsidiary wires its Q1 intercompany software royalty payment to London next month, we need to make sure our UK tax-residency certificate is on file with the Japanese tax authorities. Without an approved double-taxation treaty relief form, Tokyo would be required to withhold twenty percent at source, which ties up working capital for months while we file for a foreign tax credit. PwC confirmed our certificate was renewed last week, so let's get the relief application lodged before February 10.",
+    "summaryJa": "第11章の幕切れ。ジュネーブの差止命令を受け、バレンシア市長はApex Civic Mediaとの全契約を即日破棄し、公正な競争へ戻る声明を発表。すべての退路を断たれたEvelyn Thorneから、驚くべきことにMia本人へ「ロンドンの最終公聴会に自ら出頭する」というメッセージが届く。",
+    "script": "Mia, the dominoes are falling fast. Following yesterday's Geneva injunction, Valencia's mayor held a joint press conference with his independent auditor an hour ago, formally terminating all agreements with Apex Civic Media and apologizing to the Federation for the compromised technical annex. That means next week's London Host City vote and the five-billion-dollar broadcast tender will proceed on a completely clean slate. You'd think Evelyn Thorne would vanish into a non-extradition jurisdiction right now. Yet look at this encrypted message sent directly to my personal inbox five minutes ago—it's from Evelyn herself. She says she's flying into London City Airport tonight and requesting a formal appearance at Friday's final Federation ethics hearing at Guildhall. Why on earth would a fugitive walk straight into Scotland Yard's backyard?",
     "phoneticNotes": [
       {
-        "phrase": "intercompany software royalty",
-        "note": "intercompany（グループ会社間の・親子会社間の）。"
+        "phrase": "the dominoes are falling fast",
+        "note": "dominoes are falling（連鎖的に事態が次々と崩壊・決着していく）。"
       },
       {
-        "phrase": "withhold twenty percent at source",
-        "note": "withhold at source（源泉徴収する）。"
+        "phrase": "proceed on a completely clean slate",
+        "note": "clean slate（白紙の状態・不正やしがらみのないクリーンな状態）。"
       },
       {
-        "phrase": "ties up working capital",
-        "note": "tie up（資金やリソースを拘束する・寝かせる）。ties-up が連結します。"
+        "phrase": "a non-extradition jurisdiction",
+        "note": "extradition（犯罪人引渡し）。非引渡し国。"
       },
       {
-        "phrase": "get the relief application lodged",
-        "note": "lodge an application（申請書を正式に提出・受理させる、英国法務・税務頻出）。"
+        "phrase": "walk straight into Scotland Yard's backyard",
+        "note": "in someone's backyard（相手の地元・お膝元へ）。Scotland Yard（ロンドン警視庁）。"
       }
     ]
   },
   "reading": {
-    "docType": "複数文書形式（グループ間税務メモ＋子会社送金スケジュール：Lv.900）",
-    "title": "Intercompany Royalty Settlement & UK-Japan Tax Treaty Relief",
-    "text": "[Document 1: Group Tax Advisory – Intercompany Software Royalties]\nFrom: Corporate Tax & Treasury (London HQ)\nTo: APAC Regional Finance Controllers\nSubject: Q1 Intercompany Royalty Remittances & Treaty Relief Filings\n\nUnder the UK-Japan Double Taxation Convention, cross-border software royalty payments from Thames Global Japan K.K. to Thames Global Ltd. (UK) qualify for a 0% withholding tax rate (reduced from the 20.42% statutory domestic rate), provided Form 3 (Application Form for Income Tax Convention) and a current UK Certificate of Residency are lodged with the Tokyo Regional Taxation Bureau at least one day prior to remittance.\n\n[Document 2: Tokyo Subsidiary Q1 Remittance Schedule]\n- Gross Q1 Software License Fee Payable to London HQ: ¥45,000,000\n- Scheduled Wire Execution Date: February 26, 2027\n- Compliance Milestone: Tax Treaty Relief Form 3 submitted to Tokyo tax office on February 12, 2027 (stamped receipt confirmed).",
+    "docType": "バレンシア市公式声明＋Evelynからの直接メッセージ（複数文書・第11章完結）",
+    "title": "Valencia Mayor's Clean-Slate Declaration & Evelyn Thorne's Notice",
+    "text": "[Document 1: Municipality of Valencia – Official Press Release (April 8)]\nFollowing the Geneva Arbitration Panel's interim ruling and our independent municipal audit of Estadio Mediterráneo financing, Valencia 2030 hereby terminates all advisory and infrastructure agreements with Apex Civic Media S.à r.l. for cause. Valencia remains committed to competing transparently against London on a level playing field.\n\n[Document 2: Direct Legal Notice – Counsel for Evelyn Thorne (Received April 8, 17:40 GMT)]\nTo: Sir Geoffrey Aldridge & Mia Vance | CC: UK Serious Fraud Office\nSubject: Voluntary Appearance & Protected Disclosure – Guildhall Hearing\n\nMs. Thorne intends to surrender voluntarily at London City Airport tonight under a negotiated safe-conduct bail arrangement with SFO prosecutors. At Friday's final Guildhall Ethics & Governance Hearing, she will formally testify regarding the true sovereign-level institutional backers who funded Helios Apex's four-part market campaign.",
     "model3Points": {
-      "p1": "日英租税条約に基づくグループ間ソフトウェアロイヤリティ（4,500万円）の源泉徴収税免除（20.42%→0%）に関する税務通達と東京子会社スケジュール。",
-      "p2": "送金日の少なくとも1日前までに租税条約届出書（様式3）と英国居住者証明書を東京国税局へ提出すること。",
-      "p3": "東京子会社は2月26日の送金予定に対し2月12日に届出書を提出・受領印取得済みのため、源泉徴収なし（0%）で満額送金できる。"
+      "p1": "バレンシア市がApex Civic Mediaとの全契約を正当理由（for cause）で即時解除し、ロンドンとの公正な招致競争（clean slate）へ復帰した公式声明。",
+      "p2": "逃亡すると思われたEvelyn Thorneが、SFO検察官との保釈合意（safe-conduct bail）の下で今夜ロンドン・シティ空港へ自主出頭する通知を送ってきた。",
+      "p3": "金曜のギルドホール最終公聴会で「Helios Apexの4連続市場工作に資金を出していた真の黒幕（背後の巨額投資家たち）」を証言すると予告し、いよいよ第12章「ロンドン最終決着（Day 56〜60）」へ。"
     }
   },
   "vocab": [
     {
-      "term": "tie up",
-      "meaning": "（資金・時間・人員を）拘束する・寝かせる・ふさぐ",
-      "category": "ビジネス",
-      "scene": "財務・キャッシュフロー",
-      "example": "Withholding taxes tie up working capital for several months."
+      "term": "clean slate",
+      "meaning": "白紙の状態・過去の不正やしこりを一掃した状態",
+      "category": "日常会話",
+      "scene": "再出発・コンプラ",
+      "example": "Terminating Apex gave Valencia a clean slate before the vote."
     },
     {
-      "term": "lodge",
-      "meaning": "（申請書・異議・苦情を正式に）提出する・受理させる",
+      "term": "for cause",
+      "meaning": "正当な理由により（契約違反等の明確な落ち度に基づく即時解約）",
       "category": "ビジネス",
-      "scene": "英国税務・法務",
-      "example": "We lodged the tax-treaty relief application before February 10."
+      "scene": "契約・人事法務",
+      "example": "The city terminated Apex's advisory contract for cause."
     },
     {
-      "term": "withholding tax",
-      "meaning": "源泉徴収税",
+      "term": "extradition",
+      "meaning": "犯罪人引渡し（国際法上の身柄引き渡し）",
       "category": "ビジネス",
-      "scene": "国際税務・経理",
-      "example": "The treaty reduces royalty withholding tax from 20% to zero."
+      "scene": "国際法・ニュース",
+      "example": "Analysts expected her to flee to a non-extradition country."
     },
     {
-      "term": "intercompany",
-      "meaning": "グループ会社間の・関係会社間の",
+      "term": "fugitive",
+      "meaning": "逃亡犯・逃亡者",
       "category": "ビジネス",
-      "scene": "連結会計・税務",
-      "example": "Intercompany license fees are settled every quarter."
+      "scene": "報道・法務",
+      "example": "Why would an international fugitive fly straight into London?"
     },
     {
-      "term": "remittance",
-      "meaning": "送金・為替送金・支払額",
+      "term": "surrender voluntarily",
+      "meaning": "自ら出頭する・任意で身柄を委ねる",
       "category": "ビジネス",
-      "scene": "国際決済・銀行",
-      "example": "Treaty forms must be filed prior to the Q1 remittance."
+      "scene": "法務・捜査",
+      "example": "Counsel notified SFO that Thorne would surrender voluntarily."
     },
     {
-      "term": "subsidiary",
-      "meaning": "子会社",
+      "term": "bail",
+      "meaning": "保釈・保釈金",
       "category": "ビジネス",
-      "scene": "企業グループ",
-      "example": "Our Tokyo subsidiary wires license fees to London HQ."
+      "scene": "法務・裁判",
+      "example": "Her lawyers negotiated a conditional bail arrangement."
     },
     {
-      "term": "working capital",
-      "meaning": "運転資金",
-      "category": "ビジネス",
-      "scene": "財務管理",
-      "example": "Faster invoice collection improves corporate working capital."
+      "term": "backyard",
+      "meaning": "お膝元・地元・勢力圏（in one's own backyard）",
+      "category": "日常会話",
+      "scene": "ビジネス比喩・地政学",
+      "example": "Walking into London meant entering SFO's own backyard."
     },
     {
-      "term": "at source",
-      "meaning": "源泉で（支払い元で天引きして）",
+      "term": "testify",
+      "meaning": "証言する（法廷や公聴会で宣誓の上で述べる）",
       "category": "ビジネス",
-      "scene": "税務",
-      "example": "Dividends are taxed at source unless an exemption applies."
-    },
-    {
-      "term": "double taxation",
-      "meaning": "二重課税",
-      "category": "ビジネス",
-      "scene": "国際税務",
-      "example": "Bilateral treaties prevent double taxation on cross-border income."
-    },
-    {
-      "term": "controller",
-      "meaning": "経理部長・財務管理責任者（financial controller）",
-      "category": "ビジネス",
-      "scene": "役職・経理",
-      "example": "Regional finance controllers approved the settlement schedule."
+      "scene": "公聴会・裁判",
+      "example": "She offered to testify about the fund's hidden backers."
     }
   ],
   "questions": [
     {
-      "id": "d55_q1",
+      "id": "s4d55_q1",
       "part": "Part 3",
       "isAudio": true,
-      "prompt": "What happens if the tax-treaty relief form is NOT submitted before the Tokyo payment is sent?",
+      "prompt": "What astonished Mia about the encrypted email she received five minutes ago?",
       "choices": [
-        "A) Twenty percent of the payment will be deducted as tax.",
-        "B) The bank will reject the international wire transfer.",
-        "C) The London office will be fined by PwC."
+        "A) Valencia withdrew completely from the 2030 Host City race.",
+        "B) Evelyn Thorne plans to fly into London voluntarily to appear at Friday's hearing.",
+        "C) The Geneva tribunal overturned its interim injunction.",
+        "D) Sir Geoffrey resigned from the London Bid Committee."
       ],
-      "answerIndex": 0,
-      "explanation": "Tokyo would be required to withhold twenty percent at source と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "国際手配中のEvelynが自らロンドン・シティ空港へ飛んで金曜のギルドホール公聴会へ出頭すると伝えてきたことに驚いているためBが正解です。"
     },
     {
-      "id": "d55_q2",
+      "id": "s4d55_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Holding excessive slow-moving inventory _______ valuable warehouse space and working capital.",
+      "prompt": "Under Section 14, the client may terminate the vendor's service agreement immediately _______ if confidential data is leaked.",
       "choices": [
-        "A) ties up",
-        "B) gives away",
-        "C) turns into",
-        "D) drops off"
+        "A) on a hunch",
+        "B) for cause",
+        "C) at the open",
+        "D) in limbo"
       ],
-      "answerIndex": 0,
-      "explanation": "貴重な倉庫スペースと運転資金を拘束する（ties up）が正解です。"
+      "answerIndex": 1,
+      "explanation": "機密漏洩という明確な契約違反（正当な理由＝for cause）による即時解約のためBが正解です。"
     },
     {
-      "id": "d55_q3",
+      "id": "s4d55_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "All formal appeals regarding property tax assessments must be _______ with the municipal revenue office within thirty days.",
+      "prompt": "After settling all legacy compliance disputes, the newly appointed leadership team promised investors a _______ heading into FY2028.",
       "choices": [
-        "A) lodged",
-        "B) waived",
-        "C) elapsed",
-        "D) subsided"
+        "A) clean slate",
+        "B) bid bond",
+        "C) fine print",
+        "D) body blow"
       ],
       "answerIndex": 0,
-      "explanation": "正式な不服申立てを税務当局へ提出する（lodged）が文脈に適合します。"
+      "explanation": "過去の不祥事を一掃した白紙からの再出発（a clean slate）を約束したためAが正解です。"
     },
     {
-      "id": "d55_q4",
+      "id": "s4d55_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Cross-referencing both documents, how much will Thames Global Japan K.K. wire to London on February 26?",
+      "prompt": "Cross-referencing both documents, what is Evelyn Thorne offering to reveal at Friday's Guildhall hearing?",
       "choices": [
-        "A) ¥45,000,000.",
-        "B) ¥36,000,000.",
-        "C) ¥35,811,000.",
-        "D) ¥9,000,000."
+        "A) The exact location of the 1894 Lisbon survey map.",
+        "B) The identities of the hidden institutional backers who financed Helios Apex's campaigns.",
+        "C) A revised €35 million budget for Valencia's stadium.",
+        "D) The personal passwords of BBC Sport's lead commentators."
       ],
-      "answerIndex": 0,
-      "explanation": "文書2で2月12日に届出書提出・受領印確認済みであり、文書1により送金1日前までの提出で源泉税0%が適用されるため、満額の ¥45,000,000 が正解です。"
+      "answerIndex": 1,
+      "explanation": "Document 2末尾の 'testify regarding the true sovereign-level institutional backers who funded Helios Apex's four-part market campaign' と一致するBが正解です。"
     }
   ]
 }

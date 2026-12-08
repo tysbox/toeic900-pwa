@@ -1,170 +1,157 @@
 {
   "day": 28,
-  "level": 900,
-  "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
-  "partFocus": "Part 2・5・7（ESG持続可能性報告・外部検証とサプライヤー基準）",
-  "title": "Annual Sustainability Audit & Scope 3 Supplier Disclosures",
+  "level": 850,
+  "stageLabel": "Season 2 · 第6章 金融・貿易：ロイズ保険市場と先物（Lv.850）",
+  "partFocus": "Ep.28 · Part 2・5・7（Julianの司法取引と衛星事業買収の舞台裏）",
+  "title": "The Whistleblower",
   "listening": {
-    "title": "Sustainability Committee: Scope 3 Emissions Reporting",
-    "accent": "en-US",
-    "summaryJa": "サステナビリティ推進室長が、欧州の新たな環境開示規制に対応するため、自社排出量だけでなく主要サプライヤーの排出データ（Scope 3）の収集と第三者保証（third-party assurance）を進める計画を語る音声。",
-    "script": "Good morning, everyone. With new European sustainability disclosure rules taking effect next fiscal year, our annual environmental report can no longer rely on internal estimates alone. Specifically, regulators now require audited Scope 3 emissions data covering our top fifty hardware and logistics suppliers. So far, thirty-four vendors have submitted verified figures through our ESG portal, while the remaining sixteen are still compiling their numbers. I've asked procurement to follow up with those lagging suppliers before December 18 so our external auditors have ample time to complete third-party assurance in January.",
+    "title": "Episode 28: The Whistleblower (Solicitor's Office, Holborn)",
+    "accent": "en-GB",
+    "summaryJa": "保険取消と詐欺追及で追い詰められたVerdant OrbitのCOO・Julianが弁護士を通じて連絡してくる。「自分は騙された。Helios Apexの黒幕から債務免除と引き換えに48時間だけ目を瞑るよう脅された」と内部告発（whistleblow）を申し出る。",
+    "script": "Thanks for agreeing to meet off the record, Mia and Claire. My client, Julian Cross, wants to come clean and cooperate with the Serious Fraud Office before charges are filed. Here is the truth: Verdant Orbit fell deeply into debt last autumn after a launch rocket failure. Helios Apex stepped in with an emergency bridge loan, giving them a seat on Verdant's board. Last week, Helios's chief strategist—a woman named Evelyn Thorne—threatened to call in the entire loan overnight unless Julian handed over Harwell's uplink encryption keys and turned a blind eye for seventy-two hours. He has emails and voice recordings proving Evelyn orchestrated both the satellite drift and the fake Brazil report.",
     "phoneticNotes": [
       {
-        "phrase": "can no longer rely on",
-        "note": "「もはや〜に頼ることはできない」。longer-rely-on が滑らかに連結します。"
+        "phrase": "agreeing to meet off the record",
+        "note": "off the record（オフレコで・非公式に）。"
       },
       {
-        "phrase": "lagging suppliers",
-        "note": "lagging（遅れをとっている）。"
+        "phrase": "wants to come clean and cooperate",
+        "note": "come clean（隠し事をすべて白状する・洗いざらい話す）。"
       },
       {
-        "phrase": "ample time to complete",
-        "note": "ample（十分な・あり余るほどの）。"
+        "phrase": "threatened to call in the entire loan",
+        "note": "call in a loan（融資の期限前一括返済を迫る・回収する）。"
       },
       {
-        "phrase": "third-party assurance",
-        "note": "第三者保証（監査法人等による非財務データの検証）。"
+        "phrase": "turned a blind eye for seventy-two hours",
+        "note": "turn a blind eye（見て見ぬふりをする・黙認する）。"
       }
     ]
   },
   "reading": {
-    "docType": "複数文書形式（ESG調達通達＋サプライヤー提出状況表：Lv.900）",
-    "title": "Mandatory ESG Data Submission & Vendor Tier Classification",
-    "text": "[Document 1: Supplier ESG Disclosure Directive]\nTo: Tier-1 Manufacturing & Logistics Partners\nSubject: Mandatory 2026 Emissions Data Submission – Final Reminder\n\nTo maintain Tier-1 preferred supplier status with Thames Global, all top-50 partners must upload verified carbon emissions data to our ESG Portal by Thursday, December 18. Data submissions must follow ISO 14064 standards. Partners failing to submit verified figures by the deadline will be reclassified to Tier-2 status and excluded from new Q1 tender invitations until compliance is restored.\n\n[Document 2: Internal Procurement Tracking Log – December 10]\n- Group A (34 Vendors): Verified ISO 14064 data submitted and accepted.\n- Group B (11 Vendors): Draft data uploaded; awaiting third-party ISO verification stamp.\n- Group C (5 Vendors, including Nordic Freight Ltd.): No portal submission recorded to date.",
+    "docType": "内部告発者の供述要旨＋ブリッジローン契約条項（複数文書）",
+    "title": "Cooperation Proffer & Bridge Loan Default Clause",
+    "text": "[Document 1: Formal Proffer Summary – Counsel for J. Cross (March 16)]\nIn exchange for leniency regarding the March 10 insurance misrepresentation, Mr. Cross will provide UK authorities with: (1) Encrypted email directives from Evelyn Thorne (Chief Strategist, Helios Apex Master Fund), and (2) Audio transcripts of a March 7 call in which Ms. Thorne demanded Harwell uplink keys to 'temporarily blind South American coffee trackers ahead of Friday's print.'\n\n[Document 2: Emergency Bridge Loan Agreement – Clause 8.2 (Acceleration)]\nLender: Helios Apex Master Fund | Borrower: Verdant Orbit Ltd. (£14,000,000)\n'Upon any technical covenant breach, Lender may accelerate and call in the full £14M principal upon 72 hours' written notice.'\nNote: Verdant Orbit breached its cash-reserve ratio in February, giving Helios Apex total financial leverage over management.",
     "model3Points": {
-      "p1": "欧州環境開示規制への対応として、上位50社のTier-1サプライヤーに12月18日までのISO 14064準拠排出データ提出を求める通達と進捗ログ。",
-      "p2": "未提出の16社（ドラフト提出済11社・完全未提出5社）に対し、12月18日までに第三者検証済みデータを提出させること。",
-      "p3": "期限までに検証済みデータを提出できない業者はTier-2へ降格され、Q1の新規入札（tender）への招待から除外される。"
+      "p1": "追い詰められたJulianが減刑（leniency）と引き換えに、Helios Apexの首席戦略家Evelyn Thorneによる強要メールと録音データを提供する内部告発を申し出た。",
+      "p2": "ロケット打ち上げ失敗で資金難に陥ったVerdant OrbitはHelios Apexから1,400万ポンドのつなぎ融資を受けており、一括返済請求権（acceleration）を盾に脅迫されていた。",
+      "p3": "Season 1・2を裏で操っていたHelios Apexの司令塔『Evelyn Thorne』の正体がついに特定された。"
     }
   },
   "vocab": [
     {
-      "term": "lagging",
-      "meaning": "遅れをとっている・低迷している",
-      "category": "ビジネス",
-      "scene": "進捗・業績",
-      "example": "Procurement will contact lagging suppliers before December 18."
+      "term": "come clean",
+      "meaning": "隠し事を洗いざらい白状する・正直に告白する",
+      "category": "日常会話",
+      "scene": "調査・内部告発",
+      "example": "Julian decided to come clean and cooperate with regulators."
     },
     {
-      "term": "ample",
-      "meaning": "十分な・たっぷりの",
+      "term": "turn a blind eye",
+      "meaning": "見て見ぬふりをする・黙認する",
       "category": "ビジネス",
-      "scene": "時間・リソース",
-      "example": "Early submission gives auditors ample time for review."
+      "scene": "コンプラ・ガバナンス",
+      "example": "He was pressured to turn a blind eye for seventy-two hours."
     },
     {
-      "term": "assurance",
-      "meaning": "（監査・検証による）保証・確約",
+      "term": "call in a loan",
+      "meaning": "融資の返済を一括請求する・回収する",
       "category": "ビジネス",
-      "scene": "監査・ESG",
-      "example": "An external firm will provide third-party assurance in January."
+      "scene": "銀行・企業財務",
+      "example": "The lender threatened to call in the £14M bridge loan."
     },
     {
-      "term": "tender",
-      "meaning": "入札・見積もり募集（英国・国際ビジネス頻出）",
-      "category": "ビジネス",
-      "scene": "調達・契約",
-      "example": "Non-compliant vendors will be excluded from Q1 tender invitations."
+      "term": "off the record",
+      "meaning": "非公式に・オフレコで",
+      "category": "会議・交渉",
+      "scene": "報道・面談",
+      "example": "The solicitor requested an off-the-record meeting in Holborn."
     },
     {
-      "term": "compile",
-      "meaning": "（データや資料を）編集する・取りまとめる",
+      "term": "bridge loan",
+      "meaning": "つなぎ融資（短期の緊急資金調達）",
       "category": "ビジネス",
-      "scene": "報告・分析",
-      "example": "Sixteen vendors are still compiling their annual energy figures."
+      "scene": "企業金融・M&A",
+      "example": "Verdant relied on a £14M bridge loan after a rocket failure."
     },
     {
-      "term": "reclassify",
-      "meaning": "再分類する・格付けを変更する",
+      "term": "orchestrate",
+      "meaning": "（複雑な計画や不正を）巧みに画策する・指揮する",
       "category": "ビジネス",
-      "scene": "管理・評価",
-      "example": "Late responders will be reclassified to Tier-2 supplier status."
+      "scene": "戦略・事件報道",
+      "example": "Voice logs proved Evelyn orchestrated the satellite drift."
     },
     {
-      "term": "to date",
-      "meaning": "今までのところ・現在まで",
+      "term": "leniency",
+      "meaning": "寛大な処置・減刑（司法取引や課徴金減免制度）",
       "category": "ビジネス",
-      "scene": "進捗報告",
-      "example": "Five suppliers have submitted no data to date."
+      "scene": "法務・独禁・規制",
+      "example": "Counsel requested leniency in exchange for full testimony."
     },
     {
-      "term": "regulator",
-      "meaning": "規制当局・監督機関",
+      "term": "leverage",
+      "meaning": "影響力・交渉上の強い切り札（てこの力）",
       "category": "ビジネス",
-      "scene": "法規制・金融",
-      "example": "European regulators now mandate audited supply-chain disclosures."
-    },
-    {
-      "term": "verified",
-      "meaning": "検証済みの・事実確認された",
-      "category": "ビジネス",
-      "scene": "監査・データ",
-      "example": "Only verified ISO-compliant submissions will be accepted."
-    },
-    {
-      "term": "emissions",
-      "meaning": "（温室効果ガスなどの）排出量",
-      "category": "ビジネス",
-      "scene": "環境・ESG",
-      "example": "Scope 3 covers indirect emissions across the value chain."
+      "scene": "交渉・金融",
+      "example": "The covenant breach gave the fund total leverage over management."
     }
   ],
   "questions": [
     {
-      "id": "d28_q1",
+      "id": "s2d28_q1",
       "part": "Part 2",
       "isAudio": true,
-      "prompt": "How many top suppliers still need to submit verified emissions data?",
+      "prompt": "How did Evelyn Thorne force Julian Cross to hand over Harwell's encryption keys?",
       "choices": [
-        "A) Sixteen suppliers.",
-        "B) Thirty-four suppliers.",
-        "C) Fifty suppliers."
+        "A) She threatened to demand immediate repayment of Verdant's emergency loan.",
+        "B) She offered to double Julian's annual salary at Lloyd's.",
+        "C) She promised to launch a replacement satellite for free.",
+        "D) She threatened to cancel NordRoast's coffee contract."
       ],
       "answerIndex": 0,
-      "explanation": "全50社のうち34社が提出済みで、残りの16社（the remaining sixteen）が未提出であるため A が正解です。"
+      "explanation": "1,400万ポンドのつなぎ融資を一晩で一括返済請求する（call in the entire loan overnight）と脅したためAが正解です。"
     },
     {
-      "id": "d28_q2",
+      "id": "s2d28_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Please ensure that all quarterly tax documents are _______ and submitted to the accounting portal before Friday.",
+      "prompt": "Internal compliance rules prohibit supervisors from _______ safety violations even during peak production weeks.",
       "choices": [
-        "A) compiled",
-        "B) elapsed",
-        "C) subsided",
-        "D) vacated"
+        "A) calling in",
+        "B) turning a blind eye to",
+        "C) snapping up",
+        "D) cashing in on"
       ],
-      "answerIndex": 0,
-      "explanation": "税務書類を取りまとめて提出する（compiled and submitted）が正解です。"
+      "answerIndex": 1,
+      "explanation": "繁忙期であっても安全違反を見て見ぬふりすること（turning a blind eye to）を禁止しているためBが正解です。"
     },
     {
-      "id": "d28_q3",
+      "id": "s2d28_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Because the project timeline was finalized in October, contractors have _______ opportunity to order specialized materials.",
+      "prompt": "To fund factory operations until long-term bond financing closes in June, the manufacturer secured a short-term _______.",
       "choices": [
-        "A) ample",
-        "B) hesitant",
-        "C) obsolete",
-        "D) fragile"
+        "A) bridge loan",
+        "B) retraction",
+        "C) buyer's premium",
+        "D) blind spot"
       ],
       "answerIndex": 0,
-      "explanation": "資材を発注するための十分な機会（ample opportunity）が文脈に適合します。"
+      "explanation": "長期債発行までの短期つなぎ融資（bridge loan）を確保したためAが正解です。"
     },
     {
-      "id": "d28_q4",
+      "id": "s2d28_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Cross-referencing both documents, what will happen to Nordic Freight Ltd. if it takes no action before December 18?",
+      "prompt": "Cross-referencing both documents, what gave Helios Apex the legal right to accelerate the £14M loan?",
       "choices": [
-        "A) It will lose its Tier-1 status and miss Q1 bidding opportunities.",
-        "B) Its existing 2026 logistics contracts will be canceled immediately.",
-        "C) It will be fined 15% of its annual contract value.",
-        "D) Its draft figures will be automatically approved."
+        "A) Verdant Orbit's March 10 insurance claim at Lloyd's.",
+        "B) A rocket launch failure in Norway.",
+        "C) The European Market Abuse Regulation.",
+        "D) Verdant Orbit breaching its cash-reserve ratio in February."
       ],
-      "answerIndex": 0,
-      "explanation": "文書2でNordic Freight Ltd.が未提出のGroup Cに含まれており、文書1の「期限未達ならTier-2へ降格しQ1入札から除外」と結びつく A が正解です。"
+      "answerIndex": 3,
+      "explanation": "Document 2の 'Verdant Orbit breached its cash-reserve ratio in February' とClause 8.2（財務条項違反で一括返済請求可）の照合からDが正解です。"
     }
   ]
 }

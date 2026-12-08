@@ -1,170 +1,157 @@
 {
   "day": 58,
   "level": 900,
-  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-  "partFocus": "Part 2・6・7（雇用契約・競業避止義務と知的財産帰属）",
-  "title": "Executive Employment Agreement: Garden Leave & Non-Solicitation",
+  "stageLabel": "Season 4 · 第12章 世界情勢：ロンドン最終決着（Lv.900）",
+  "partFocus": "Ep.58 · Part 3・5・7（ギルドホール公聴会：MiaとEvelyn Thorneの直接対決）",
+  "title": "The Standoff",
   "listening": {
-    "title": "HR & Legal Sync: Handling a Senior Engineer's Resignation",
+    "title": "Episode 58: The Standoff (Guildhall Ethics & Governance Hearing)",
     "accent": "en-GB",
-    "summaryJa": "人事部長と企業法務が、競合他社への転職を申し出たシニアAIアーキテクトの退職手続きについて、英国実務特有のガーデンリーブ（自宅待機有給期間）と顧客・社員引き抜き禁止条項の適用を確認する会話。",
-    "script": "Hi Hannah, our Principal AI Architect handed in his notice this morning and mentioned he's joining a rival cloud firm in London. Under his senior employment contract, he has a three-month notice period. Given his access to our upcoming Q3 product roadmap, Legal recommends placing him on garden leave effective Monday. That means we'll continue paying his full salary and benefits through May, while revoking system access immediately so he can't work for the competitor or solicit our staff during those ninety days.",
+    "summaryJa": "ロンドン・ギルドホールの厳粛な公聴会。ついに初めて対面したMiaとEvelyn Thorne。Evelynは「自分は市場の脆弱性を突いただけだ」とうそぶきながらも、Miaが突きつけた全4シーズンの証拠と被害者たちの存在を前に、ついに親シンジケートの全容を宣誓供述する。",
+    "script": "Ms. Vance—we finally meet face to face. I must admit, you and your engineer proved remarkably persistent across Lisbon, São Paulo, Amsterdam, and Geneva. Before I hand the Serious Fraud Office the encrypted registry of Crown Meridian's ultimate principals, let's not pretend global markets are pure. Every blind spot I exploited—aging subsea sensors, unverified satellite gauges, fragile clinical logistics, and murky broadcast annexes—was already sitting wide open. All I did was price the inefficiency. That may sound clever in a hedge-fund pitch deck, Ms. Thorne, but you didn't just trade on market gaps—you manufactured them, putting real ships, farmers' livelihoods, and Alzheimer's patients in harm's way. Now, under oath, please read the names of Crown Meridian's beneficial owners into the public record.",
     "phoneticNotes": [
       {
-        "phrase": "handed in his notice",
-        "note": "hand in one's notice（退職届を提出する、英国ビジネス超頻出表現）。"
+        "phrase": "we finally meet face to face",
+        "note": "face to face（直接顔を合わせて・対面して）。"
       },
       {
-        "phrase": "placing him on garden leave",
-        "note": "garden leave（ガーデンリーブ＝給与は全額支払いつつ出社・業務を停止させ競合への情報流出を防ぐ英国の退職実務）。"
+        "phrase": "murky broadcast annexes",
+        "note": "murky（不透明な・後ろ暗い・怪しげな）。"
       },
       {
-        "phrase": "revoking system access immediately",
-        "note": "社内システムへのアクセス権を即時剥奪する。"
+        "phrase": "you manufactured them",
+        "note": "manufacture（危機・証拠・口実を意図的に作り出す・捏造する）。"
       },
       {
-        "phrase": "solicit our staff",
-        "note": "solicit（引き抜く・勧誘する。non-solicitation＝引き抜き禁止条項）。"
+        "phrase": "in harm's way",
+        "note": "in harm's way（危険にさらされた状態に）。"
       }
     ]
   },
   "reading": {
-    "docType": "複数文書形式（シニア雇用契約抜粋＋退職確認レター：Lv.900）",
-    "title": "Senior Employment Contract Clause 18 & Garden Leave Notice",
-    "text": "[Document 1: Senior Executive Employment Agreement – Clause 18]\n'18.1 Notice & Garden Leave: Either party may terminate employment upon three (3) months' written notice. During all or part of such notice period, the Company may place Employee on Garden Leave, during which Employee shall remain on full base salary and contractual benefits, shall not attend Company premises or access IT systems, and shall remain bound by duties of confidentiality and fidelity.\n18.2 Post-Termination Non-Solicitation: For a period of six (6) months following the Termination Date, Employee shall not directly or indirectly solicit any senior engineer or enterprise client with whom Employee had material dealings during the preceding twelve (12) months.'\n\n[Document 2: HR Resignation Acknowledgment Letter]\nTo: Dr. Arthur Pendelton, Principal AI Architect\nDate: February 15, 2027\nWe acknowledge receipt of your written resignation today. Your three-month notice period will run through May 15, 2027 (your official Termination Date). Effective Monday, February 17 at 09:00 GMT, you will be placed on Garden Leave for the remainder of your notice period.",
+    "docType": "ギルドホール公聴会速記録抜粋（Lv.900）",
+    "title": "Official Transcript Excerpt – Guildhall Joint Ethics & SFO Hearing (April 11)",
+    "text": "GUILDHALL, CITY OF LONDON – JOINT FEDERATION & SFO EVIDENTIARY HEARING\nPresiding: Sir Geoffrey Aldridge | Witness Under Oath: Evelyn Thorne\n\nSworn Testimony Summary:\n1. Network Attribution: Witness confirmed that Crown Meridian Capital coordinated capital across four sector-specific vehicles (subsea telecom, agricultural commodities, biotech options, and sports broadcast streaming) utilizing 'information-blackout arbitrage'—deliberately inducing short-term data or regulatory disruptions to profit from derivatives.\n2. Beneficial Principals Disclosed: Witness surrendered cryptographic keys identifying three European private holding directors who authorized the €290M capital pool.\n3. Sentencing Stipulation: Per SFO plea guidelines, full asset restitution and verified testimony reduce custodial sentence recommendations, while permanently barring Ms. Thorne from holding corporate directorships or financial licenses worldwide.",
     "model3Points": {
-      "p1": "退職届を提出したプリンシパルAIアーキテクトに対する3ヶ月間のガーデンリーブ適用と退職後引き抜き禁止条項の文書。",
-      "p2": "2月17日09:00 GMTよりITアクセス権を停止して5月15日の正式退職日まで有給自宅待機とし、その後6ヶ月間は引き抜き禁止義務を課すこと。",
-      "p3": "顧客・社員の引き抜き禁止期間（6ヶ月間）は退職通知日ではなく正式退職日（2027年5月15日）から起算される。"
+      "p1": "ギルドホール公聴会でMiaとEvelynが初めて直接対決。「市場の非効率を突いただけ」と強弁するEvelynに対し、Miaは「危機を意図的に作り出し（manufacture）、農家や患者を危険にさらした」と一喝。",
+      "p2": "Evelynは宣誓の下で「情報遮断アービトラージ（意図的なデータ・規制妨害によるデリバティブ利益）」の手口を全面自白し、2億9,000万ユーロの黒幕3名の暗号名簿を提出した。",
+      "p3": "司法取引により全額返還と引き換えに減刑が検討される一方、Evelynは世界中の企業役員および金融免許から永久追放されることが確定した。"
     }
   },
   "vocab": [
     {
-      "term": "hand in one's notice",
-      "meaning": "退職届を提出する（米国では give notice）",
-      "category": "ビジネス",
-      "scene": "英国人事・退職",
-      "example": "The senior architect handed in his notice this morning."
+      "term": "in harm's way",
+      "meaning": "危険にさらされて・危害の及ぶ場所に",
+      "category": "日常会話",
+      "scene": "安全管理・危機",
+      "example": "Sabotaging clinical cold chains put real patients in harm's way."
     },
     {
-      "term": "garden leave",
-      "meaning": "ガーデンリーブ（退職通知期間中に給与を支払いつつ出社・業務を停止させる制度）",
+      "term": "murky",
+      "meaning": "（取引・規約・事情が）不透明な・怪しげな・後ろ暗い",
       "category": "ビジネス",
-      "scene": "英国雇用実務",
-      "example": "Departing executives are typically placed on garden leave."
+      "scene": "金融・報道・監査",
+      "example": "Reforms eliminated murky third-party ad clauses from bids."
     },
     {
-      "term": "solicit",
-      "meaning": "（顧客・社員を）勧誘する・引き抜く",
+      "term": "manufacture",
+      "meaning": "（危機・口実・証拠を）意図的にでっち上げる・作り出す（製造する）",
       "category": "ビジネス",
-      "scene": "雇用契約・営業",
-      "example": "The contract bars former staff from soliciting key clients."
+      "scene": "報道・法務",
+      "example": "She didn't just spot market disruptions—she manufactured them."
     },
     {
-      "term": "premises",
-      "meaning": "（企業の）敷地・建物・事業所（常に複数形扱い）",
+      "term": "under oath",
+      "meaning": "宣誓の下で（偽証罪の責任を負って法廷で証言する状態）",
       "category": "ビジネス",
-      "scene": "施設・法務",
-      "example": "Employees on garden leave may not enter company premises."
+      "scene": "法廷・公聴会",
+      "example": "Evelyn read the beneficial owners' names into the record under oath."
     },
     {
-      "term": "fidelity",
-      "meaning": "誠実義務・忠実さ（duty of fidelity＝雇用契約上の誠実義務）",
+      "term": "plea",
+      "meaning": "（刑事裁判での）答弁・司法取引（plea deal / plea guidelines）",
       "category": "ビジネス",
-      "scene": "英国労働法",
-      "example": "Duties of confidentiality and fidelity continue during garden leave."
+      "scene": "法務・裁判",
+      "example": "SFO plea guidelines require full restitution before leniency."
     },
     {
-      "term": "dealings",
-      "meaning": "取引・交渉・関わり（material dealings＝実質的な取引関係）",
+      "term": "custodial sentence",
+      "meaning": "実刑判決（禁錮・懲役など身柄拘束を伴う刑罰）",
       "category": "ビジネス",
-      "scene": "法務・営業",
-      "example": "Restrictions apply to clients with whom you had material dealings."
+      "scene": "英国法務・報道",
+      "example": "Cooperation may reduce her custodial sentence recommendation."
     },
     {
-      "term": "acknowledgment",
-      "meaning": "受領確認・承認",
+      "term": "directorship",
+      "meaning": "取締役の地位・役員資格",
       "category": "ビジネス",
-      "scene": "人事・事務",
-      "example": "HR issued a formal acknowledgment of his resignation letter."
+      "scene": "コーポレートガバナンス",
+      "example": "The court permanently barred her from corporate directorships."
     },
     {
-      "term": "remainder",
-      "meaning": "残り・残余期間",
+      "term": "standoff",
+      "meaning": "膠着状態・緊迫した直接対決",
       "category": "ビジネス",
-      "scene": "スケジュール・契約",
-      "example": "He will remain on full pay for the remainder of the notice period."
-    },
-    {
-      "term": "principal",
-      "meaning": "首席の・主要な（Principal Architect＝首席アーキテクト）",
-      "category": "IT・デジタル",
-      "scene": "役職・技術職",
-      "example": "Our Principal AI Architect designed the core inference engine."
-    },
-    {
-      "term": "post-termination",
-      "meaning": "契約終了後の・退職後の",
-      "category": "ビジネス",
-      "scene": "法務・人事",
-      "example": "Post-termination covenants protect trade secrets."
+      "scene": "交渉・外交",
+      "example": "The Guildhall hearing ended the four-month standoff."
     }
   ],
   "questions": [
     {
-      "id": "d58_q1",
-      "part": "Part 2",
+      "id": "s4d58_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "What happens while the departing architect is on garden leave?",
+      "prompt": "How does Mia counter Evelyn Thorne's claim that she merely 'priced market inefficiency'?",
       "choices": [
-        "A) He receives his regular pay but cannot access company systems.",
-        "B) He trains his replacement at the London office.",
-        "C) He begins working part-time for the rival cloud firm."
+        "A) She points out that Evelyn deliberately created disruptions that endangered real people.",
+        "B) She argues that hedge funds are banned from operating in London.",
+        "C) She states that Crown Meridian lost money on every single trade.",
+        "D) She admits that global markets have no remaining blind spots."
       ],
       "answerIndex": 0,
-      "explanation": "continue paying his full salary and benefits through May, while revoking system access immediately と一致する A が正解です。"
+      "explanation": "単に隙間を利用しただけでなく危機を意図的に作り出し（manufactured them）、船や農家や患者を危険にさらした（in harm's way）と反論しているためAが正解です。"
     },
     {
-      "id": "d58_q2",
+      "id": "s4d58_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "All visitors must sign in at the reception desk and wear an identification badge while on company _______.",
+      "prompt": "Regulators launched a sweeping transparency review to clean up _______ offshore fee structures in commercial shipping.",
       "choices": [
-        "A) premises",
-        "B) margins",
-        "C) remedies",
-        "D) tariffs"
+        "A) unequivocal",
+        "B) murky",
+        "C) rock-steady",
+        "D) spotless"
       ],
-      "answerIndex": 0,
-      "explanation": "会社の敷地・建物内（on company premises）にいる間という定番コロケーションです。"
+      "answerIndex": 1,
+      "explanation": "不透明で怪しげなオフショア手数料構造（murky offshore fee structures）を一掃するためBが正解です。"
     },
     {
-      "id": "d58_q3",
+      "id": "s4d58_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "After twenty years with the publishing house, the senior editor _______ her notice last Friday to pursue independent writing.",
+      "prompt": "All senior executives appearing before the parliamentary inquiry were required to provide testimony _______.",
       "choices": [
-        "A) handed in",
-        "B) gave away",
-        "C) broke out",
-        "D) fell behind"
+        "A) under oath",
+        "B) on fumes",
+        "C) in limbo",
+        "D) for cause"
       ],
       "answerIndex": 0,
-      "explanation": "先週金曜に退職届を提出した（handed in her notice）が正解です。"
+      "explanation": "議会調査委員会で宣誓の下に（under oath）証言することが義務付けられたためAが正解です。"
     },
     {
-      "id": "d58_q4",
+      "id": "s4d58_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Cross-referencing both documents, until when is Dr. Pendelton prohibited from recruiting Thames Global engineers?",
+      "prompt": "According to the hearing transcript, what permanent career restriction will Evelyn Thorne face regardless of her cooperation?",
       "choices": [
-        "A) November 15, 2027.",
-        "B) August 15, 2027.",
-        "C) May 15, 2027.",
-        "D) February 17, 2027."
+        "A) She must relocate permanently to Luxembourg.",
+        "B) She is barred worldwide from holding corporate directorships or financial licenses.",
+        "C) She must work without pay for the International Games Federation.",
+        "D) She is prohibited from attending the 2030 London Games."
       ],
-      "answerIndex": 0,
-      "explanation": "文書2の正式退職日（2027年5月15日）＋文書1の退職後6ヶ月間の引き抜き禁止期間 ＝ 2027年11月15日 を導く900点問題です。"
+      "answerIndex": 1,
+      "explanation": "Item 3末尾の 'permanently barring Ms. Thorne from holding corporate directorships or financial licenses worldwide' と一致するBが正解です。"
     }
   ]
 }

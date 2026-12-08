@@ -1,170 +1,157 @@
 {
   "day": 18,
-  "level": 850,
-  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-  "partFocus": "Part 3・6・7（製品不具合の自主回収・顧客対応）",
-  "title": "Hardware Firmware Bug & Proactive Replacement",
+  "level": 800,
+  "stageLabel": "Season 2 · 第4章 宇宙ビジネス：衛星衝突回避と保険（Lv.800）",
+  "partFocus": "Ep.18 · Part 3・5・7（生テレメトリの逆解析と隠されたコマンド）",
+  "title": "Ghost Telemetry",
   "listening": {
-    "title": "Product Quality Call: Issuing a Firmware Patch",
+    "title": "Episode 18: Ghost Telemetry (Harwell Server Vault)",
     "accent": "en-US",
-    "summaryJa": "ハードウェア製品部門のマネージャーが、特定ロットの無線会議スピーカーにバッテリー充電の不具合が見つかった件について、ファームウェア更新と無償交換の対応を決める会話。",
-    "script": "Thanks for jumping on this urgent call. Quality assurance just flagged a firmware issue affecting our SmartConference speaker units manufactured in September. Under certain charging conditions, the battery indicator displays an inaccurate reading and shuts down prematurely. Fortunately, it's not a safety hazard, and our engineers have already rolled out an over-the-air firmware update that resolves the bug. However, about three hundred units sold to enterprise clients require a manual reset first. Let's reach out to those buyers proactively and offer free courier replacements if they prefer not to run the update themselves.",
+    "summaryJa": "Kenがロイズ保険の監査権限を使ってハーウェル局の未加工ダウンリンク（生データ）を直接抽出すると、タンクの実際の燃料は24%も残っており、表示画面だけに「偽の4%」を映すスクリプトが仕込まれていた。",
+    "script": "Claire, Mia—get over here right now. Under Syndicate 42's audit clause, I bypassed Verdant's dashboard and pulled the raw downlink packets straight from the dish antenna. Look at the thermal mass reading on the hydrazine tank: it's still twenty-four percent full! Someone installed a spoofing layer on the mission-control display to make the tank look empty. Even bigger: that 'unplanned' thruster burn on March 9 wasn't a glitch. It was triggered by a valid encrypted command routed through a private ground station in Svalbard—six minutes after AgriSat-7 finished scanning Brazil's Minas Gerais coffee belt.",
     "phoneticNotes": [
       {
-        "phrase": "flagged a firmware issue",
-        "note": "flag（問題・注意点を指摘する・印をつける）。flagged-a が連結します。"
+        "phrase": "pulled the raw downlink packets",
+        "note": "raw downlink（加工前の衛星からの生受信データ）。"
       },
       {
-        "phrase": "manufactured in September",
-        "note": "manufactured-in の d と i が連結します。"
+        "phrase": "installed a spoofing layer",
+        "note": "spoofing（なりすまし・データ偽装）。"
       },
       {
-        "phrase": "over-the-air",
-        "note": "OTA（無線通信経由でのソフト更新）を表すIT用語。"
+        "phrase": "make the tank look empty",
+        "note": "make + O + 原形（Oを〜のように見せかける）。"
       },
       {
-        "phrase": "prefer not to",
-        "note": "「〜しないことを好む」。not の t が飲み込まれます。"
+        "phrase": "finished scanning Brazil's",
+        "note": "finish ~ing（〜し終える）。"
       }
     ]
   },
   "reading": {
-    "docType": "法人顧客向け製品サポート通知（Lv.850 中長文）",
-    "title": "Important Product Advisory: SmartConference S2 Firmware Update",
-    "text": "Dear Valued Enterprise Customer,\n\nAt Thames Global Hardware, product reliability is our highest priority. We are writing to inform you of a minor firmware bug identified in a limited batch of SmartConference S2 speakerphones shipped between September 1 and September 30 (Serial Numbers SC2-0901 through SC2-0995).\n\nIssue Description:\nAffected devices may display an inaccurate battery percentage and power off unexpectedly while unplugged. No physical overheating or safety risk is involved.\n\nTwo Convenient Resolution Options:\n1. Instant Software Update: Connect the speakerphone via USB to your computer and launch the DeviceManager utility to install Firmware v2.4 (takes under three minutes).\n2. Complimentary Swap: If your IT policy restricts USB software updates, simply reply to this email with your shipping address, and we will dispatch a pre-updated replacement unit via next-day courier along with a prepaid return label.",
+    "docType": "衛星生データ監査報告（Lv.800）",
+    "title": "Audit Finding #OR-19: Spoofed Fuel Gauge & Unauthorized Uplink",
+    "text": "CONFIDENTIAL – LLOYD'S SYNDICATE 42 TECHNICAL AUDIT\nAuditor: Ken Takahashi | Witness: Claire Ashford\n\n1. Propellant Verification:\nIndependent thermal-mass calculations from raw spacecraft downlink confirm 24.3% usable hydrazine remains—more than triple the propellant needed to execute tomorrow's 06:00 GMT avoidance burn and return AgriSat-7 to operational orbit.\n\n2. Unauthorized Uplink Origin:\nAt 19:12 GMT on March 9—immediately after AgriSat-7 completed its high-resolution infrared sweep of Brazil's Minas Gerais coffee highlands—an encrypted maneuver command was transmitted from a leased commercial dish in Svalbard, Norway. The uplink intentionally steered AgriSat-7 into MeteoRelay-3's path while cutting off its public data feed.",
     "model3Points": {
-      "p1": "9月出荷のSmartConference S2スピーカー一部ロットにおけるバッテリー表示・電源落ち不具合と対応方法の案内。",
-      "p2": "USB接続でFirmware v2.4へ3分以内で更新するか、返信で無料交換機（返送用着払い伝票付き）を依頼すること。",
-      "p3": "過熱などの安全上の危険はなく、社内IT規定でUSB更新が制限されている企業でも翌日配送の交換機を利用できる。"
+      "p1": "生データ解析により、AgriSat-7の残燃料は24.3%（回避に必要な量の3倍超）であり、管制画面の表示が偽装（spoof）されていたことが判明。",
+      "p2": "3月9日19:12 GMT、ブラジル・ミナスジェライス州のコーヒー産地を赤外線撮影し終えた直後に、ノルウェーのスヴァールバル地上局から意図的な軌道逸脱コマンドが送られていた。",
+      "p3": "犯人の狙いは衛星の全損保険金だけでなく、ブラジル収穫データの公開を止めて市場を盲目にすることにある。"
     }
   },
   "vocab": [
     {
-      "term": "flag",
-      "meaning": "（問題点・重要箇所に）印をつける・注意を促す",
-      "category": "ビジネス",
-      "scene": "品質管理・レビュー",
-      "example": "Quality assurance flagged a firmware bug in September units."
-    },
-    {
-      "term": "jump on",
-      "meaning": "（急な電話・会議・作業に）すぐ参加する・取りかかる",
-      "category": "日常会話",
-      "scene": "オンライン会議",
-      "example": "Thanks for jumping on this urgent call at short notice."
-    },
-    {
-      "term": "prematurely",
-      "meaning": "時期尚早に・予定より早く",
-      "category": "ビジネス",
-      "scene": "製品・契約",
-      "example": "Affected speakerphones may shut down prematurely."
-    },
-    {
-      "term": "over-the-air",
-      "meaning": "無線通信経由の（OTA更新）",
+      "term": "spoofing",
+      "meaning": "なりすまし・データ偽装（画面表示や発信元の偽装）",
       "category": "IT・デジタル",
-      "scene": "デバイス管理",
-      "example": "Engineers released an over-the-air firmware patch."
+      "scene": "サイバーセキュリティ",
+      "example": "A spoofing script made the fuel gauge appear nearly empty."
     },
     {
-      "term": "inaccurate",
-      "meaning": "不正確な・誤った",
-      "category": "ビジネス",
-      "scene": "データ・表示",
-      "example": "The screen showed an inaccurate battery percentage."
-    },
-    {
-      "term": "prepaid",
-      "meaning": "料金前払いの（着払い返送伝票など）",
-      "category": "ビジネス",
-      "scene": "返品・物流",
-      "example": "Every replacement box includes a prepaid return label."
-    },
-    {
-      "term": "hazard",
-      "meaning": "危険・リスク要因",
-      "category": "ビジネス",
-      "scene": "安全管理",
-      "example": "The firmware glitch poses no physical safety hazard."
-    },
-    {
-      "term": "utility",
-      "meaning": "ユーティリティソフト・実用プログラム（公共料金の意味も）",
+      "term": "cut off",
+      "meaning": "（データ供給・通信・連絡を）遮断する・断ち切る",
       "category": "IT・デジタル",
-      "scene": "ソフト操作",
-      "example": "Launch the DeviceManager utility to install the update."
+      "scene": "通信・インフラ",
+      "example": "The maneuver cut off the satellite's public crop-data feed."
     },
     {
-      "term": "unplugged",
-      "meaning": "電源プラグが抜かれた・バッテリー駆動の",
+      "term": "uplink / downlink",
+      "meaning": "地上から衛星への送信 / 衛星から地上への受信",
       "category": "IT・デジタル",
-      "scene": "機器状態",
-      "example": "The device powers off only while unplugged."
+      "scene": "宇宙・通信",
+      "example": "Ken traced the unauthorized uplink to a dish in Svalbard."
     },
     {
-      "term": "serial number",
-      "meaning": "製造番号・シリアルナンバー",
+      "term": "raw",
+      "meaning": "未加工の・生の（raw data / raw materials）",
+      "category": "IT・デジタル",
+      "scene": "データ分析・貿易",
+      "example": "Auditors inspected the raw telemetry packets directly."
+    },
+    {
+      "term": "sweep",
+      "meaning": "（衛星・レーダーによる広範囲の）走査・スキャン",
+      "category": "IT・デジタル",
+      "scene": "衛星観測・監視",
+      "example": "AgriSat-7 completed an infrared sweep of Minas Gerais."
+    },
+    {
+      "term": "usable",
+      "meaning": "使用可能な・実用できる",
       "category": "ビジネス",
-      "scene": "製品管理",
-      "example": "Check the serial number printed on the bottom of the unit."
+      "scene": "資産・リソース",
+      "example": "Over twenty-four percent of usable propellant remains on board."
+    },
+    {
+      "term": "steer",
+      "meaning": "（進路・議論を）操縦する・誘導する",
+      "category": "ビジネス",
+      "scene": "宇宙・経営",
+      "example": "The command intentionally steered the craft off course."
+    },
+    {
+      "term": "leased",
+      "meaning": "賃借された・リース契約の",
+      "category": "ビジネス",
+      "scene": "設備・不動産",
+      "example": "The signal originated from a leased commercial ground dish."
     }
   ],
   "questions": [
     {
-      "id": "d18_q1",
+      "id": "s2d18_q1",
       "part": "Part 3",
       "isAudio": true,
-      "prompt": "What does the speaker emphasize about the firmware issue?",
+      "prompt": "How did Ken discover that AgriSat-7 actually still has 24% of its fuel?",
       "choices": [
-        "A) It does not pose a safety risk to users.",
-        "B) All units sold this year must be recalled.",
-        "C) Engineers are still searching for the cause."
+        "A) Julian Cross admitted he misread the gauge.",
+        "B) He examined the raw downlink data straight from the antenna.",
+        "C) MeteoRelay-3 photographed AgriSat-7's external fuel tank.",
+        "D) He checked last year's manufacturing blueprint."
       ],
-      "answerIndex": 0,
-      "explanation": "Fortunately, it's not a safety hazard と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "ダッシュボードを迂回してアンテナから直接生データ（raw downlink packets）を抽出し熱質量値を確認したためBが正解です。"
     },
     {
-      "id": "d18_q2",
+      "id": "s2d18_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "The automated accounting system _______ several duplicate expense entries for manual review.",
+      "prompt": "Heavy snow snapped regional power lines, temporarily _______ heating to three mountain villages.",
       "choices": [
-        "A) flagged",
-        "B) leaned",
-        "C) yielded",
-        "D) subsided"
+        "A) cutting off",
+        "B) kicking in",
+        "C) snapping up",
+        "D) stepping up"
       ],
       "answerIndex": 0,
-      "explanation": "重複した経費項目に注意フラグを立てた（flagged）が正解です。"
+      "explanation": "山間部3村への暖房供給を一時遮断した（cutting off）ためAが正解です。"
     },
     {
-      "id": "d18_q3",
+      "id": "s2d18_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Customers wishing to return defective merchandise may download a _______ shipping label from our website.",
+      "prompt": "Before publishing quarterly inflation figures, government statisticians verify all _______ pricing inputs from retail chains.",
       "choices": [
-        "A) prepaid",
-        "B) prepaying",
-        "C) prepay",
-        "D) prepays"
+        "A) raw",
+        "B) void",
+        "C) faint",
+        "D) baffled"
       ],
       "answerIndex": 0,
-      "explanation": "料金前払いの返送用ラベル（prepaid shipping label）が文脈に適合します。"
+      "explanation": "未加工の・生の価格データ（raw pricing inputs）を検証するためAが正解です。"
     },
     {
-      "id": "d18_q4",
+      "id": "s2d18_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Why might an enterprise client choose Option 2 instead of Option 1?",
+      "prompt": "What happened just six minutes before the unauthorized maneuver command was sent from Svalbard?",
       "choices": [
-        "A) Their internal security rules prohibit installing updates via USB.",
-        "B) Firmware v2.4 takes more than two hours to download.",
-        "C) Option 1 is only available for units shipped in October.",
-        "D) Option 2 includes a free upgrade to a newer model."
+        "A) Lloyd's Syndicate 42 voided Policy #SP-4490.",
+        "B) MeteoRelay-3 altered its orbit over northern Europe.",
+        "C) AgriSat-7 finished its infrared scan of Brazil's coffee highlands.",
+        "D) Harwell Mission Control shut down its public dashboard."
       ],
-      "answerIndex": 0,
-      "explanation": "If your IT policy restricts USB software updates の言い換え A が正解です。"
+      "answerIndex": 2,
+      "explanation": "Document 2の 'immediately after AgriSat-7 completed its high-resolution infrared sweep of Brazil's Minas Gerais coffee highlands' と一致するCが正解です。"
     }
   ]
 }

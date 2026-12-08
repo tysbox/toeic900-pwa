@@ -1,0 +1,157 @@
+{
+  "day": 85,
+  "level": 900,
+  "stageLabel": "Season 6 · 第17章 技術覇権：量子暗号と半導体輸出規制（Lv.900+）",
+  "partFocus": "Ep.85 · Part 3・5・7（第17章完結：RheinLitho AG取締役会の買収推奨と時間切れの危機）",
+  "title": "The Merger Clock",
+  "listening": {
+    "title": "Episode 85: The Merger Clock (Frankfurt–Brussels Urgent Call)",
+    "accent": "en-GB",
+    "summaryJa": "第17章の幕切れ。金曜17時の自動承認期限まで残り48時間。フランクフルトのRheinLitho AG取締役会が「45.8%の高額プレミアムは株主利益に叶う」として買収推奨を維持し、金曜午前の臨時株主総会で承認採決を強行しようとしている。舞台は最終章「グローバルM&A最終公聴会」へ。",
+    "script": "Mia, the clock is ticking down fast. Despite yesterday's Dutch export freeze on Nordic Quantum Foundry, RheinLitho AG's management board in Frankfurt just reaffirmed its recommendation that shareholders vote in favor of Boreal's fourteen-billion-euro all-cash offer at Friday morning's extraordinary general meeting! Why are they pushing ahead? Because Boreal inserted a massive two-hundred-and-fifty-million-euro break-up fee into the merger agreement—if RheinLitho's board backs out voluntarily before Friday's Brussels deadline, RheinLitho has to pay Boreal a quarter-billion-euro penalty out of pocket! Lindholm has effectively handcuffed the German board to a sinking ship, betting that EU regulators will run out of time before Friday at five o'clock.",
+    "phoneticNotes": [
+      {
+        "phrase": "the clock is ticking down fast",
+        "note": "tick down（制限時間のカウントダウンが刻々と進む）。"
+      },
+      {
+        "phrase": "inserted a massive two-hundred-and-fifty-million-euro break-up fee",
+        "note": "break-up fee（M&A違約金・破談手数料＝対象企業が自己都合で破談にした場合に支払う巨額違約金）。"
+      },
+      {
+        "phrase": "pay Boreal a quarter-billion-euro penalty out of pocket",
+        "note": "out of pocket（自腹で・手元資金から直接負担して）。"
+      },
+      {
+        "phrase": "handcuffed the German board to a sinking ship",
+        "note": "「沈みゆく船にドイツ取締役会を手錠で縛り付けた」という鮮烈な比喩。第18章（最終決戦）へ直結。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "RheinLitho AG取締役会声明＋M&A契約違約金条項（複数文書・第17章完結）",
+    "title": "RheinLitho Board Reaffirmation & Merger Agreement Clause 11.2",
+    "text": "[Document 1: RheinLitho AG (Frankfurt) – Shareholder Circular (May 27)]\nThe Management Board continues to recommend acceptance of Boreal Sovereign's €14.0B (€145/share) all-cash offer at the Extraordinary General Meeting (EGM) on Friday, May 29 at 10:00 CEST. While noting regulatory inquiries into Nordic Quantum Foundry, the Board emphasizes that Boreal's offer delivers an immediate 45.8% cash premium and avoids a €250M termination liability.\n\n[Document 2: Business Combination Agreement – Clause 11.2 (Reverse & Target Break-Up Fees)]\n'11.2(a) Target Termination Fee: If RheinLitho AG withdraws its recommendation prior to Regulatory Long-Stop (May 29, 17:00 CEST), RheinLitho shall pay Boreal €250,000,000 within 5 business days.\n11.2(b) Regulatory Prohibition Exception: No termination fee shall be payable by RheinLitho if the transaction is formally prohibited by the European Commission or blocked under EU Foreign Direct Investment (FDI) national-security screening.'",
+    "model3Points": {
+      "p1": "RheinLithoの経営陣が買収推奨を撤回しない真の理由は、自己都合で破談にすると2.5億ユーロの巨額違約金（break-up fee）を自腹で支払わされる条項11.2(a)にあった。",
+      "p2": "しかし条項11.2(b)により「欧州委員会が正式に買収禁止決定を下すか、EU対内直接投資（FDI）国家安全保障審査で阻止された場合」は違約金がゼロになる。",
+      "p3": "つまり金曜17時までにブリュッセルの欧州競争総局・FDI審査で正式な禁止命令を勝ち取り、同時に株主総会で機関投資家に買収を否決させれば、ドイツ企業を救いBorealを完全に葬れる——いよいよ最終章（Day 86〜90）へ。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "break-up fee",
+      "meaning": "M&A破談違約金・解約手数料（termination fee）",
+      "category": "ビジネス",
+      "scene": "M&A・企業法務",
+      "example": "A €250M break-up fee deterred the board from backing out."
+    },
+    {
+      "term": "out of pocket",
+      "meaning": "自腹で・手元資金から直接支払って（out-of-pocket expenses＝実費）",
+      "category": "日常会話",
+      "scene": "経理・契約・生活",
+      "example": "Withdrawing early would cost RheinLitho €250M out of pocket."
+    },
+    {
+      "term": "tick down",
+      "meaning": "（制限時間・カウントダウンが）刻々と減っていく・迫る",
+      "category": "日常会話",
+      "scene": "締切・緊急事態",
+      "example": "With the statutory clock ticking down, Mia flew to Brussels."
+    },
+    {
+      "term": "extraordinary general meeting (EGM)",
+      "meaning": "臨時株主総会（定時総会は AGM）",
+      "category": "ビジネス",
+      "scene": "コーポレートガバナンス",
+      "example": "Shareholders convene for an EGM on Friday at 10:00 CEST."
+    },
+    {
+      "term": "circular",
+      "meaning": "（株主宛の）公式通知書・回状（shareholder circular）",
+      "category": "ビジネス",
+      "scene": "IR・株式事務",
+      "example": "The board issued a shareholder circular reaffirming the offer."
+    },
+    {
+      "term": "FDI (Foreign Direct Investment)",
+      "meaning": "対内直接投資（FDI screening＝安全保障上の外資買収審査）",
+      "category": "ビジネス",
+      "scene": "国際投資・規制",
+      "example": "EU FDI screening blocks foreign takeovers of critical tech."
+    },
+    {
+      "term": "push ahead",
+      "meaning": "（反対や障害を押し切って）強行する・突き進む",
+      "category": "ビジネス",
+      "scene": "経営判断・交渉",
+      "example": "Management is pushing ahead with Friday's shareholder vote."
+    },
+    {
+      "term": "handcuff",
+      "meaning": "（不利な条件に）縛り付ける・自由を奪う（名詞：手錠）",
+      "category": "日常会話",
+      "scene": "契約・交渉比喩",
+      "example": "The penalty clause handcuffed the board to a risky buyer."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s6d85_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "Why hasn't RheinLitho AG's board withdrawn its support for Boreal's takeover bid?",
+      "choices": [
+        "A) Because European regulators already approved the merger.",
+        "B) Because backing out voluntarily triggers a €250 million penalty fee.",
+        "C) Because Henrik Lindholm offered to double the €14 billion price.",
+        "D) Because German shareholders voted unanimously in favor yesterday."
+      ],
+      "answerIndex": 1,
+      "explanation": "金曜のブリュッセル期限前に自主撤回すると2億5,000万ユーロの破談違約金を自腹で支払う契約になっている（if RheinLitho's board backs out voluntarily ... RheinLitho has to pay Boreal a quarter-billion-euro penalty out of pocket）ためBが正解です。"
+    },
+    {
+      "id": "s6d85_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Under the merger agreement, the target company must pay a three-percent _______ if its board accepts a competing buyout proposal.",
+      "choices": [
+        "A) break-up fee",
+        "B) skeleton key",
+        "C) clean slate",
+        "D) floorplan"
+      ],
+      "answerIndex": 0,
+      "explanation": "競合他社の買収案を受け入れて破談にした場合に支払うM&A破談違約金（break-up fee）のためAが正解です。"
+    },
+    {
+      "id": "s6d85_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Despite severe supply shortages, the engineering division decided to _______ with the autumn product unveiling.",
+      "choices": [
+        "A) push ahead",
+        "B) cry foul",
+        "C) fall apart",
+        "D) weigh anchor"
+      ],
+      "answerIndex": 0,
+      "explanation": "深刻な部品不足にもかかわらず秋の製品発表を押し切って進める（push ahead）ことに決めたためAが正解です。"
+    },
+    {
+      "id": "s6d85_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, under what condition can RheinLitho AG avoid paying the €250 million termination fee?",
+      "choices": [
+        "A) If shareholders reject the offer before 10:00 CEST.",
+        "B) If the European Commission formally prohibits the deal or blocks it under FDI security screening.",
+        "C) If Boreal Sovereign lowers its offer below €145 per share.",
+        "D) If the Frankfurt Stock Exchange suspends trading on Friday."
+      ],
+      "answerIndex": 1,
+      "explanation": "Document 2のClause 11.2(b) 'No termination fee shall be payable by RheinLitho if the transaction is formally prohibited by the European Commission or blocked under EU Foreign Direct Investment (FDI) national-security screening' と一致するBが正解です。"
+    }
+  ]
+}

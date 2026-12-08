@@ -1,0 +1,157 @@
+{
+  "day": 69,
+  "level": 900,
+  "stageLabel": "Season 5 · 第14章 文化外交：ウィーンの文化財返還と来歴鑑定（Lv.900+）",
+  "partFocus": "Ep.69 · Part 3・5・7（ジュネーブ倉庫の開錠とDr. Viktor Novakの拘束）",
+  "title": "Vault G-114",
+  "listening": {
+    "title": "Episode 69: Vault G-114 (Geneva Freeport Enforcement Action)",
+    "accent": "en-GB",
+    "summaryJa": "スイス検察がジュネーブ・フリーポートG-114を開錠し、本物の18世紀アストロラーベ9点を無事奪還。現場で貨物を引き出そうとしていたDr. Viktor Novakも拘束され、彼のノートPCから「来週の中央銀行デジタル通貨（wCBDC）決済テスト」を狙う戦慄の設計図が見つかる。",
+    "script": "Mia, Elena—we just got word from Swiss Federal Prosecutors in Geneva. Customs officers raided Vault G-114 at dawn and recovered all nine genuine 18th-century instruments completely unscathed! Even better, they caught Dr. Viktor Novak red-handed trying to re-consign the crates onto a charter bound for Dubai. Faced with immediate cultural-trafficking and cyber-sabotage charges, Novak didn't hold out for long. He unlocked his encrypted laptop—and what's inside shifts our entire focus to Frankfurt. Boreal Sovereign never needed the Vienna art tokens just for a simple loan; they planned to use the €120M collateral credit line to trigger a synchronized liquidity shock during Monday's Central Bank Digital Currency FX settlement pilot—Project Aurora!",
+    "phoneticNotes": [
+      {
+        "phrase": "completely unscathed",
+        "note": "unscathed（無傷で・一切の損傷なく）。"
+      },
+      {
+        "phrase": "caught Dr. Viktor Novak red-handed",
+        "note": "catch [人] red-handed（現行犯で捕まえる・動かぬ現場を押さえる）。"
+      },
+      {
+        "phrase": "didn't hold out for long",
+        "note": "hold out（圧力や尋問に耐えて持ちこたえる）。"
+      },
+      {
+        "phrase": "a synchronized liquidity shock",
+        "note": "同期された流動性ショック（複数通貨決済網へ同時負荷をかけて相場を乱す攻撃）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "スイス検察押収確認書＋NovakのPCから復元された作戦概要（複数文書・Lv.900+）",
+    "title": "Geneva Recovery Certificate & Project Aurora Attack Blueprint",
+    "text": "[Document 1: Swiss Federal Office of Justice – Recovery Notice (May 14)]\nAll nine 18th-century brass maritime instruments seized from Vault #G-114 have been authenticated by Elena Costa's Lisbon team and placed under diplomatic escort for return to Portugal, Greece, and Egypt. Suspect Viktor Novak remains in custody in Geneva.\n\n[Document 2: Decrypted Memo from V. Novak's Laptop – 'Operation Aurora-Drift']\nTarget: Project Aurora (Joint ECB / Bank of England / Swiss National Bank Wholesale CBDC Pilot — Live Settlement Window: Monday, May 18, 09:00–11:00 CET).\nMechanism: Even without Vienna art collateral, Boreal Sovereign retains €85M in approved Tier-2 settlement liquidity inside Zurich's pilot node. By injecting a 400-millisecond Network Time Protocol (NTP) clock drift onto Frankfurt's grid-synchronized settlement servers, Boreal's automated FX desk can execute risk-free GBP/EUR/CHF atomic-swap arbitrage before central bank circuit breakers reconcile timestamps.",
+    "model3Points": {
+      "p1": "スイス検察がジュネーブ倉庫G-114から本物9点を無傷（unscathed）で奪還し、現行犯逮捕されたNovakのPCから新たな攻撃計画『Operation Aurora-Drift』を発見。",
+      "p2": "ウィーンの美術品担保は封じたものの、Borealはなおチューリッヒの参加ノードに8,500万ユーロの正規決済枠を保持している。",
+      "p3": "来週月曜の欧州3中銀共同の卸売CBDC（Project Aurora）試験で、フランクフルトの時刻同期サーバーに0.4秒の時計ズレ（NTP clock drift）を仕込み、通貨スワップの不正裁定を狙っていることが判明。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "catch red-handed",
+      "meaning": "現行犯で捕まえる・不正の現場を押さえる",
+      "category": "日常会話",
+      "scene": "捜査・コンプラ",
+      "example": "Swiss officers caught Novak red-handed at the freeport dock."
+    },
+    {
+      "term": "unscathed",
+      "meaning": "無傷で・損害を受けずに",
+      "category": "ビジネス",
+      "scene": "危機管理・保険・文化財",
+      "example": "All nine historic instruments were recovered completely unscathed."
+    },
+    {
+      "term": "hold out",
+      "meaning": "（圧力・交渉・包囲に）耐える・持ちこたえる",
+      "category": "ビジネス",
+      "scene": "交渉・危機",
+      "example": "Faced with cyber-sabotage charges, Novak did not hold out long."
+    },
+    {
+      "term": "clock drift",
+      "meaning": "クロックドリフト（サーバー間の時刻同期のズレ）",
+      "category": "IT・デジタル",
+      "scene": "金融システム・分散台帳",
+      "example": "A 400-millisecond clock drift breaks atomic FX settlement."
+    },
+    {
+      "term": "atomic swap",
+      "meaning": "アトミックスワップ（2通貨の同時受渡し決済＝片方だけ決済されるリスクをゼロにする仕組み）",
+      "category": "IT・デジタル",
+      "scene": "CBDC・国際決済",
+      "example": "Project Aurora tests instant GBP/EUR/CHF atomic swaps."
+    },
+    {
+      "term": "trafficking",
+      "meaning": "不正取引・密売（cultural trafficking＝文化財不正取引）",
+      "category": "ビジネス",
+      "scene": "国際法・規制",
+      "example": "He faces severe cultural-trafficking charges in Switzerland."
+    },
+    {
+      "term": "authenticate",
+      "meaning": "（美術品・電子署名の）真正性を鑑定・証明する",
+      "category": "ビジネス",
+      "scene": "鑑定・ITセキュリティ",
+      "example": "Elena's team authenticated all nine recovered brass pieces."
+    },
+    {
+      "term": "escort",
+      "meaning": "護送・警護同行（diplomatic escort）",
+      "category": "ビジネス",
+      "scene": "外交・貴重品輸送",
+      "example": "The instruments are traveling back to Lisbon under diplomatic escort."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s5d69_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What was Dr. Viktor Novak doing when Swiss customs officers arrested him?",
+      "choices": [
+        "A) Attempting to ship the stolen instruments to Dubai.",
+        "B) Returning the brass astrolabes to Hofburg Palace.",
+        "C) Upgrading Frankfurt's wholesale CBDC servers.",
+        "D) Deleting records from the Lisbon museum archive."
+      ],
+      "answerIndex": 0,
+      "explanation": "ドバイ行きチャーター便へ木箱を再発送しようとしているところを現行犯逮捕された（trying to re-consign the crates onto a charter bound for Dubai）ためAが正解です。"
+    },
+    {
+      "id": "s5d69_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Although coastal warehouses suffered severe flooding, our inland distribution center emerged from the storm completely _______.",
+      "choices": [
+        "A) unscathed",
+        "B) inflated",
+        "C) shadowy",
+        "D) exorbitant"
+      ],
+      "answerIndex": 0,
+      "explanation": "内陸の物流センターは嵐から完全に無傷で（completely unscathed）切り抜けたためAが正解です。"
+    },
+    {
+      "id": "s5d69_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Independent art historians were hired to _______ the 17th-century Dutch oil painting before the museum finalized its purchase.",
+      "choices": [
+        "A) authenticate",
+        "B) derail",
+        "C) siphon",
+        "D) rescind"
+      ],
+      "answerIndex": 0,
+      "explanation": "17世紀オランダ油彩画の真正性を鑑定・証明する（authenticate）ためAが正解です。"
+    },
+    {
+      "id": "s5d69_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, how much approved liquidity does Boreal Sovereign still control inside Zurich's Project Aurora node despite losing the Vienna art tokens?",
+      "choices": [
+        "A) €120 million.",
+        "B) €85 million.",
+        "C) €42 million.",
+        "D) €11.4 million."
+      ],
+      "answerIndex": 1,
+      "explanation": "Document 2の 'Even without Vienna art collateral, Boreal Sovereign retains €85M in approved Tier-2 settlement liquidity inside Zurich's pilot node' と一致するBが正解です。"
+    }
+  ]
+}

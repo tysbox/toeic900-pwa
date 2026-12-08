@@ -1,170 +1,157 @@
 {
   "day": 11,
-  "level": 800,
-  "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
-  "partFocus": "Part 3・7（顧客ウェビナー・参加登録案内）",
-  "title": "Online Webinar Hosting & Technical Rehearsal",
+  "level": 850,
+  "stageLabel": "Season 1 · 第3章 経済・世界情勢：封鎖された海峡（Lv.850）",
+  "partFocus": "Ep.11 · Part 4・5・7（海峡封鎖による運賃急騰とサプライチェーン衝撃）",
+  "title": "The Strait Closes",
   "listening": {
-    "title": "Marketing Sync: Preparing for Thursday's Webinar",
+    "title": "Episode 11: The Strait Closes (BBC World Business Breaking News)",
     "accent": "en-GB",
-    "summaryJa": "マーケティング担当者とスピーカーが、木曜開催のオンラインセミナー（webinar）の参加者数、Q&A進行役、事前の音声テスト時間を確認する会話。",
-    "script": "Hi Claire, how are sign-ups looking for Thursday's product webinar? Pretty strong—we've had over four hundred people register so far, and we usually get a last-minute surge on the morning of the event. That's great news. Have we lined up someone to moderate the live Q&A chat while I'm presenting? Yes, Tom from product engineering agreed to step in and answer technical questions in the chat box. Perfect. Let's log into the webinar room thirty minutes early on Thursday to run a quick sound check and test screen sharing.",
+    "summaryJa": "メリディアン海峡の封鎖を受け、海運大手は喜望峰ルートへの迂回を余儀なくされ、海上運賃は一夜で18%急騰。海底インフラの修理計画も宙に浮き（in limbo）、金融市場が大きく揺れる。",
+    "script": "Breaking business news from London this morning. Two coastal states bordering the Meridian Strait have suspended all commercial maritime transit pending an environmental and security inquiry. Major container lines are already diverting vessels around the southern cape, adding up to ten days to Europe–Asia delivery schedules. Commodity and freight markets reacted sharply at the open, with spot container rates jumping eighteen percent and marine war-risk insurance premiums doubling overnight. Analysts warn that damaged undersea telecom cables in the corridor are now in limbo—handing a windfall to rival operators who control alternative overland and satellite capacity.",
     "phoneticNotes": [
       {
-        "phrase": "sign-ups looking",
-        "note": "sign-up（申込・登録）は現代ビジネス・ITの超頻出名詞です。"
+        "phrase": "diverting vessels around the southern",
+        "note": "divert（船・飛行機・資金の進路を迂回させる）。"
       },
       {
-        "phrase": "lined up someone",
-        "note": "line up（人員・予定を手配する）。lined-up の d がつながります。"
+        "phrase": "reacted sharply at the open",
+        "note": "at the open（市場の寄り付き・取引開始直後に）。"
       },
       {
-        "phrase": "step in",
-        "note": "「（助けとして）加わる・代役を務める」。step-in が連結します。"
+        "phrase": "are now in limbo",
+        "note": "in limbo（宙に浮いた状態・どうなるか分からない保留状態）。"
       },
       {
-        "phrase": "run a quick sound check",
-        "note": "run-a が連結し「ラナ・クイック」と発音されます。"
+        "phrase": "handing a windfall to rival",
+        "note": "windfall（棚ぼたの莫大な利益・予期せぬ大儲け）。"
       }
     ]
   },
   "reading": {
-    "docType": "イベント招待・登録確認メール（Lv.800 標準長）",
-    "title": "You're Registered: Cloud Security Best Practices Webinar",
-    "text": "From: Thames Global Events <events@thamesglobal.co.uk>\nTo: Registered Attendees\nSubject: Confirmation & Access Link: Cloud Security Webinar (Nov 14)\n\nThank you for registering for our live webinar, 'Cloud Security Best Practices for Distributed Teams', taking place on Thursday, November 14 from 14:00 to 15:00 GMT.\n\nHow to Join:\nClick your personalized access link below five minutes before the session begins. No software download is required—the stream runs directly in any modern web browser.\n\nInteractive Q&A & Recording:\nDuring the presentation, you may submit questions at any time using the Q&A panel. Our lead engineers will answer selected questions live during the final 15 minutes. If you are unable to attend the entire session, an on-demand recording and slide deck will be emailed to all registrants within 24 hours.",
+    "docType": "海運会社顧客通知＋金融市場レポート（複数文書）",
+    "title": "Carrier Diversion Advisory & London Freight Desk Update",
+    "text": "[Document 1: EuroStar Container Line – Client Advisory (March 5)]\nEffective for all vessels departing after 00:01 GMT on March 5, EuroStar is diverting Europe–Asia services away from the Meridian Strait. Transit times will extend by 8 to 10 days. A temporary Contingency Rerouting Surcharge of $650 per container applies to all unconfirmed spot bookings. Previously confirmed fixed-contract rates remain unchanged.\n\n[Document 2: City of London Telecom Equity Flash]\nShares in Northlight Telecom surged 24% in early London trading after the Meridian Strait closure left Thames Global's subsea repair ships stranded in port. Institutional investors noted that Northlight's alternative northern overland fiber corridor is now operating near 100% billable utilization at premium emergency tariffs.",
     "model3Points": {
-      "p1": "11月14日14:00〜15:00 GMT開催のクラウドセキュリティ・ウェビナーの参加登録完了と視聴方法の案内。",
-      "p2": "開始5分前に専用リンクをクリックしてブラウザから直接視聴すること（ソフトのダウンロード不要）。",
-      "p3": "欠席・途中退席の場合でも、登録者全員に24時間以内に録画とスライド資料がメール送付される。"
+      "p1": "メリディアン海峡封鎖に伴う海運大手の迂回（8〜10日遅延・スポット予約に650ドルの追加料金）と、Northlight社株価24%急騰の市場速報。",
+      "p2": "修理船が港に足止めされThames Globalの復旧が宙に浮く中、Northlight社は割高な緊急料金で莫大な棚ぼた利益（windfall）を得ている。",
+      "p3": "「誰が一番得をしているか」が市場の数字ではっきり露呈し、Miaは資金の流れを追う決意を固める。"
     }
   },
   "vocab": [
     {
-      "term": "line up",
-      "meaning": "（人員・講師・予定などを）手配する・確保する",
+      "term": "in limbo",
+      "meaning": "宙に浮いた状態・未確定の保留状態",
       "category": "ビジネス",
-      "scene": "イベント準備",
-      "example": "We lined up a senior engineer to moderate the Q&A session."
+      "scene": "交渉・情勢・プロジェクト",
+      "example": "Undersea cable repairs remain in limbo pending diplomatic talks."
     },
     {
-      "term": "step in",
-      "meaning": "（支援・代役として）加わる・介入する",
+      "term": "windfall",
+      "meaning": "思いがけない大儲け・棚ぼた利益（windfall tax＝超過利得税）",
       "category": "ビジネス",
-      "scene": "チーム協力",
-      "example": "Tom agreed to step in and answer technical questions."
+      "scene": "経済・株式市場",
+      "example": "The strait closure handed a huge windfall to rival telecoms."
     },
     {
-      "term": "sign-up",
-      "meaning": "参加登録・申し込み（動詞：sign up）",
+      "term": "divert",
+      "meaning": "（船・航空機・資金を）迂回させる・転用する",
       "category": "ビジネス",
-      "scene": "イベント・サービス",
-      "example": "Sign-ups for Thursday's webinar exceeded four hundred."
+      "scene": "海運・物流",
+      "example": "Shipping lines are diverting container vessels around the cape."
     },
     {
-      "term": "surge",
-      "meaning": "急増・殺到",
+      "term": "stranded",
+      "meaning": "立ち往生した・足止めされた",
+      "category": "日常会話",
+      "scene": "物流・旅行・危機",
+      "example": "Repair vessels were left stranded in port by the closure."
+    },
+    {
+      "term": "spot rate",
+      "meaning": "スポット運賃・即時市場価格（長期契約価格の対義語）",
       "category": "ビジネス",
-      "scene": "データ・申込動向",
-      "example": "We usually see a surge in registrations on event morning."
+      "scene": "海運・金融市場",
+      "example": "Spot container rates jumped eighteen percent at the open."
     },
     {
-      "term": "moderate",
-      "meaning": "（議論・Q&Aの）司会・進行役を務める",
-      "category": "会議・交渉",
-      "scene": "セミナー・会議",
-      "example": "Claire will moderate the live Q&A chat."
-    },
-    {
-      "term": "on-demand",
-      "meaning": "オンデマンドの（好きな時に視聴・利用できる）",
-      "category": "IT・デジタル",
-      "scene": "動画・配信",
-      "example": "An on-demand recording will be sent within 24 hours."
-    },
-    {
-      "term": "registrant",
-      "meaning": "登録者・申込者",
+      "term": "utilization",
+      "meaning": "稼働率・利用率",
       "category": "ビジネス",
-      "scene": "イベント運営",
-      "example": "Slide decks are emailed to all registrants after the event."
+      "scene": "インフラ・製造",
+      "example": "Northlight's overland network is near 100% billable utilization."
     },
     {
-      "term": "distributed",
-      "meaning": "分散した（各地に拠点・社員がいる）",
-      "category": "IT・デジタル",
-      "scene": "リモート組織",
-      "example": "The talk focuses on security for distributed teams."
-    },
-    {
-      "term": "personalized",
-      "meaning": "個人専用の・個別最適化された",
-      "category": "IT・デジタル",
-      "scene": "招待リンク",
-      "example": "Do not share your personalized access link with others."
-    },
-    {
-      "term": "slide deck",
-      "meaning": "プレゼンテーション資料一式",
+      "term": "at the open",
+      "meaning": "市場の寄り付きで・取引開始直後に",
       "category": "ビジネス",
-      "scene": "会議・講演",
-      "example": "The presenter shared the slide deck after the call."
+      "scene": "金融・株式ニュース",
+      "example": "Freight stocks reacted sharply at the London market open."
+    },
+    {
+      "term": "premium",
+      "meaning": "保険料・割増料金（insurance premium）",
+      "category": "ビジネス",
+      "scene": "保険・金融",
+      "example": "Marine risk insurance premiums doubled overnight."
     }
   ],
   "questions": [
     {
-      "id": "d11_q1",
-      "part": "Part 3",
+      "id": "s1d11_q1",
+      "part": "Part 4",
       "isAudio": true,
-      "prompt": "What will Tom do during Thursday's webinar?",
+      "prompt": "According to the broadcast, who is benefiting financially from the Meridian Strait closure?",
       "choices": [
-        "A) Respond to technical questions in the chat.",
-        "B) Deliver the main product presentation.",
-        "C) Send out calendar invitations."
+        "A) European container shipping companies.",
+        "B) Coastal fisheries operating near Sector 7B.",
+        "C) Competing telecom firms with non-strait network capacity.",
+        "D) Marine insurance brokers offering free coverage."
       ],
-      "answerIndex": 0,
-      "explanation": "step in and answer technical questions in the chat box と一致する A が正解です。"
+      "answerIndex": 2,
+      "explanation": "代替の陸上・衛星回線を持つ競合通信会社に棚ぼた利益（windfall）をもたらしていると述べているためCが正解です。"
     },
     {
-      "id": "d11_q2",
+      "id": "s1d11_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "The conference organizers have _______ three keynote speakers for next month's technology summit.",
+      "prompt": "Until the regional aviation authority resolves the licensing dispute, the airline's expansion plans remain _______.",
       "choices": [
-        "A) lined up",
-        "B) worn out",
-        "C) broken into",
-        "D) turned off"
+        "A) on track",
+        "B) in limbo",
+        "C) at random",
+        "D) in writing"
       ],
-      "answerIndex": 0,
-      "explanation": "基調講演者3名を手配・確保した（lined up）が正解です。"
+      "answerIndex": 1,
+      "explanation": "航空当局の紛争が解決するまで拡大計画は宙に浮いた状態（in limbo）にあるためBが正解です。"
     },
     {
-      "id": "d11_q3",
+      "id": "s1d11_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Due to a sudden _______ in customer orders, the warehouse extended its weekend operating hours.",
+      "prompt": "Severe fog at Heathrow Airport forced air traffic controllers to _______ six incoming flights to Manchester.",
       "choices": [
-        "A) surge",
-        "B) lapse",
-        "C) drought",
-        "D) margin"
+        "A) divert",
+        "B) waive",
+        "C) incur",
+        "D) stipulate"
       ],
       "answerIndex": 0,
-      "explanation": "注文の急増（surge）を表す名詞が文脈に適合します。"
+      "explanation": "濃霧により6便をマンチェスターへ迂回させた（divert）ためAが正解です。"
     },
     {
-      "id": "d11_q4",
+      "id": "s1d11_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "What is true about attending the November 14 webinar?",
+      "prompt": "According to Document 1, which shipments are exempt from the $650 Contingency Rerouting Surcharge?",
       "choices": [
-        "A) Participants can watch it without installing an application.",
-        "B) Only live attendees will receive the presentation slides.",
-        "C) Questions can only be submitted before the event starts.",
-        "D) The session lasts for ninety minutes."
+        "A) All vessels departing after March 5.",
+        "B) Unconfirmed spot bookings heading to Asia.",
+        "C) Emergency subsea telecom repair supplies.",
+        "D) Orders with previously confirmed fixed-contract prices."
       ],
-      "answerIndex": 0,
-      "explanation": "No software download is required—the stream runs directly in any modern web browser の言い換え A が正解です。"
+      "answerIndex": 3,
+      "explanation": "Document 1の 'Previously confirmed fixed-contract rates remain unchanged' と一致するDが正解です。"
     }
   ]
 }

@@ -1,170 +1,157 @@
 {
   "day": 38,
-  "level": 800,
-  "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
-  "partFocus": "Part 3・4・7（Month 2 Stage 1 まとめ・年次棚卸しと物流停止期間）",
-  "title": "Year-End Warehouse Stocktake & Holiday Shipping Cutoff",
+  "level": 900,
+  "stageLabel": "Season 3 · 第8章 規制・知財：欧州EMA審査と特許紛争（Lv.900）",
+  "partFocus": "Ep.38 · Part 3・5・7（空売りポジションの再確認とチューリッヒ法律事務所の陥落）",
+  "title": "The Biotech Short",
   "listening": {
-    "title": "Logistics Announcement: December Inventory Count & Order Deadlines",
-    "accent": "en-US",
-    "summaryJa": "物流センター長が、年末の実地棚卸し（stocktake）に伴う出荷停止期間と、年内に確実にお届けするための最終注文締切日を営業チームに伝えるアナウンス。",
-    "script": "Attention all sales and account teams. Our European distribution center in Rotterdam will carry out its annual physical inventory count from December 27 through December 30. During those four days, all inbound receiving and outbound parcel dispatches will be paused. To guarantee year-end delivery for your clients, please ensure all standard orders are entered into the ERP system no later than December 20 at 3:00 p.m. CET. Any orders placed after that cutoff will be queued up for dispatch when warehouse operations resume on January 2.",
+    "title": "Episode 38: The Biotech Short (SFO & Swiss Regulatory Briefing)",
+    "accent": "en-GB",
+    "summaryJa": "EPOの懲戒通報を受け、チューリッヒの法律事務所が観念して捜査協力に転じる。Evelyn ThorneがCamBioの親会社株とHelvetia Pharmaの競合製薬株に巨額のオプションを仕込んでおり、しかも木曜のEMA審査遅延に賭けていることが判明する。",
+    "script": "Mia, our counterparts at FINMA in Zurich just called with a breakthrough. Facing disbarment after Ken's EPO affidavit exposed the forged 2022 preprint, the Zurich managing partner rolled over and handed us his encrypted retainer files. Sure enough, Evelyn Thorne funded both the Vaduz Foundation and Alpine ColdExpress through a Liechtenstein trust. Even more urgent: trading logs from the Swiss Exchange show her proxies bought forty million euros in short-dated put options on CamBio's listed parent company—options that expire worthless this Friday unless CB-902 misses Thursday's EMA accelerated deadline! She's cornered, which means she'll throw everything she has left at sabotaging your cryogenic shipment over the next forty-eight hours.",
     "phoneticNotes": [
       {
-        "phrase": "annual physical inventory count",
-        "note": "年次実地棚卸し（英国では stocktake とも言う）。"
+        "phrase": "Facing disbarment after Ken's",
+        "note": "disbarment（弁護士資格の剥奪・除名処分）。"
       },
       {
-        "phrase": "inbound receiving and outbound",
-        "note": "inbound（入荷・着信）と outbound（出荷・発信）の対比。"
+        "phrase": "the Zurich managing partner rolled over",
+        "note": "roll over（容疑者や関係者が観念して捜査当局に協力・自白する）。"
       },
       {
-        "phrase": "no later than",
-        "note": "「遅くとも〜までに」（期限表現の超定番）。"
+        "phrase": "short-dated put options",
+        "note": "短期プットオプション（株価下落で利益が出る満期の短い金融派生商品）。"
       },
       {
-        "phrase": "queued up for dispatch",
-        "note": "queue up（順番待ちの列に入る・処理待ちにする）。queued-up が連結します。"
+        "phrase": "throw everything she has left at",
+        "note": "throw everything at（残る全力を注ぎ込む・あらゆる手段を仕掛ける）。"
       }
     ]
   },
   "reading": {
-    "docType": "物流・営業合同スケジュール通知（Lv.800 仕上げ長文）",
-    "title": "Holiday Logistics Schedule & Year-End Order Cutoff Dates",
-    "text": "From: European Supply Chain Operations\nTo: All Sales Representatives & Customer Support\nSubject: Year-End Warehouse Stocktake & Final Shipping Dates\n\nPlease share the following year-end shipping deadlines with your enterprise clients so they can plan December hardware restocks accordingly:\n\n- Friday, Dec 20 (15:00 CET): Final cutoff for standard ground shipments scheduled for 2026 delivery.\n- Monday, Dec 23 (12:00 CET): Final cutoff for urgent air-express orders (additional courier surcharge applies).\n- Dec 27 – Dec 30: Rotterdam warehouse closed for mandatory annual stocktake (no shipments dispatched or received).\n- Thursday, Jan 2: Normal warehouse operations resume; queued holiday orders ship in chronological sequence.\n\nPlease flag any critical year-end client rollouts to Logistics by December 13 so we can reserve stock in advance.",
+    "docType": "スイス金融監督庁（FINMA）照会メモ＋期限構造表（複数文書・Lv.900）",
+    "title": "FINMA Urgent Alert & Put-Option Expiration Exposure",
+    "text": "[Document 1: Swiss Financial Market Supervisory Authority (FINMA) – Confidential Note]\nTo: UK Serious Fraud Office & Mia Vance (Authorized Risk Liaison)\nSubject: Impending Friday Expiry – Suspected Biotech Manipulation\n\nCooperation from Zurich legal counsel confirms Evelyn Thorne's Liechtenstein trust acquired €40M in March 28 expiry put options targeting CamBio AI's listed parent group (Strike Price: £14.00; Current Market Price following Basel signing: £21.50). Because these contracts expire at 16:30 GMT this Friday, March 28, the trust faces a total €40M loss UNLESS CB-902 fails EMA Thursday noon acceptance and drops back into an 18-month standard review.\n\n[Document 2: Threat Assessment – Mia Vance]\nEvelyn has zero incentive to wait. Her sole remaining path to profit is inducing a thermal excursion above -70°C during our Cambridge–Amsterdam/Frankfurt cryogenic shipment over the next 36 hours. We must lock down every airport handler and dry-ice supplier immediately.",
     "model3Points": {
-      "p1": "ロッテルダム物流センターの年末棚卸し（12月27〜30日）に伴う出荷停止と、2026年内配送の最終注文締切日の案内。",
-      "p2": "通常便は12月20日15時CET、航空急便は23日12時CETまでに注文確定し、重要案件は12月13日までに物流へ事前連絡すること。",
-      "p3": "1月2日に通常稼働を再開し、休暇期間中に受け付けた注文は受付順（chronological sequence）に発送される。"
+      "p1": "弁護士資格剥奪を恐れたチューリッヒ事務所の自白により、Evelynが3月28日（金）満期のCamBio親会社プットオプション4,000万ユーロ分を抱えている事実が判明。",
+      "p2": "バーゼル調印で株価が21.50ポンドへ高騰したため、木曜正午のEMA迅速審査受理を阻止して株価を14ポンド以下へ暴落させなければ4,000万ユーロが丸ごと紙くずになる。",
+      "p3": "追い詰められたEvelynが残された36時間以内に極低温輸送（コールドチェーン）へ妨害工作を仕掛けることが確実視され、第9章の輸送防衛戦へ突入する。"
     }
   },
   "vocab": [
     {
-      "term": "queue up",
-      "meaning": "（処理・発送の）順番待ちに入る・列に並ぶ",
+      "term": "roll over",
+      "meaning": "（捜査圧力に屈して）観念して自白・協力する（繰越すの意味も）",
+      "category": "日常会話",
+      "scene": "捜査・法務ドラマ",
+      "example": "Facing disbarment, the partner rolled over and gave up the files."
+    },
+    {
+      "term": "put option",
+      "meaning": "プットオプション（特定価格で売る権利＝株価下落で利益が出る）",
+      "category": "ビジネス",
+      "scene": "金融・デリバティブ",
+      "example": "Her trust bought €40M in short-dated put options expiring Friday."
+    },
+    {
+      "term": "disbarment",
+      "meaning": "弁護士資格剥奪・弁護士会からの除名処分",
+      "category": "ビジネス",
+      "scene": "法務・倫理",
+      "example": "Submitting fabricated evidence carries mandatory disbarment."
+    },
+    {
+      "term": "counterpart",
+      "meaning": "（他国・他組織で）同等の役職・役割を担う相手・カウンターパート",
+      "category": "ビジネス",
+      "scene": "国際連携・外交",
+      "example": "UK regulators worked closely with their Swiss counterparts."
+    },
+    {
+      "term": "induce",
+      "meaning": "（反応・障害・行動を）意図的に引き起こす・誘発する",
+      "category": "ビジネス",
+      "scene": "科学・リスク分析",
+      "example": "Her sole strategy is to induce a thermal excursion in transit."
+    },
+    {
+      "term": "worthless",
+      "meaning": "無価値の・紙くず同然の",
+      "category": "ビジネス",
+      "scene": "金融・オプション",
+      "example": "Out-of-the-money options expire worthless at Friday's close."
+    },
+    {
+      "term": "cryogenic",
+      "meaning": "極低温の（-70℃〜-196℃の超低温保管・輸送）",
       "category": "IT・デジタル",
-      "scene": "システム・物流",
-      "example": "Late orders will be queued up for dispatch on January 2."
+      "scene": "医療物流・宇宙",
+      "example": "Biologic samples require specialized cryogenic shipping containers."
     },
     {
-      "term": "stocktake",
-      "meaning": "棚卸し・在庫調査（米国では inventory count）",
+      "term": "lock down",
+      "meaning": "（セキュリティ・現場・契約を）厳重に封鎖・固める",
       "category": "ビジネス",
-      "scene": "物流・経理",
-      "example": "The warehouse closes for four days for its annual stocktake."
-    },
-    {
-      "term": "inbound / outbound",
-      "meaning": "入荷の・着信の / 出荷の・発信の",
-      "category": "ビジネス",
-      "scene": "物流・コールセンター",
-      "example": "Both inbound and outbound shipments pause during stocktake."
-    },
-    {
-      "term": "surcharge",
-      "meaning": "追加料金・割増料金",
-      "category": "ビジネス",
-      "scene": "物流・航空・請求",
-      "example": "Urgent air-express deliveries incur a courier surcharge."
-    },
-    {
-      "term": "chronological",
-      "meaning": "時系列の・発生順の",
-      "category": "ビジネス",
-      "scene": "記録・処理順",
-      "example": "Queued orders are shipped in chronological sequence."
-    },
-    {
-      "term": "no later than",
-      "meaning": "遅くとも〜までに",
-      "category": "ビジネス",
-      "scene": "期限表記",
-      "example": "Submit orders no later than December 20 at 3:00 p.m."
-    },
-    {
-      "term": "ground shipment",
-      "meaning": "陸送便・通常便（航空便の対義語）",
-      "category": "ビジネス",
-      "scene": "配送方法",
-      "example": "December 20 is the cutoff for standard ground shipments."
-    },
-    {
-      "term": "parcel",
-      "meaning": "小包・荷物",
-      "category": "ビジネス",
-      "scene": "宅配・物流",
-      "example": "Outbound parcel dispatches resume on January 2."
-    },
-    {
-      "term": "reserve",
-      "meaning": "（在庫・座席を）確保する・予約する",
-      "category": "ビジネス",
-      "scene": "在庫・手配",
-      "example": "Notify Logistics early so we can reserve hardware stock."
-    },
-    {
-      "term": "resume",
-      "meaning": "再開する・再び始める",
-      "category": "ビジネス",
-      "scene": "業務・運行",
-      "example": "Normal warehouse operations will resume on Thursday."
+      "scene": "危機管理・セキュリティ",
+      "example": "We must lock down every airport cargo handler before dispatch."
     }
   ],
   "questions": [
     {
-      "id": "d38_q1",
-      "part": "Part 4",
+      "id": "s3d38_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "What will happen at the Rotterdam distribution center from December 27 to December 30?",
+      "prompt": "Why does the speaker warn that Evelyn Thorne is likely to target the cryogenic shipment within 48 hours?",
       "choices": [
-        "A) Staff will conduct an annual inventory count.",
-        "B) Extended weekend shipping hours will be offered.",
-        "C) A new ERP software system will be installed."
+        "A) Her €40M put options will become worthless on Friday unless EMA acceptance fails.",
+        "B) She wants to steal CB-902 samples to sell them in Brazil.",
+        "C) FINMA already refunded her Liechtenstein trust's trading losses.",
+        "D) The Zurich managing partner refused to hand over his encrypted files."
       ],
       "answerIndex": 0,
-      "explanation": "carry out its annual physical inventory count from December 27 through December 30 と一致する A が正解です。"
+      "explanation": "木曜のEMA迅速審査期限を逃させない限り、金曜満期の4,000万ユーロのプットオプションが無価値（worthless）になるためAが正解です。"
     },
     {
-      "id": "d38_q2",
+      "id": "s3d38_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "All grant applications must be received _______ Friday, March 14 at 5:00 p.m. to be considered for spring funding.",
+      "prompt": "Trade negotiators in London met with their Japanese _______ to finalize customs tariff reductions on medical devices.",
       "choices": [
-        "A) no later than",
-        "B) as far as",
-        "C) in spite of",
-        "D) on behalf of"
+        "A) affidavits",
+        "B) counterparts",
+        "C) outliers",
+        "D) tranches"
       ],
-      "answerIndex": 0,
-      "explanation": "遅くとも3月14日金曜17時までに（no later than）が正解です。"
+      "answerIndex": 1,
+      "explanation": "日本のカウンターパート・相手方担当者（Japanese counterparts）と会談したためBが正解です。"
     },
     {
-      "id": "d38_q3",
+      "id": "s3d38_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Due to rising fuel prices, international air carriers have temporarily introduced a five-percent shipping _______.",
+      "prompt": "If the company's share price stays above the strike price through Friday afternoon, the short-dated put options will expire _______.",
       "choices": [
-        "A) surcharge",
-        "B) turnover",
-        "C) discrepancy",
-        "D) threshold"
+        "A) unequivocal",
+        "B) worthless",
+        "C) candid",
+        "D) unbroken"
       ],
-      "answerIndex": 0,
-      "explanation": "5%の配送追加料金（shipping surcharge）が文脈に適合します。"
+      "answerIndex": 1,
+      "explanation": "権利行使価格を上回ったまま満期を迎えるとプットオプションは無価値で失効する（expire worthless）ためBが正解です。"
     },
     {
-      "id": "d38_q4",
+      "id": "s3d38_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "What is the latest deadline for placing an urgent air-express order for 2026 delivery?",
+      "prompt": "Cross-referencing both documents, what share price movement would Evelyn Thorne need by Friday at 16:30 GMT to avoid a total loss on her options?",
       "choices": [
-        "A) December 23 at noon CET.",
-        "B) December 20 at 15:00 CET.",
-        "C) December 13.",
-        "D) January 2."
+        "A) The parent company's share price must rise above £21.50.",
+        "B) The parent company's share price must drop below £14.00.",
+        "C) Helvetia Pharma's share price must fall by €40M.",
+        "D) The share price must remain exactly at £21.50."
       ],
-      "answerIndex": 0,
-      "explanation": "Monday, Dec 23 (12:00 CET): Final cutoff for urgent air-express orders の言い換え A が正解です。"
+      "answerIndex": 1,
+      "explanation": "Document 1よりプットオプションの権利行使価格（Strike Price）が£14.00、現在価格が£21.50であるため、£14.00を下回らなければ利益が出ないBが正解です。"
     }
   ]
 }

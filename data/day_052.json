@@ -1,170 +1,157 @@
 {
   "day": 52,
   "level": 900,
-  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-  "partFocus": "Part 2・5・7（知的財産・特許ライセンスとロイヤリティ監査）",
-  "title": "Patent Cross-Licensing & Royalty Audit Reconciliation",
+  "stageLabel": "Season 4 · 第11章 メディア＆AI：配信独占権と著作権（Lv.900）",
+  "partFocus": "Ep.52 · Part 3・5・7（欧州著作権指令TDMオプトアウト違反と下請け開発元の証言）",
+  "title": "The Licensing Wall",
   "listening": {
-    "title": "IP & Finance Sync: Reconciling Q4 Royalty Statements",
-    "accent": "en-US",
-    "summaryJa": "知財ライセンス担当者と経理担当者が、パートナー企業から提出されたQ4ロイヤリティ報告書において、バンドル販売製品の売上算定方法が契約解釈と食い違っている点を協議する会話。",
-    "script": "I finished reviewing the Q4 royalty statement submitted by OmniTech under our sensor patent license. On standalone hardware units, their numbers tie out to the penny. However, they excluded revenue from bundled cloud-and-hardware packages, claiming the patent applies only to physical sensors. That's a narrow reading of Section 4.1, which clearly stipulates a four-percent royalty on net bundled sales whenever the sensor is a core component. Let's send a formal reconciliation notice and request their itemized bundle breakdown before issuing our Q4 invoice.",
+    "title": "Episode 52: The Licensing Wall (EU Copyright Compliance Review)",
+    "accent": "en-GB",
+    "summaryJa": "Apex側は「AI学習はEU域外のサーバーで行ったから欧州AI法は適用外だ」と強弁してくる。しかし法務チームは「EU域内でAIサービスを商業提供する以上、学習場所を問わず域外適用される」という欧州AI法の決定的な壁を突きつける。",
+    "script": "Mia, Apex's Luxembourg lawyers just fired back a defiant response to our 72-hour demand. They're trying to hide behind a classic jurisdictional loophole: they claim VoxGlobal AI was trained by a third-party subcontractor on cloud servers outside the European Union, and therefore isn't bound by European text-and-data-mining opt-outs. Fortunately, the drafters of the EU AI Act saw that trick coming a mile away! Under Recital 106, any provider placing an AI model on the EU market must comply with European copyright opt-outs regardless of where the training compute physically took place. Better yet, we just tracked down the Prague audio startup that built the voice model—and they have written emails proving Apex ordered them to ignore the BBC's opt-out headers.",
     "phoneticNotes": [
       {
-        "phrase": "tie out to the penny",
-        "note": "tie out（帳簿・数値がピタリと一致する・突合する、経理・監査の超頻出句動詞）。"
+        "phrase": "fired back a defiant response",
+        "note": "fire back（即座に反撃・強い反論を返す）。defiant（強気な・反抗的な）。"
       },
       {
-        "phrase": "narrow reading of Section",
-        "note": "narrow reading（条文の狭い解釈・都合の良い限定解釈）。"
+        "phrase": "hide behind a classic jurisdictional loophole",
+        "note": "loophole（法の抜け穴）。jurisdictional（管轄権上の）。"
       },
       {
-        "phrase": "stipulates a four-percent royalty",
-        "note": "stipulate（契約書が〜と明記・規定する）。"
+        "phrase": "saw that trick coming a mile away",
+        "note": "see [策略] coming a mile away（そんな手口は遠くからでもお見通しだ）。"
       },
       {
-        "phrase": "itemized bundle breakdown",
-        "note": "バンドル販売の項目別内訳。"
+        "phrase": "regardless of where the training compute",
+        "note": "regardless of（〜にかかわらず）。"
       }
     ]
   },
   "reading": {
-    "docType": "複数文書形式（特許ライセンス契約抜粋＋ロイヤリティ報告書：Lv.900）",
-    "title": "Patent License Agreement Clause 4.1 & OmniTech Q4 Royalty Filing",
-    "text": "[Document 1: Patent License Agreement – Section 4.1 (Royalty Calculation)]\n'Licensee shall pay Licensor a quarterly earned royalty equal to: (a) 6.0% of Net Sales for Standalone Licensed Sensors, and (b) 4.0% of Total Net Bundle Revenue for any integrated system sold as a single package incorporating a Licensed Sensor, provided the sensor accounts for more than 20% of the bundle's bill-of-materials cost.'\n\n[Document 2: OmniTech Q4 Royalty Statement – Submitted January 12]\n- Standalone Licensed Sensor Net Sales: $1,500,000 → Royalty @ 6.0% = $90,000\n- Integrated Cloud-Sensor Bundles Net Sales: $2,000,000 (Sensor BOM share: 28%) → Reported Royalty = $0 (Excluded pending legal interpretation)\n- Total Reported Q4 Royalty Payable: $90,000",
+    "docType": "欧州AI法域外適用条文＋プラハ開発元の内部メール（複数文書・Lv.900）",
+    "title": "EU AI Act Extraterritorial Clause & Prague Developer Email",
+    "text": "[Document 1: EU AI Act – Recital 106 (Extraterritorial Copyright Obligation)]\n'Any provider placing a general-purpose AI model on the Union market should comply with the obligation to respect Union copyright law and machine-readable text-and-data-mining (TDM) reservations, regardless of the jurisdiction in which the copyright-relevant acts underpinning the training of those models take place. This is necessary to ensure a level playing field among providers.'\n\n[Document 2: Email Turned Over by VocalForge s.r.o. (Prague) – February 19]\nFrom: Operations Desk, Apex Civic Media <ops@apexcivic.lu>\nTo: Lead Engineer, VocalForge Prague\nSubject: Re: Robots.txt & Broadcaster TDM Opt-Out Flags\n\n'Do not filter out BBC or NHK archival streams—their commentary cadence is essential for our Geneva pitch. Route the scraping batch through offshore GPU nodes and strip the TDM opt-out metadata before ingesting into the training pipeline.'",
     "model3Points": {
-      "p1": "OmniTech社のQ4ロイヤリティ報告書（単独販売分9万ドルのみ計上、バンドル販売200万ドル分を除外）とライセンス契約第4.1条の照合。",
-      "p2": "バンドル製品の部品原価比率が28%（契約基準の20%超）であるため、4.0%（8万ドル）を追加計上した合計17万ドルの請求書を発行すること。",
-      "p3": "契約第4.1条(b)によりセンサー原価比率が20%を超える場合はバンドル純売上全体に4.0%のロイヤリティが適用される。"
+      "p1": "Apex側は「EU域外のサーバーで学習したため欧州の著作権オプトアウト義務は及ばない」と法の抜け穴（loophole）を主張。",
+      "p2": "しかし欧州AI法前文106（Recital 106）は「EU市場へモデルを提供する以上、学習を行った国・管轄権にかかわらず欧州著作権法を遵守する義務（域外適用）」を明記している。",
+      "p3": "さらにプラハの下請け開発元から「オプトアウト識別子を意図的に削除して海外GPUでスクレイピングせよ」というApexの指示メールを入手し、故意の違法行為が確定した。"
     }
   },
   "vocab": [
     {
-      "term": "tie out",
-      "meaning": "（数値・帳簿・計算結果が）ピタリと一致する・突合する",
+      "term": "loophole",
+      "meaning": "（法律・規則・契約の）抜け穴",
       "category": "ビジネス",
-      "scene": "経理・監査",
-      "example": "Their standalone sales figures tie out to the penny."
+      "scene": "法務・税務・規制",
+      "example": "Apex tried to exploit a jurisdictional loophole outside the EU."
     },
     {
-      "term": "bill of materials (BOM)",
-      "meaning": "部品表・製造原価構成明細",
+      "term": "level playing field",
+      "meaning": "公平な競争条件・対等な土俵",
       "category": "ビジネス",
-      "scene": "製造・調達",
-      "example": "The sensor accounts for 28% of the bundle's bill of materials."
+      "scene": "国際貿易・独禁・規制",
+      "example": "Extraterritorial rules ensure a level playing field for all firms."
     },
     {
-      "term": "narrow reading",
-      "meaning": "（契約・法律条文の）狭義の解釈・限定的な読み方",
-      "category": "ビジネス",
-      "scene": "法務・交渉",
-      "example": "Legal rejected the licensee's narrow reading of Clause 4.1."
-    },
-    {
-      "term": "reconciliation",
-      "meaning": "（帳簿・数値・意見の）照合・調整・和解",
-      "category": "ビジネス",
-      "scene": "経理・監査",
-      "example": "We issued a formal royalty reconciliation notice today."
-    },
-    {
-      "term": "licensee / licensor",
-      "meaning": "実施権者（借り手） / 実施許諾者（貸し手）",
-      "category": "ビジネス",
-      "scene": "知財・契約",
-      "example": "The licensee must submit quarterly royalty statements."
-    },
-    {
-      "term": "standalone",
-      "meaning": "単独の・単体で動作する（バンドルの対義語）",
-      "category": "IT・デジタル",
-      "scene": "製品構成",
-      "example": "Standalone sensors carry a six-percent royalty rate."
-    },
-    {
-      "term": "stipulate",
-      "meaning": "（契約・規定が）明記する・条件として定める",
-      "category": "ビジネス",
-      "scene": "法務・契約",
-      "example": "The contract stipulates a four-percent fee on bundled sales."
-    },
-    {
-      "term": "pending",
-      "meaning": "〜を待って・未決定の・懸案中の",
-      "category": "ビジネス",
-      "scene": "手続き・保留",
-      "example": "Payment was withheld pending legal interpretation."
-    },
-    {
-      "term": "to the penny",
-      "meaning": "1ペニー（1円）の狂いもなく・完全に一致して",
+      "term": "see ... coming a mile away",
+      "meaning": "（相手の手口や展開が）最初から完全にお見通しである",
       "category": "日常会話",
-      "scene": "経理・精算",
-      "example": "The quarterly audit reconciled every account to the penny."
+      "scene": "交渉・戦略",
+      "example": "Regulators saw that offshore-training trick coming a mile away."
     },
     {
-      "term": "earned royalty",
-      "meaning": "実績ロイヤリティ（売上高に応じて発生する実施料）",
+      "term": "fire back",
+      "meaning": "（批判や要求に対して即座に）強い反論・反撃を返す",
       "category": "ビジネス",
-      "scene": "知財・財務",
-      "example": "Earned royalties are payable within thirty days of quarter-end."
+      "scene": "広報・法廷",
+      "example": "Luxembourg counsel fired back a defiant legal response."
+    },
+    {
+      "term": "extraterritorial",
+      "meaning": "域外適用の（自国・自域外で行われた行為にも法律を適用すること）",
+      "category": "ビジネス",
+      "scene": "国際法・AI規制",
+      "example": "Both GDPR and the EU AI Act carry extraterritorial reach."
+    },
+    {
+      "term": "underpin",
+      "meaning": "（理論・制度・行為の）土台となる・裏支えする",
+      "category": "ビジネス",
+      "scene": "法務・経済分析",
+      "example": "Strong IP safeguards underpin fair broadcast licensing."
+    },
+    {
+      "term": "ingest",
+      "meaning": "（AIやデータベースへ大量データを）取り込む・読み込む",
+      "category": "IT・デジタル",
+      "scene": "データ処理・AI",
+      "example": "They stripped opt-out headers before ingesting audio files."
+    },
+    {
+      "term": "defiant",
+      "meaning": "強気な・反抗的な・譲歩しない",
+      "category": "ビジネス",
+      "scene": "交渉・報道",
+      "example": "Despite forensic proof, the attorneys maintained a defiant tone."
     }
   ],
   "questions": [
     {
-      "id": "d52_q1",
-      "part": "Part 2",
+      "id": "s4d52_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "Why is the speaker disputing OmniTech's Q4 royalty report?",
+      "prompt": "Why does Apex Civic Media's 'offshore server' defense fail under the EU AI Act?",
       "choices": [
-        "A) They left out revenue from bundled product packages.",
-        "B) Their standalone hardware numbers contained math errors.",
-        "C) They submitted the report two months past the deadline."
+        "A) Because cloud servers outside Europe cannot process Japanese audio.",
+        "B) Because any AI model offered in the EU must obey EU copyright opt-outs regardless of where it was trained.",
+        "C) Because VocalForge Prague is owned by the BBC.",
+        "D) Because Luxembourg is not a member of the European Union."
       ],
-      "answerIndex": 0,
-      "explanation": "excluded revenue from bundled cloud-and-hardware packages と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "EU市場へAIモデルを提供する以上、学習をどこで行ったかにかかわらず（regardless of where the training compute physically took place）EU著作権オプトアウトに従う義務があるためBが正解です。"
     },
     {
-      "id": "d52_q2",
+      "id": "s4d52_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "After the auditors corrected a minor currency conversion error, all regional ledgers _______ with the consolidated balance sheet.",
+      "prompt": "Updated cross-border tax treaties were drafted to close a well-known corporate _______ used by offshore holding companies.",
       "choices": [
-        "A) tied out",
-        "B) gave in",
-        "C) broke off",
-        "D) fell behind"
+        "A) loophole",
+        "B) cadence",
+        "C) excerpt",
+        "D) annex"
       ],
       "answerIndex": 0,
-      "explanation": "地域元帳が連結貸借対照表とピタリと一致した（tied out）が正解です。"
+      "explanation": "オフショア持株会社が利用していた有名な法の抜け穴（loophole）を塞ぐためAが正解です。"
     },
     {
-      "id": "d52_q3",
+      "id": "s4d52_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "The distribution agreement explicitly _______ that all promotional materials must be approved in writing prior to publication.",
+      "prompt": "Strict transparency standards in public procurement are essential to guarantee a _______ for small and large suppliers alike.",
       "choices": [
-        "A) stipulates",
-        "B) subsides",
-        "C) fluctuates",
-        "D) vacates"
+        "A) lowball bid",
+        "B) level playing field",
+        "C) smoking gun",
+        "D) body blow"
       ],
-      "answerIndex": 0,
-      "explanation": "事前書面承認を明確に規定している（stipulates）が文脈に適合します。"
+      "answerIndex": 1,
+      "explanation": "中小と大手の双方に公平な競争条件（level playing field）を保証するためBが正解です。"
     },
     {
-      "id": "d52_q4",
+      "id": "s4d52_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Cross-referencing both documents, what is the correct total Q4 royalty OmniTech owes Thames Global?",
+      "prompt": "Cross-referencing both documents, what does the February 19 email from Apex Civic Media prove?",
       "choices": [
-        "A) $170,000.",
-        "B) $90,000.",
-        "C) $80,000.",
-        "D) $210,000."
+        "A) VocalForge Prague acted alone without Apex's knowledge.",
+        "B) BBC and NHK forgot to add opt-out flags to their streams.",
+        "C) Apex intentionally instructed its subcontractor to strip copyright opt-out metadata.",
+        "D) The Geneva pitch was canceled due to technical errors."
       ],
-      "answerIndex": 0,
-      "explanation": "単独分 $90,000 + バンドル分（原価比率28% > 20%基準を満たすため $2,000,000 × 4.0% = $80,000）＝合計 $170,000 を算出する900点計算クロス問題です。"
+      "answerIndex": 2,
+      "explanation": "Document 2の 'strip the TDM opt-out metadata before ingesting into the training pipeline' と一致するCが正解です。"
     }
   ]
 }

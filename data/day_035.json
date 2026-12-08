@@ -1,170 +1,157 @@
 {
   "day": 35,
-  "level": 800,
-  "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
-  "partFocus": "Part 3・7（顧客向け機能リリースノート・使い方案内）",
-  "title": "Software Release Notes & Automated Invoice Reminders",
+  "level": 850,
+  "stageLabel": "Season 3 · 第7章 医療テック：新薬データと国際提携（Lv.850）",
+  "partFocus": "Ep.35 · Part 3・5・7（第7章完結：ミュンヘン特許異議申立と黒幕の再浮上）",
+  "title": "The Patent Ambush",
   "listening": {
-    "title": "Product Demo: Automated Payment Reminder Feature",
+    "title": "Episode 35: The Patent Ambush (Basel Conference Call)",
     "accent": "en-GB",
-    "summaryJa": "製品スペシャリストが、会計ソフトの新機能「自動請求リマインダー」の仕組みと、顧客ごとに送信タイミングをカスタマイズできる設定方法を説明する音声。",
-    "script": "Welcome to this month's product feature spotlight. Today we're highlighting our new Automated Invoice Reminder tool, which helps finance teams cut down on late client payments. Once you switch on the feature in your billing settings, the system automatically sends polite email reminders three days before an invoice is due, on the due date itself, and seven days afterward if payment hasn't cleared. You can also tailor the email wording for VIP accounts or pause reminders while an invoice is under review.",
+    "summaryJa": "ミュンヘンの欧州特許庁（EPO）へ提出された異議申立の正体は、4年前に無名の学術サイトへ投稿されたとされる「先行技術論文（prior art）」だった。もし特許が無効化されれば8億ユーロの価値が吹き飛ぶ。MiaとPriyaはミュンヘンへ飛ぶ。",
+    "script": "Mia, Priya—our patent counsel in Munich just sent over the opposition dossier filed at the European Patent Office this morning. An obscure research foundation registered in Liechtenstein claims that CB-902's core molecular structure isn't novel at all. They attached a PDF of a biochemistry preprint allegedly published online in 2022—two years before CamBio filed its patent. If the EPO upholds that preprint as valid prior art, your exclusivity evaporates overnight, and generic drugmakers could copy CB-902 the day it launches. Even worse, Helvetia's investors won't pay eight hundred million euros for an unprotected molecule. Wait—look at the name of the Liechtenstein foundation's legal representative: it's the exact Zurich law firm that incorporated Alpine BioMetrics!",
     "phoneticNotes": [
       {
-        "phrase": "cut down on late",
-        "note": "cut down on（〜を減らす・削減する）。"
+        "phrase": "An obscure research foundation",
+        "note": "obscure（無名の・ほとんど知られていない）。"
       },
       {
-        "phrase": "switch on the feature",
-        "note": "switch on（機能や電源をオンにする・有効化する）。switch-on が連結します。"
+        "phrase": "isn't novel at all",
+        "note": "novel（特許法上の「新規性がある」）。"
       },
       {
-        "phrase": "payment hasn't cleared",
-        "note": "clear（銀行決済・入金が完了する）。"
+        "phrase": "upholds that preprint as valid prior art",
+        "note": "uphold（裁判所や当局が主張・決定を支持する・認める）。prior art（先行技術）。"
       },
       {
-        "phrase": "tailor the email wording",
-        "note": "tailor（相手や目的に合わせて調整・カスタマイズする）。"
+        "phrase": "your exclusivity evaporates overnight",
+        "note": "evaporate（利益・独占権・信頼が一瞬で霧散する・消滅する）。"
       }
     ]
   },
   "reading": {
-    "docType": "SaaS製品アップデート通知（Lv.800 標準長）",
-    "title": "What's New in Thames Billing v4.2: Automated Payment Reminders",
-    "text": "To: All Thames Billing Administrators\nSubject: New Feature Release: Automated Invoice Reminders (v4.2)\n\nWe are excited to introduce Automated Payment Reminders in version 4.2, designed to help your accounts receivable team get paid faster with less manual follow-up.\n\nKey Capabilities:\n- Customizable Schedule: Configure automatic email nudges before, on, and after invoice due dates.\n- VIP Account Exceptions: Tailor message templates by client tier or suppress reminders for accounts paying via direct debit.\n- Instant Pause: If a client raises a billing question, click 'Pause Reminders' on the invoice record until the query is resolved.\n\nHow to Enable:\nNavigate to Settings > Billing Automation > Reminder Rules and toggle the feature ON. No additional subscription fee applies.",
+    "docType": "欧州特許庁異議申立要旨＋ケンブリッジ知財チームメモ（複数文書・第7章完結）",
+    "title": "EPO Opposition Notice #EP-7741 & Forensic Verification Plan",
+    "text": "[Document 1: European Patent Office (Munich) – Formal Notice of Opposition]\nOpposed Patent: EP-4109288 ('AI-Optimized Amyloid-Clearing Compound CB-902', Assignee: CamBio AI)\nOpponent: Vaduz Open Science Foundation (Liechtenstein)\nGrounds Cited: Lack of Novelty under Article 54 EPC. Opponent submits 'Preprint #VOS-2022-88' archived on an independent web repository dated June 14, 2022, disclosing the exact molecular scaffold of CB-902.\n\n[Document 2: Urgent Strategy Note – Mia Vance to Ken Takahashi]\nKen—Evelyn Thorne has pivoted to Plan B. First she tried to sabotage the Vienna vials; now her Zurich proxies are trying to strip CamBio's patent protection using a suspiciously convenient 2022 preprint so Helvetia Pharma walks away and CamBio's share price collapses. Meet me in Munich tomorrow—we need to prove that 2022 PDF was backdated.",
     "model3Points": {
-      "p1": "Thames Billing v4.2の新機能「自動支払いリマインダー」（追加料金なし）のリリース案内。",
-      "p2": "Settings > Billing Automation > Reminder Rules から機能をオンにし、顧客ランク別の文面調整や一時停止を設定すること。",
-      "p3": "口座振替（direct debit）利用顧客への通知抑制や、請求内容の問い合わせ対応中のワンクリック一時停止にも対応している。"
+      "p1": "リヒテンシュタインの無名財団が2022年6月付の先行論文（prior art）を根拠に、欧州特許庁（EPO）へCB-902特許の新規性欠如による異議申立を提出。",
+      "p2": "特許が取り消されれば独占権が霧散してジェネリック薬が参入でき、Helvetia Pharmaの8億ユーロ提携が破談になる危機。",
+      "p3": "代理人が偽審査会社と同じチューリッヒ法律事務所であることからEvelyn Thorneの第二波工作と確定し、Miaたちは論文の「日付偽装（backdated）」を暴くため第8章（ミュンヘン・アムステルダム）へ進む。"
     }
   },
   "vocab": [
     {
-      "term": "switch on",
-      "meaning": "（機能・電源を）有効にする・オンにする",
-      "category": "IT・デジタル",
-      "scene": "システム設定",
-      "example": "Switch on automated reminders in your billing settings."
-    },
-    {
-      "term": "tailor",
-      "meaning": "（特定の相手・用途に）合わせる・カスタマイズする",
+      "term": "prior art",
+      "meaning": "先行技術（特許出願前に公知となっていた技術・論文）",
       "category": "ビジネス",
-      "scene": "サービス・提案",
-      "example": "You can tailor email templates for VIP client accounts."
+      "scene": "知財・特許紛争",
+      "example": "The opponent submitted a 2022 preprint as invalidating prior art."
     },
     {
-      "term": "clear",
-      "meaning": "（小切手・振込などの決済が）完了する・精算される",
+      "term": "uphold",
+      "meaning": "（裁判所・当局が異議・判決・権利を）支持する・維持する",
       "category": "ビジネス",
-      "scene": "銀行・経理",
-      "example": "A follow-up is sent if payment has not cleared within seven days."
+      "scene": "法務・特許審査",
+      "example": "If the EPO upholds the challenge, exclusivity disappears."
     },
     {
-      "term": "accounts receivable",
-      "meaning": "売掛金（管理部門）（対義語：accounts payable＝買掛金）",
+      "term": "evaporate",
+      "meaning": "（価値・信頼・独占権が）一瞬で消滅する・霧散する",
       "category": "ビジネス",
-      "scene": "経理・財務",
-      "example": "The tool saves hours for our accounts receivable team."
+      "scene": "市場・リスク",
+      "example": "Without patent protection, commercial value evaporates overnight."
     },
     {
-      "term": "direct debit",
-      "meaning": "口座自動振替（英国ビジネス・生活の超頻出語）",
+      "term": "novel / novelty",
+      "meaning": "新規性のある / 新規性（特許取得の必須要件）",
       "category": "ビジネス",
-      "scene": "決済・銀行",
-      "example": "Suppress reminders for clients paying via direct debit."
+      "scene": "特許法・R&D",
+      "example": "Opponents challenged the patent citing lack of novelty."
     },
     {
-      "term": "suppress",
-      "meaning": "（通知・表示・問題などを）抑制する・非表示にする",
-      "category": "IT・デジタル",
-      "scene": "システム制御",
-      "example": "Admins can suppress duplicate alerts during maintenance."
-    },
-    {
-      "term": "nudge",
-      "meaning": "（行動を促す）軽い催促・リマインド",
+      "term": "obscure",
+      "meaning": "無名の・世間に知られていない・分かりにくい",
       "category": "ビジネス",
-      "scene": "顧客連絡・UI",
-      "example": "Configure polite email nudges before invoice due dates."
+      "scene": "調査・報道",
+      "example": "An obscure Liechtenstein foundation filed the opposition."
     },
     {
-      "term": "toggle",
-      "meaning": "（オン・オフを）切り替える",
-      "category": "IT・デジタル",
-      "scene": "操作説明",
-      "example": "Toggle the automation switch to ON to activate rules."
-    },
-    {
-      "term": "spotlight",
-      "meaning": "注目・特集・スポットライトを当てる",
+      "term": "backdate",
+      "meaning": "（文書や契約の日付を）実際より過去の日付にさかのぼって偽装する",
       "category": "ビジネス",
-      "scene": "製品紹介",
-      "example": "Welcome to this month's product feature spotlight."
+      "scene": "監査・不正調査",
+      "example": "Mia suspects the 2022 research PDF was digitally backdated."
     },
     {
-      "term": "wording",
-      "meaning": "言葉遣い・文面・表現",
+      "term": "generic",
+      "meaning": "後発医薬品（ジェネリック）・一般名称の",
       "category": "ビジネス",
-      "scene": "文書・メール",
-      "example": "Legal approved the revised wording of the notice."
+      "scene": "製薬・医療経済",
+      "example": "Generic manufacturers can enter once patent exclusivity ends."
+    },
+    {
+      "term": "pivot",
+      "meaning": "（戦略・方針を）素早く方向転換する・切り替える",
+      "category": "ビジネス",
+      "scene": "経営・競争戦略",
+      "example": "When the vial sabotage failed, Evelyn pivoted to patent litigation."
     }
   ],
   "questions": [
     {
-      "id": "d35_q1",
+      "id": "s3d35_q1",
       "part": "Part 3",
       "isAudio": true,
-      "prompt": "What benefit of the new feature does the speaker mention?",
+      "prompt": "Why does the speaker immediately suspect that the Liechtenstein patent challenge is linked to the earlier Cambridge intrusion?",
       "choices": [
-        "A) It helps reduce overdue customer payments.",
-        "B) It automatically calculates currency exchange rates.",
-        "C) It waives late fees for VIP accounts."
+        "A) Both cases involve the same Zurich law firm.",
+        "B) Dr. Priya Nair published the 2022 preprint herself.",
+        "C) The European Patent Office rejected Helvetia's license.",
+        "D) Generic drugmakers already launched CB-902 in Basel."
       ],
       "answerIndex": 0,
-      "explanation": "helps finance teams cut down on late client payments と一致する A が正解です。"
+      "explanation": "リヒテンシュタイン財団の代理人が、偽審査会社Alpine BioMetricsを設立したのと全く同じチューリッヒの法律事務所であるためAが正解です。"
     },
     {
-      "id": "d35_q2",
+      "id": "s3d35_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Our consulting firm _______ every training workshop to match the specific industry needs of each client.",
+      "prompt": "Auditors discovered that the sales director had _______ three December purchase orders to inflate third-quarter revenue.",
       "choices": [
-        "A) tailors",
-        "B) incurs",
-        "C) lapses",
-        "D) subsides"
+        "A) upheld",
+        "B) backdated",
+        "C) thawed",
+        "D) unveiled"
       ],
-      "answerIndex": 0,
-      "explanation": "各顧客の業界ニーズに合わせて研修をカスタマイズする（tailors）が正解です。"
+      "answerIndex": 1,
+      "explanation": "第3四半期売上を水増しするため12月の発注書の日付を過去へさかのぼって偽装した（backdated）ためBが正解です。"
     },
     {
-      "id": "d35_q3",
+      "id": "s3d35_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "International bank transfers typically take two to three business days to _______ before funds become available.",
+      "prompt": "Following a three-day appeal hearing, the supreme commercial court voted to _______ the arbitration tribunal's original ruling.",
       "choices": [
-        "A) clear",
-        "B) waive",
-        "C) purge",
-        "D) cite"
+        "A) abort",
+        "B) skew",
+        "C) uphold",
+        "D) evaporate"
       ],
-      "answerIndex": 0,
-      "explanation": "銀行振込の決済が完了する（clear）という金融・経理の重要用法です。"
+      "answerIndex": 2,
+      "explanation": "仲裁廷の原判決を支持・維持する（uphold）判決を下したためCが正解です。"
     },
     {
-      "id": "d35_q4",
+      "id": "s3d35_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "What should a user do if a customer contacts them with a question about an invoice?",
+      "prompt": "Cross-referencing both documents, what is Evelyn Thorne's strategic objective in filing Opposition #EP-7741?",
       "choices": [
-        "A) Temporarily stop automated reminders for that invoice.",
-        "B) Delete the customer's profile from Thames Billing.",
-        "C) Switch the customer's account to direct debit.",
-        "D) Upgrade to a higher subscription tier."
+        "A) To accelerate EMA approval of CB-902 across Europe.",
+        "B) To obtain a job at Helvetia Pharma in Basel.",
+        "C) To force CamBio AI to share profits with Danube Clinical Center.",
+        "D) To strip CamBio's patent exclusivity so Helvetia walks away and CamBio's stock drops."
       ],
-      "answerIndex": 0,
-      "explanation": "click 'Pause Reminders' on the invoice record until the query is resolved の言い換え A が正解です。"
+      "answerIndex": 3,
+      "explanation": "Document 2の 'strip CamBio's patent protection ... so Helvetia Pharma walks away and CamBio's share price collapses' と一致するDが正解です。"
     }
   ]
 }

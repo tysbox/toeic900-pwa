@@ -1,0 +1,157 @@
+{
+  "day": 75,
+  "level": 900,
+  "stageLabel": "Season 5 · 第15章 金融主権：中央銀行デジタル通貨と為替介入（Lv.900+）",
+  "partFocus": "Ep.75 · Part 3・4・5・7（Season 5 完結：900点維持の実力定着と最終Season 6への序章）",
+  "title": "Northern Horizon",
+  "listening": {
+    "title": "Episode 75: Northern Horizon (Season 5 Finale – Basel & The Hague)",
+    "accent": "en-GB",
+    "summaryJa": "Season 5 の完結編。北海送電網の防衛、ウィーン文化財の無傷奪還、そしてProject Auroraの124億ユーロ完全決済を達成したMiaたち。バーゼルの夕暮れ時、ハーグ国際常設仲裁裁判所から「北極海航路・量子暗号半導体輸出規制・グローバルM&A公聴会」への召喚状が届き、シリーズ完結編 Season 6 へ幕が上がる。",
+    "script": "Well, Mia—fifteen more days, three more borders, and not a single megawatt or euro lost on our watch! The North Sea grid is locked down, Elena's nine astrolabes are safely back in Lisbon, Athens, and Alexandria, and Project Aurora just set the global gold standard for sovereign digital settlement. Even Claire's Lloyd's syndicates are rewriting energy-cyber policies around our Basel charter. Yet looking at that $1.8 billion Hague arbitration filing from Boreal Sovereign, we aren't just dealing with rogue financiers anymore—we're stepping into a full-scale geopolitical chessboard covering Arctic shipping lanes, post-quantum chip export controls, and a contested global semiconductor merger. Our flight to The Hague boards at eight tomorrow morning. Ready for the final season?",
+    "phoneticNotes": [
+      {
+        "phrase": "not a single megawatt or euro lost on our watch",
+        "note": "on one's watch（自分の在任中・監視下で＝自分が責任を持つ間は絶対に失敗させない）。"
+      },
+      {
+        "phrase": "rewriting energy-cyber policies around",
+        "note": "rewrite ~ around（〜を軸にして規定や方針を書き直す）。"
+      },
+      {
+        "phrase": "a full-scale geopolitical chessboard",
+        "note": "geopolitical chessboard（地政学的なチェス盤＝国際戦略の駆け引きの舞台）。"
+      },
+      {
+        "phrase": "Ready for the final season?",
+        "note": "シリーズ最終弾 Season 6『The Last Arbitration（Day 76〜90）』への完璧な橋渡し。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "EIRC四半期成果総括＋ハーグ国際仲裁廷からの招聘状（複数文書・Season 5完結）",
+    "title": "EIRC Quarter-One Impact Summary & Permanent Court of Arbitration Notice",
+    "text": "[Document 1: European Infrastructure Resilience Council – Q1 Review (May 20)]\nUnder Independent Chair Mia Vance, the EIRC successfully neutralized three linked cross-border threats: (1) prevented peak-load frequency sabotage on the 1.4 GW North Sea Interconnector, (2) assisted four European ministries in recovering €40M+ in stolen 18th-century heritage instruments from Geneva Freeport, and (3) safeguarded €12.4B in inaugural wholesale CBDC settlements while freezing €85M in illicit arbitrage collateral.\n\n[Document 2: Permanent Court of Arbitration (Peace Palace, The Hague) – Expert Summons]\nCase #PCA-2027-88: Boreal Sovereign Resources Group v. Nordic Maritime Transit Coalition\nSubject: $1.8B Exclusive Arctic Passage Toll Claim, Dual-Use Post-Quantum Chip Export Controls, and Pending $14B Cross-Border Semiconductor Merger Review.\nChairwoman Vance and Engineer Takahashi are formally summoned as Independent Technical & Market Integrity Advisors beginning May 22 at the Peace Palace.",
+    "model3Points": {
+      "p1": "Season 5（Day 61〜75）の総括として、北海送電網1.4GW防衛、ジュネーブ倉庫からの文化財9点奪還、Project Auroraの124億ユーロ完全決済と8,500万ユーロ凍結の成果を確認。",
+      "p2": "直後にハーグ平和宮（常設仲裁裁判所）から、MiaとKenを独立技術・市場公正顧問として招聘する召喚状（#PCA-2027-88）が届く。",
+      "p3": "北極海航路の18億ドル通行料紛争、耐量子暗号半導体の輸出規制、140億ドルの半導体M&A審査が絡み合うシリーズ完結編『Season 6: The Last Arbitration（Day 76〜90・Lv.900+）』へ直結する。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "on one's watch",
+      "meaning": "自分の監視下・在任中に（not on my watch＝自分の目の黒いうちは絶対に許さない）",
+      "category": "日常会話",
+      "scene": "リーダーシップ・責任感",
+      "example": "Not a single megawatt or euro was lost on Mia's watch."
+    },
+    {
+      "term": "chessboard",
+      "meaning": "チェス盤・（国際政治やビジネスの）戦略的駆け引きの舞台",
+      "category": "ビジネス",
+      "scene": "地政学・経営戦略",
+      "example": "Arctic trade routes have become a global geopolitical chessboard."
+    },
+    {
+      "term": "summons",
+      "meaning": "（裁判所・仲裁廷からの）召喚状・出頭要請書",
+      "category": "ビジネス",
+      "scene": "国際法務・仲裁",
+      "example": "The Peace Palace issued a formal expert summons for May 22."
+    },
+    {
+      "term": "full-scale",
+      "meaning": "本格的な・全面的な",
+      "category": "ビジネス",
+      "scene": "戦略・事業展開",
+      "example": "The dispute escalated into a full-scale international arbitration."
+    },
+    {
+      "term": "geopolitical",
+      "meaning": "地政学的な",
+      "category": "ビジネス",
+      "scene": "国際情勢・経済",
+      "example": "Export controls reflect rising geopolitical competition in chips."
+    },
+    {
+      "term": "contested",
+      "meaning": "係争中の・争われている（contested merger＝対立のあるM&A）",
+      "category": "ビジネス",
+      "scene": "法務・M&A",
+      "example": "Regulators are scrutinizing a contested $14B semiconductor merger."
+    },
+    {
+      "term": "rewrite",
+      "meaning": "（規定・保険約款・常識を）書き換える・刷新する",
+      "category": "ビジネス",
+      "scene": "改革・保険",
+      "example": "Lloyd's syndicates are rewriting cyber policies around the charter."
+    },
+    {
+      "term": "arbitration",
+      "meaning": "仲裁（国際商事・国家間紛争を中立的な仲裁廷で解決する手続き）",
+      "category": "ビジネス",
+      "scene": "国際法務・貿易",
+      "example": "Boreal filed a $1.8B arbitration claim at The Hague."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s5d75_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What does Ken mean when he says, 'not a single megawatt or euro lost on our watch'?",
+      "choices": [
+        "A) Their team prevented every energy and financial loss while under their responsibility.",
+        "B) Their wristwatches stayed synchronized with Frankfurt's atomic clocks.",
+        "C) The European Central Bank reduced electricity prices across Britain.",
+        "D) Lloyd's syndicates refunded all marine insurance premiums."
+      ],
+      "answerIndex": 0,
+      "explanation": "on one's watch（自分たちの監視下・責任下）で1メガワットも1ユーロも失わずにすべて守り抜いた、という誇りを表しているためAが正解です。"
+    },
+    {
+      "id": "s5d75_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Following the factory safety audit, the newly appointed plant director vowed that no compliance shortcuts would occur _______.",
+      "choices": [
+        "A) behind closed doors",
+        "B) on her watch",
+        "C) just short of",
+        "D) right on cue"
+      ],
+      "answerIndex": 1,
+      "explanation": "自分の在任中・目の届く範囲では一切の手抜きを許さない（on her watch）と誓ったためBが正解です。"
+    },
+    {
+      "id": "s5d75_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Two European regulators opened a joint antitrust review of the _______ twelve-billion-euro telecom acquisition.",
+      "choices": [
+        "A) contested",
+        "B) unscathed",
+        "C) inaugural",
+        "D) dormant"
+      ],
+      "answerIndex": 0,
+      "explanation": "係争中・賛否が対立している買収案件（contested acquisition）の審査を開始したためAが正解です。"
+    },
+    {
+      "id": "s5d75_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, what three issues are combined inside Case #PCA-2027-88 at The Hague?",
+      "choices": [
+        "A) North Sea wind turbines, Vienna astrolabes, and Project Aurora.",
+        "B) Subsea telecom cables, coffee futures, and Alzheimer's clinical trials.",
+        "C) Arctic passage tolls, post-quantum chip export controls, and a $14B semiconductor merger.",
+        "D) Stadium construction, AI voice cloning, and sports betting arbitrage."
+      ],
+      "answerIndex": 2,
+      "explanation": "Document 2の 'Subject: $1.8B Exclusive Arctic Passage Toll Claim, Dual-Use Post-Quantum Chip Export Controls, and Pending $14B Cross-Border Semiconductor Merger Review' と一致するCが正解です。"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "day": 72,
+  "level": 900,
+  "stageLabel": "Season 5 · 第15章 金融主権：中央銀行デジタル通貨と為替介入（Lv.900+）",
+  "partFocus": "Ep.72 · Part 3・5・7（月曜午前9時の決戦：偽為替フラッシュと自動罠の発動）",
+  "title": "The Atomic Swap",
+  "listening": {
+    "title": "Episode 72: The Atomic Swap (09:00 CET Live Pilot Opening)",
+    "accent": "en-US",
+    "summaryJa": "月曜午前9時、Project Auroraがついに稼働開始。開始わずか3分後、予想通り公衆NTP網へ偽の400ミリ秒遅延パケットが降り注ぎ、同時にチューリッヒ口座#CH-T2-09が8,500万ユーロ分のポンド/スイスフラン高速連続スワップを仕掛けてくるが、原子時計ロックの壁に激突する。",
+    "script": "It's 09:03 CET—and right on cue, someone just flooded Frankfurt's public NTP gateways with spoofed 400-millisecond delay packets! Simultaneously, Zurich Tier-2 Account CH-T2-09 fired off forty-two rapid-fire GBP-to-CHF atomic-swap orders totaling eighty-five million euros, betting Frankfurt's ledger would lag behind London's spot price. Watch the monitor, Director Lindner: because all three central bank nodes are locked to optical atomic clocks, the drift never happened! Every single one of Boreal's forty-two spoofed-timestamp orders hit our cryptographic wall and bounced straight into our Silent Shadow audit log—with full origin IP signatures intact. They didn't just miss their arbitrage window; they handed us a signed confession in real time.",
+    "phoneticNotes": [
+      {
+        "phrase": "and right on cue",
+        "note": "right on cue（まるで合図を待っていたかのように・予想通りのタイミングで）。"
+      },
+      {
+        "phrase": "fired off forty-two rapid-fire",
+        "note": "fire off（矢継ぎ早に連続発信・注文する）。rapid-fire（連射式の・矢継ぎ早の）。"
+      },
+      {
+        "phrase": "hit our cryptographic wall and bounced",
+        "note": "壁に跳ね返される。"
+      },
+      {
+        "phrase": "handed us a signed confession in real time",
+        "note": "リアルタイムで署名入り自白書を差し出したも同然だ、という鮮やかな比喩。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "Project Aurora リアルタイム監視ログ＋緊急口座凍結記録（複数文書・Lv.900+）",
+    "title": "Project Aurora Live Audit Log #AUR-0903 & SNB Emergency Freeze",
+    "text": "[Document 1: Project Aurora Validator Log – May 18, 09:03:11 – 09:03:19 CET]\nExternal Attack Detected: Massive forged NTP packet flood targeting Frankfurt public time relays (400 ms artificial offset). Actual Validator Clock Drift: 0.002 ms (Protected by Optical Atomic Link).\nMalicious Order Burst: Account #CH-T2-09 submitted 42 consecutive GBP/CHF PvP swap instructions (€85,000,000 total notional) embedded with stale pre-open rate tags (-0.65% off live Bank of England spot).\nSystem Response: 100% of malformed orders automatically rejected; zero financial loss to central banks or counterparties.\n\n[Document 2: Swiss National Bank (Zurich) – Immediate Enforcement Action (09:08 CET)]\nFollowing automated forensic confirmation from Frankfurt, the Swiss National Bank has suspended Account #CH-T2-09 and frozen €85,000,000 in Tier-2 settlement collateral. Tracing the outbound order routing keys reveals the trade algorithm was triggered remotely from a maritime satellite terminal aboard a commercial ice-class vessel currently anchored off Murmansk.",
+    "model3Points": {
+      "p1": "月曜09:03、予想通り（right on cue）公衆NTPへ400ミリ秒の偽遅延攻撃と同時にBoreal口座から42件・総額8,500万ユーロの連続スワップ注文が飛んできた。",
+      "p2": "光原子時計リンクのおかげで実際の時刻ズレは0.002ミリ秒に抑え込まれ、不正注文は100%自動拒否（損失ゼロ）。5分後にスイス国立銀行が8,500万ユーロを即座に凍結した。",
+      "p3": "注文発信元の暗号鍵を追跡したところ、驚くべきことにムルマンスク沖に停泊中の「耐氷商業船（ice-class vessel）」の衛星端末から遠隔操作されていたことが判明。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "right on cue",
+      "meaning": "ちょうど予想通りのタイミングで・合図を待っていたかのように",
+      "category": "日常会話",
+      "scene": "予測的中・ビジネス会話",
+      "example": "At 09:03, right on cue, the forged NTP packets arrived."
+    },
+    {
+      "term": "fire off",
+      "meaning": "（注文・メール・質問を）矢継ぎ早に送りつける",
+      "category": "ビジネス",
+      "scene": "金融取引・メール",
+      "example": "The algorithm fired off forty-two swap orders in eight seconds."
+    },
+    {
+      "term": "notional",
+      "meaning": "想定元本の（notional value＝デリバティブやスワップの取引名目総額）",
+      "category": "ビジネス",
+      "scene": "金融派生商品・FX",
+      "example": "The rejected swap burst totaled €85M in notional value."
+    },
+    {
+      "term": "malformed",
+      "meaning": "（データや注文形式が）不正形式の・規定違反の",
+      "category": "IT・デジタル",
+      "scene": "システム処理・決済",
+      "example": "Validator nodes automatically rejected all malformed instructions."
+    },
+    {
+      "term": "rapid-fire",
+      "meaning": "矢継ぎ早の・連射式の",
+      "category": "日常会話",
+      "scene": "会議・高速取引",
+      "example": "The CFO handled rapid-fire questions from institutional analysts."
+    },
+    {
+      "term": "bounce",
+      "meaning": "（注文・メール・小切手が）跳ね返る・不渡りになる",
+      "category": "ビジネス",
+      "scene": "IT・銀行決済",
+      "example": "Every stale-rate order bounced straight into the audit queue."
+    },
+    {
+      "term": "ice-class",
+      "meaning": "耐氷仕様の（北極海など流氷海域を航行できる船舶規格）",
+      "category": "ビジネス",
+      "scene": "海運・北極海航路",
+      "example": "The orders originated from an ice-class vessel off Murmansk."
+    },
+    {
+      "term": "intact",
+      "meaning": "無傷の・完全な状態の（with signatures intact）",
+      "category": "ビジネス",
+      "scene": "監査・物流",
+      "example": "Shadow logs captured the full packet headers intact."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s5d72_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "Why did all forty-two atomic-swap orders from Account #CH-T2-09 fail to generate profits?",
+      "choices": [
+        "A) The Bank of England closed its London FX market at 09:00 CET.",
+        "B) Optical atomic clocks prevented the 400-millisecond lag from affecting the central bank nodes.",
+        "C) Boreal Sovereign forgot to deposit €85M in Zurich.",
+        "D) Public NTP gateways were offline across Germany."
+      ],
+      "answerIndex": 1,
+      "explanation": "3中銀ノードが光原子時計にロックされていたため400ミリ秒のズレが一切起きず（the drift never happened）、全注文が拒否されたためBが正解です。"
+    },
+    {
+      "id": "s5d72_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Just as the operations manager warned about autumn storms delaying ferry crossings, _______, the port authority issued a gale warning.",
+      "choices": [
+        "A) right on cue",
+        "B) behind closed doors",
+        "C) just short of",
+        "D) dead in its tracks"
+      ],
+      "answerIndex": 0,
+      "explanation": "まさに予想通りのタイミングで（right on cue）強風警報が発令されたためAが正解です。"
+    },
+    {
+      "id": "s5d72_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The automated clearing gateway instantly rejects any payment instruction containing _______ currency codes or missing timestamps.",
+      "choices": [
+        "A) unscathed",
+        "B) malformed",
+        "C) trilateral",
+        "D) flagship"
+      ],
+      "answerIndex": 1,
+      "explanation": "不正形式の通貨コード（malformed currency codes）を含む決済指示を即時拒否するためBが正解です。"
+    },
+    {
+      "id": "s5d72_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, where did the automated FX attack orders physically originate?",
+      "choices": [
+        "A) Inside Hofburg Palace in Vienna.",
+        "B) From an optical atomic clock station in Frankfurt.",
+        "C) From a satellite terminal aboard an ice-class ship near Murmansk.",
+        "D) From the Bank of England's London trading floor."
+      ],
+      "answerIndex": 2,
+      "explanation": "Document 2末尾の 'triggered remotely from a maritime satellite terminal aboard a commercial ice-class vessel currently anchored off Murmansk' と一致するCが正解です。"
+    }
+  ]
+}

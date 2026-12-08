@@ -1,170 +1,157 @@
 {
   "day": 47,
-  "level": 850,
-  "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
-  "partFocus": "Part 2・5・7（国際カンファレンス出展・展示ブース運営）",
-  "title": "European Tech Expo Booth Logistics & Lead Capture",
+  "level": 900,
+  "stageLabel": "Season 4 · 第10章 スポーツ＆放映権：国際大会の都市招致（Lv.900）",
+  "partFocus": "Ep.47 · Part 3・5・7（デジタル広告枠の価値試算と12%抜取り構造の解明）",
+  "title": "The Ad-Inventory Trap",
   "listening": {
-    "title": "Events Briefing: Preparing for the Berlin Cloud Expo",
-    "accent": "en-GB",
-    "summaryJa": "イベント運営マネージャーが、来月ベルリンで開催されるIT展示会（Cloud Expo）のブース設営搬入時間、バッジスキャナーの使い方、デモ端末のオフライン準備を確認する会話。",
-    "script": "Hi everyone, with the Berlin Cloud Expo just two weeks away, let's run through our booth logistics. Our display backdrop and demo kiosks are being shipped out from London this Friday so they clear customs well ahead of setup day. On Tuesday afternoon, Sarah and I will check in at the exhibition hall to oversee stand assembly and test the badge-scanning app. Remember that convention center Wi-Fi can be patchy during peak hours, so make sure all product demo videos are downloaded locally onto the tablets beforehand.",
+    "title": "Episode 47: The Ad-Inventory Trap (Media Economics Audit)",
+    "accent": "en-US",
+    "summaryJa": "メディア経済アナリストの協力で試算した結果、Apex Civic Mediaが「無料」と謳うAI翻訳システムの実費はわずか1,400万ドルだが、見返りに奪う16日間の海外デジタル広告在庫の価値は6億ドルを超えることが判明する。",
+    "script": "Mia, I just finished modeling the numbers behind Apex Civic Media's 'generous' zero-fee offer, and it's a masterclass in financial sleight of hand. Running cloud inference for forty-language live audio over sixteen days costs roughly fourteen million dollars in GPU compute. In return, Clause 7 hands Apex sole control over dynamic ad insertion across three billion cumulative international streams. At standard global sports CPM rates, that digital ad inventory is worth at least six hundred and twenty million dollars—effectively siphoning off twelve percent of the Federation's five-billion-dollar broadcast pie before the open media tender even starts! No wonder Evelyn parked eighteen million euros in Luxembourg; it's seed money for a forty-to-one payoff.",
     "phoneticNotes": [
       {
-        "phrase": "let's run through our booth",
-        "note": "run through（手順やリストをざっと確認する・リハーサルする）。"
+        "phrase": "a masterclass in financial sleight of hand",
+        "note": "sleight of hand（手品のような巧妙なごまかし・手口）。"
       },
       {
-        "phrase": "well ahead of setup day",
-        "note": "well ahead of（〜よりずっと前に）。well-ahead-of が連結します。"
+        "phrase": "Running cloud inference for",
+        "note": "inference（AIモデルの推論処理）。"
       },
       {
-        "phrase": "Wi-Fi can be patchy",
-        "note": "patchy（通信や品質がムラのある・途切れがちな、英国頻出形容詞）。"
+        "phrase": "siphoning off twelve percent of",
+        "note": "siphon off（資金・収益を裏から吸い上げる・抜き取る）。"
       },
       {
-        "phrase": "downloaded locally onto",
-        "note": "downloaded-locally の d が重なり滑らかに発音されます。"
+        "phrase": "seed money for a forty-to-one payoff",
+        "note": "seed money（初期投資資金・元手）。payoff（見返り・回収倍率）。"
       }
     ]
   },
   "reading": {
-    "docType": "展示会スタッフ運営マニュアル（Lv.850 中長文）",
-    "title": "Berlin Cloud Expo (Booth #B-214) – Staff Shift & Lead Capture Guide",
-    "text": "To: Berlin Expo Booth Team\nFrom: Chloe Bennett, Field Marketing Manager\nSubject: Final Booth Briefing & Shift Roster – Berlin Cloud Expo (Jan 20–21)\n\nThank you for representing Thames Global at next week's Berlin Cloud Expo. Please review the operational details below:\n\n1. Setup & Badge Collection:\nExhibitor passes can be collected at the Messe Berlin South Entrance on Sunday, Jan 19 from 14:00 to 18:00. Booth assembly finishes at 17:00.\n\n2. Lead Scanning & Offline Readiness:\nInstall the 'ExpoLead Pro' scanner app on your company phone prior to departure. Because exhibition hall Wi-Fi is notoriously patchy, all interactive product demos on our booth tablets have been configured in local offline mode.\n\n3. Shift Handovers:\nBooth shifts run in 3-hour blocks. Please arrive 10 minutes early for your shift and tag every scanned visitor badge as 'Hot', 'Warm', or 'Partner' before syncing.",
+    "docType": "メディア収益試算メモ＋放送局連盟への警告書（複数文書・Lv.900）",
+    "title": "Valuation Memo: Dynamic Ad Inventory & Broadcaster Revenue Impact",
+    "text": "[Document 1: Independent Media Valuation – MediaMetrics London]\nAsset Evaluated: Non-Domestic Streaming Pre-Roll & Mid-Roll Inventory (2030 Games, 16 Days)\nProjected Global Digital Impressions: 3.1 Billion streams × avg. 8 ad slots = 24.8 Billion impressions.\nMarket Value (@ $25 CPM conservative benchmark): $620,000,000.\nEstimated Cloud AI Operating Cost: $14,000,000.\nNet Value Diverted from Open Broadcast Tender: ~$606,000,000 (12.1% of total $5B rights valuation).\n\n[Document 2: Draft Brief to Global Broadcasters Union (GBU)]\nMajor rights-holders (BBC, Eurosport, NHK, NBC) base their multi-billion-dollar bids on exclusive digital monetization. If Apex Civic Media strips away non-domestic streaming ad inventory via a backdoor host-city annex, top-tier broadcasters will slash their tender bids by at least $600M—starving Olympic and Paralympic grassroots sports programs of essential funding.",
     "model3Points": {
-      "p1": "1月20〜21日開催のベルリン・クラウドエキスポ（ブースB-214）におけるスタッフシフト・来場者スキャン運営マニュアル。",
-      "p2": "出発前にスマホへExpoLead Proを入れ、シフト開始10分前に到着してスキャンしたバッジに3段階のタグ付けを行うこと。",
-      "p3": "会場Wi-Fiが不安定なため、ブース内タブレットのデモ動画はすべてローカルのオフラインモードで動作するよう設定済み。"
+      "p1": "Apex Civic Mediaが負担するAI翻訳のクラウド実費は1,400万ドルに過ぎないが、引き換えに独占するデジタル広告枠の市場価値は6億2,000万ドル（純利益約6億600万ドル）に上る試算。",
+      "p2": "50億ドルの放映権全体の12.1%が公開入札前に抜き取られる構造であり、BBC・NHK・NBC等の主要放送局は入札額を6億ドル以上引き下げざるを得なくなる。",
+      "p3": "結果として草の根スポーツ振興資金が枯渇することを主要放送局連盟（GBU）へ警告すれば、国際連盟も黙視できなくなる。"
     }
   },
   "vocab": [
     {
-      "term": "run through",
-      "meaning": "（計画・リスト・リハーサルを）ざっと確認する・通し練習する",
-      "category": "会議・交渉",
-      "scene": "準備・確認",
-      "example": "Let's run through the booth checklist before flying to Berlin."
+      "term": "siphon off",
+      "meaning": "（資金・利益・資源を）こっそり吸い上げる・抜き取る",
+      "category": "ビジネス",
+      "scene": "不正会計・金融",
+      "example": "The annex would siphon off 12% of total broadcast revenue."
     },
     {
-      "term": "patchy",
-      "meaning": "（通信・品質・成果が）ムラのある・途切れがちな",
+      "term": "sleight of hand",
+      "meaning": "巧妙なごまかし・手品のような財務操作",
+      "category": "ビジネス",
+      "scene": "財務分析・報道",
+      "example": "The zero-fee bid was a classic financial sleight of hand."
+    },
+    {
+      "term": "strip away",
+      "meaning": "（権利・価値・保護を）剥ぎ取る・奪い去る",
+      "category": "ビジネス",
+      "scene": "契約・交渉",
+      "example": "Stripping away digital ad rights lowers broadcast bid values."
+    },
+    {
+      "term": "CPM (Cost Per Mille)",
+      "meaning": "インプレッション単価（広告1,000回表示あたりの料金）",
       "category": "IT・デジタル",
-      "scene": "ネットワーク・評価",
-      "example": "Conference hall Wi-Fi is notoriously patchy during peak hours."
+      "scene": "デジタル広告・メディア",
+      "example": "Live sports streams command a $25 CPM benchmark."
     },
     {
-      "term": "well ahead of",
-      "meaning": "〜よりずっと前に・十分に余裕を持って",
+      "term": "starve ... of",
+      "meaning": "（資金・資源を）枯渇させる・奪って干上がらせる",
       "category": "ビジネス",
-      "scene": "スケジュール",
-      "example": "Display crates ship Friday, well ahead of setup day."
+      "scene": "財政・経済報道",
+      "example": "Lower tender bids would starve youth sports of vital funding."
     },
     {
-      "term": "beforehand",
-      "meaning": "あらかじめ・事前に",
-      "category": "日常会話",
-      "scene": "準備",
-      "example": "Download all demo videos onto the tablets beforehand."
-    },
-    {
-      "term": "exhibitor",
-      "meaning": "出展者・展示企業",
+      "term": "grassroots",
+      "meaning": "草の根の・地域密着の・一般大衆レベルの",
       "category": "ビジネス",
-      "scene": "展示会・イベント",
-      "example": "Exhibitor badges can be collected at the South Entrance."
+      "scene": "スポーツ・社会政策",
+      "example": "Broadcast royalties finance grassroots athletic programs."
     },
     {
-      "term": "stand / booth",
-      "meaning": "展示ブース（英国では exhibition stand とも言う）",
+      "term": "seed money",
+      "meaning": "初期投資資金・立ち上げ資金（元手）",
       "category": "ビジネス",
-      "scene": "展示会",
-      "example": "Stand assembly will be completed by Sunday at 17:00."
+      "scene": "投資・スタートアップ",
+      "example": "The €18M transfer served as seed money for the media bid."
     },
     {
-      "term": "notoriously",
-      "meaning": "悪名高く・よく知られている通り（ネガティブな文脈で頻出）",
-      "category": "ビジネス",
-      "scene": "状況説明",
-      "example": "Convention center internet connections are notoriously slow."
-    },
-    {
-      "term": "kiosk",
-      "meaning": "情報端末・小型展示ブース",
+      "term": "impression",
+      "meaning": "（デジタル広告の）表示回数・インプレッション",
       "category": "IT・デジタル",
-      "scene": "展示・店舗",
-      "example": "Two interactive demo kiosks were shipped from London."
-    },
-    {
-      "term": "backdrop",
-      "meaning": "背景幕・展示パネル（背景事情の意味も）",
-      "category": "ビジネス",
-      "scene": "イベント設営",
-      "example": "Our branded display backdrop arrives on Sunday morning."
-    },
-    {
-      "term": "clear customs",
-      "meaning": "通関手続きを完了する",
-      "category": "ビジネス",
-      "scene": "国際輸送",
-      "example": "Ship equipment early so it clears customs without delay."
+      "scene": "デジタルマーケ",
+      "example": "Global streams will generate 24.8 billion ad impressions."
     }
   ],
   "questions": [
     {
-      "id": "d47_q1",
-      "part": "Part 2",
+      "id": "s4d47_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "Why should demo videos be saved directly onto the tablets before the event?",
+      "prompt": "Why does the analyst call Apex Civic Media's zero-fee offer 'financial sleight of hand'?",
       "choices": [
-        "A) Wireless internet at the venue can be unreliable.",
-        "B) Video streaming is prohibited by expo organizers.",
-        "C) The tablets do not have cellular data plans."
+        "A) Its GPU compute cost is $14M, yet it captures over $600M in ad rights.",
+        "B) It charges Valencia's municipal government $18M in hidden fees.",
+        "C) It refuses to translate broadcasts into Japanese or Spanish.",
+        "D) It guarantees a forty-percent discount to regional broadcasters."
       ],
       "answerIndex": 0,
-      "explanation": "convention center Wi-Fi can be patchy during peak hours と一致する A が正解です。"
+      "explanation": "クラウド実費1,400万ドルに対し、6億2,000万ドル超のデジタル広告在庫を抜き取る仕組みであるためAが正解です。"
     },
     {
-      "id": "d47_q2",
+      "id": "s4d47_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Before the keynote presentation begins, the moderator will _______ the event schedule with all panelists.",
+      "prompt": "Forensic auditors uncovered a shell-vendor scheme designed to _______ three million dollars from municipal transit budgets.",
       "choices": [
-        "A) run through",
-        "B) give in to",
-        "C) break away from",
-        "D) look down on"
+        "A) clear up",
+        "B) siphon off",
+        "C) tie out",
+        "D) kick in"
       ],
-      "answerIndex": 0,
-      "explanation": "パネリスト全員とイベント進行表をざっと確認する（run through）が正解です。"
+      "answerIndex": 1,
+      "explanation": "公的交通予算から300万ドルを裏から抜き取る（siphon off）不正スキームのためBが正解です。"
     },
     {
-      "id": "d47_q3",
+      "id": "s4d47_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Because mobile reception in the underground tunnel is _______, drivers rely on offline GPS maps.",
+      "prompt": "Repeated delays in public grant approvals have _______ rural clinics _______ essential diagnostic equipment.",
       "choices": [
-        "A) patchy",
-        "B) unanimous",
-        "C) complimentary",
-        "D) statutory"
+        "A) stripped ... into",
+        "B) pegged ... with",
+        "C) starved ... of",
+        "D) called ... on"
       ],
-      "answerIndex": 0,
-      "explanation": "携帯電波が途切れがち（patchy）であるという文脈に適合します。"
+      "answerIndex": 2,
+      "explanation": "starve [対象] of [必要資源]（〜から必要な資金・設備を枯渇させる）が正解のためCです。"
     },
     {
-      "id": "d47_q4",
+      "id": "s4d47_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "What are booth staff instructed to do after scanning a visitor's badge?",
+      "prompt": "Cross-referencing both documents, what is the estimated net value diverted from the open broadcast tender after subtracting AI operating costs?",
       "choices": [
-        "A) Categorize the lead using one of three priority labels.",
-        "B) Email the product brochure manually from their personal phone.",
-        "C) Escort the visitor immediately to the South Entrance.",
-        "D) Reset the tablet to online mode."
+        "A) $14 million.",
+        "B) $50 million.",
+        "C) $620 million.",
+        "D) Approximately $606 million."
       ],
-      "answerIndex": 0,
-      "explanation": "tag every scanned visitor badge as 'Hot', 'Warm', or 'Partner' before syncing の言い換え A が正解です。"
+      "answerIndex": 3,
+      "explanation": "Document 1の 'Net Value Diverted from Open Broadcast Tender: ~$606,000,000'（$620M - $14M）と一致するDが正解です。"
     }
   ]
 }

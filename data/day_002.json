@@ -1,170 +1,157 @@
 {
   "day": 2,
   "level": 800,
-  "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
-  "partFocus": "Part 3・7（日程調整・社内連絡）",
-  "title": "Client Presentation Schedule Adjustment",
+  "stageLabel": "Season 1 · 第1章 ハイテク：切れた海底ケーブル（Lv.800）",
+  "partFocus": "Ep.2 · Part 3・5・7（海底ログの異常と人為的切断の疑い）",
+  "title": "Too Clean",
   "listening": {
-    "title": "Conversation: Rescheduling a Client Review",
-    "accent": "en-US",
-    "summaryJa": "来週の顧客向けプレゼン日程について、顧客側の希望で前倒し（bring forward）できるか相談し、資料を事前に確認（go over）する会話。",
-    "script": "Hi David, do you have a minute? I just got off the phone with our client in Chicago. They asked if we could bring forward next Wednesday's project review to Tuesday afternoon instead. Apparently, their operations director is flying out on Wednesday morning. Let me check my calendar. Tuesday at 2 p.m. works for me, as long as we wrap up our budget figures by Monday evening. Could you touch base with Sarah and see if her team can finish the slides early? Sure, I will message her right now and get back to you before lunch. Thanks, I appreciate it. Once she confirms, let's go over the presentation deck together.",
+    "title": "Episode 2: Too Clean (Optical Diagnostics Lab)",
+    "accent": "en-GB",
+    "summaryJa": "Kenが海底ケーブルの光パルス反射（OTDR）データを解析すると、通常の錨による引きずり傷ではなく、精密な切断であり、しかも直前に監視センサーが一時オフラインになっていた事実が浮かぶ。",
+    "script": "Mia, take a look at this optical pulse graph from the Cornwall landing station. Normally, when a cargo ship drags an anchor across a subsea cable, we see minutes of gradual signal degradation as the steel armor bends before snapping. Here, the signal dropped from one hundred percent to zero in a single millisecond. That rules out an accidental anchor strike. Even stranger, our automated marine-vessel tracking feed went offline for twelve minutes right before the break—right inside the exact sector where the cut occurred. Someone didn't just get lucky; they knew our blind spot.",
     "phoneticNotes": [
       {
-        "phrase": "got off the phone",
-        "note": "got-off が連結し「ゴロフ」のようにフラップTで発音されます。"
+        "phrase": "rules out an accidental",
+        "note": "rule out（可能性を排除する）。rules-out-an が連結します。"
       },
       {
-        "phrase": "works for me",
-        "note": "for が弱く「ワークス・ファ・ミー」と短く発音されます。"
+        "phrase": "dropped from one hundred",
+        "note": "dropped-from の d が飲み込まれます。"
       },
       {
-        "phrase": "get back to you",
-        "note": "t が飲み込まれ「ゲッ・バック・トゥ・ユー」と連結します。"
+        "phrase": "went offline for twelve minutes",
+        "note": "go offline（監視やシステムが一時停止する）。"
       },
       {
-        "phrase": "go over",
-        "note": "母音同士が滑らかにつながる頻出句動詞です。"
+        "phrase": "knew our blind spot",
+        "note": "blind spot（死角・盲点）。"
       }
     ]
   },
   "reading": {
-    "docType": "社内メッセージ・予定変更通知（Lv.800 標準長）",
-    "title": "Updated Schedule: Q4 Client Review Meeting",
-    "text": "To: Project Alpha Team\nFrom: David Miller, Account Lead\nDate: Tuesday, October 15\nSubject: Updated Schedule: Q4 Client Review Meeting\n\nHi everyone,\n\nPlease note that our Q4 review meeting with Apex Logistics has been brought forward from Wednesday, October 23 to Tuesday, October 22 at 2:00 p.m. EST. The client's operations director had a sudden travel change and requested the earlier slot.\n\nUpdated Deadlines:\n- Finance team: Please submit the revised budget figures by Monday, October 21 at 5:00 p.m.\n- Design team: Please upload the final presentation slides to the shared folder by Tuesday at 10:00 a.m.\n\nWe will hold a 30-minute internal dry run on Tuesday at 11:00 a.m. to go over all slides together. Please let me know immediately if you have any scheduling conflicts.",
+    "docType": "技術解析メモ（Lv.800）",
+    "title": "Forensic Fiber Diagnostics – Trunk Line #4 (Preliminary)",
+    "text": "To: Mia Vance, Head of Infrastructure Risk\nFrom: Ken Takahashi, Senior Network Diagnostics Engineer\nDate: March 2, 07:40 GMT\nSubject: Anomalies Preceding Trunk Line #4 Failure\n\nOur Optical Time-Domain Reflectometer (OTDR) confirms the fault lies 42 kilometers southwest of the Meridian Strait at a depth of 190 meters. Two technical anomalies stand out:\n\n1. Instantaneous Severance: Zero tensile-strain warnings were logged prior to the break, ruling out seabed landslides or dragged anchors.\n2. Telemetry Gap: Automated ship-transponder (AIS) alerts for Sector 7B paused between 02:47 and 02:59 GMT due to an unscheduled software 'calibration patch' pushed from an internal admin console.\n\nI have pulled the console access logs to identify which account authorized that patch.",
     "model3Points": {
-      "p1": "Apex LogisticsとのQ4レビュー会議が10月23日（水）から22日（火）14時に前倒しになった通知。",
-      "p2": "財務は月曜17時までに予算数字を提出、デザインは火曜10時までにスライドを共有フォルダへ保存すること。",
-      "p3": "火曜11時から30分間の社内リハーサル（dry run）を実施する。"
+      "p1": "ケーブル切断地点（メリディアン海峡南西42km・水深190m）の技術診断で、人為的切断と内部からの監視停止が疑われる報告。",
+      "p2": "張力警告ゼロでの瞬時切断である点と、切断直前の02:47〜02:59に社内コンソールから監視停止パッチが投入された点。",
+      "p3": "Kenはパッチを承認した社内アカウントを特定するためアクセスログを抽出中。"
     }
   },
   "vocab": [
     {
-      "term": "bring forward",
-      "meaning": "（予定・会議を）前倒しする",
+      "term": "rule out",
+      "meaning": "（可能性・仮説を）排除する・除外する",
       "category": "ビジネス",
-      "scene": "日程調整",
-      "example": "Could we bring forward next Wednesday's meeting to Tuesday?"
+      "scene": "調査・分析",
+      "example": "The millisecond signal drop rules out an accidental anchor strike."
     },
     {
-      "term": "touch base",
-      "meaning": "（進捗確認などで）軽く連絡を取り合う",
+      "term": "blind spot",
+      "meaning": "死角・盲点・見落としやすい領域",
       "category": "ビジネス",
-      "scene": "定期連絡",
-      "example": "Could you touch base with Sarah about the slides?"
+      "scene": "リスク管理・監視",
+      "example": "Whoever cut the cable knew our exact monitoring blind spot."
     },
     {
-      "term": "get back to",
-      "meaning": "（確認後）折り返し返答する",
-      "category": "メール",
-      "scene": "返信",
-      "example": "I will check with the team and get back to you before lunch."
-    },
-    {
-      "term": "go over",
-      "meaning": "（資料・詳細を）ざっと確認・見直す",
-      "category": "会議・交渉",
-      "scene": "会議",
-      "example": "Let's go over the presentation deck together tomorrow."
-    },
-    {
-      "term": "wrap up",
-      "meaning": "（会議・作業を）締めくくる・完了する",
-      "category": "日常会話",
-      "scene": "作業完了",
-      "example": "We need to wrap up our budget figures by Monday evening."
-    },
-    {
-      "term": "put on hold",
-      "meaning": "（計画・案件を）保留にする",
+      "term": "stand out",
+      "meaning": "際立つ・顕著に目立つ",
       "category": "ビジネス",
-      "scene": "意思決定",
-      "example": "The secondary campaign was put on hold until next quarter."
+      "scene": "データ分析",
+      "example": "Two technical anomalies stood out in the morning diagnostic log."
     },
     {
-      "term": "attached",
-      "meaning": "添付された",
-      "category": "メール",
-      "scene": "資料送付",
-      "example": "Please find the updated meeting agenda attached."
+      "term": "severance",
+      "meaning": "切断・断絶（退職金＝severance payの意味も）",
+      "category": "IT・デジタル",
+      "scene": "インフラ・法務",
+      "example": "The graph indicated an instantaneous severance of the fiber core."
     },
     {
-      "term": "FYI",
-      "meaning": "ご参考までに（For Your Information）",
-      "category": "メール",
-      "scene": "情報共有",
-      "example": "FYI, the client's director is flying out on Wednesday."
+      "term": "forensic",
+      "meaning": "科学捜査の・徹底的な事後解析の",
+      "category": "IT・デジタル",
+      "scene": "セキュリティ調査",
+      "example": "Forensic diagnostics pinpointed the break 42 kilometers offshore."
     },
     {
-      "term": "dry run",
-      "meaning": "リハーサル・予行演習",
+      "term": "pull",
+      "meaning": "（ログや記録を）抽出する・取り出す",
+      "category": "IT・デジタル",
+      "scene": "システム監査",
+      "example": "Ken pulled the admin console access logs for review."
+    },
+    {
+      "term": "gradual",
+      "meaning": "徐々の・段階的な（対義語：instantaneous）",
       "category": "ビジネス",
-      "scene": "プレゼン準備",
-      "example": "We will hold a 30-minute dry run before the client call."
+      "scene": "変化の描写",
+      "example": "Anchor strikes usually cause gradual signal degradation first."
     },
     {
-      "term": "scheduling conflict",
-      "meaning": "予定の重複・都合の悪さ",
-      "category": "ビジネス",
-      "scene": "日程調整",
-      "example": "Let me know if you have any scheduling conflicts."
+      "term": "unscheduled",
+      "meaning": "予定外の・臨時で組み込まれた",
+      "category": "IT・デジタル",
+      "scene": "運用・保守",
+      "example": "An unscheduled calibration patch paused vessel alerts."
     }
   ],
   "questions": [
     {
-      "id": "d2_q1",
+      "id": "s1d2_q1",
       "part": "Part 3",
       "isAudio": true,
-      "prompt": "Why does the client want to change the meeting date?",
+      "prompt": "What evidence suggests the cable break was NOT caused by a ship's anchor?",
       "choices": [
-        "A) A senior manager is traveling on Wednesday.",
-        "B) The budget figures are not ready yet.",
-        "C) They prefer morning meetings."
+        "A) No cargo vessels were operating near Cornwall this week.",
+        "B) The steel armor around the fiber remained completely intact.",
+        "C) The signal was lost instantaneously without gradual bending.",
+        "D) The optical pulse graph failed to record the exact time."
       ],
-      "answerIndex": 0,
-      "explanation": "会話中の 'their operations director is flying out on Wednesday morning' と一致する A が正解です。"
+      "answerIndex": 2,
+      "explanation": "錨なら数分間の段階的な劣化が見られるはずだが、1ミリ秒で100%から0%へ落ちたため事故を排除できるというCが正解です。"
     },
     {
-      "id": "d2_q2",
+      "id": "s1d2_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Due to an urgent request from the client, the product launch was _______ by one week.",
+      "prompt": "Although early test results look promising, researchers cannot yet _______ unexpected side effects.",
       "choices": [
-        "A) brought forward",
-        "B) turned out",
-        "C) looked after",
-        "D) broken down"
+        "A) rule out",
+        "B) sign off",
+        "C) bring forward",
+        "D) carry over"
       ],
       "answerIndex": 0,
-      "explanation": "予定を1週間前倒しする（bring forward）が文脈に適合します。"
+      "explanation": "予期せぬ副作用の可能性をまだ排除できない（rule out）ためAが正解です。"
     },
     {
-      "id": "d2_q3",
+      "id": "s1d2_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "I will review the revised contract terms and _______ to you by tomorrow morning.",
+      "prompt": "An _______ software update temporarily interrupted automated warehouse scanners during the night shift.",
       "choices": [
-        "A) get back",
-        "B) come across",
-        "C) take over",
-        "D) put up"
+        "A) unanimous",
+        "B) itemized",
+        "C) complimentary",
+        "D) unscheduled"
       ],
-      "answerIndex": 0,
-      "explanation": "get back to [人] で「（人に）折り返し連絡・返答する」という定番表現です。"
+      "answerIndex": 3,
+      "explanation": "予定外のソフトウェア更新（unscheduled software update）が夜勤のスキャナーを中断させたためDが正解です。"
     },
     {
-      "id": "d2_q4",
+      "id": "s1d2_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "What are members of the design team asked to do by 10:00 a.m. on Tuesday?",
+      "prompt": "What is Ken doing next according to the diagnostic memo?",
       "choices": [
-        "A) Save their slides in a shared location.",
-        "B) Submit the revised budget report.",
-        "C) Meet directly with Apex Logistics.",
-        "D) Record a training video."
+        "A) Dispatching a repair ship to Sector 7B.",
+        "B) Checking logs to see who approved the 02:47 patch.",
+        "C) Contacting Northlight Telecom for telemetry records.",
+        "D) Replacing the reflectometer at the Cornwall station."
       ],
-      "answerIndex": 0,
-      "explanation": "upload the final presentation slides to the shared folder の言い換えである A が正解です。"
+      "answerIndex": 1,
+      "explanation": "末尾の 'pulled the console access logs to identify which account authorized that patch' の言い換えであるBが正解です。"
     }
   ]
 }

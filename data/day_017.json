@@ -1,170 +1,157 @@
 {
   "day": 17,
-  "level": 850,
-  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-  "partFocus": "Part 2・5・7（予算超過対策・コスト見直し会議）",
-  "title": "Q4 Budget Review & Cloud Cost Optimization",
+  "level": 800,
+  "stageLabel": "Season 2 · 第4章 宇宙ビジネス：衛星衝突回避と保険（Lv.800）",
+  "partFocus": "Ep.17 · Part 3・5・7（燃料残量の食い違いと運用会社の不可解な主張）",
+  "title": "Running on Fumes",
   "listening": {
-    "title": "Finance Meeting: Trimming Cloud Storage Expenses",
+    "title": "Episode 17: Running on Fumes (Harwell Ground Station)",
     "accent": "en-GB",
-    "summaryJa": "ITと財務の責任者が、クラウド利用料が予算を12%超過している原因を分析し、未使用テスト環境を閉鎖（wind down）してコストを削減する会話。",
-    "script": "Looking at our Q4 software spend, cloud infrastructure costs came in twelve percent over budget last month. Do we know what's driving that increase? Yes, we spun up several temporary test servers during the autumn migration, and a few departments forgot to shut them down afterward. On top of that, we're paying for fifty unused enterprise licenses. If we wind down those test environments this week and reassign the idle licenses, we can bring spending back in line before year-end. Let's put together a list of inactive accounts and share it with department heads by Thursday.",
+    "summaryJa": "オックスフォード近郊ハーウェルの地上管制局を訪ねたMiaとClaireに対し、運用会社Verdant Orbitの幹部Julianは「燃料が枯渇寸前で回避噴射ができない。全損として8,500万ドルの保険金を請求する」と主張する。",
+    "script": "Welcome to Harwell Mission Control, Ms. Ashford, Ms. Vance. I wish I had better news, but our telemetry dashboard shows AgriSat-7 is practically running on fumes. After yesterday's unplanned thruster burn, remaining propellant dropped to four percent—well below the threshold needed to safely steer clear of MeteoRelay-3 and return to our imaging orbit. If we attempt a burn now, we risk tumbling out of control. As far as our engineers are concerned, AgriSat-7 is a write-off. We've already instructed our brokers to prepare a formal constructive total-loss claim under Policy 4490.",
     "phoneticNotes": [
       {
-        "phrase": "came in twelve percent over budget",
-        "note": "come in [数値]（結果として〜の数字になる）。came-in が連結します。"
+        "phrase": "practically running on fumes",
+        "note": "run on fumes（燃料や体力が枯渇寸前の状態で動く）。"
       },
       {
-        "phrase": "spun up",
-        "note": "spin up（サーバーや仮想環境を素早く立ち上げる・現代IT頻出句動詞）。"
+        "phrase": "steer clear of MeteoRelay-3",
+        "note": "steer clear of（〜を回避する・近づかないようにする）。"
       },
       {
-        "phrase": "On top of that",
-        "note": "「それに加えて」。on-top-of が一息で読まれます。"
+        "phrase": "As far as our engineers are concerned",
+        "note": "as far as ~ is concerned（〜に関する限り・〜の見解では）。"
       },
       {
-        "phrase": "back in line",
-        "note": "「（予算や基準の）範囲内に戻す」。back-in-line が連結します。"
+        "phrase": "AgriSat-7 is a write-off",
+        "note": "write-off（全損・回収不能な損失・廃車/廃棄物）。"
       }
     ]
   },
   "reading": {
-    "docType": "財務・IT合同コスト削減メモ（Lv.850 中長文）",
-    "title": "Action Plan: Q4 Cloud Infrastructure & License Audit",
-    "text": "To: All Department Heads\nFrom: Finance & Cloud Operations\nSubject: Q4 Software Spend Audit – Action Required by November 29\n\nDuring our monthly financial review, cloud hosting and SaaS subscription costs were found to be 12% above Q4 projections. To bring operating expenses back in line before the fiscal year closes, we are initiating a two-step optimization audit:\n\n1. Deactivating Idle Test Servers:\nAll temporary staging servers created prior to October 31 will be automatically wound down on Friday, November 29 at 18:00 GMT unless an extension tag ('KEEP-ACTIVE') is applied by the owning team.\n\n2. Reclaiming Unused SaaS Licenses:\nUser accounts showing zero login activity over the past 60 days will have their paid seats revoked and returned to the central license pool.\n\nPlease review the attached usage breakdown for your department and submit any exemption requests by Thursday afternoon.",
+    "docType": "衛星運用会社の全損通知＋Kenの内部メモ（複数文書）",
+    "title": "Preliminary Notice of Loss & Telemetry Discrepancy Note",
+    "text": "[Document 1: Verdant Orbit Ltd. – Preliminary Notice of Constructive Total Loss]\nTo: Lloyd's Syndicate 42 Claims Desk\nFrom: Julian Cross, Chief Operations Officer, Verdant Orbit\nDate: March 10, 14:20 GMT\n\nFollowing an anomalous 48-second thruster firing on March 9, AgriSat-7's onboard hydrazine tank reads 4.1% remaining—insufficient for both collision avoidance and orbit recovery. Verdant Orbit hereby gives preliminary notice of Constructive Total Loss ($85,000,000) and requests waiver of mandatory burn obligations under Clause 11.4.\n\n[Document 2: Internal Technical Note from Ken Takahashi]\nMia—something in Julian's dashboard doesn't add up. A 48-second attitude burn uses roughly 6% of a full hydrazine tank, yet AgriSat-7 had 31% fuel logged during its February audit. Where did the other 21% go? Either the tank sprung a leak—or someone tampered with the pressure sensor readout.",
     "model3Points": {
-      "p1": "Q4のクラウド・SaaS費用が予算を12%超過しているため、未使用サーバー停止と休眠ライセンス回収を行う通知。",
-      "p2": "11月28日（木）午後までに利用明細を確認し、継続利用が必要なサーバーには'KEEP-ACTIVE'タグを付けること。",
-      "p3": "10月31日以前作成のテストサーバーは11月29日18時に自動停止され、60日間未ログインの有料アカウントは回収される。"
+      "p1": "運用会社COOのJulianが「残燃料4.1%で回避不能・全損（write-off）」として8,500万ドルの保険金請求と回避義務免除を申請した文書。",
+      "p2": "しかしKenの計算では、2月監査時の残量31%から48秒噴射（約6%消費）を引いても25%残るはずで、21%もの燃料が計算上消えている。",
+      "p3": "タンクの漏出か圧力センサー表示の改ざん（tamper with）の疑いが浮上し、生データの精査が必要となる。"
     }
   },
   "vocab": [
     {
-      "term": "wind down",
-      "meaning": "（事業・システム・活動を）段階的に縮小・終了する",
-      "category": "ビジネス",
-      "scene": "プロジェクト終了",
-      "example": "We will wind down unused test servers this Friday evening."
+      "term": "run on fumes",
+      "meaning": "（燃料・資金・体力が）枯渇寸前で動いている",
+      "category": "日常会話",
+      "scene": "危機・エネルギー・疲労",
+      "example": "Julian claimed the satellite was running on fumes at four percent."
     },
     {
-      "term": "spin up",
-      "meaning": "（サーバー・クラウド環境を）素早く立ち上げる",
+      "term": "write-off",
+      "meaning": "全損・回収不能損失・償却対象",
+      "category": "ビジネス",
+      "scene": "保険・会計",
+      "example": "Operators declared the drifting spacecraft a complete write-off."
+    },
+    {
+      "term": "tamper with",
+      "meaning": "（データ・機器・記録を）不正に改ざんする・いじる",
       "category": "IT・デジタル",
-      "scene": "クラウド運用",
-      "example": "Engineers spun up temporary servers for autumn testing."
+      "scene": "セキュリティ・監査",
+      "example": "Ken suspects someone tampered with the fuel pressure readout."
     },
     {
-      "term": "in line with",
-      "meaning": "〜と一致して・〜の範囲内に収まって",
+      "term": "tumble",
+      "meaning": "（衛星が姿勢制御を失って）回転・暴走する（株価が急落する）",
       "category": "ビジネス",
-      "scene": "予算・方針",
-      "example": "These cuts will bring spending back in line with our budget."
+      "scene": "宇宙・金融市場",
+      "example": "An unbalanced burn could cause the satellite to tumble."
     },
     {
-      "term": "put together",
-      "meaning": "（資料・リスト・計画を）まとめる・作成する",
+      "term": "as far as ... is concerned",
+      "meaning": "〜に関する限り・〜の見解では",
       "category": "ビジネス",
-      "scene": "資料作成",
-      "example": "Let's put together a list of inactive user accounts."
+      "scene": "会議・意見表明",
+      "example": "As far as Finance is concerned, the claim lacks proof."
     },
     {
-      "term": "idle",
-      "meaning": "稼働していない・未使用の・遊休の",
+      "term": "readout",
+      "meaning": "（計器やセンサーの）表示数値・読み取り値",
       "category": "IT・デジタル",
-      "scene": "リソース管理",
-      "example": "We can reassign fifty idle software licenses."
+      "scene": "監視・機器",
+      "example": "The telemetry readout contradicted February's fuel audit."
     },
     {
-      "term": "revoke",
-      "meaning": "（権限・免許・ライセンスを）取り消す・回収する",
-      "category": "IT・デジタル",
-      "scene": "セキュリティ・管理",
-      "example": "Inactive accounts will have their paid seats revoked."
+      "term": "spring a leak",
+      "meaning": "（タンク・船・機密が）漏れ出す",
+      "category": "日常会話",
+      "scene": "設備・情報漏洩",
+      "example": "Either the fuel tank sprung a leak or the gauge was altered."
     },
     {
-      "term": "projection",
-      "meaning": "予測・見通し（特に財務・売上予測）",
+      "term": "insufficient",
+      "meaning": "不十分な・不足している",
       "category": "ビジネス",
-      "scene": "財務・計画",
-      "example": "Hosting costs came in 12% above Q4 projections."
-    },
-    {
-      "term": "exemption",
-      "meaning": "免除・例外適用",
-      "category": "ビジネス",
-      "scene": "規定・申請",
-      "example": "Submit any exemption requests by Thursday afternoon."
-    },
-    {
-      "term": "staging",
-      "meaning": "（本番公開前の）検証環境・ステージング",
-      "category": "IT・デジタル",
-      "scene": "システム開発",
-      "example": "Temporary staging servers will be deactivated on Friday."
-    },
-    {
-      "term": "overhead",
-      "meaning": "（事業運営上の）間接費・諸経費",
-      "category": "ビジネス",
-      "scene": "経理・財務",
-      "example": "Reclaiming unused licenses reduces monthly IT overhead."
+      "scene": "審査・報告",
+      "example": "The operator cited insufficient fuel for orbit recovery."
     }
   ],
   "questions": [
     {
-      "id": "d17_q1",
-      "part": "Part 2",
+      "id": "s2d17_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "Why did cloud infrastructure costs exceed last month's budget?",
+      "prompt": "What is Julian Cross asking Lloyd's Syndicate 42 to accept?",
       "choices": [
-        "A) Temporary test servers were left running.",
-        "B) The vendor raised subscription prices by twelve percent.",
-        "C) Fifty new employees joined the company."
+        "A) A delay in launching AgriSat-8 until next autumn.",
+        "B) A full insurance payout declaring AgriSat-7 a total loss.",
+        "C) A joint funding agreement to refuel the satellite in orbit.",
+        "D) A reduction in annual policy premiums for Harwell station."
       ],
-      "answerIndex": 0,
-      "explanation": "forgot to shut them down afterward（テストサーバーを消し忘れた）が原因であるため A が正解です。"
+      "answerIndex": 1,
+      "explanation": "燃料不足で全損（write-off）としてPolicy 4490に基づく全損請求（constructive total-loss claim）を準備しているためBが正解です。"
     },
     {
-      "id": "d17_q2",
+      "id": "s2d17_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "After completing the pilot phase, the engineering team began to _______ operations at the temporary facility.",
+      "prompt": "Investigators discovered that a former warehouse clerk had _______ electronic temperature logs to conceal spoiled cargo.",
       "choices": [
-        "A) wind down",
-        "B) catch up",
-        "C) break out",
-        "D) look into"
+        "A) tampered with",
+        "B) stood down",
+        "C) breathed easy",
+        "D) met halfway"
       ],
       "answerIndex": 0,
-      "explanation": "一時施設の運用を終了・縮小する（wind down）が正解です。"
+      "explanation": "腐敗貨物を隠すため温度ログを不正改ざんした（tampered with）ためAが正解です。"
     },
     {
-      "id": "d17_q3",
+      "id": "s2d17_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Access privileges for former contractors are automatically _______ on the final day of their agreement.",
+      "prompt": "Because flood damage to the printing press exceeded its replacement value, the insurer classified the machine as a _______.",
       "choices": [
-        "A) revoked",
-        "B) enclosed",
-        "C) compiled",
-        "D) endured"
+        "A) windfall",
+        "B) retainer",
+        "C) write-off",
+        "D) pipeline"
       ],
-      "answerIndex": 0,
-      "explanation": "アクセス権限が自動的に取り消される（revoked）が文脈に適合します。"
+      "answerIndex": 2,
+      "explanation": "修理費が買替価額を超えたため保険会社が全損（write-off）と分類したためCが正解です。"
     },
     {
-      "id": "d17_q4",
+      "id": "s2d17_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "How can a department prevent its staging server from being turned off on November 29?",
+      "prompt": "Cross-referencing both documents, why does Ken doubt Julian's claim that only 4.1% fuel remains?",
       "choices": [
-        "A) By labeling the server with a specific retention tag.",
-        "B) By logging into the server at least once every 60 days.",
-        "C) By transferring the server to the Finance department.",
-        "D) By paying an additional hosting fee."
+        "A) Hydrazine tanks cannot lose fuel during a 48-second burn.",
+        "B) The satellite was refueled at Harwell in February.",
+        "C) Policy 4490 does not cover pressure sensor malfunctions.",
+        "D) February's audit showed 31% fuel, leaving roughly 21% unaccounted for."
       ],
-      "answerIndex": 0,
-      "explanation": "unless an extension tag ('KEEP-ACTIVE') is applied の言い換え A が正解です。"
+      "answerIndex": 3,
+      "explanation": "Document 2のKenの計算（2月31% - 48秒噴射約6% = 約25%残るはずで21%が説明不能）と一致するDが正解です。"
     }
   ]
 }

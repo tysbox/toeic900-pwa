@@ -1,0 +1,157 @@
+{
+  "day": 68,
+  "level": 900,
+  "stageLabel": "Season 5 · 第14章 文化外交：ウィーンの文化財返還と来歴鑑定（Lv.900+）",
+  "partFocus": "Ep.68 · Part 2・5・7（文化省外交団の緊急会議と返還条約の修正交渉）",
+  "title": "Diplomatic Immunity",
+  "listening": {
+    "title": "Episode 68: Diplomatic Immunity (Hofburg Ministerial Briefing)",
+    "accent": "en-GB",
+    "summaryJa": "リスボン・アテネ・アレクサンドリアの各国文化相代表団が集う非公開会議。MiaとElenaはレプリカすり替えと15%損失補填条項の罠を暴露し、各国外交官を説得してトークン化条項の完全削除とジュネーブ倉庫の即時差し押さえ要請を勝ち取る。",
+    "script": "Excellencies, thank you for granting us ten minutes before the afternoon signing ceremony. We fully support the historic return of the Habsburg Maritime Collection to Lisbon, Athens, and Alexandria. However, if your ministries sign the Danube Trust's Draft Escrow Protocol as written, you will be walking straight into a financial ambush. First, nine original instruments have already been spirited away to a private vault in Geneva and replaced with modern copies. Second, Clause 5 binds your national treasuries to backstop a grossly inflated one-hundred-and-twenty-million-euro token issue. By striking Clause 5 and invoking the UNESCO 1970 Cultural Property Convention today, your governments can reclaim the real artifacts from Geneva—without risking a single euro of taxpayer money.",
+    "phoneticNotes": [
+      {
+        "phrase": "walking straight into a financial ambush",
+        "note": "walk into an ambush（待ち伏せ・罠に自ら飛び込む）。"
+      },
+      {
+        "phrase": "have already been spirited away to",
+        "note": "spirit away（人知れずこっそり運び去る・持ち去る）。"
+      },
+      {
+        "phrase": "grossly inflated one-hundred-and-twenty-million-euro",
+        "note": "grossly inflated（甚だしく水増しされた）。"
+      },
+      {
+        "phrase": "By striking Clause 5 and invoking",
+        "note": "strike a clause（契約・条約の特定条項を削除・抹消する）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "ウィーン閣僚会議修正議定書＋スイス連邦検察への押収要請（複数文書・Lv.900+）",
+    "title": "Amended Hofburg Repatriation Protocol & Swiss Seizure Request",
+    "text": "[Document 1: Amended Hofburg Cultural Repatriation Treaty – Signed May 13]\nSignatories: Ministries of Culture (Portugal, Greece, Egypt, Austria)\n1. Clause 5 Struck in Full: All digital tokenization, collateral pledging, and sovereign backstop clauses are permanently deleted; Danube Heritage Trust's appointment is terminated for cause.\n2. Multi-Curator Verification: Physical repatriation shall proceed exclusively under joint inspection by national museum curators from Lisbon, Athens, and Alexandria.\n\n[Document 2: Joint Diplomatic Letter Rogatory to Swiss Federal Prosecutors]\nInvoking the 1970 UNESCO Convention and Swiss Cultural Property Transfer Act, the four signatory states formally request immediate judicial seizure of Geneva Freeport Vault #G-114 to recover the nine genuine 18th-century astronomical instruments unlawfully consigned by Boreal Cultural Holdings AG.",
+    "model3Points": {
+      "p1": "MiaとElenaの10分間ブリーフィングを受け、4カ国文化省はドラフト第5条（トークン化・国家補填責任）を完全削除（struck in full）し、ドナウ・トラストを解任した。",
+      "p2": "さらに1970年ユネスコ条約とスイス文化財移転法を援用し、スイス連邦検察へジュネーブ・フリーポート#G-114の即時司法差し押さえを共同要請した。",
+      "p3": "外交的体面を守りながら本物の文化財回収と1.2億ユーロの偽担保阻止を同時に成し遂げた。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "spirit away",
+      "meaning": "（貴重品や人を）人知れずこっそり運び去る・持ち去る",
+      "category": "日常会話",
+      "scene": "文化財・盗難・サスペンス",
+      "example": "Nine authentic astrolabes were spirited away to Geneva."
+    },
+    {
+      "term": "strike",
+      "meaning": "（条約・契約書・議事録から特定条項を）削除する・抹消する",
+      "category": "ビジネス",
+      "scene": "法務・外交交渉",
+      "example": "Ministers agreed to strike Clause 5 prior to signing."
+    },
+    {
+      "term": "grossly",
+      "meaning": "甚だしく・極端に（grossly inflated / grossly negligent）",
+      "category": "ビジネス",
+      "scene": "監査・法務評価",
+      "example": "The trust relied on a grossly inflated €120M appraisal."
+    },
+    {
+      "term": "letter rogatory",
+      "meaning": "司法共助嘱託書（外国の裁判所・検察へ捜査・押収を正式要請する外交法務文書）",
+      "category": "ビジネス",
+      "scene": "国際法務・外交",
+      "example": "Four ministries issued a joint letter rogatory to Bern."
+    },
+    {
+      "term": "seizure",
+      "meaning": "（裁判所・当局による資産や貨物の）差し押さえ・押収",
+      "category": "ビジネス",
+      "scene": "法務・税関",
+      "example": "Swiss prosecutors ordered immediate seizure of Vault #G-114."
+    },
+    {
+      "term": "ambush",
+      "meaning": "待ち伏せ・不意打ちの罠",
+      "category": "ビジネス",
+      "scene": "交渉・M&A",
+      "example": "Signing the draft protocol would walk into a financial ambush."
+    },
+    {
+      "term": "as written",
+      "meaning": "現在の文面のままでは・現行案の通りでは",
+      "category": "ビジネス",
+      "scene": "契約レビュー",
+      "example": "Legal cannot approve the escrow agreement as written."
+    },
+    {
+      "term": "unlawfully",
+      "meaning": "不法に・違法に",
+      "category": "ビジネス",
+      "scene": "法務・コンプラ",
+      "example": "The originals were unlawfully consigned to a shell lessee."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s5d68_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "What two steps does Mia urge the cultural ministries to take before signing the treaty?",
+      "choices": [
+        "A) Delete Clause 5 and invoke the 1970 UNESCO Convention to reclaim the originals.",
+        "B) Pay €120 million to Geneva Freeport and keep the modern copies.",
+        "C) Postpone repatriation for ten years until blockchain scans improve.",
+        "D) Transfer legal title of all 42 instruments to Austrian museums."
+      ],
+      "answerIndex": 0,
+      "explanation": "第5条を削除し、1970年ユネスコ条約を援用して本物を回収する（striking Clause 5 and invoking the UNESCO 1970 Cultural Property Convention）ためAが正解です。"
+    },
+    {
+      "id": "s5d68_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "During final contract markup, corporate counsel insisted on _______ the automatic ten-year renewal clause.",
+      "choices": [
+        "A) striking",
+        "B) minting",
+        "C) probing",
+        "D) skimming"
+      ],
+      "answerIndex": 0,
+      "explanation": "10年自動更新条項を削除すること（striking the clause）を主張したためAが正解です。"
+    },
+    {
+      "id": "s5d68_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "An independent valuation revealed that the bankrupt startup's intellectual property had been _______ overstated on its balance sheet.",
+      "choices": [
+        "A) mutually",
+        "B) grossly",
+        "C) seamlessly",
+        "D) promptly"
+      ],
+      "answerIndex": 1,
+      "explanation": "知財価値が甚だしく過大計上されていた（grossly overstated）ためBが正解です。"
+    },
+    {
+      "id": "s5d68_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "According to Document 1, how will physical repatriation of the collection now be verified?",
+      "choices": [
+        "A) By Danube Heritage Trust's blockchain oracle.",
+        "B) Through joint inspection by national museum curators from Portugal, Greece, and Egypt.",
+        "C) By Boreal Cultural Holdings AG in Zurich.",
+        "D) Through automated ultraviolet scanners in Frankfurt."
+      ],
+      "answerIndex": 1,
+      "explanation": "Document 1のItem 2 'exclusively under joint inspection by national museum curators from Lisbon, Athens, and Alexandria' と一致するBが正解です。"
+    }
+  ]
+}

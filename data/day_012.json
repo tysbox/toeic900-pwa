@@ -1,170 +1,157 @@
 {
   "day": 12,
-  "level": 800,
-  "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
-  "partFocus": "Part 4・6（社内設備メンテナンス・事前告知）",
-  "title": "Weekend Building Maintenance & Power Shutdown",
+  "level": 850,
+  "stageLabel": "Season 1 · 第3章 経済・世界情勢：封鎖された海峡（Lv.850）",
+  "partFocus": "Ep.12 · Part 3・5・7（資金の追跡：空売りポジションとオフショア口座）",
+  "title": "Follow the Money",
   "listening": {
-    "title": "Facilities Notice: Saturday Electrical Inspection",
+    "title": "Episode 12: Follow the Money (London Financial Forensics)",
     "accent": "en-US",
-    "summaryJa": "ビル管理担当者が、土曜日の法定電気点検に伴うビル全館の停電時間と、金曜退社前にPCの電源を完全に切るよう呼びかける館内アナウンス。",
-    "script": "May I have your attention, please. Building management will carry out a mandatory electrical inspection this Saturday from 8:00 a.m. until 2:00 p.m. During this six-hour window, main power and elevator service will be completely shut off throughout the building. Before you leave the office this Friday evening, please save your work and shut down your desktop computers properly rather than leaving them in sleep mode. Our backup generators will keep the server room running, so cloud access from home will not be affected. Thank you for your cooperation.",
+    "summaryJa": "ロンドンへ戻ったMiaは、金融規制アナリストの協力を得て市場の異常な取引記録を突き止める。海峡封鎖の48時間前、Meridian Horizon FundがThames Global株の巨額空売りと海運先物の買いポジションを仕込んでいた。",
+    "script": "Mia, you told me to follow the money, and the trail just lit up like a Christmas tree. Look at the London Stock Exchange short-interest disclosures filed this morning. Forty-eight hours before your cable went dark—and four days before the Meridian Strait closed—Meridian Horizon Fund quietly built a massive short position against Thames Global while snapping up call options on Northlight Telecom and spot-freight futures. Nobody takes a leveraged bet that size on a hunch. They didn't just react to the crisis; they engineered a three-step trade and cashed in on every single domino.",
     "phoneticNotes": [
       {
-        "phrase": "carry out a mandatory",
-        "note": "「実施する」。carry-out-a が滑らかに連結します。"
+        "phrase": "lit up like a Christmas tree",
+        "note": "light up（証拠や警告が一斉に明るく浮かび上がる）。"
       },
       {
-        "phrase": "shut off",
-        "note": "t がフラップTになり「シャロフ」のように発音されます。"
+        "phrase": "quietly built a massive short position",
+        "note": "short position（空売りポジション＝株価下落で儲かる取引）。"
       },
       {
-        "phrase": "shut down your desktop",
-        "note": "shut-down の t が落ち「シャッダウン」と連結します。"
+        "phrase": "snapping up call options",
+        "note": "snap up（素早く買い占める・飛びついて買う）。"
       },
       {
-        "phrase": "keep the server room running",
-        "note": "keep + O + doing（Oを〜し続けさせる）の重要構文。"
+        "phrase": "cashed in on every single domino",
+        "note": "cash in on（状況や危機に乗じて大儲けする・利益を確定させる）。"
       }
     ]
   },
   "reading": {
-    "docType": "ビル管理通知メール（Lv.800 標準長）",
-    "title": "Building Advisory: Planned Power Outage This Saturday",
-    "text": "From: Building Operations <building-ops@bishopsgate-tower.co.uk>\nTo: All Tenant Companies\nSubject: Planned Power Outage – Saturday, November 16 (08:00–14:00)\n\nDear Tenants,\n\nPlease be informed that scheduled electrical maintenance will take place in Bishopsgate Tower on Saturday, November 16 between 08:00 and 14:00. All standard electrical outlets, lighting, and passenger lifts will be unavailable during this period.\n\nPreparation Checklist for Friday Evening:\n- Power down all desktop monitors, printers, and coffee machines before departing.\n- Remove perishable items from communal kitchen refrigerators.\n- Note that badge access at the main lobby will remain operational via emergency battery backup, though stairwell access only will be available.\n\nNormal power will be restored promptly at 14:00.",
+    "docType": "金融市場異常取引レポート（Lv.850）",
+    "title": "Market Surveillance Brief – Pre-Outage Derivatives Activity",
+    "text": "STRICTLY CONFIDENTIAL – FINANCIAL CONDUCT ANALYTICS\nSubject: Unusual Cross-Asset Positioning Prior to March 2 Subsea Incident\n\nRegulatory filings under UK Short Selling Disclosure Rules reveal coordinated positioning by Cayman-registered Meridian Horizon Fund between February 27 and March 1:\n\n1. Equity Short: Borrowed and sold 3.2% of Thames Global's issued shares on February 28 (one day after the Aegis AI sensor edit).\n2. Telecom Call Options: Snapped up out-of-the-money March call options on Northlight Telecom worth £4.8M.\n3. Freight Futures: Entered long positions on Europe–Asia container freight indices.\n\nEstimated Unrealized Profit (as of March 5): £41.6 million. Given the exact synchronization with the February 27 sensor patch, our desk is referring this file to the Financial Conduct Authority (FCA) for suspected market manipulation.",
     "model3Points": {
-      "p1": "11月16日（土）08:00〜14:00のBishopsgate Tower計画停電（電気設備点検）のお知らせ。",
-      "p2": "金曜退社前にPCモニター・プリンター等の電源を切り、共用冷蔵庫の生鮮食品を取り出すこと。",
-      "p3": "点検中はエレベーター停止（階段のみ利用可）だが、ロビーのIDカード入館システムは非常用電源で稼働する。"
+      "p1": "Meridian Horizon Fundがケーブル切断前（2月27日〜3月1日）にThames Global株空売り・Northlight社コールオプション買い・海運先物買いを仕込んでいた調査報告。",
+      "p2": "3月5日時点の含み益は4,160万ポンドに達し、2月27日のAIセンサー改ざん日時と完全に同期している。",
+      "p3": "相場操縦の疑いが濃厚なため、英国金融行為規制機構（FCA）へ正式に通報（refer）される段階に入った。"
     }
   },
   "vocab": [
     {
-      "term": "carry out",
-      "meaning": "（計画・点検・調査などを）実施する・遂行する",
+      "term": "snap up",
+      "meaning": "（株・商品・物件を）素早く買い占める・飛びついて買う",
       "category": "ビジネス",
-      "scene": "業務・点検",
-      "example": "Engineers will carry out an electrical inspection on Saturday."
+      "scene": "金融・不動産・小売",
+      "example": "The fund snapped up call options days before the outage."
     },
     {
-      "term": "shut off",
-      "meaning": "（電気・水道・機械などを）止める・遮断する",
+      "term": "cash in on",
+      "meaning": "（好機・混乱・流行に）乗じて大儲けする・利益を得る",
+      "category": "ビジネス",
+      "scene": "投資・ビジネス報道",
+      "example": "Speculators cashed in on the sudden jump in freight rates."
+    },
+    {
+      "term": "on a hunch",
+      "meaning": "単なる勘で・根拠のない直感で",
       "category": "日常会話",
-      "scene": "設備管理",
-      "example": "Main power will be shut off for six hours."
+      "scene": "意思決定・調査",
+      "example": "No hedge fund risks millions on a mere hunch."
     },
     {
-      "term": "power down",
-      "meaning": "（機器の）電源を切る",
-      "category": "IT・デジタル",
-      "scene": "PC・設備操作",
-      "example": "Please power down all desktop computers before leaving."
-    },
-    {
-      "term": "outage",
-      "meaning": "停電・システム停止・サービス中断",
-      "category": "IT・デジタル",
-      "scene": "障害・点検",
-      "example": "A planned power outage will occur this Saturday morning."
-    },
-    {
-      "term": "generator",
-      "meaning": "発電機",
+      "term": "short position",
+      "meaning": "空売りポジション（価格下落で利益が出る投資手法）",
       "category": "ビジネス",
-      "scene": "設備・BCP",
-      "example": "Backup generators will keep the server room running."
+      "scene": "株式市場・金融",
+      "example": "The fund built a massive short position against Thames Global."
     },
     {
-      "term": "perishable",
-      "meaning": "腐りやすい・生鮮の",
-      "category": "日常会話",
-      "scene": "オフィス管理",
-      "example": "Remove all perishable food from the kitchen fridge."
-    },
-    {
-      "term": "operational",
-      "meaning": "稼働中の・利用可能な",
+      "term": "market manipulation",
+      "meaning": "相場操縦・市場操作（違法な価格操作）",
       "category": "ビジネス",
-      "scene": "システム・施設",
-      "example": "Main lobby badge access will remain operational."
+      "scene": "金融規制・法務",
+      "example": "Regulators opened an inquiry into suspected market manipulation."
     },
     {
-      "term": "tenant",
-      "meaning": "テナント・入居者（企業）",
+      "term": "refer",
+      "meaning": "（案件を規制当局や専門機関へ）付託する・照会する",
       "category": "ビジネス",
-      "scene": "ビル管理",
-      "example": "Building management notified all tenant companies."
+      "scene": "法務・コンプラ",
+      "example": "Analysts referred the trading file to the Financial Conduct Authority."
     },
     {
-      "term": "promptly",
-      "meaning": "時間通りに・迅速に",
+      "term": "unrealized profit",
+      "meaning": "含み益・未実現利益",
       "category": "ビジネス",
-      "scene": "スケジュール",
-      "example": "Normal electrical service will be restored promptly at 14:00."
+      "scene": "財務・投資",
+      "example": "Estimated unrealized profits exceeded forty million pounds."
     },
     {
-      "term": "communal",
-      "meaning": "共用の・共同の",
-      "category": "日常会話",
-      "scene": "オフィス環境",
-      "example": "Please clear the communal refrigerators before the weekend."
+      "term": "leveraged",
+      "meaning": "レバレッジをかけた（借入等で元手以上にリスク・利益を拡大した）",
+      "category": "ビジネス",
+      "scene": "金融・M&A",
+      "example": "They placed a heavily leveraged bet on freight futures."
     }
   ],
   "questions": [
     {
-      "id": "d12_q1",
-      "part": "Part 4",
+      "id": "s1d12_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "What are employees instructed to do before leaving on Friday?",
+      "prompt": "Why does the speaker doubt that Meridian Horizon Fund's trades were lucky guesses?",
       "choices": [
-        "A) Turn off their desktop computers completely.",
-        "B) Back up files from the server room.",
-        "C) Unplug the backup generators."
+        "A) The fund lost money on Northlight Telecom shares.",
+        "B) The size and timing of the bets across three markets were too coordinated.",
+        "C) Short selling is permanently illegal on the London Stock Exchange.",
+        "D) The fund publicly announced its trades two weeks earlier."
       ],
-      "answerIndex": 0,
-      "explanation": "shut down your desktop computers properly rather than leaving them in sleep mode と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "そんな巨額のレバレッジ取引を勘（on a hunch）で行う者はおらず、3段階の取引を意図的に仕組んだと分析しているためBが正解です。"
     },
     {
-      "id": "d12_q2",
+      "id": "s1d12_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "An independent firm was hired to _______ a comprehensive audit of the warehouse safety procedures.",
+      "prompt": "Early-bird conference passes were _______ within three hours of the registration portal opening.",
       "choices": [
-        "A) carry out",
-        "B) give away",
-        "C) drop by",
-        "D) show off"
+        "A) snapped up",
+        "B) stood down",
+        "C) ruled out",
+        "D) folded up"
       ],
       "answerIndex": 0,
-      "explanation": "監査を実施する（carry out an audit）が正解です。"
+      "explanation": "早割パスが3時間以内に飛ぶように買われた・買い占められた（snapped up）ためAが正解です。"
     },
     {
-      "id": "d12_q3",
+      "id": "s1d12_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "All laboratory equipment must be _______ immediately after the final experiment is completed.",
+      "prompt": "Several travel startups launched flexible cancellation insurance to _______ rising consumer anxiety over flight delays.",
       "choices": [
-        "A) powered down",
-        "B) filled out",
-        "C) looked after",
-        "D) taken over"
+        "A) own up to",
+        "B) shy away from",
+        "C) cash in on",
+        "D) drop out of"
       ],
-      "answerIndex": 0,
-      "explanation": "機器の電源を切る（powered down）が文脈に合います。"
+      "answerIndex": 2,
+      "explanation": "消費者の不安に乗じて収益を上げる（cash in on）ためCが正解です。"
     },
     {
-      "id": "d12_q4",
+      "id": "s1d12_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "How can employees enter the building during Saturday's maintenance window?",
+      "prompt": "What action is the surveillance desk taking based on the timing of the February 27 sensor patch?",
       "choices": [
-        "A) By scanning their ID badge at the lobby and taking the stairs.",
-        "B) By requesting a temporary key from the security guard.",
-        "C) Through the basement parking garage elevator.",
-        "D) Entry is strictly prohibited until 14:00."
+        "A) Freezing Thames Global's ordinary shares on the exchange.",
+        "B) Canceling all Europe–Asia container freight contracts.",
+        "C) Requiring Northlight Telecom to refund £4.8M.",
+        "D) Passing the investigation file to the UK financial regulator."
       ],
-      "answerIndex": 0,
-      "explanation": "badge access at the main lobby will remain operational ... though stairwell access only will be available の言い換え A が正解です。"
+      "answerIndex": 3,
+      "explanation": "末尾の 'referring this file to the Financial Conduct Authority (FCA)' の言い換えであるDが正解です。"
     }
   ]
 }

@@ -1,170 +1,157 @@
 {
   "day": 50,
   "level": 900,
-  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-  "partFocus": "Part 2・5・7（貿易・輸出管理コンプライアンスと原産地証明）",
-  "title": "Export Control Screening & Certificate of Origin Audit",
+  "stageLabel": "Season 4 · 第10章 スポーツ＆放映権：国際大会の都市招致（Lv.900）",
+  "partFocus": "Ep.50 · Part 3・5・7（第10章完結：50億ドル放映権分割とストリーミング戦争の幕開け）",
+  "title": "The Broadcast Split",
   "listening": {
-    "title": "Trade Compliance Call: Holding an Encrypted Hardware Shipment",
-    "accent": "en-US",
-    "summaryJa": "貿易コンプライアンス担当者が、暗号化モジュールを含む通信機器の海外出荷について、最終需要者証明書（End-User Certificate）の確認が取れるまで通関出荷を一時保留（hold）する判断を伝える会話。",
-    "script": "Hi Marcus, I had to place a compliance hold on shipment 9920 bound for our new distributor in Zurich. Because those network appliances contain high-grade cryptographic modules, they fall under dual-use export control regulations. Before we release the consignment to the freight forwarder, we need a signed End-User Certificate confirming the hardware won't be re-exported to restricted jurisdictions. Once the distributor uploads that signed form to our compliance portal, I can lift the hold within an hour.",
+    "title": "Episode 50: The Broadcast Split (Global Media Rights Summit)",
+    "accent": "en-GB",
+    "summaryJa": "第10章の締めくくり。国際連盟は改ざんされた評価点を即座に94点へ復元したものの、50億ドル放映権の入札説明会では「伝統的テレビ局（BBC・NHK等）」と「世界的ストリーミング大手」がAI同時翻訳の独占権を巡って激しく対立し、新たな火種が生まれる。",
+    "script": "Well, Mia, the Federation chair threw out the tampered Version 7 draft this morning and restored London's ninety-four-point score—and Valencia's mayor has launched an emergency review of Apex's stadium contract. Yet Evelyn Thorne isn't backing down. At today's Global Broadcast Rights Summit in Geneva, her Luxembourg syndicate pitched a brand-new proposal directly to streaming platforms: bypassing national television broadcasters altogether to offer AI-dubbed, multi-language global streams at a thirty-percent discount. Traditional broadcasters like BBC and NHK are up in arms, warning that AI voice dubbing infringes on their veteran commentators' personality rights. If Apex wins the streaming sub-package before we expose how their AI engine was trained, the entire five-billion-dollar tender will splinter.",
     "phoneticNotes": [
       {
-        "phrase": "place a compliance hold on",
-        "note": "place a hold on（出荷や支払いを一時保留・差し止めにする）。"
+        "phrase": "isn't backing down",
+        "note": "back down（要求や主張を取り下げて引き下がる）。"
       },
       {
-        "phrase": "bound for our new distributor",
-        "note": "bound for（〜行きの・〜向けの）。"
+        "phrase": "pitched a brand-new proposal directly",
+        "note": "pitch（ビジネス提案を売り込む・プレゼンする）。"
       },
       {
-        "phrase": "dual-use export control",
-        "note": "dual-use（民生・軍事両用技術の輸出管理規制）。"
+        "phrase": "are up in arms",
+        "note": "be up in arms（激怒して猛反発している・抗議の声を上げている）。"
       },
       {
-        "phrase": "lift the hold within an hour",
-        "note": "lift a hold（保留・差し止めを解除する）。lift-the-hold が連結します。"
+        "phrase": "the entire five-billion-dollar tender will splinter",
+        "note": "splinter（結束や枠組みが分裂・崩壊する）。"
       }
     ]
   },
   "reading": {
-    "docType": "複数文書形式（輸出管理保留通知＋販売代理店提出メール：Lv.900）",
-    "title": "Export Compliance Hold #EXP-441 & Distributor Documentation",
-    "text": "[Document 1: Global Trade Compliance Notice]\nShipment Ref: #SHP-9920 (24x CryptoGate Enterprise Routers)\nConsignee: Helvetia Enterprise Networks AG (Zurich, Switzerland)\nStatus: ON COMPLIANCE HOLD\nReason: Hardware contains 256-bit cryptographic processors classified under EU/UK Dual-Use Control List Category 5A002. Release requires: (1) Signed End-User Certificate (EUC) on company letterhead, and (2) Proof of Swiss Commercial Registry extract dated within 90 days.\n\n[Document 2: Email from Helvetia Enterprise Networks AG]\nFrom: Stefan Keller <s.keller@helvetia-net.ch>\nTo: Trade Compliance Desk\nDate: December 14\nSubject: Re: Documentation for Shipment #SHP-9920\n\nPlease find attached our signed End-User Certificate on official Helvetia letterhead confirming sole deployment within Switzerland. Regarding the Commercial Registry extract, our latest certified copy is dated August 10 of this year—please let us know if that suffices or if we need to obtain a fresh copy from the Zurich registry office.",
+    "docType": "放映権入札パッケージ構成表＋放送局連盟抗議声明（複数文書・第10章完結）",
+    "title": "2030 Global Media Tender Packages & Broadcasters Union Protest",
+    "text": "[Document 1: International Games Federation – 2030 Media Rights Tender Structure]\nTotal Target Valuation: $5.0 Billion across two primary packages:\n- Package A (Free-to-Air Terrestrial & National Networks): $3.1B reserve price (requires 200+ hours of free public broadcast per country).\n- Package B (Global Digital & Multi-Language Streaming): $1.9B reserve price.\nRecent Bid Filed: Apex Civic Media consortium submitted a $2.1B bid for Package B conditioned on exclusive rights to deploy its 'VoxGlobal AI' real-time voice-dubbing engine across all 40 languages.\n\n[Document 2: Global Broadcasters Union (GBU) – Urgent Legal Protest (April 4)]\nGBU member networks are up in arms over Apex's VoxGlobal AI demonstration tape circulated in Geneva today. Audio forensic checks by our veteran sports commentators indicate that VoxGlobal's English and Japanese synthetic voices were cloned directly from copyrighted archival Olympic broadcasts without consent.",
     "model3Points": {
-      "p1": "暗号化ルーター24台（チューリッヒ行き）の輸出管理保留通知と、代理店からの書類提出メール。",
-      "p2": "90日以内発行の商業登記簿謄本（Commercial Registry extract）の最新版を改めて取得・提出させること。",
-      "p3": "8月10日付の登記簿謄本は12月14日時点で90日（約3ヶ月）を超過しているため要件を満たさず、保留解除には再取得が必要。"
+      "p1": "ロンドンの評価点は94点へ復元されバレンシア市も契約再審査に入ったが、Evelynはジュネーブの放映権入札でデジタル配信枠（Package B）へ21億ドルの強気入札を仕掛けてきた。",
+      "p2": "しかしジュネーブで披露されたAI同時吹き替え（VoxGlobal AI）のデモ音声に対し、BBCやNHK等の放送局連盟が「過去五輪のベテラン解説者の声を無断クローン学習している」と猛反発（up in arms）。",
+      "p3": "戦場は第11章「メディア＆AI：配信独占権と著作権（Day 51〜55）」へ移り、AI音声の著作権・欧州AI法違反を巡る法廷戦へ突入する。"
     }
   },
   "vocab": [
     {
-      "term": "lift a hold",
-      "meaning": "（出荷・支払い・アカウントの）保留・差し止めを解除する",
-      "category": "ビジネス",
-      "scene": "貿易・経理・IT",
-      "example": "Compliance can lift the hold as soon as the form is verified."
+      "term": "up in arms",
+      "meaning": "激怒して猛反発している・強く抗議している",
+      "category": "日常会話",
+      "scene": "労働・業界対立・報道",
+      "example": "National broadcasters are up in arms over unauthorized AI dubbing."
     },
     {
-      "term": "bound for",
-      "meaning": "〜行きの・〜向けの",
-      "category": "ビジネス",
-      "scene": "物流・出張",
-      "example": "The consignment bound for Zurich is awaiting customs clearance."
+      "term": "back down",
+      "meaning": "（圧力に屈して）引き下がる・主張を撤回する",
+      "category": "会議・交渉",
+      "scene": "交渉・対立",
+      "example": "Despite the portal audit, Evelyn refused to back down."
     },
     {
-      "term": "consignment",
-      "meaning": "委託貨物・発送荷物一式",
+      "term": "splinter",
+      "meaning": "分裂する・粉々に割れる",
       "category": "ビジネス",
-      "scene": "国際貿易・物流",
-      "example": "Do not release the consignment to the forwarder until approved."
+      "scene": "組織・連合・市場",
+      "example": "Disputes over streaming exclusivity could splinter the coalition."
     },
     {
-      "term": "suffice",
-      "meaning": "十分である・事足りる",
+      "term": "free-to-air",
+      "meaning": "無料放送の（有料契約なしで視聴できる地上波テレビ等）",
       "category": "ビジネス",
-      "scene": "フォーマル連絡",
-      "example": "Please advise whether an August registry copy will suffice."
+      "scene": "放送・メディア",
+      "example": "Package A requires 200 hours of free-to-air public coverage."
     },
     {
-      "term": "jurisdiction",
-      "meaning": "管轄区域・法域・司法権",
+      "term": "reserve price",
+      "meaning": "最低売却価格・最低入札基準額",
       "category": "ビジネス",
-      "scene": "法務・貿易",
-      "example": "Goods may not be re-exported to restricted jurisdictions."
+      "scene": "オークション・入札",
+      "example": "Apex's $2.1B offer exceeded Package B's $1.9B reserve price."
     },
     {
-      "term": "consignee",
-      "meaning": "荷受人（出荷先）（発送人は consignor / shipper）",
-      "category": "ビジネス",
-      "scene": "貿易書類",
-      "example": "Verify the consignee address on the commercial invoice."
-    },
-    {
-      "term": "freight forwarder",
-      "meaning": "貨物利用運送事業者・フォワーダー",
-      "category": "ビジネス",
-      "scene": "国際物流",
-      "example": "Our freight forwarder handles air cargo bookings out of Heathrow."
-    },
-    {
-      "term": "dual-use",
-      "meaning": "軍民両用の（民生品だが安全保障上の輸出規制対象となる技術）",
-      "category": "ビジネス",
-      "scene": "輸出管理",
-      "example": "High-grade encryption chips fall under dual-use regulations."
-    },
-    {
-      "term": "letterhead",
-      "meaning": "社名・住所入りの公式便箋（on company letterhead）",
-      "category": "ビジネス",
-      "scene": "公式文書",
-      "example": "The certificate must be printed on official company letterhead."
-    },
-    {
-      "term": "cryptographic",
-      "meaning": "暗号の・暗号化技術の",
+      "term": "dub / dubbing",
+      "meaning": "（映像の音声を別言語へ）吹き替える / 吹き替え",
       "category": "IT・デジタル",
-      "scene": "セキュリティ・貿易",
-      "example": "Routers with cryptographic processors require export screening."
+      "scene": "メディア・AI翻訳",
+      "example": "Real-time AI dubbing promises instant forty-language commentary."
+    },
+    {
+      "term": "personality rights",
+      "meaning": "パブリシティ権・人格権（声・肖像の商業的無断利用を防ぐ権利）",
+      "category": "ビジネス",
+      "scene": "知財・メディア法",
+      "example": "Voice cloning without consent violates commentators' personality rights."
+    },
+    {
+      "term": "infringe on",
+      "meaning": "（著作権・特許・権利を）侵害する",
+      "category": "ビジネス",
+      "scene": "知財・法務",
+      "example": "Broadcasters claim the AI model infringes on archival copyrights."
     }
   ],
   "questions": [
     {
-      "id": "d50_q1",
-      "part": "Part 2",
+      "id": "s4d50_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "What is needed before the Zurich shipment can be released?",
+      "prompt": "Why are traditional television networks such as BBC and NHK protesting Apex's latest proposal?",
       "choices": [
-        "A) A signed document confirming where the equipment will be used.",
-        "B) Payment of an additional Swiss import tariff.",
-        "C) Approval from the Zurich city council."
+        "A) Apex refused to bid above the $1.9 billion reserve price.",
+        "B) They believe Apex's AI voice dubbing infringes on commentators' rights.",
+        "C) Valencia's mayor canceled all free-to-air sports broadcasts.",
+        "D) The Federation lowered London's infrastructure score to 78."
       ],
-      "answerIndex": 0,
-      "explanation": "signed End-User Certificate confirming the hardware won't be re-exported と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "AI音声吹き替えがベテラン解説者の人格権・パブリシティ権を侵害する（infringes on their veteran commentators' personality rights）と猛反発しているためBが正解です。"
     },
     {
-      "id": "d50_q2",
+      "id": "s4d50_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Once the accounting department verifies the wire transfer, they will immediately _______ the hold on the customer's account.",
+      "prompt": "Commuters across southern England were _______ after rail operators announced an unannounced twelve-percent peak fare hike.",
       "choices": [
-        "A) lift",
-        "B) incur",
-        "C) vet",
-        "D) cite"
+        "A) on the spot",
+        "B) in limbo",
+        "C) up in arms",
+        "D) off the record"
       ],
-      "answerIndex": 0,
-      "explanation": "アカウントの保留を解除する（lift the hold）が正解です。"
+      "answerIndex": 2,
+      "explanation": "予告なしの12%値上げに通勤客が激怒・猛反発した（up in arms）ためCが正解です。"
     },
     {
-      "id": "d50_q3",
+      "id": "s4d50_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "For domestic shipments under five hundred pounds, a standard commercial invoice will _______ without a separate certificate of origin.",
+      "prompt": "The software publisher filed a federal lawsuit alleging that a rival startup's coding assistant _______ its proprietary database copyrights.",
       "choices": [
-        "A) suffice",
-        "B) lapse",
-        "C) convene",
-        "D) fluctuate"
+        "A) infringed on",
+        "B) tied out",
+        "C) cashed in on",
+        "D) stood down from"
       ],
       "answerIndex": 0,
-      "explanation": "標準の商業インボイスだけで十分事足りる（suffice）が文脈に適合します。"
+      "explanation": "自社データベースの著作権を侵害した（infringed on）と提訴したためAが正解です。"
     },
     {
-      "id": "d50_q4",
+      "id": "s4d50_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Cross-referencing both documents, why can Shipment #SHP-9920 NOT be released on December 14?",
+      "prompt": "Cross-referencing both documents, by how much did Apex Civic Media's Package B bid exceed the Federation's published reserve price?",
       "choices": [
-        "A) The distributor's Commercial Registry extract is more than 90 days old.",
-        "B) The End-User Certificate was not printed on official letterhead.",
-        "C) The routers are being re-exported outside Switzerland.",
-        "D) Helvetia Enterprise Networks failed to pay the invoice."
+        "A) By $1.2 billion.",
+        "B) By $200 million.",
+        "C) By $3.1 billion.",
+        "D) By $50 million."
       ],
-      "answerIndex": 0,
-      "explanation": "文書1の「90日以内発行（dated within 90 days）」と文書2の「8月10日付（12月14日時点で120日以上経過）」を照合する900点問題です。"
+      "answerIndex": 1,
+      "explanation": "Document 1よりPackage Bの最低入札基準額は$1.9B、Apexの入札額は$2.1Bなので差額は$0.2B（$200 million）のBが正解です。"
     }
   ]
 }

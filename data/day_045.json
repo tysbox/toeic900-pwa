@@ -1,170 +1,157 @@
 {
   "day": 45,
-  "level": 850,
-  "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
-  "partFocus": "Part 2・5・7（不動産リース更新・原状回復と賃料改定交渉）",
-  "title": "Commercial Office Lease Renewal & Tenant Improvement Allowance",
+  "level": 900,
+  "stageLabel": "Season 3 · 第9章 国際物流：極低温輸送と航空便の攻防（Lv.900）",
+  "partFocus": "Ep.45 · Part 3・4・5・7（Season 3 完結：新薬承認の祝賀とSeason 4スポーツ放映権への幕開け）",
+  "title": "The Next Arena",
   "listening": {
-    "title": "Facilities & Legal Call: Negotiating the Dublin Office Lease",
+    "title": "Episode 45: The Next Arena (Season 3 Finale – Cambridge & London)",
     "accent": "en-GB",
-    "summaryJa": "総務・不動産責任者が、ダブリン支社のオフィス賃貸契約更新にあたり、家主側が提示した賃料値上げに対して内装改修費（tenant improvement allowance）の拠出を条件に交渉する会話。",
-    "script": "Hi Rachel, I've reviewed the landlord's renewal proposal for our Dublin office. Their initial asking rent represents a seven-percent increase over our current rate, which is slightly above market average for that district. However, they're eager to avoid a vacancy, so they've offered a six-month rent-free period if we commit to a five-year lease. That's attractive, provided they also throw in a tenant improvement allowance to upgrade the ventilation and lighting on the third floor. Let's put that counteroffer in writing before Friday.",
+    "summaryJa": "ケンブリッジでの祝賀会。PriyaとLukasはCB-902の患者提供開始への感謝を述べ、Miaの元には英国文化・メディア・スポーツ省の顧問から「2030年国際スポーツ大会の都市招致と50億ドル規模の放映権入札で不審な動きがある」との緊急依頼が届く。",
+    "script": "Here's to CB-902, Priya—and to keeping six cryogenic shippers colder than an Arctic winter all the way to Amsterdam! Thanks to your team and Helvetia Pharma, patients across Europe could have access to a breakthrough Alzheimer's therapy nine months earlier than anyone thought possible. You've earned a proper holiday, Mia. I'd love one, Ken, but look at the email that just landed from the London 2030 Games Bid Committee. With final host-city voting and a five-billion-dollar global broadcast-rights tender coming up next month, an unknown Luxembourg advisory firm—Apex Civic Media—just offered to underwrite a rival city's stadium AI-translation network for free. Evelyn isn't finished yet. She's just moved the game into a bigger arena.",
     "phoneticNotes": [
       {
-        "phrase": "asking rent represents",
-        "note": "asking rent（提示賃料・希望家賃）。"
+        "phrase": "Here's to CB-902",
+        "note": "Here's to ~（〜に乾杯！祝杯の定番フレーズ）。"
       },
       {
-        "phrase": "eager to avoid a vacancy",
-        "note": "vacancy（空室・欠員）。eager-to-avoid-a が連結します。"
+        "phrase": "all the way to Amsterdam",
+        "note": "all the way to（ずっと〜まで途切れることなく）。"
       },
       {
-        "phrase": "throw in a tenant improvement",
-        "note": "throw in（おまけ・追加特典として付ける）。throw-in-a が連結します。"
+        "phrase": "You've earned a proper holiday",
+        "note": "earn a holiday（十分な働きをして休暇に値する）。"
       },
       {
-        "phrase": "put that counteroffer in writing",
-        "note": "put in writing（書面にする・文書化する）。"
+        "phrase": "moved the game into a bigger arena",
+        "note": "arena（競技場・舞台・戦場）。Season 4『The Global Bid』への伏線。"
       }
     ]
   },
   "reading": {
-    "docType": "商業不動産リース交渉メモ（Lv.850 中長文）",
-    "title": "Dublin Branch Lease Renewal – Commercial Terms & Counteroffer",
-    "text": "To: Chief Financial Officer & Legal Counsel\nFrom: Rachel Sterling, Head of Corporate Real Estate\nSubject: Dublin Office (St. Stephen's Green) – 5-Year Lease Renewal Terms\n\nOur current lease for the 12,000 sq. ft. Dublin office expires on June 30, 2027. Following negotiations with the property landlord, we have secured improved renewal terms:\n\n- Lease Term: 5 years (July 1, 2027 – June 30, 2032), with a tenant break option at Year 3 upon 6 months' notice.\n- Rent Concession: 6 months rent-free during the first year, offsetting the 5.5% base rent adjustment.\n- Landlord Fit-Out Contribution: The landlord agreed to throw in a €90,000 Tenant Improvement (TI) allowance for third-floor HVAC and LED lighting upgrades, payable upon submission of contractor invoices.\n\nPlease review the attached Heads of Terms so we can execute the formal lease addendum next week.",
+    "docType": "ケンブリッジ共同声明＋ロンドン2030招致委員会からの極秘依頼（複数文書・Season 3完結）",
+    "title": "CamBio–Helvetia Joint Milestone & London 2030 Bid Integrity Request",
+    "text": "[Document 1: Joint Press Statement – CamBio AI & Helvetia Pharma (March 29)]\nWith CB-902 formally accepted into the EMA's 150-day PRIME Accelerated Pathway and Patent EP-4109288 upheld in full, CamBio AI and Helvetia Pharma have initiated commercial manufacturing scale-up in Basel. Both firms thanked international regulators for safeguarding clinical data integrity.\n\n[Document 2: Confidential Invitation – London 2030 International Games Bid Committee]\nFrom: Sir Geoffrey Aldridge, Bid Ethics Chair\nTo: Mia Vance, Head of Infrastructure & Strategic Risk\nSubject: Urgent – Broadcast Rights Tender & Apex Civic Media\n\nMs. Vance, our committee has been briefed on your work countering illicit market interference. Ahead of next month's Host City Vote and the $5 billion global streaming and broadcast-rights auction, a Luxembourg entity ('Apex Civic Media') has offered a rival European host city a zero-fee AI live-translation broadcast platform—on the hidden condition of exclusive digital ad-inventory control. We need you in Lausanne on Monday.",
     "model3Points": {
-      "p1": "2027年6月末満了のダブリン支社オフィス賃貸契約（5年更新・3年目中途解約オプション付き）の交渉結果報告。",
-      "p2": "基本合意書（Heads of Terms）を確認し、来週正式な契約補遺に署名すること。",
-      "p3": "初年度6ヶ月間のフリーレント（賃料無料）に加え、家主負担で3階空調・LED改修費90,000ユーロの補助金を獲得した。"
+      "p1": "CB-902のEMA迅速審査受理と特許完全維持を受け、バーゼルで商業生産立ち上げが開始されたSeason 3の完結。",
+      "p2": "直後にロンドン2030国際スポーツ大会招致委員会の倫理委員長からMiaへ緊急支援依頼が届く。",
+      "p3": "Evelynのルクセンブルク法人（Apex Civic Media）が50億ドル規模の放映権入札とAI同時翻訳プラットフォームを巡り競合都市へ仕掛けていることが判明し、Season 4『The Global Bid（Day 46〜60・Lv.900）』へ直結する。"
     }
   },
   "vocab": [
     {
-      "term": "throw in",
-      "meaning": "（交渉や取引で）おまけとして付ける・追加で提供する",
-      "category": "会議・交渉",
-      "scene": "条件交渉・販売",
-      "example": "The landlord agreed to throw in a €90,000 renovation allowance."
+      "term": "Here's to",
+      "meaning": "〜に乾杯！・〜を祝して",
+      "category": "日常会話",
+      "scene": "祝賀・懇親会",
+      "example": "Here's to CB-902 and nine months saved for patients!"
     },
     {
-      "term": "put in writing",
-      "meaning": "書面にする・文書で残す",
+      "term": "earn",
+      "meaning": "（努力の結果として休暇・信頼・評価を）得る・〜に値する",
       "category": "ビジネス",
-      "scene": "契約・合意",
-      "example": "Always put verbal counteroffers in writing before Friday."
+      "scene": "労い・評価",
+      "example": "After three months of crises, Mia has earned a proper holiday."
     },
     {
-      "term": "vacancy",
-      "meaning": "空室・欠員",
+      "term": "broadcast rights",
+      "meaning": "放映権・配信権（スポーツ大会等の巨額収益源）",
       "category": "ビジネス",
-      "scene": "不動産・採用",
-      "example": "Commercial landlords offer incentives to avoid building vacancies."
+      "scene": "メディア・スポーツ経済",
+      "example": "Global broadcast rights are projected to exceed five billion dollars."
     },
     {
-      "term": "break option",
-      "meaning": "（賃貸契約等の）中途解約権・ブレイク条項",
+      "term": "host city",
+      "meaning": "開催都市（国際スポーツ大会・博覧会等の招致先）",
       "category": "ビジネス",
-      "scene": "英国不動産契約",
-      "example": "The five-year lease includes a tenant break option at Year 3."
+      "scene": "国際イベント・外交",
+      "example": "The final host-city vote takes place in Lausanne next month."
     },
     {
-      "term": "Heads of Terms",
-      "meaning": "基本合意書・主要取引条件書（英国ビジネス頻出）",
+      "term": "counter",
+      "meaning": "（妨害・脅威・主張に）対抗する・反撃する",
       "category": "ビジネス",
-      "scene": "契約交渉",
-      "example": "Both parties signed the non-binding Heads of Terms."
+      "scene": "戦略・交渉",
+      "example": "The committee praised her work countering market interference."
     },
     {
-      "term": "offset",
-      "meaning": "相殺する・埋め合わせる",
-      "category": "ビジネス",
-      "scene": "財務・交渉",
-      "example": "Six rent-free months help offset the base rent increase."
+      "term": "ad inventory",
+      "meaning": "広告在庫・デジタル広告枠（メディア・配信ビジネスの収益源）",
+      "category": "IT・デジタル",
+      "scene": "デジタルメディア・広告",
+      "example": "The free platform hid a clause seizing exclusive ad inventory."
     },
     {
-      "term": "HVAC",
-      "meaning": "空調設備（Heating, Ventilation, and Air Conditioning）",
+      "term": "scale-up",
+      "meaning": "（商業生産の）本格拡大・量産移行",
       "category": "ビジネス",
-      "scene": "ビル管理・工事",
-      "example": "Part of the allowance will upgrade third-floor HVAC systems."
+      "scene": "製薬・製造",
+      "example": "Helvetia initiated commercial manufacturing scale-up in Basel."
     },
     {
-      "term": "landlord",
-      "meaning": "家主・ビルオーナー",
+      "term": "arena",
+      "meaning": "競技場・アリーナ・（競争の）舞台",
       "category": "ビジネス",
-      "scene": "不動産・賃貸",
-      "example": "We negotiated directly with the property landlord."
-    },
-    {
-      "term": "execute",
-      "meaning": "（契約書に署名して）締結する・（計画を）実行する",
-      "category": "ビジネス",
-      "scene": "法務・経営",
-      "example": "Legal will execute the formal lease addendum next week."
-    },
-    {
-      "term": "ventilation",
-      "meaning": "換気・通風",
-      "category": "ビジネス",
-      "scene": "施設環境",
-      "example": "Upgrading office ventilation improves air quality."
+      "scene": "スポーツ・経営比喩",
+      "example": "Evelyn has moved her strategy into a five-billion-dollar arena."
     }
   ],
   "questions": [
     {
-      "id": "d45_q1",
-      "part": "Part 2",
+      "id": "s3d45_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "Why is the Dublin landlord offering six months of free rent?",
+      "prompt": "Why does Mia have to postpone taking a holiday after the CB-902 celebration?",
       "choices": [
-        "A) They want to keep the space occupied for five years.",
-        "B) The third floor is currently unusable due to flooding.",
-        "C) Property taxes in Dublin decreased this year."
+        "A) Helvetia Pharma delayed manufacturing scale-up in Basel.",
+        "B) The London 2030 Games Bid Committee requested her help regarding Apex Civic Media.",
+        "C) The EMA requested six additional reference batches from Cambridge.",
+        "D) Ken Takahashi asked her to return to Lisbon."
       ],
-      "answerIndex": 0,
-      "explanation": "eager to avoid a vacancy, so they've offered a six-month rent-free period if we commit to a five-year lease と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "ロンドン2030招致委員会からApex Civic Mediaの怪しい動きに関する緊急依頼メールが届いたためBが正解です。"
     },
     {
-      "id": "d45_q2",
+      "id": "s3d45_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "To close the bulk equipment purchase before quarter-end, the supplier agreed to _______ two years of on-site maintenance.",
+      "prompt": "To _______ rising competition from low-cost streaming platforms, traditional broadcasters are investing heavily in live sports coverage.",
       "choices": [
-        "A) throw in",
-        "B) give up",
-        "C) break out",
-        "D) fall behind"
+        "A) counter",
+        "B) rescind",
+        "C) apprehend",
+        "D) abort"
       ],
       "answerIndex": 0,
-      "explanation": "2年間の現地保守をおまけとして付ける（throw in）が正解です。"
+      "explanation": "低価格配信プラットフォームからの競争に対抗する（counter）ためライブスポーツへ投資しているためAが正解です。"
     },
     {
-      "id": "d45_q3",
+      "id": "s3d45_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Strong overseas software subscriptions helped _______ weaker hardware sales in the domestic market.",
+      "prompt": "Following regulatory approval, the pharmaceutical plant began commercial _______ to produce two million doses per quarter.",
       "choices": [
-        "A) offset",
-        "B) incur",
-        "C) lapse",
-        "D) vacate"
+        "A) disbarment",
+        "B) scale-up",
+        "C) deferral",
+        "D) retraction"
       ],
-      "answerIndex": 0,
-      "explanation": "国内ハードウェア販売の低迷を相殺する（offset）が文脈に適合します。"
+      "answerIndex": 1,
+      "explanation": "規制承認後に商業規模への量産拡大（commercial scale-up）を開始したためBが正解です。"
     },
     {
-      "id": "d45_q4",
+      "id": "s3d45_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "How will Thames Global receive the €90,000 Tenant Improvement allowance?",
+      "prompt": "Cross-referencing both documents, what hidden string is attached to Apex Civic Media's 'zero-fee' AI translation platform offer?",
       "choices": [
-        "A) By submitting invoices from renovation contractors.",
-        "B) As a direct deduction from Year 3 rent payments.",
-        "C) Automatically upon signing the Heads of Terms.",
-        "D) In monthly installments over five years."
+        "A) The rival host city must pay a €100M milestone fee.",
+        "B) London must withdraw from the 2030 Host City Vote.",
+        "C) All broadcasts must use Thames Global's subsea cables.",
+        "D) Apex Civic Media gains exclusive control over digital advertising inventory."
       ],
-      "answerIndex": 0,
-      "explanation": "payable upon submission of contractor invoices の言い換え A が正解です。"
+      "answerIndex": 3,
+      "explanation": "Document 2の 'on the hidden condition of exclusive digital ad-inventory control' と一致するDが正解です。"
     }
   ]
 }

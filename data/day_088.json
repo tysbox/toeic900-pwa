@@ -1,0 +1,157 @@
+{
+  "day": 88,
+  "level": 900,
+  "stageLabel": "Season 6 · 第18章 最終決戦：グローバルM&A公聴会と大団円（Lv.900+）",
+  "partFocus": "Ep.88 · Part 2・5・7（フランクフルト臨時株主総会：機関投資家の造反と買収否決）",
+  "title": "The Shareholder Revolt",
+  "listening": {
+    "title": "Episode 88: The Shareholder Revolt (RheinLitho AG EGM, Frankfurt)",
+    "accent": "en-GB",
+    "summaryJa": "金曜午前10時、フランクフルトのRheinLitho AG臨時株主総会。MiaとClaireは総会前に同社の大口機関投資家（欧州年金基金連合）へ「ハードウェア・トロイによる巨額賠償リスクと輸出免許剥奪」の監査報告を共有。総会では機関投資家が経営陣に造反し、圧倒的多数で買収案を否決する。",
+    "script": "Good morning from Frankfurt—the Extraordinary General Meeting of RheinLitho AG just wrapped up, and Henrik Lindholm's takeover bid went down in flames! Ahead of the 10:00 CEST roll call, Claire and I briefed RheinLitho's top five institutional shareholders—including the Dutch and German public pension funds—on Ken's sham-divestiture audit and Lloyd's systemic cyber-liability warning. Once the pension trustees realized that merging with Boreal would expose RheinLitho to criminal export sanctions and uninsurable product-liability lawsuits, they broke ranks with management's board circular. In the formal poll, seventy-eight percent of voting shares rejected the €14 billion offer—meaning RheinLitho walks away cleanly without paying a single euro in break-up fees!",
+    "phoneticNotes": [
+      {
+        "phrase": "went down in flames",
+        "note": "go down in flames（計画や提案が惨敗する・大失敗に終わる）。"
+      },
+      {
+        "phrase": "Ahead of the 10:00 CEST roll call",
+        "note": "roll call（点呼・出席確認・投票開始）。"
+      },
+      {
+        "phrase": "they broke ranks with management's board circular",
+        "note": "break ranks with（組織や経営陣の方針に造反する・足並みを乱して反対に回る）。"
+      },
+      {
+        "phrase": "walks away cleanly without paying",
+        "note": "walk away cleanly（損害や違約金なしで綺麗に手を引く）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "RheinLitho AG 臨時株主総会投票結果開示＋機関投資家共同声明（複数文書・Lv.900+）",
+    "title": "RheinLitho AG EGM Poll Results & Institutional Investor Statement",
+    "text": "[Document 1: RheinLitho AG – Ad-Hoc Regulatory Filing (May 29, 11:45 CEST)]\nEvent: Extraordinary General Meeting (Frankfurt) | Quorum Present: 86.4% of Issued Share Capital.\nResolution 1 (Approval of €14.0B Business Combination with Boreal Sovereign Resources Group):\n- Votes FOR: 22.0% | Votes AGAINST: 78.0% (Resolution Defeated; 75% supermajority required).\nConsequence: Pursuant to Merger Agreement Clause 11.4 (Shareholder Rejection Without Board Withdrawal), zero target break-up fee is payable by RheinLitho AG.\n\n[Document 2: Joint Statement – European Institutional Stewardship Coalition (representing 41% of RheinLitho shares)]\n'While a €145/share cash premium appeared superficially attractive, independent forensic evidence of export-control violations and governance window dressing rendered the transaction incompatible with our fiduciary duty to long-term pension beneficiaries.'",
+    "model3Points": {
+      "p1": "金曜午前のRheinLitho AG臨時株主総会で、欧州年金基金などの大口機関投資家が経営陣に造反（broke ranks）し、78%の圧倒的反対で買収案を否決した（went down in flames）。",
+      "p2": "経営陣による推奨撤回ではなく株主総会での否決（Clause 11.4）であるため、RheinLithoは2.5億ユーロの破談違約金を1ユーロも払わずに綺麗に手を引くことができた。",
+      "p3": "株主承認の前提を失ったことで、午後のブリュッセル競争総局決定を前にBorealの半導体支配計画は致命傷を負った。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "go down in flames",
+      "meaning": "（計画・提案・選挙戦が）惨敗する・派手に失敗する",
+      "category": "日常会話",
+      "scene": "競争・採決・プロジェクト",
+      "example": "Lindholm's €14B takeover bid went down in flames at the EGM."
+    },
+    {
+      "term": "break ranks",
+      "meaning": "（組織や経営陣の方針に）造反する・足並みを乱して反対する",
+      "category": "ビジネス",
+      "scene": "株主総会・政治・組織",
+      "example": "Major pension funds broke ranks with the board and voted no."
+    },
+    {
+      "term": "ad-hoc",
+      "meaning": "臨時の・特別の（ad-hoc regulatory filing＝適時開示報告書）",
+      "category": "ビジネス",
+      "scene": "IR・株式市場",
+      "example": "RheinLitho issued an ad-hoc filing announcing the poll defeat."
+    },
+    {
+      "term": "quorum",
+      "meaning": "定足数（総会や取締役会が有効に成立するために必要な最小出席株数・人数）",
+      "category": "ビジネス",
+      "scene": "株主総会・ガバナンス",
+      "example": "With 86.4% of shares represented, the meeting easily met quorum."
+    },
+    {
+      "term": "superficially",
+      "meaning": "表面上は・うわべだけは",
+      "category": "ビジネス",
+      "scene": "分析・評価",
+      "example": "The cash offer looked superficially attractive until risk review."
+    },
+    {
+      "term": "beneficiary",
+      "meaning": "受益者（年金加入者・信託の利益を受ける人）",
+      "category": "ビジネス",
+      "scene": "資産運用・保険",
+      "example": "Pension trustees must protect long-term retirement beneficiaries."
+    },
+    {
+      "term": "roll call",
+      "meaning": "点呼・出席確認・記名投票",
+      "category": "ビジネス",
+      "scene": "議会・会議",
+      "example": "Institutional investors aligned ahead of the 10:00 a.m. roll call."
+    },
+    {
+      "term": "incompatible with",
+      "meaning": "〜と両立しない・相容れない",
+      "category": "ビジネス",
+      "scene": "法務・方針判断",
+      "example": "Sanctions risk was incompatible with our fiduciary standards."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s6d88_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "Why did RheinLitho's largest institutional shareholders decide to vote against the merger?",
+      "choices": [
+        "A) They wanted Boreal Sovereign to lower its offer price.",
+        "B) They realized the deal exposed RheinLitho to criminal sanctions and uninsurable lawsuits.",
+        "C) The Frankfurt Stock Exchange suspended RheinLitho's voting rights.",
+        "D) Management's board circular recommended rejecting the bid."
+      ],
+      "answerIndex": 1,
+      "explanation": "Borealとの合併により刑事的な輸出制裁と保険引受不能な製造物責任訴訟のリスクに晒されると理解した（expose RheinLitho to criminal export sanctions and uninsurable product-liability lawsuits）ためBが正解です。"
+    },
+    {
+      "id": "s6d88_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Three senior cabinet ministers _______ with the prime minister over the proposed corporate tax surcharge.",
+      "choices": [
+        "A) broke ranks",
+        "B) weighed anchor",
+        "C) squared with",
+        "D) ticked down"
+      ],
+      "answerIndex": 0,
+      "explanation": "法人税付加税案をめぐり首相の方針に造反した（broke ranks with）ためAが正解です。"
+    },
+    {
+      "id": "s6d88_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Under corporate bylaws, at least fifty-one percent of voting shares must be present to constitute a valid _______ at the annual meeting.",
+      "choices": [
+        "A) quorum",
+        "B) schematic",
+        "C) subpoena",
+        "D) ultimatum"
+      ],
+      "answerIndex": 0,
+      "explanation": "年次総会の有効成立に必要な定足数（quorum）を構成するため51%以上の出席が必要であるためAが正解です。"
+    },
+    {
+      "id": "s6d88_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, what percentage of RheinLitho's total issued shares was represented by the European Institutional Stewardship Coalition?",
+      "choices": [
+        "A) 22.0%.",
+        "B) 41.0%.",
+        "C) 78.0%.",
+        "D) 86.4%."
+      ],
+      "answerIndex": 1,
+      "explanation": "Document 2のタイトル部分 'European Institutional Stewardship Coalition (representing 41% of RheinLitho shares)' と一致するBが正解です。"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "day": 70,
+  "level": 900,
+  "stageLabel": "Season 5 · 第14章 文化外交：ウィーンの文化財返還と来歴鑑定（Lv.900+）",
+  "partFocus": "Ep.70 · Part 3・5・7（第14章完結：文化財の本国返還完了とフランクフルトECBへの急行）",
+  "title": "Return to Origin",
+  "listening": {
+    "title": "Episode 70: Return to Origin (Vienna–Frankfurt Express Train)",
+    "accent": "en-GB",
+    "summaryJa": "第14章の締めくくり。ウィーンの返還式典で本物の航海機器が無事リスボン・アテネ・アレクサンドリアへ引き渡される。Elenaと別れたMiaとKenは、月曜朝のProject Aurora決済試験を守るためフランクフルトの欧州中央銀行（ECB）へ急行する。",
+    "script": "What a sight at Hofburg Palace this morning, Mia—seeing all nine genuine astrolabes handed back to their home curators without a single hollow token attached! Elena sent her warmest regards as she escorted the Lisbon crates onto the afternoon flight. Now, though, our train pulls into Frankfurt in forty minutes, and we have a completely different beast waiting at the European Central Bank. Project Aurora is Europe's flagship wholesale CBDC trial linking the ECB, the Bank of England, and the Swiss National Bank. Because power-grid frequency is sometimes used as a secondary timing reference for older substation relays, Ken believes Boreal's North Sea grid test was actually a dry run for spoofing Frankfurt's settlement clocks on Monday morning. If they undermine trust in sovereign digital currency during its very first live trial, Europe's monetary modernization could be set back five years.",
+    "phoneticNotes": [
+      {
+        "phrase": "a completely different beast",
+        "note": "a different beast（これまでとは全く別次元の難敵・性質の異なる問題）。"
+      },
+      {
+        "phrase": "Europe's flagship wholesale CBDC trial",
+        "note": "flagship（看板となる・最重要な主力プロジェクト）。"
+      },
+      {
+        "phrase": "undermine trust in sovereign digital currency",
+        "note": "undermine（信頼・基盤をじわじわと損なう・揺るがす）。"
+      },
+      {
+        "phrase": "could be set back five years",
+        "note": "set back [期間]（計画や進歩を〜年遅らせる・後退させる）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "Project Aurora 参加中央銀行ブリーフィング（Lv.900+・第14章完結）",
+    "title": "Project Aurora – Wholesale CBDC Pilot Architecture & Risk Notice",
+    "text": "EUROPEAN CENTRAL BANK (FRANKFURT) – DIGITAL EURO & WHOLESALE SETTLEMENT TASKFORCE\nPilot Name: Project Aurora (Cross-Border PvP Wholesale CBDC Settlement)\nParticipating Central Banks: European Central Bank (EUR), Bank of England (GBP), Swiss National Bank (CHF)\nScheduled Live Pilot Window: Monday, May 18, 09:00–11:00 CET\n\nOperational Design:\nProject Aurora uses Payment-versus-Payment (PvP) smart contracts to settle institutional FX trades between Tier-1 and Tier-2 commercial banks in under 2 seconds—eliminating Herstatt (cross-timezone settlement) risk.\n\nCritical Timing Dependency Flagged by EIRC:\nIf an attacker induces a >300 ms timestamp skew between the Frankfurt EUR ledger and Zurich CHF node during a volatile FX quote window, a malicious Tier-2 participant could lock in stale exchange rates ahead of central bank market-making feeds.",
+    "model3Points": {
+      "p1": "本物の文化財9点が無事に返還式典で引き渡され、MiaとKenはフランクフルトの欧州中央銀行（ECB）へ移動。",
+      "p2": "第13章の北海送電網周波数攻撃は、月曜の卸売CBDC試験『Project Aurora』の時刻同期を狂わせるための予行演習（dry run）でもあったことが繋がった。",
+      "p3": "300ミリ秒超のタイムスタンプズレを誘発して旧為替レート（stale exchange rates）を不正約定させる攻撃を防ぐため、第15章「金融主権：中央銀行デジタル通貨と為替介入（Day 71〜75）」へ突入する。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "a different beast",
+      "meaning": "全く別次元の難題・性質の異なる相手",
+      "category": "日常会話",
+      "scene": "プロジェクト・比較",
+      "example": "Wholesale central bank settlement is a completely different beast."
+    },
+    {
+      "term": "set back",
+      "meaning": "（計画・進歩・開発を〜年・〜ヶ月）遅らせる・後退させる",
+      "category": "ビジネス",
+      "scene": "プロジェクト・政策",
+      "example": "A pilot breach could set European CBDC adoption back five years."
+    },
+    {
+      "term": "undermine",
+      "meaning": "（信頼・信用・基盤を）損なう・揺るがす",
+      "category": "ビジネス",
+      "scene": "金融・外交・経営",
+      "example": "Timestamp spoofing could undermine trust in sovereign digital cash."
+    },
+    {
+      "term": "flagship",
+      "meaning": "旗艦の・看板となる最重要の（flagship project / flagship store）",
+      "category": "ビジネス",
+      "scene": "経営・政策",
+      "example": "Project Aurora is Europe's flagship wholesale CBDC initiative."
+    },
+    {
+      "term": "PvP (Payment-versus-Payment)",
+      "meaning": "同時決済（2通貨の受渡しを完全に同時に実行し決済不履行を防ぐ仕組み）",
+      "category": "ビジネス",
+      "scene": "国際金融・中央銀行",
+      "example": "PvP smart contracts eliminate cross-timezone settlement risk."
+    },
+    {
+      "term": "stale",
+      "meaning": "（為替レート・価格・データが）古くなった・更新遅れの",
+      "category": "ビジネス",
+      "scene": "金融取引・IT",
+      "example": "Arbitrage bots exploit stale FX quotes during network lag."
+    },
+    {
+      "term": "monetary",
+      "meaning": "金融の・通貨の（monetary policy＝金融政策）",
+      "category": "ビジネス",
+      "scene": "中央銀行・経済",
+      "example": "The pilot marks a milestone in European monetary modernization."
+    },
+    {
+      "term": "pull into",
+      "meaning": "（列車や船が駅・港に）到着する・滑り込む",
+      "category": "日常会話",
+      "scene": "出張・交通",
+      "example": "Our express train pulls into Frankfurt Hauptbahnhof in forty minutes."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s5d70_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "According to Ken, how was the earlier North Sea power-grid incident connected to Monday's CBDC pilot?",
+      "choices": [
+        "A) It served as a rehearsal for disrupting Frankfurt's settlement timing systems.",
+        "B) It forced the Bank of England to withdraw from Project Aurora.",
+        "C) It caused the Vienna–Frankfurt express train to lose power.",
+        "D) It prevented Elena from returning the astrolabes to Lisbon."
+      ],
+      "answerIndex": 0,
+      "explanation": "北海送電網テストは月曜朝のフランクフルト決済時計を偽装するための予行演習（a dry run for spoofing Frankfurt's settlement clocks）だったためAが正解です。"
+    },
+    {
+      "id": "s5d70_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Repeated delays in semiconductor deliveries could _______ the automaker's new electric platform launch _______ six months.",
+      "choices": [
+        "A) spirit ... away",
+        "B) set ... back",
+        "C) skim ... off",
+        "D) swap ... for"
+      ],
+      "answerIndex": 1,
+      "explanation": "新EVプラットフォームの発売を6ヶ月遅らせる（set ... back six months）ためBが正解です。"
+    },
+    {
+      "id": "s5d70_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Inconsistent public guidance from senior executives can quickly _______ shareholder confidence during a restructuring.",
+      "choices": [
+        "A) authenticate",
+        "B) ratify",
+        "C) undermine",
+        "D) materialize"
+      ],
+      "answerIndex": 2,
+      "explanation": "一貫性のない発信は株主の信頼を急速に損なう（undermine）ためCが正解です。"
+    },
+    {
+      "id": "s5d70_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "According to the ECB briefing, what core risk does Payment-versus-Payment (PvP) settlement eliminate?",
+      "choices": [
+        "A) Long-term inflation across the Eurozone.",
+        "B) Cross-timezone settlement risk between institutional banks.",
+        "C) Physical theft of museum artifacts in Geneva.",
+        "D) Wind-speed fluctuations in the North Sea."
+      ],
+      "answerIndex": 1,
+      "explanation": "Operational Designの 'eliminating Herstatt (cross-timezone settlement) risk' と一致するBが正解です。"
+    }
+  ]
+}

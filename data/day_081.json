@@ -1,0 +1,157 @@
+{
+  "day": 81,
+  "level": 900,
+  "stageLabel": "Season 6 · 第17章 技術覇権：量子暗号と半導体輸出規制（Lv.900+）",
+  "partFocus": "Ep.81 · Part 3・5・7（アイントホーフェン半導体ラボの抜き打ち監査と品目偽装）",
+  "title": "The Eindhoven Wafer",
+  "listening": {
+    "title": "Episode 81: The Eindhoven Wafer (Nordic Quantum Foundry Lab)",
+    "accent": "en-GB",
+    "summaryJa": "オランダ・アイントホーフェンの半導体設計ラボへ抜き打ち監査に入ったMia、Ken、輸出管理官。ラボの責任者は「シンガポールへ送ったのは規制対象外の民生用スマートメーター向け低電力チップだ」と弁明するが、Kenが回路ネットリストの論理ゲート数を解析して嘘を暴く。",
+    "script": "Thank you for escorting us into Nordic Quantum Foundry's design cleanroom, Inspector De Vries. Look at the export declaration filed by Boreal's management: they classified this chip architecture under customs code 8542—'commercial low-power smart-meter microcontrollers,' which are exempt from dual-use licensing. On the surface, the outer pin layout matches a utility meter chip. However, Ken just ran a gate-level logic synthesis check on the forty-eight-gigabyte file uploaded to Singapore. Tucked inside the silicon floorplan is a dedicated post-quantum lattice-encryption coprocessor capable of 512-bit key generation! They deliberately misclassified military-grade cryptography as household meter hardware to sneak it past European export screening.",
+    "phoneticNotes": [
+      {
+        "phrase": "classified this chip architecture under",
+        "note": "classify under（〜の分類区分・関税コードに分類する）。"
+      },
+      {
+        "phrase": "gate-level logic synthesis check",
+        "note": "論理ゲートレベルの回路合成検証（半導体設計の深部検査）。"
+      },
+      {
+        "phrase": "Tucked inside the silicon floorplan",
+        "note": "floorplan（半導体チップ内部の回路レイアウト設計図）。"
+      },
+      {
+        "phrase": "to sneak it past European export screening",
+        "note": "sneak [物] past（監視や審査の目を盗んでこっそり通り抜けさせる）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "オランダ税関輸出申告書＋回路ゲート解析報告書（複数文書・Lv.900+）",
+    "title": "Export Customs Declaration #NL-8542 & Gate-Level Audit Report",
+    "text": "[Document 1: Electronic Export Declaration – Filed by Nordic Quantum Foundry]\nDeclared Item: 'NQF-EcoMeter v1.2 – Commercial Smart-Grid Microcontroller'\nTariff / Control Classification: HS 8542.31 (NLR – No License Required; Consumer/Commercial IoT).\nDestination Entity: Boreal Silicon Asia Pte. Ltd. (Singapore).\n\n[Document 2: EIRC Semiconductor Forensics – Gate-Level Netlist Inspection]\n1. Functional Discrepancy: Standard smart-meter controllers require ~45,000 logic gates. File 'NQF-EcoMeter_v1.2.gds' contains 4.8 million logic gates—96% of which form a high-speed 512-bit post-quantum lattice encryption engine.\n2. Dual-Use Threshold Breach: Exceeds EU Category 5A002.a.1 threshold (256-bit post-quantum key limit) by 100%, constituting intentional customs misclassification.",
+    "model3Points": {
+      "p1": "Nordic Quantum Foundryは「規制不要（NLR）の民生用スマートメーター向け省電力マイコン」と虚偽の品目分類をして48GBの設計データをシンガポールへ送信していた。",
+      "p2": "しかしKenの論理ゲート解析により、通常のメーター制御に必要な4.5万ゲートの100倍超（480万ゲート）が実装され、その96%が512ビット耐量子暗号エンジンであることが判明。",
+      "p3": "EU規制基準（256ビット超）の2倍の性能を持つ軍民両用技術を民生品と偽って輸出審査をすり抜けようとした（sneak past）意図的違反が立証された。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "sneak ... past",
+      "meaning": "（審査・監視の目を盗んで〜を）こっそり通り抜けさせる",
+      "category": "日常会話",
+      "scene": "通関・コンプラ",
+      "example": "They misclassified the chip to sneak it past export screening."
+    },
+    {
+      "term": "misclassification",
+      "meaning": "品目分類の誤り・虚偽分類（関税・輸出管理上の違反）",
+      "category": "ビジネス",
+      "scene": "貿易・通関実務",
+      "example": "Intentional customs misclassification carries heavy criminal fines."
+    },
+    {
+      "term": "coprocessor",
+      "meaning": "コプロセッサ（暗号処理やAI演算など特定機能を高速化する補助回路）",
+      "category": "IT・デジタル",
+      "scene": "半導体設計",
+      "example": "A dedicated lattice-encryption coprocessor was hidden on the die."
+    },
+    {
+      "term": "logic gate",
+      "meaning": "論理ゲート（半導体集積回路を構成する基本演算素子）",
+      "category": "IT・デジタル",
+      "scene": "半導体工学",
+      "example": "The netlist contained 4.8 million high-speed logic gates."
+    },
+    {
+      "term": "netlist",
+      "meaning": "ネットリスト（半導体回路の素子と接続関係を示す設計データ）",
+      "category": "IT・デジタル",
+      "scene": "EDA・半導体開発",
+      "example": "Auditors inspected the gate-level netlist before seizure."
+    },
+    {
+      "term": "cleanroom",
+      "meaning": "クリーンルーム（塵埃を極限まで排除した半導体・精密機器の製造室）",
+      "category": "IT・デジタル",
+      "scene": "半導体・製薬製造",
+      "example": "Engineers wear protective suits inside the wafer cleanroom."
+    },
+    {
+      "term": "microcontroller",
+      "meaning": "マイクロコントローラ・マイコン（家電やメーター制御用小型半導体）",
+      "category": "IT・デジタル",
+      "scene": "エレクトロニクス",
+      "example": "Basic smart-meter microcontrollers require minimal logic gates."
+    },
+    {
+      "term": "military-grade",
+      "meaning": "軍用規格の・最高水準のセキュリティ強度を持つ",
+      "category": "IT・デジタル",
+      "scene": "暗号・防衛技術",
+      "example": "Military-grade cryptography cannot leave the EU without a permit."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s6d81_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "How did Boreal's management try to avoid applying for an EU dual-use export license?",
+      "choices": [
+        "A) By shipping the physical wafers inside diplomatic mail pouches.",
+        "B) By declaring the chip design as a commercial smart-meter component.",
+        "C) By reducing the encryption key length below 128 bits.",
+        "D) By moving the Eindhoven lab to Frankfurt before the inspection."
+      ],
+      "answerIndex": 1,
+      "explanation": "規制免除の民生用低電力スマートメーター向けマイコン（commercial low-power smart-meter microcontrollers）として輸出申告に偽装分類したためBが正解です。"
+    },
+    {
+      "id": "s6d81_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Customs auditors fined the electronics importer after discovering deliberate tariff _______ on high-precision optical sensors.",
+      "choices": [
+        "A) misclassification",
+        "B) ratification",
+        "C) restitution",
+        "D) abstention"
+      ],
+      "answerIndex": 0,
+      "explanation": "高精度光学センサーに対する意図的な関税品目偽装分類（tariff misclassification）が見つかったためAが正解です。"
+    },
+    {
+      "id": "s6d81_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "The vendor attempted to _______ an automatic price-escalation clause _______ our legal review by burying it in an appendix.",
+      "choices": [
+        "A) levy ... on",
+        "B) sneak ... past",
+        "C) pin ... on",
+        "D) skim ... off"
+      ],
+      "answerIndex": 1,
+      "explanation": "付録に埋もれさせて法務レビューの目をこっそり通り抜けさせようとした（sneak ... past）ためBが正解です。"
+    },
+    {
+      "id": "s6d81_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, what percentage of the logic gates in 'NQF-EcoMeter_v1.2.gds' actually belonged to the post-quantum encryption engine?",
+      "choices": [
+        "A) 45%.",
+        "B) 50%.",
+        "C) 96%.",
+        "D) 100%."
+      ],
+      "answerIndex": 2,
+      "explanation": "Document 2のItem 1 'contains 4.8 million logic gates—96% of which form a high-speed 512-bit post-quantum lattice encryption engine' と一致するCが正解です。"
+    }
+  ]
+}

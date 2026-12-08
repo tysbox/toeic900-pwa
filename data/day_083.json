@@ -1,0 +1,157 @@
+{
+  "day": 83,
+  "level": 900,
+  "stageLabel": "Season 6 · 第17章 技術覇権：量子暗号と半導体輸出規制（Lv.900+）",
+  "partFocus": "Ep.83 · Part 3・5・7（140億ドルM&Aの真の狙い：ドイツ半導体装置大手との危険な結合）",
+  "title": "The Trojan Gate",
+  "listening": {
+    "title": "Episode 83: The Trojan Gate (Brussels–London Joint Security Call)",
+    "accent": "en-GB",
+    "summaryJa": "ロイズのClaire Ashfordも緊急参加し、すべてのパズルが噛み合う。なぜBorealがドイツの半導体露光装置大手RheinLitho AGを140億ドルで買収しようとしているのか？ RhenLithoの露光装置にハードウェア・トロイを仕込めば、世界中の半導体工場が作るチップすべてに裏口を焼き込めるからだ。",
+    "script": "Mia, Ken—Claire Ashford here from Lloyd's Cyber Risk Syndicate. When you sent over Ken's hardware-Trojan report an hour ago, everything clicked into place. Look at why Boreal Sovereign is willing to pay fourteen billion dollars—a forty-five-percent premium over market value—to acquire RheinLitho AG in Frankfurt. RheinLitho supplies extreme-ultraviolet lithography machines to seventy percent of Europe's and Asia's semiconductor fabs! If Boreal merges Nordic Quantum Foundry's Trojan blueprint into RheinLitho's optical mask-writing firmware, they wouldn't just compromise one chip model—they could silently etch that 140-gate backdoor into millions of banking, telecom, and grid processors worldwide. That's a systemic catastrophe no insurer on Earth could underwrite.",
+    "phoneticNotes": [
+      {
+        "phrase": "everything clicked into place",
+        "note": "click into place（パズルのピースがはまるようにすべての謎が一気に繋がる）。"
+      },
+      {
+        "phrase": "a forty-five-percent premium over market value",
+        "note": "market premium（市場価格に対する買収上乗せプレミアム）。"
+      },
+      {
+        "phrase": "could silently etch that 140-gate backdoor into",
+        "note": "etch（半導体ウェハーに回路を刻み込む・エッチングする）。"
+      },
+      {
+        "phrase": "a systemic catastrophe",
+        "note": "システミックな大惨事（金融・インフラ全体が連鎖崩壊する危機）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "M&A買収プレミアム分析＋ロイズシステミックリスク評価書（複数文書・Lv.900+）",
+    "title": "RheinLitho AG Valuation Anomaly & Lloyd's Systemic Cyber Advisory",
+    "text": "[Document 1: Frankfurt M&A Advisory Brief – Boreal / RheinLitho Transaction]\nTarget: RheinLitho AG (Frankfurt-listed Semiconductor Equipment Manufacturer; 70% EU/APAC EUV market share).\nOffer Price: €14.0 Billion all-cash tender offer (representing a 45.8% premium over RheinLitho's 30-day volume-weighted average share price of €9.6B).\nFinancing Note: Funded via €9.5B in opaque offshore syndicated debt guaranteed by Crown Meridian residual holding entities.\n\n[Document 2: Lloyd's Market Bulletin – Systemic Silicon Supply-Chain Alert]\nIf lithography equipment firmware is compromised prior to chip fabrication, malicious hardware Trojans cannot be detected by standard software antivirus scans. Lloyd's syndicates warn that unvetted vertical integration between cryptographic chip designers and lithography toolmakers creates an uninsurable global systemic risk.",
+    "model3Points": {
+      "p1": "Borealが市場価格（96億ユーロ）に45.8%もの法外なプレミアムを上乗せして140億ユーロでドイツのRheinLitho AGを買収しようとしている真の理由が判明。",
+      "p2": "RheinLithoは欧亜の半導体工場の70%に極端紫外線（EUV）露光装置を供給しており、装置ファームウェアにトロイ回路を仕込めば世界中の銀行・通信・電力チップすべてに裏口を刻み込める。",
+      "p3": "ソフトウェアのウイルス対策では検出不可能な「保険引受不能のシステミックリスク（uninsurable systemic risk）」であるため、M&Aの阻止が世界経済防衛の絶対条件となった。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "click into place",
+      "meaning": "（謎や計画のピースがカチッとはまるように）すべてが一気につながる・納得がいく",
+      "category": "日常会話",
+      "scene": "問題解決・発見",
+      "example": "Once Claire saw the Trojan report, everything clicked into place."
+    },
+    {
+      "term": "systemic",
+      "meaning": "システミックな・システム全体に波及する（systemic risk＝金融・インフラ全体の連鎖危機）",
+      "category": "ビジネス",
+      "scene": "金融規制・保険",
+      "example": "Compromised lithography tools pose a global systemic risk."
+    },
+    {
+      "term": "vertical integration",
+      "meaning": "垂直統合（設計・製造装置・販売など川上から川下まで同一企業が統合すること）",
+      "category": "ビジネス",
+      "scene": "M&A・経営戦略",
+      "example": "Regulators scrutinized vertical integration in the chip supply chain."
+    },
+    {
+      "term": "etch",
+      "meaning": "（半導体ウェハーに回路を）刻み込む・エッチングする",
+      "category": "IT・デジタル",
+      "scene": "半導体製造",
+      "example": "Lithography machines etch microscopic circuits onto silicon wafers."
+    },
+    {
+      "term": "uninsurable",
+      "meaning": "保険引受不能の（リスクが巨大すぎて保険が成立しない）",
+      "category": "ビジネス",
+      "scene": "保険・リスク管理",
+      "example": "Lloyd's classified global silicon tampering as an uninsurable hazard."
+    },
+    {
+      "term": "all-cash",
+      "meaning": "全額現金の（all-cash offer＝株式交換ではなく現金一括による買収提案）",
+      "category": "ビジネス",
+      "scene": "M&A・金融",
+      "example": "Boreal submitted an aggressive €14B all-cash tender offer."
+    },
+    {
+      "term": "volume-weighted",
+      "meaning": "出来高加重の（VWAP＝出来高加重平均価格）",
+      "category": "ビジネス",
+      "scene": "株式市場・M&A",
+      "example": "The bid represented a 45% premium over the 30-day weighted price."
+    },
+    {
+      "term": "fab",
+      "meaning": "ファブ（半導体製造工場＝fabrication plantの略）",
+      "category": "IT・デジタル",
+      "scene": "半導体産業",
+      "example": "RheinLitho supplies seventy percent of Asian and European fabs."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s6d83_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "Why is Boreal Sovereign willing to pay 45% above market value to buy RheinLitho AG?",
+      "choices": [
+        "A) Because RheinLitho owns several container ports in Rotterdam.",
+        "B) Because RheinLitho's equipment is used by 70% of major chip factories, allowing widespread backdoor insertion.",
+        "C) Because RheinLitho holds the patent for 18th-century brass astrolabes.",
+        "D) Because Lloyd's Syndicate offered to insure the entire acquisition."
+      ],
+      "answerIndex": 1,
+      "explanation": "RheinLithoが欧亜の半導体工場の70%に露光装置を供給しており、そこにトロイ回路を組み込めば世界中のチップに裏口を刻み込めるためBが正解です。"
+    },
+    {
+      "id": "s6d83_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "After reviewing the supplier's shipping records alongside bank wire timestamps, the fraud investigator said all the clues finally _______.",
+      "choices": [
+        "A) clicked into place",
+        "B) fell apart",
+        "C) weighed anchor",
+        "D) cut loose"
+      ],
+      "answerIndex": 0,
+      "explanation": "すべての手がかりが一気に繋がった（clicked into place）ためAが正解です。"
+    },
+    {
+      "id": "s6d83_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "To secure raw lithium supplies directly from mines, the electric-vehicle manufacturer pursued a strategy of _______.",
+      "choices": [
+        "A) vertical integration",
+        "B) deemed export",
+        "C) protection racket",
+        "D) clock drift"
+      ],
+      "answerIndex": 0,
+      "explanation": "鉱山から直接リチウムを確保するため川上から川下まで統合する垂直統合（vertical integration）戦略をとったためAが正解です。"
+    },
+    {
+      "id": "s6d83_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, how is Boreal Sovereign financing the €14.0 billion offer for RheinLitho AG?",
+      "choices": [
+        "A) Through public grants from the Dutch Export Control Directorate.",
+        "B) Via €9.5B in offshore syndicated debt backed by Crown Meridian entities.",
+        "C) By selling 70% of RheinLitho's EUV machines to Singapore.",
+        "D) Using profits from the 2030 London Games broadcast tender."
+      ],
+      "answerIndex": 1,
+      "explanation": "Document 1の 'Funded via €9.5B in opaque offshore syndicated debt guaranteed by Crown Meridian residual holding entities' と一致するBが正解です。"
+    }
+  ]
+}

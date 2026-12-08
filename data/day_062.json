@@ -1,0 +1,157 @@
+{
+  "day": 62,
+  "level": 900,
+  "stageLabel": "Season 5 · 第13章 エネルギー防衛：北海送電網の周波数異常（Lv.900+）",
+  "partFocus": "Ep.62 · Part 3・5・7（洋上風力インバーターのファームウェア改ざん発見）",
+  "title": "The Rogue Inverter",
+  "listening": {
+    "title": "Episode 62: The Rogue Inverter (Stavanger Offshore Control Hub)",
+    "accent": "en-US",
+    "summaryJa": "Kenが北海洋上風力発電所の制御ログを解析すると、ノルウェー沖のタービン群の電力変換装置（インバーター）に不正なファームウェア更新が適用され、意図的に逆位相のパルスを11秒間だけ送電網へ注入していたことが判明する。",
+    "script": "Mia, I've tracked the 02:14 oscillation straight to the source—and it's downright ingenious. Forty offshore turbines operated by NordWind Energy off Stavanger received an over-the-air inverter firmware patch last Thursday. Buried inside the power-conditioning code was a dormant time-bomb subroutine: at exactly 02:14:03, all forty inverters simultaneously inverted their reactive-power phase for eleven seconds, injecting an artificial wobble into the North Sea Interconnector without damaging a single blade! That's why the turbines didn't trigger mechanical fault alarms. Even more intriguing, the digital code-signing certificate used to authenticate that rogue firmware wasn't stolen from NordWind—it was issued by a licensed European cultural-heritage digitization foundation based in Vienna.",
+    "phoneticNotes": [
+      {
+        "phrase": "it's downright ingenious",
+        "note": "downright（まったくもって・実に）。ingenious（巧妙な・独創的な）。"
+      },
+      {
+        "phrase": "a dormant time-bomb subroutine",
+        "note": "dormant（休眠状態の・潜伏している）。"
+      },
+      {
+        "phrase": "injecting an artificial wobble into",
+        "note": "wobble（ふらつき・揺らぎ）。"
+      },
+      {
+        "phrase": "digital code-signing certificate",
+        "note": "コード署名証明書（正規ソフトであることを保証する電子証明書）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "インバーター制御鑑識レポート＋電子証明書照会結果（複数文書・Lv.900+）",
+    "title": "Firmware Forensics #NW-88 & Compromised Code-Signing Certificate",
+    "text": "[Document 1: EIRC Cyber-Energy Forensics – Stavanger Wind Array]\nAffected Hardware: 40x 15-MW Offshore Wind Inverters (Firmware Build v6.4.2-hotfix)\nMalicious Payload: Dormant phase-shift trigger activated solely at 02:14:03 CET for 11 seconds, inducing a controlled ±0.28 Hz grid wobble—just short of the ±0.50 Hz emergency blackout trip threshold—to force automatic activation of high-margin reserve power bids.\n\n[Document 2: European Trust Service Provider – Certificate Trace #CERT-AT-909]\nSigning Certificate Used on Build v6.4.2-hotfix:\nRegistered Holder: 'Danube Heritage Preservation & Digitization Trust' (Vienna, Austria)\nAuthorized Scope: 3D laser-scanning museum software and archival provenance ledgers.\nAnomaly: Private signing key was cross-signed onto NordWind's vendor maintenance portal via a shared Austrian industrial cloud contractor on April 29.",
+    "model3Points": {
+      "p1": "ノルウェー沖40基の風力タービンのインバーターに潜伏型ファームウェアが仕込まれ、大停電（±0.50Hz）には至らないギリギリの±0.28Hzの揺らぎを11秒だけ起こす巧妙な設計だった。",
+      "p2": "これにより物理的故障アラームを出さずに高収益の予備電力市場だけを発動させていた。",
+      "p3": "不正ファームウェアの電子署名に使われていたのは、なぜかウィーンの「ドナウ文化遺産デジタル化トラスト」の証明書であり、エネルギー攻撃とウィーンの文化財組織が繋がった。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "dormant",
+      "meaning": "休眠状態の・潜伏している（dormant account＝休眠口座）",
+      "category": "IT・デジタル",
+      "scene": "サイバー・金融",
+      "example": "A dormant subroutine waited five days before shifting grid phase."
+    },
+    {
+      "term": "rogue",
+      "meaning": "不正な・制御を外れた・悪質な（rogue firmware / rogue trader）",
+      "category": "IT・デジタル",
+      "scene": "セキュリティ・金融",
+      "example": "Engineers isolated the rogue inverter firmware within an hour."
+    },
+    {
+      "term": "just short of",
+      "meaning": "〜の寸前で・〜にわずかに届かないところで",
+      "category": "ビジネス",
+      "scene": "数値・リスク管理",
+      "example": "The wobble stopped just short of triggering a regional blackout."
+    },
+    {
+      "term": "downright",
+      "meaning": "まったくもって・実に・徹底的に",
+      "category": "日常会話",
+      "scene": "強調・評価",
+      "example": "The phase-inversion attack was downright ingenious."
+    },
+    {
+      "term": "code-signing",
+      "meaning": "コード署名（ソフトウェアの正規発行元を証明する暗号署名）",
+      "category": "IT・デジタル",
+      "scene": "ソフトウェア保安",
+      "example": "Attackers abused a legitimate European code-signing certificate."
+    },
+    {
+      "term": "high-margin",
+      "meaning": "高利益率の・利幅の大きい",
+      "category": "ビジネス",
+      "scene": "財務・市場戦略",
+      "example": "Reserve balancing blocks represent high-margin power trades."
+    },
+    {
+      "term": "wobble",
+      "meaning": "揺らぎ・ふらつき・不安定な変動",
+      "category": "日常会話",
+      "scene": "工学・市場動向",
+      "example": "An artificial frequency wobble forced backup batteries online."
+    },
+    {
+      "term": "cross-sign",
+      "meaning": "（複数の認証局やポータル間で証明書を）相互署名・連鎖認証する",
+      "category": "IT・デジタル",
+      "scene": "暗号基盤・PKI",
+      "example": "The Vienna key was cross-signed onto the wind vendor's portal."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s5d62_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "Why did the forty offshore wind turbines NOT trigger mechanical fault alarms during the attack?",
+      "choices": [
+        "A) NordWind Energy had turned off all mechanical sensors in April.",
+        "B) The firmware only shifted electrical phase briefly without physically damaging the blades.",
+        "C) The Vienna heritage foundation repaired the turbines remotely.",
+        "D) The oscillation lasted less than one millisecond."
+      ],
+      "answerIndex": 1,
+      "explanation": "ブレードを一切傷つけずに11秒間だけ無効電力の位相を反転させて揺らぎを注入したため、機械故障アラームが鳴らなかった（without damaging a single blade）Bが正解です。"
+    },
+    {
+      "id": "s5d62_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Under banking regulations, any savings account that remains _______ for more than seven years must be reported to the central registry.",
+      "choices": [
+        "A) dormant",
+        "B) exemplary",
+        "C) unequivocal",
+        "D) admissible"
+      ],
+      "answerIndex": 0,
+      "explanation": "7年以上動きのない休眠口座（remains dormant）は中央登録所へ報告する必要があるためAが正解です。"
+    },
+    {
+      "id": "s5d62_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Quarterly export volume reached 9.8 million tons, finishing _______ the ministry's ten-million-ton target.",
+      "choices": [
+        "A) under the pretext of",
+        "B) just short of",
+        "C) beyond a shadow of",
+        "D) on the spot of"
+      ],
+      "answerIndex": 1,
+      "explanation": "1,000万トン目標の寸前・わずかに届かない980万トン（just short of）で着地したためBが正解です。"
+    },
+    {
+      "id": "s5d62_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, why was the ±0.28 Hz wobble deliberately kept below ±0.50 Hz?",
+      "choices": [
+        "A) Because the wind array lacked enough power to exceed 0.30 Hz.",
+        "B) To avoid an emergency blackout while still activating high-margin reserve power bids.",
+        "C) To comply with Danube Heritage Preservation Trust's security charter.",
+        "D) Because German electricity exchanges close whenever frequency exceeds 0.50 Hz."
+      ],
+      "answerIndex": 1,
+      "explanation": "Document 1の 'just short of the ±0.50 Hz emergency blackout trip threshold—to force automatic activation of high-margin reserve power bids' と一致するBが正解です。"
+    }
+  ]
+}

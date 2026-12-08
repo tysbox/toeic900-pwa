@@ -1,170 +1,157 @@
 {
   "day": 37,
-  "level": 800,
-  "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
-  "partFocus": "Part 2・5・7（顧客フィードバック収集・NPS調査メール）",
-  "title": "Post-Support Survey & Customer Experience Metrics",
+  "level": 900,
+  "stageLabel": "Season 3 · 第8章 規制・知財：欧州EMA審査と特許紛争（Lv.900）",
+  "partFocus": "Ep.37 · Part 3・5・7（バーゼル8億ユーロ契約の逆転調印とEMA迅速審査）",
+  "title": "The Basel Signature",
   "listening": {
-    "title": "Customer Success Sync: Improving Survey Response Rates",
+    "title": "Episode 37: The Basel Signature (Helvetia Pharma HQ)",
     "accent": "en-GB",
-    "summaryJa": "カスタマーエクスペリエンス担当者が、サポート完了後に送る満足度アンケートの回答率を上げるため、設問数を3問に絞りモバイル表示を最適化する改善案を話す会話。",
-    "script": "Let's take a quick look at our customer satisfaction survey metrics for November. Although our overall support rating stayed strong at four-point-seven out of five, the response rate dropped to twelve percent. When we looked into why, we noticed the survey link opened a ten-question form that took nearly five minutes to fill out on a mobile phone. Starting next week, we're trimming the survey down to three quick questions right inside the email body, which should make it much easier for busy clients to chime in.",
+    "summaryJa": "EPOが偽造異議申立を即日却下したことを受け、バーゼルのHelvetia Pharma本社で8億ユーロのライセンス契約がついに調印される。しかし同時に、アムステルダムの欧州医薬品庁（EMA）から「48時間以内の最終バッチ実地検品」という厳しい条件付き迅速審査（PRIME）通知が届く。",
+    "script": "Congratulations, Priya—the European Patent Office just issued a summary dismissal of the Vaduz opposition, and our board in Basel has countersigned the eight-hundred-million-euro agreement. Our initial one-hundred-and-fifty-million-euro wire hits CamBio's Cambridge account this afternoon. Now we pivot straight to Amsterdam. Because CB-902 beat every cognitive benchmark, the European Medicines Agency has granted us accelerated PRIME review—which could shave nine months off market launch. However, there is a catch: EMA's inspectors require six freshly synthesized commercial-scale reference batches delivered to their Amsterdam and Frankfurt testing labs at minus eighty degrees Celsius by Thursday noon. Miss that window, and we drop back into the standard eighteen-month queue.",
     "phoneticNotes": [
       {
-        "phrase": "looked into why",
-        "note": "look into（原因を調査する）。looked-into の t がつながります。"
+        "phrase": "countersigned the eight-hundred-million-euro",
+        "note": "countersign（双方の最終署名・連署をして契約を発効させる）。"
       },
       {
-        "phrase": "trimming the survey down to",
-        "note": "trim down to（不要部分を削って〜まで減らす）。"
+        "phrase": "granted us accelerated PRIME review",
+        "note": "accelerated review（迅速審査・優先審査）。"
       },
       {
-        "phrase": "right inside the email body",
-        "note": "「まさにメール本文の中で」。"
+        "phrase": "However, there is a catch",
+        "note": "there is a catch（ただし1つ条件・落とし穴がある）。"
       },
       {
-        "phrase": "chime in",
-        "note": "（会話や意見募集に）気軽に意見を加える・参加する。"
+        "phrase": "drop back into the standard",
+        "note": "drop back into（元の遅い区分・通常ルートへ逆戻りする）。"
       }
     ]
   },
   "reading": {
-    "docType": "社内CX改善レポート（Lv.800 標準長）",
-    "title": "Customer Feedback Redesign: One-Click In-Email Ratings",
-    "text": "To: Customer Operations & Support Leads\nFrom: Maya Lin, Customer Experience Manager\nSubject: Launching Streamlined Post-Ticket Surveys Next Monday\n\nTo capture more representative feedback from our enterprise clients, we are replacing our legacy external survey form with a streamlined one-click rating widget embedded directly in ticket-closure emails.\n\nKey Changes:\n- Shorter Format: Reduced from 10 multiple-choice pages to 3 concise questions (Overall Satisfaction, Resolution Speed, and Optional Comment).\n- Higher Mobile Completion: Clients can tap a 1-to-5 star icon directly on their smartphone without opening a separate browser tab.\n- Automatic Alerting: Any rating of 2 stars or below immediately triggers a follow-up alert to the regional support team lead within 15 minutes.",
+    "docType": "EMA迅速審査条件通知＋契約発効サマリー（複数文書・Lv.900）",
+    "title": "EMA Accelerated Assessment Directive & Helvetia Milestone Schedule",
+    "text": "[Document 1: European Medicines Agency (Amsterdam) – PRIME Accelerated Pathway Notice]\nProduct: CB-902 (Marketing Applicant: Helvetia Pharma / CamBio AI)\nStatus: Conditionally Admitted to 150-Day Accelerated Review (Standard review: 210+ days plus clock-stops).\nMandatory Condition: Six (6) commercial-scale reference lots (Lot #REF-01 through #REF-06) must arrive at EMA Official Medicines Control Laboratories (Amsterdam & Frankfurt) by Thursday, March 27 at 12:00 CET with unbroken continuous telemetry between -85°C and -70°C. Any excursion above -70°C triggers automatic deferral to the standard review cycle.\n\n[Document 2: Helvetia–CamBio Licensing Agreement – Milestone Clause 5.2]\n- Tranche 1 (Executed Today): €150,000,000 upfront license fee.\n- Tranche 2 (EMA Accelerated Filing Acceptance): €100,000,000 payable upon formal EMA acceptance of all six reference lots without thermal deviation.",
     "model3Points": {
-      "p1": "サポート完了後の顧客アンケート回答率向上のため、外部フォームを廃止しメール内ワンクリック評価へ移行する案内。",
-      "p2": "設問を10問から3問へ短縮し、星2つ以下の低評価が付いた場合は15分以内に地域リーダーへ自動通知してフォローすること。",
-      "p3": "別ブラウザを開かずスマホメール画面から直接タップできるため、外出中の顧客でも回答しやすくなる。"
+      "p1": "EPOの異議即日却下によりバーゼルで8億ユーロ契約が調印され（初回1.5億ユーロ送金）、さらにEMAから迅速審査（PRIME）の条件付き適用が認められた。",
+      "p2": "ただし3月27日（木）12:00 CETまでに、商用規模の参照バッチ6ロットを-85℃〜-70℃の途切れない温度管理下でアムステルダムとフランクフルトのEMA検査所へ納品する厳格な条件がある。",
+      "p3": "-70℃を一度でも超えれば通常審査へ逆戻りとなり、第2弾マイルストーン報酬1億ユーロも遅れるため、極低温輸送の攻防が最大の山場となる。"
     }
   },
   "vocab": [
     {
-      "term": "look into",
-      "meaning": "（原因・問題・事実を）調査する・調べる",
-      "category": "ビジネス",
-      "scene": "問題分析",
-      "example": "We looked into why the survey response rate dropped."
-    },
-    {
-      "term": "trim down",
-      "meaning": "（長さ・費用・人数を）削って減らす・簡素化する",
-      "category": "ビジネス",
-      "scene": "効率化・編集",
-      "example": "We trimmed the questionnaire down to three quick questions."
-    },
-    {
-      "term": "chime in",
-      "meaning": "（意見募集や議論に）気軽に意見を加える・口を挟む",
+      "term": "there is a catch",
+      "meaning": "ただし1つ条件・落とし穴がある",
       "category": "日常会話",
-      "scene": "会議・チャット",
-      "example": "Short forms encourage busy clients to chime in."
+      "scene": "契約・条件提示",
+      "example": "We won accelerated EMA review, but there is a strict catch."
     },
     {
-      "term": "trigger",
-      "meaning": "（反応・通知・処理などを）引き起こす・作動させる",
-      "category": "IT・デジタル",
-      "scene": "自動化・アラート",
-      "example": "A low rating immediately triggers an alert to the team lead."
-    },
-    {
-      "term": "concise",
-      "meaning": "簡潔な・要領を得た",
+      "term": "countersign",
+      "meaning": "（契約書・承認書に相手方が）連署する・最終署名する",
       "category": "ビジネス",
-      "scene": "文書・プレゼン",
-      "example": "Keep follow-up emails concise and easy to scan."
+      "scene": "契約締結",
+      "example": "Both CEOs countersigned the €800M agreement in Basel."
     },
     {
-      "term": "representative",
-      "meaning": "代表的な・全体を反映した（名詞：担当者）",
+      "term": "tranche",
+      "meaning": "（融資・投資・報酬の分割支払いにおける）1回分の分割枠・トランシェ",
       "category": "ビジネス",
-      "scene": "調査・営業",
-      "example": "Higher participation gives us more representative feedback."
+      "scene": "金融・M&A・製薬",
+      "example": "Tranche 2 pays €100M upon EMA acceptance of the reference lots."
     },
     {
-      "term": "ticket-closure",
-      "meaning": "問い合わせ対応完了・チケットクローズ時の",
-      "category": "IT・デジタル",
-      "scene": "カスタマーサポート",
-      "example": "The rating widget appears in ticket-closure emails."
-    },
-    {
-      "term": "optional",
-      "meaning": "任意の・必須ではない",
+      "term": "deferral",
+      "meaning": "延期・先送り・繰り延べ",
       "category": "ビジネス",
-      "scene": "フォーム・契約",
-      "example": "The third question is an optional comment box."
+      "scene": "規制・財務",
+      "example": "Any temperature deviation triggers automatic deferral to standard review."
     },
     {
-      "term": "rating",
-      "meaning": "評価・格付け・スコア",
+      "term": "deviation",
+      "meaning": "逸脱・基準からの外れ",
       "category": "ビジネス",
-      "scene": "顧客満足度",
-      "example": "Our support team maintained a 4.7 out of 5 rating."
+      "scene": "品質管理・製造",
+      "example": "All six lots must arrive with zero thermal deviation."
     },
     {
-      "term": "capture",
-      "meaning": "（データ・意見・市場シェアを）捉える・取得する",
+      "term": "unbroken",
+      "meaning": "途切れのない・連続した",
       "category": "ビジネス",
-      "scene": "分析・マーケ",
-      "example": "In-email surveys capture real-time customer sentiment."
+      "scene": "データ記録・物流",
+      "example": "Inspectors demand unbroken temperature telemetry from Cambridge."
+    },
+    {
+      "term": "synthesize",
+      "meaning": "（化合物・医薬品を）合成する・統合する",
+      "category": "ビジネス",
+      "scene": "製薬・化学",
+      "example": "Six freshly synthesized batches are ready for dispatch."
+    },
+    {
+      "term": "clock-stop",
+      "meaning": "（審査当局による追加照会のための）審査時計の一時停止",
+      "category": "ビジネス",
+      "scene": "医薬品審査・規制",
+      "example": "Standard approval takes over 210 days plus regulatory clock-stops."
     }
   ],
   "questions": [
     {
-      "id": "d37_q1",
+      "id": "s3d37_q1",
       "part": "Part 3",
       "isAudio": true,
-      "prompt": "Why did the survey response rate fall in November?",
+      "prompt": "What happens if the six reference batches miss Thursday's noon deadline in Amsterdam and Frankfurt?",
       "choices": [
-        "A) The form was too long to complete easily on mobile devices.",
-        "B) The survey link was broken for two weeks.",
-        "C) Clients were dissatisfied with support quality."
+        "A) Helvetia Pharma will cancel the initial €150M payment.",
+        "B) The European Patent Office will reopen the Vaduz opposition.",
+        "C) CB-902 will lose accelerated review and revert to an 18-month timeline.",
+        "D) CamBio AI will be fined €100M by the EMA."
       ],
-      "answerIndex": 0,
-      "explanation": "ten-question form that took nearly five minutes to fill out on a mobile phone と一致する A が正解です。"
+      "answerIndex": 2,
+      "explanation": "木曜正午の枠を逃すと通常の18ヶ月待ち審査へ逆戻りする（drop back into the standard eighteen-month queue）ためCが正解です。"
     },
     {
-      "id": "d37_q2",
+      "id": "s3d37_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Engineering is currently _______ the cause of the intermittent connection drop reported by Tokyo users.",
+      "prompt": "The bank's risk committee approved a six-month loan _______ to help regional exporters recover from port closures.",
       "choices": [
-        "A) looking into",
-        "B) giving up",
-        "C) turning out",
-        "D) putting away"
+        "A) deferral",
+        "B) outlier",
+        "C) affidavit",
+        "D) novelty"
       ],
       "answerIndex": 0,
-      "explanation": "接続切断の原因を調査中（looking into）が正解です。"
+      "explanation": "輸出業者支援のための6ヶ月間の融資返済猶予・延期（loan deferral）を承認したためAが正解です。"
     },
     {
-      "id": "d37_q3",
+      "id": "s3d37_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Any unauthorized attempt to access the payroll server automatically _______ a security lockdown.",
+      "prompt": "Quality control protocols require immediate investigation of any _______ exceeding two percent from standard tablet weight.",
       "choices": [
-        "A) triggers",
-        "B) waives",
-        "C) compiles",
-        "D) subsides"
+        "A) tranche",
+        "B) deviation",
+        "C) prosecution",
+        "D) endorsement"
       ],
-      "answerIndex": 0,
-      "explanation": "セキュリティロックダウンを作動させる・引き起こす（triggers）が文脈に適合します。"
+      "answerIndex": 1,
+      "explanation": "標準重量から2%を超える逸脱（deviation）があれば即時調査するためBが正解です。"
     },
     {
-      "id": "d37_q4",
+      "id": "s3d37_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "What happens when a customer submits a 1-star or 2-star rating?",
+      "prompt": "Cross-referencing both documents, what temperature condition must be met for CamBio AI to receive the €100,000,000 Tranche 2 payment?",
       "choices": [
-        "A) A regional team leader is notified within fifteen minutes.",
-        "B) The support ticket is permanently deleted.",
-        "C) The customer receives an automatic refund.",
-        "D) A ten-question follow-up form is mailed to their office."
+        "A) All six reference lots must stay continuously between -85°C and -70°C until EMA acceptance.",
+        "B) Only the Frankfurt batches need continuous telemetry below -70°C.",
+        "C) The vials may warm up to +12°C briefly during customs clearance.",
+        "D) Tranche 2 is paid automatically on March 27 regardless of EMA inspection."
       ],
       "answerIndex": 0,
-      "explanation": "Any rating of 2 stars or below immediately triggers a follow-up alert to the regional support team lead within 15 minutes の言い換え A が正解です。"
+      "explanation": "Document 1（-85℃〜-70℃の途切れない温度管理）とDocument 2（温度逸脱なしのEMA正式受理で第2弾1億ユーロ支払い）の照合からAが正解です。"
     }
   ]
 }

@@ -1,170 +1,157 @@
 {
   "day": 43,
-  "level": 850,
-  "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
-  "partFocus": "Part 2・5・7（物流クレーム・輸送破損時の保険請求手続き）",
-  "title": "Freight Damage Claim & Replacement Dispatch Protocol",
+  "level": 900,
+  "stageLabel": "Season 3 · 第9章 国際物流：極低温輸送と航空便の攻防（Lv.900）",
+  "partFocus": "Ep.43 · Part 2・5・7（木曜正午のEMA受理完了と4,000万ユーロ空売りの崩壊）",
+  "title": "Noon in Amsterdam",
   "listening": {
-    "title": "Supply Chain Call: Filing a Carrier Damage Claim",
+    "title": "Episode 43: Noon in Amsterdam (EMA Control Laboratory)",
     "accent": "en-GB",
-    "summaryJa": "物流コーディネーターが、顧客先へ届いたサーバーラックの梱包破損について、配送業者の受領書への注記確認と保険請求・代替品即日発送の手順を確認する会話。",
-    "script": "Hi Liam, I just heard from our client in Amsterdam that two of the four server racks delivered this morning arrived with dented side panels. Did their receiving clerk note the damage on the carrier's delivery receipt before signing? Yes, they took photos on the loading dock and noted 'damaged packaging' on the waybill, which is crucial for our freight insurance claim. Good. Let's get a replacement shipment sent out from Rotterdam today so their installation isn't held up, and I'll file the reimbursement claim with the carrier this afternoon.",
+    "summaryJa": "オランダ高速道路警察が妨害車両を摘発し、午前10時45分にアムステルダムとフランクフルトの双方へ全6ロットが無事到着。内蔵フラッシュメモリと無傷のシールが確認され、EMAが迅速審査受理を公式発表する。",
+    "script": "Dr. Nair, Ms. Vance—it is 11:40 CET, twenty minutes ahead of our statutory noon cutoff, and I am pleased to confirm formal receipt of all six CB-902 reference batches across both Amsterdam and Frankfurt laboratories. Dutch police apprehended the occupants of the jamming van near the A4 exit, and our inspectors verified that all six tamper-evident seals arrived completely unbroken. Direct download of the internal flash-memory logs confirms uninterrupted cryogenic stability between minus one hundred and forty-two and minus one hundred and thirty-eight degrees Celsius. EMA is posting formal acceptance to the 150-day PRIME Accelerated Pathway on our public portal at noon—triggering Helvetia Pharma's one-hundred-million-euro second milestone payment.",
     "phoneticNotes": [
       {
-        "phrase": "arrived with dented side panels",
-        "note": "dented（へこんだ）。"
+        "phrase": "ahead of our statutory noon cutoff",
+        "note": "法定正午締切より前に。"
       },
       {
-        "phrase": "noted 'damaged packaging' on the waybill",
-        "note": "waybill（貨物運送状・送り状）。"
+        "phrase": "apprehended the occupants of",
+        "note": "apprehend（警察が容疑者を逮捕・身柄確保する）。"
       },
       {
-        "phrase": "get a replacement shipment sent out",
-        "note": "get + O + 過去分詞（Oを〜してもらう・手配する）。"
+        "phrase": "completely unbroken",
+        "note": "完全に無傷・途切れのない。"
       },
       {
-        "phrase": "file the reimbursement claim",
-        "note": "file a claim（保険金・補償請求を提出する）。"
+        "phrase": "posting formal acceptance to",
+        "note": "post（公式ポータルへ公示・掲載する）。"
       }
     ]
   },
   "reading": {
-    "docType": "物流損害対応ガイド＋顧客連絡メール（Lv.850 中長文）",
-    "title": "Replacement Dispatch & Carrier Claim #CLM-509 – Amsterdam Delivery",
-    "text": "From: EMEA Logistics Desk <logistics@thamesglobal.co.uk>\nTo: Jan Van Der Berg <j.vanderberg@hollandsys.nl>\nSubject: Priority Replacement Shipment & Freight Claim #CLM-509\n\nDear Jan,\n\nThank you for promptly notifying us of the transit damage to two server racks delivered under Waybill #WB-77412 this morning. Because your receiving team documented the exterior dents on the driver's manifest and provided timestamped dock photos, we have already initiated a carrier insurance claim.\n\nImmediate Replacement Plan:\n- Two inspected replacement racks will dispatch from our Rotterdam hub today at 16:00 CET via dedicated express van.\n- Scheduled Arrival: Tomorrow, December 12 between 09:00 and 11:00 CET.\n- Return Collection: The same driver will collect the two damaged units upon arrival—please keep them on their original wooden pallets.\n\nNo additional invoice will be issued for this priority replacement.",
+    "docType": "EMA公式受理証明書＋市場反応フラッシュ（複数文書・Lv.900）",
+    "title": "EMA PRIME Filing Acceptance & Swiss Exchange Market Reaction",
+    "text": "[Document 1: European Medicines Agency – Official Filing Receipt (March 27, 12:00 CET)]\nApplication Ref: EMA/H/C/006412 (CB-902 Alzheimer's Therapy)\nStatus: ACCEPTED INTO 150-DAY ACCELERATED ASSESSMENT\nReference Lots #REF-01 to #REF-06: Passed identity, seal integrity, and continuous cryogenic verification (-142°C to -138°C; well below -70°C ceiling). Formal scientific opinion projected within 150 active review days.\n\n[Document 2: Zurich MarketWire Flash – March 27, 12:15 CET]\nShares in CamBio AI's listed parent jumped another 19% to £25.60 following EMA's official PRIME acceptance and Helvetia Pharma's confirmation of a €100M Tranche 2 milestone wire. Derivatives desks noted that £40M-equivalent short-dated put options struck at £14.00—expiring tomorrow afternoon—are now deeply out of the money and effectively wiped out.",
     "model3Points": {
-      "p1": "アムステルダム顧客先へ納品されたサーバーラック2台の輸送破損に対する代替品即日発送と運送保険請求の案内。",
-      "p2": "明日9:00〜11:00 CETに届く代替品を受け取り、同じドライバーに破損品2台を元の木製パレットに載せたまま引き渡すこと。",
-      "p3": "顧客側が受領証に破損を明記し写真を撮影していたため保険適用となり、顧客への追加請求は一切発生しない。"
+      "p1": "木曜11:40 CET（締切20分前）にアムステルダムとフランクフルトで全6ロットが完全無傷で受理され、12:00にEMAの150日迅速審査入りが公式公示された。",
+      "p2": "これに伴いHelvetia Pharmaから第2弾マイルストーン1億ユーロが送金され、CamBio親会社株は25.60ポンドへ19%急騰。",
+      "p3": "Evelyn Thorneが仕込んだ権利行使価格14ポンド・4,000万ユーロ分のプットオプションは完全に吹き飛び（wiped out）、黒幕の資金網に致命的な打撃を与えた。"
     }
   },
   "vocab": [
     {
-      "term": "send out",
-      "meaning": "（荷物・通知・請求書を）発送する・送り出す",
+      "term": "wipe out",
+      "meaning": "（投資・利益・資産を）完全に吹き飛ばす・全滅させる",
       "category": "ビジネス",
-      "scene": "物流・事務",
-      "example": "We will send out replacement racks from Rotterdam today."
+      "scene": "金融市場・投資",
+      "example": "The 19% rally completely wiped out the short-dated put options."
     },
     {
-      "term": "file a claim",
-      "meaning": "（保険・損害補償・経費の）請求を正式に提出する",
+      "term": "apprehend",
+      "meaning": "（警察・当局が容疑者を）逮捕する・身柄を確保する",
       "category": "ビジネス",
-      "scene": "保険・物流",
-      "example": "Logistics filed a freight damage claim with the carrier."
+      "scene": "報道・法務",
+      "example": "Dutch highway police apprehended the van's occupants on the A4."
     },
     {
-      "term": "waybill",
-      "meaning": "貨物運送状・送り状",
+      "term": "out of the money",
+      "meaning": "アウト・オブ・ザ・マネー（オプションが権利行使価格に届かず無価値な状態）",
       "category": "ビジネス",
-      "scene": "国際物流",
-      "example": "Note any exterior damage on the carrier's waybill before signing."
+      "scene": "金融派生商品",
+      "example": "The £14 put options expired deeply out of the money."
     },
     {
-      "term": "manifest",
-      "meaning": "積荷目録・運送明細書（動詞：明示する）",
+      "term": "ceiling",
+      "meaning": "（温度・価格・予算の）上限・天井（対義語：floor＝下限）",
       "category": "ビジネス",
-      "scene": "航空・海上物流",
-      "example": "The receiving clerk recorded the dents on the delivery manifest."
+      "scene": "品質・財務規定",
+      "example": "Sample temperatures stayed well below the -70°C ceiling."
     },
     {
-      "term": "dent / dented",
-      "meaning": "へこみ / へこんだ",
-      "category": "日常会話",
-      "scene": "検品・品質",
-      "example": "Two cabinets arrived with dented side panels."
-    },
-    {
-      "term": "pallet",
-      "meaning": "パレット（荷役用の木製・樹脂製荷台）",
+      "term": "occupant",
+      "meaning": "（車両・建物の）乗車者・入居者",
       "category": "ビジネス",
-      "scene": "倉庫・輸送",
-      "example": "Please keep the damaged units on their original pallets."
+      "scene": "報道・不動産",
+      "example": "Police questioned both occupants of the unmarked panel van."
     },
     {
-      "term": "receiving clerk",
-      "meaning": "荷受け担当者・検収係",
+      "term": "active review days",
+      "meaning": "（当局の）実審査日数（申請者への照会停止期間を除いた日数）",
       "category": "ビジネス",
-      "scene": "倉庫・店舗",
-      "example": "The receiving clerk inspected all four crates on the dock."
+      "scene": "薬事承認・規制",
+      "example": "EMA expects a final scientific opinion within 150 active review days."
     },
     {
-      "term": "transit",
-      "meaning": "輸送・通過（in transit＝輸送中）",
+      "term": "rally",
+      "meaning": "（株価・相場の）急反発・上昇相場",
       "category": "ビジネス",
-      "scene": "物流",
-      "example": "All goods are insured against accidental damage in transit."
+      "scene": "株式市場",
+      "example": "EMA acceptance sparked a 19% rally in biotech shares."
     },
     {
-      "term": "timestamped",
-      "meaning": "日時が記録された",
-      "category": "IT・デジタル",
-      "scene": "証拠・ログ",
-      "example": "Upload timestamped photos of the damaged packaging."
-    },
-    {
-      "term": "document",
-      "meaning": "（事実や経過を）記録する・文書化する",
+      "term": "post",
+      "meaning": "（公式結果・業績を）公表する・計上する",
       "category": "ビジネス",
-      "scene": "監査・クレーム",
-      "example": "Always document shipping discrepancies upon delivery."
+      "scene": "IR・当局発表",
+      "example": "EMA posted official PRIME acceptance at noon CET."
     }
   ],
   "questions": [
     {
-      "id": "d43_q1",
+      "id": "s3d43_q1",
       "part": "Part 2",
       "isAudio": true,
-      "prompt": "Why was the client's action on the loading dock so important?",
+      "prompt": "What happened to the people operating the cellular jamming van in the Netherlands?",
       "choices": [
-        "A) It provides necessary proof for the shipping insurance claim.",
-        "B) It allows the driver to skip customs inspection.",
-        "C) It reduces the weight of the return shipment."
+        "A) They escaped across the German border near Frankfurt.",
+        "B) Dutch police arrested them near the A4 highway exit.",
+        "C) They surrendered voluntarily at Amsterdam's EMA lab.",
+        "D) They were fined for speeding by Schiphol security."
       ],
-      "answerIndex": 0,
-      "explanation": "noted 'damaged packaging' on the waybill, which is crucial for our freight insurance claim と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "Dutch police apprehended the occupants of the jamming van near the A4 exit と一致するBが正解です。"
     },
     {
-      "id": "d43_q2",
+      "id": "s3d43_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Customers who receive damaged merchandise must _______ a formal replacement claim within forty-eight hours of delivery.",
+      "prompt": "Unexpected currency devaluation across emerging markets nearly _______ the airline's entire first-quarter operating profit.",
       "choices": [
-        "A) file",
-        "B) waive",
-        "C) lapse",
-        "D) purge"
+        "A) wiped out",
+        "B) blew past",
+        "C) cleared up",
+        "D) pulled together"
       ],
       "answerIndex": 0,
-      "explanation": "正式な交換請求を提出する（file a formal claim）が正解です。"
+      "explanation": "急激な通貨安が第1四半期の営業利益をほぼ吹き飛ばした（wiped out）ためAが正解です。"
     },
     {
-      "id": "d43_q3",
+      "id": "s3d43_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "All safety incidents on the factory floor must be thoroughly _______ in the supervisor's daily logbook.",
+      "prompt": "The ministry of energy imposed a temporary price _______ on wholesale electricity to protect manufacturing plants during winter.",
       "choices": [
-        "A) documented",
-        "B) reimbursed",
-        "C) fluctuated",
-        "D) postponed"
+        "A) ceiling",
+        "B) tranche",
+        "C) outlier",
+        "D) layover"
       ],
       "answerIndex": 0,
-      "explanation": "日誌に詳細に記録・文書化される（documented）が文脈に適合します。"
+      "explanation": "卸売電力価格に一時的な上限（price ceiling）を設けたためAが正解です。"
     },
     {
-      "id": "d43_q4",
+      "id": "s3d43_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "How will the two damaged server racks be returned to Thames Global?",
+      "prompt": "Cross-referencing both documents, by how many degrees did the warmest recorded sample temperature stay below EMA's -70°C ceiling?",
       "choices": [
-        "A) They will be picked up when the replacement units are delivered.",
-        "B) The client must ship them back via postal parcel.",
-        "C) A technician will repair them on-site in Amsterdam.",
-        "D) They will be discarded by the client's receiving team."
+        "A) By 19 degrees Celsius.",
+        "B) By 4 degrees Celsius.",
+        "C) By 68 degrees Celsius.",
+        "D) By 72 degrees Celsius."
       ],
-      "answerIndex": 0,
-      "explanation": "The same driver will collect the two damaged units upon arrival の言い換え A が正解です。"
+      "answerIndex": 2,
+      "explanation": "Document 1より最高記録温度は-138℃であり、上限-70℃との差は 138 - 70 = 68℃ 下回っているためCが正解です（900点レベルの精密計算問題）。"
     }
   ]
 }

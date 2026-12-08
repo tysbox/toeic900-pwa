@@ -1,170 +1,157 @@
 {
   "day": 39,
-  "level": 850,
-  "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
-  "partFocus": "Part 3・7（パートナー企業との共同販促・予算折半交渉）",
-  "title": "Co-Marketing Campaign & Shared Lead Attribution",
+  "level": 900,
+  "stageLabel": "Season 3 · 第8章 規制・知財：欧州EMA審査と特許紛争（Lv.900）",
+  "partFocus": "Ep.39 · Part 2・5・7（EMA審査官への事前透明性ブリーフィングと信頼確保）",
+  "title": "Full Disclosure",
   "listening": {
-    "title": "Partner Sync: Splitting Costs for a Joint Executive Roundtable",
+    "title": "Episode 39: Full Disclosure (EMA Pre-Inspection Call, Amsterdam)",
     "accent": "en-GB",
-    "summaryJa": "アライアンス担当者とパートナー企業のマーケティング責任者が、ロンドンで開催する経営層向けラウンドテーブルの費用折半と、獲得見込み客（leads）の共有ルールを交渉する会話。",
-    "script": "Thanks for meeting to finalize our Q1 co-marketing plan, Sophie. We'd love to co-host an executive dinner roundtable in central London next February. Based on venue quotes, total costs should come out to around sixteen thousand pounds. If we split the bill fifty-fifty, we can invite twenty-five enterprise prospects each and share the full registration list afterward. That sounds fair, provided we agree upfront on how joint leads are routed to our sales teams so our reps don't step on each other's toes.",
+    "summaryJa": "アムステルダムのEMA主任審査官Dr. Hendriksへの事前報告。普通なら外部妨害の話を隠したがる企業が多い中、MiaとPriyaはあえてウィーンの妨害工作と偽造特許異議の全容を先手を打って開示し、二重の独立監視付き輸送プロトコルの承認を取り付ける。",
+    "script": "Dr. Hendriks, rather than waiting for rumors to reach your desk in Amsterdam, CamBio and Helvetia wanted to get ahead of the story and put every card on the table. Here is the complete SFO and FINMA briefing documenting both the sabotaged Vienna batch and the dismissed Munich patent forgery. Because a sanctioned financial actor has an active incentive to disrupt our Thursday delivery, we are requesting EMA authorization to attach dual, independently sealed cellular temperature loggers to all six reference shippers—streaming live GPS and thermal telemetry directly to your laboratory inspectors in real time. Frankly, I appreciate the candor, Dr. Nair. Transparency builds regulatory trust; we'll sign off on your live-escrow protocol immediately.",
     "phoneticNotes": [
       {
-        "phrase": "come out to around",
-        "note": "come out to（合計で〜の金額になる）。come-out-to が連結します。"
+        "phrase": "get ahead of the story",
+        "note": "get ahead of the story（噂や報道が広まる前に先手を打って自ら公表・説明する、広報・危機管理の定番句）。"
       },
       {
-        "phrase": "split the bill fifty-fifty",
-        "note": "「費用を折半する」。"
+        "phrase": "put every card on the table",
+        "note": "put all cards on the table（隠し事なく手の内をすべて明かす）。"
       },
       {
-        "phrase": "agree upfront on",
-        "note": "upfront（前もって・最初に）。"
+        "phrase": "independently sealed cellular temperature",
+        "note": "cellular（携帯通信網を使ったリアルタイム送信の）。"
       },
       {
-        "phrase": "step on each other's toes",
-        "note": "「お互いの縄張り・領分を侵す（営業担当が同じ顧客に重複アプローチする）」。"
+        "phrase": "I appreciate the candor",
+        "note": "candor（率直さ・誠実な開示）。"
       }
     ]
   },
   "reading": {
-    "docType": "共同マーケティング覚書（Lv.850 中長文）",
-    "title": "Joint Event Memorandum: London Executive Roundtable (Feb 18)",
-    "text": "Between: Thames Global Ltd. & CloudShield Security Inc.\nEvent Date: Thursday, February 18, 2027 (18:30–21:30 GMT)\nVenue: The Savoy Private Dining Suite, London\n\n1. Cost-Sharing Arrangement:\nTotal estimated event expenditure (£16,000, covering venue hire, catering, and audiovisual equipment) shall be split equally (50% / £8,000 per party). CloudShield will settle the venue invoice directly and bill Thames Global for its £8,000 share within 15 days of the event.\n\n2. Lead Routing & Conflict Prevention:\nEach partner may nominate up to 25 target accounts. To ensure sales representatives do not step on each other's toes during post-event follow-up, existing customers of either party remain exclusive to that vendor, while net-new prospects will be jointly worked by paired account executives.",
+    "docType": "EMA特別輸送監視プロトコル承認書（Lv.900）",
+    "title": "EMA Special Chain-of-Custody Authorization #EMA-COC-88",
+    "text": "EUROPEAN MEDICINES AGENCY – INSPECTORATE DIVISION (AMSTERDAM)\nApplicant: Helvetia Pharma AG & CamBio AI Therapeutics\nSubject: Approved Enhanced Chain-of-Custody Protocol for CB-902 Reference Lots\n\nIn light of corroborated security advisories from UK SFO and Swiss FINMA, the EMA Inspectorate hereby authorizes enhanced transit safeguards for Reference Lots #REF-01 through #REF-06:\n\n1. Split-Route Redundancy: Rather than consolidating all six lots onto a single air-cargo pallet, Lots #01–03 (Amsterdam lab) and Lots #04–06 (Frankfurt lab) shall travel via two separate, independently vetted carriers.\n2. Live Dual-Logger Telemetry: Each cryogenic shipper must carry both a standard airline dry-ice probe and a tamper-evident cellular beacon streaming 60-second readings to EMA Inspectors.\n3. Pre-Cleared Diplomatic/Medical Customs Lane: Fast-track veterinary/medical border clearance pre-approved at Schiphol and Frankfurt airports.",
     "model3Points": {
-      "p1": "2月18日ロンドン開催の共同エグゼクティブ・ラウンドテーブル（総予算16,000ポンドを折半）に関する覚書。",
-      "p2": "CloudShieldが会場費を一括支払い後15日以内にThames Globalへ半額（8,000ポンド）を請求し、各社最大25社を招待すること。",
-      "p3": "営業重複を防ぐため、既存顧客は各社専属とし、双方にとっての新規見込み客のみ両社担当者が共同でフォローする。"
+      "p1": "Miaたちが先手を打って全容を開示したことで、EMA査察部門から特別輸送保護プロトコル（#EMA-COC-88）の即時承認を獲得した。",
+      "p2": "6ロットを1機にまとめずアムステルダム便（#01〜03）とフランクフルト便（#04〜06）へ分散し、60秒間隔のリアルタイム通信ビーコンと優先通関レーンを適用する。",
+      "p3": "透明性の高い先手対応が規制当局の強い信頼を生み、妨害工作への強固な防衛網が整った。"
     }
   },
   "vocab": [
     {
-      "term": "step on someone's toes",
-      "meaning": "（人の）領分・権限を侵す・邪魔をする",
-      "category": "日常会話",
-      "scene": "部門間・営業調整",
-      "example": "Clear lead rules ensure sales reps don't step on each other's toes."
-    },
-    {
-      "term": "come out to",
-      "meaning": "（合計・計算結果が）〜になる",
+      "term": "get ahead of the story",
+      "meaning": "（噂や批判が広がる前に）先手を打って自ら説明する",
       "category": "ビジネス",
-      "scene": "見積もり・精算",
-      "example": "Total venue and catering costs come out to £16,000."
+      "scene": "広報・危機管理",
+      "example": "Management briefed regulators early to get ahead of the story."
     },
     {
-      "term": "upfront",
-      "meaning": "前もって・最初に（形容詞：前払いの・率直な）",
+      "term": "put all cards on the table",
+      "meaning": "隠し事なく手の内をすべて率直に明かす",
+      "category": "会議・交渉",
+      "scene": "信頼構築・交渉",
+      "example": "We put every card on the table during the EMA call."
+    },
+    {
+      "term": "chain of custody",
+      "meaning": "管理の連鎖（検体・証拠・医薬品の引き渡しと保管の完全な履歴）",
       "category": "ビジネス",
-      "scene": "交渉・契約",
-      "example": "Let's agree upfront on how leads will be distributed."
+      "scene": "医療物流・法務監査",
+      "example": "Unbroken chain of custody is mandatory for EMA lab samples."
     },
     {
-      "term": "co-host",
-      "meaning": "共催する・共同で主催する",
+      "term": "corroborate",
+      "meaning": "（証言・報告・事実を別の証拠で）裏付ける・確証する",
       "category": "ビジネス",
-      "scene": "イベント・連携",
-      "example": "Both firms will co-host an executive dinner in London."
+      "scene": "監査・法務",
+      "example": "FINMA findings corroborated the UK fraud office's warning."
     },
     {
-      "term": "prospect",
-      "meaning": "見込み客・有望な顧客候補（展望の意味も）",
+      "term": "candor",
+      "meaning": "率直さ・誠実さ（形容詞：candid）",
       "category": "ビジネス",
-      "scene": "営業・マーケ",
-      "example": "Each partner can invite twenty-five enterprise prospects."
+      "scene": "リーダーシップ・評価",
+      "example": "The chief inspector praised Priya's candor and transparency."
     },
     {
-      "term": "nominate",
-      "meaning": "推薦する・指名する・候補に挙げる",
-      "category": "ビジネス",
-      "scene": "招待・人事",
-      "example": "Sales managers may nominate up to 25 target accounts."
-    },
-    {
-      "term": "settle",
-      "meaning": "（請求書・勘定を）精算する・支払う（紛争を解決する）",
-      "category": "ビジネス",
-      "scene": "経理・契約",
-      "example": "CloudShield will settle the hotel invoice directly."
-    },
-    {
-      "term": "expenditure",
-      "meaning": "支出・経費",
-      "category": "ビジネス",
-      "scene": "財務・予算",
-      "example": "Total event expenditure is capped at £16,000."
-    },
-    {
-      "term": "exclusive",
-      "meaning": "独占的な・専属の",
-      "category": "ビジネス",
-      "scene": "契約・営業",
-      "example": "Existing accounts remain exclusive to the incumbent vendor."
-    },
-    {
-      "term": "route",
-      "meaning": "（情報・問い合わせ・見込み客を適切な担当者へ）振り分ける・送る",
+      "term": "tamper-evident",
+      "meaning": "開封・改ざんの痕跡が必ず残る仕様の",
       "category": "IT・デジタル",
-      "scene": "CRM・サポート",
-      "example": "New leads are automatically routed to regional reps."
+      "scene": "医療包装・セキュリティ",
+      "example": "Each cryogenic shipper uses tamper-evident security seals."
+    },
+    {
+      "term": "redundancy",
+      "meaning": "冗長性・バックアップ体制（余剰・人員整理の意味も）",
+      "category": "IT・デジタル",
+      "scene": "インフラ・BCP",
+      "example": "Split-route redundancy ensures one delay cannot spoil all lots."
+    },
+    {
+      "term": "in light of",
+      "meaning": "〜を考慮して・〜に照らして",
+      "category": "ビジネス",
+      "scene": "公式文書・決定理由",
+      "example": "In light of verified threats, EMA authorized enhanced safeguards."
     }
   ],
   "questions": [
     {
-      "id": "d39_q1",
-      "part": "Part 3",
+      "id": "s3d39_q1",
+      "part": "Part 2",
       "isAudio": true,
-      "prompt": "What concern does Sophie raise about sharing the attendee list?",
+      "prompt": "How did Dr. Hendriks react to CamBio's disclosure of the Vienna sabotage and patent forgery?",
       "choices": [
-        "A) Sales representatives might contact the same prospects twice.",
-        "B) The venue cannot accommodate fifty guests.",
-        "C) Catering costs could exceed sixteen thousand pounds."
+        "A) He suspended CB-902 from accelerated review immediately.",
+        "B) He appreciated their honesty and approved the live-tracking protocol.",
+        "C) He demanded that all six batches be shipped on one plane.",
+        "D) He referred CamBio AI to the Swiss financial regulator."
       ],
-      "answerIndex": 0,
-      "explanation": "so our reps don't step on each other's toes（営業担当がお互いの領分を侵さないように）と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "I appreciate the candor ... Transparency builds regulatory trust; we'll sign off on your live-escrow protocol immediately と一致するBが正解です。"
     },
     {
-      "id": "d39_q2",
+      "id": "s3d39_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "When all shipping fees and import duties were included, the final invoice _______ slightly over four thousand euros.",
+      "prompt": "Independent satellite photographs _______ the local shipping agent's report of severe ice buildup along the northern strait.",
       "choices": [
-        "A) came out to",
-        "B) gave in to",
-        "C) broke away from",
-        "D) looked up to"
+        "A) corroborated",
+        "B) fabricated",
+        "C) aborted",
+        "D) evaporated"
       ],
       "answerIndex": 0,
-      "explanation": "最終請求額が合計4,000ユーロ強になった（came out to）が正解です。"
+      "explanation": "衛星写真が現地代理店の報告を裏付けた（corroborated）ためAが正解です。"
     },
     {
-      "id": "d39_q3",
+      "id": "s3d39_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "All outstanding supplier invoices must be _______ prior to closing the quarterly accounting ledger.",
+      "prompt": "_______ rising transatlantic cargo rates, the electronics manufacturer shifted regional assembly closer to European customers.",
       "choices": [
-        "A) settled",
-        "B) waived",
-        "C) elapsed",
-        "D) vacated"
+        "A) On the spot",
+        "B) In light of",
+        "C) Down to",
+        "D) Off the record"
       ],
-      "answerIndex": 0,
-      "explanation": "未払いの仕入先請求書を精算・支払い完了する（settled）が文脈に適合します。"
+      "answerIndex": 1,
+      "explanation": "大西洋横断貨物運賃の上昇を考慮して（In light of）欧州近くへ組立拠点を移したためBが正解です。"
     },
     {
-      "id": "d39_q4",
+      "id": "s3d39_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "How will net-new prospects attending the February 18 dinner be handled afterward?",
+      "prompt": "Under the EMA protocol, how will Reference Lots #REF-01 through #REF-06 be transported to Amsterdam and Frankfurt?",
       "choices": [
-        "A) Representatives from both companies will collaborate on follow-up.",
-        "B) CloudShield will exclusively manage all new accounts.",
-        "C) Prospects will be assigned randomly by the hotel staff.",
-        "D) Neither company may contact them for thirty days."
+        "A) Consolidated together inside a single diplomatic cargo pallet.",
+        "B) Divided across two separate, independently vetted carriers.",
+        "C) Transported by refrigerated rail via the Channel Tunnel.",
+        "D) Delivered without cellular beacons to avoid signal interference."
       ],
-      "answerIndex": 0,
-      "explanation": "net-new prospects will be jointly worked by paired account executives の言い換え A が正解です。"
+      "answerIndex": 1,
+      "explanation": "Item 1の 'travel via two separate, independently vetted carriers' と一致するBが正解です。"
     }
   ]
 }

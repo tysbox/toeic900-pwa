@@ -1,170 +1,157 @@
 {
   "day": 31,
-  "level": 800,
-  "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
-  "partFocus": "Part 2・5・7（社内チケット管理・ITヘルプデスク運用）",
-  "title": "IT Helpdesk Queue & Priority Triage Workflow",
+  "level": 850,
+  "stageLabel": "Season 3 · 第7章 医療テック：新薬データと国際提携（Lv.850）",
+  "partFocus": "Ep.31 · Part 3・5・7（ケンブリッジAI創薬拠点と治験データの異変）",
+  "title": "The Blinded Vault",
   "listening": {
-    "title": "Support Team Huddle: Clearing the Monday Ticket Backlog",
+    "title": "Episode 31: The Blinded Vault (Cambridge Science Park)",
     "accent": "en-GB",
-    "summaryJa": "ロンドンITサポートのチームリーダーが、月曜朝に溜まった問い合わせチケット（backlog）の優先順位付け（triage）と担当割り振りを指示する朝会音声。",
-    "script": "Morning, team. Over the weekend, our automated monitoring system logged about forty low-priority tickets along with five urgent VPN lockouts. Before we tackle routine software requests, let's clear out those urgent lockouts first so field sales reps can log in before nine o'clock. Sarah, could you take the London and Dublin queues while Liam handles the Manchester requests? Once we catch up on the morning backlog, we'll hold a quick ten-minute sync at eleven to review any recurring login bugs.",
+    "summaryJa": "回収された宅配伝票を追ってケンブリッジへ駆けつけたMiaとKen。AI創薬ベンチャーCamBioのチーフ・データサイエンティストPriyaから、スイス製薬大手との8億ユーロ提携直前に「第3相盲検治験データ」への不審なアクセスがあった事実を聞かされる。",
+    "script": "Thank you for coming up to Cambridge on such short notice, Mia and Ken. I'm Dr. Priya Nair, head of clinical biostatistics here at CamBio AI. Next Monday, we're due to sign an eight-hundred-million-euro global licensing deal with Helvetia Pharma in Basel for CB-902, our AI-designed Alzheimer's compound. Under European regulatory rules, our Phase III patient results must remain strictly double-blinded until the independent monitoring board unlocks the vault on Friday. Yet two nights ago, our database firewall logged an unauthorized read query targeting patient cohort B—using a temporary auditor badge issued to a Swiss due-diligence firm. If regulators suspect the blind was broken early, our entire three-year trial could be thrown out.",
     "phoneticNotes": [
       {
-        "phrase": "tackle routine software",
-        "note": "tackle（課題・仕事に取り組む）。"
+        "phrase": "on such short notice",
+        "note": "on short notice（急な連絡で・直前の依頼で）。"
       },
       {
-        "phrase": "clear out those urgent",
-        "note": "clear out（一掃する・片付ける）。clear-out が連結します。"
+        "phrase": "due to sign an eight-hundred-million-euro",
+        "note": "be due to ~（〜する予定になっている）。"
       },
       {
-        "phrase": "catch up on the morning",
-        "note": "catch up on（遅れを取り戻す・溜まった仕事を片付ける）。"
+        "phrase": "remain strictly double-blinded",
+        "note": "double-blinded（二重盲検の＝医師も患者も実薬か偽薬か知らない状態）。"
       },
       {
-        "phrase": "recurring login bugs",
-        "note": "recurring（繰り返し発生する）。"
+        "phrase": "the blind was broken early",
+        "note": "break the blind（治験の盲検性を破る・予定前に結果を覗き見る）。"
       }
     ]
   },
   "reading": {
-    "docType": "社内IT運用ガイド（Lv.800 標準長）",
-    "title": "Updated IT Support Response Targets & Escalation Tiers",
-    "text": "From: IT Service Desk <servicedesk@thamesglobal.co.uk>\nTo: All European Offices\nSubject: Revised Helpdesk Response Times Effective Monday\n\nDear Colleagues,\n\nTo ensure faster resolution for business-critical issues, we have updated our ticket priority classification on the Internal Support Portal:\n\n- Priority 1 (System Outage / Account Lockout): Target response within 30 minutes during business hours (07:30–19:00 GMT).\n- Priority 2 (Application Error / Hardware Malfunction): Target response within 4 business hours.\n- Priority 3 (New Software License / Equipment Request): Fulfilled within 2 business days.\n\nWhen submitting a request, please attach a screenshot of any error code so our engineers can diagnose the issue without back-and-forth emails.",
+    "docType": "治験データ監査ログ＋ライセンス提携条件書（複数文書）",
+    "title": "CamBio Firewall Alert #CB-44 & Helvetia Pharma Licensing Term Sheet",
+    "text": "[Document 1: CamBio AI Clinical Vault – Security Incident #CB-44]\nTimestamp: March 15, 23:41 GMT | Target: Phase III Dataset #CB-902 (Cohort B Unblinding Table)\nAccess Credential: Guest Auditor Token #G-719 (Issued to 'Alpine BioMetrics Review', Zurich)\nAction Logged: Partial metadata export (18 MB) aborted mid-transfer by automated intrusion lock. Integrity hash of primary patient outcome tables remains 100% unaltered.\n\n[Document 2: Helvetia Pharma (Basel) – Co-Development Term Sheet (Clause 4.1)]\nUpfront Licensing Payment: €150,000,000 upon Phase III statistical significance readout (scheduled March 21) plus €650,000,000 in regulatory milestones.\nWalk-Away Condition: Helvetia Pharma reserves the unilateral right to terminate negotiations without penalty if any unblinding breach compromises European Medicines Agency (EMA) data integrity.",
     "model3Points": {
-      "p1": "月曜施行のITヘルプデスク優先度別レスポンス目標時間の改定案内。",
-      "p2": "チケット起票時には往復メールを省くためエラーコードのスクリーンショットを添付すること。",
-      "p3": "システム停止・アカウントロック（P1）は営業時間内30分以内、新規ライセンス申請（P3）は2営業日以内に対応。"
+      "p1": "ケンブリッジCamBio社のアルツハイマー新薬（CB-902）の8億ユーロ提携直前、チューリッヒの外部審査会社名義トークンで盲検データへの不正アクセスが発生。",
+      "p2": "自動ロックで転送は途中遮断され、患者データ本体は改ざんされていないが、盲検性違反と疑われればスイス製薬大手は提携を一方的に破棄できる。",
+      "p3": "不正アクセスの日付（3月15日）はEvelyn Thorneのシュレッダー伝票の日付と完全に一致している。"
     }
   },
   "vocab": [
     {
-      "term": "clear out",
-      "meaning": "（溜まった仕事・不要物などを）一掃する・片付ける",
+      "term": "on short notice",
+      "meaning": "急な知らせで・直前の依頼で",
       "category": "ビジネス",
-      "scene": "業務処理",
-      "example": "Let's clear out urgent lockouts before nine o'clock."
+      "scene": "出張・面談",
+      "example": "Thank you for traveling to Cambridge on such short notice."
     },
     {
-      "term": "catch up on",
-      "meaning": "（遅れていた仕事・情報などの）遅れを取り戻す",
+      "term": "break the blind",
+      "meaning": "（臨床試験の）盲検性を破る・予定前に結果を開示する",
       "category": "ビジネス",
-      "scene": "タスク管理",
-      "example": "I spent Monday morning catching up on weekend emails."
+      "scene": "製薬・治験",
+      "example": "Breaking the blind prematurely invalidates regulatory approval."
     },
     {
-      "term": "backlog",
-      "meaning": "未処理の業務・受注残・溜まった課題",
+      "term": "unilateral",
+      "meaning": "一方的な・単独の（unilateral right＝一方的解除権）",
       "category": "ビジネス",
-      "scene": "サポート・製造",
-      "example": "The team cleared the entire Monday ticket backlog by noon."
+      "scene": "法務・国際関係",
+      "example": "Clause 4 grants a unilateral right to walk away if data is tainted."
     },
     {
-      "term": "tackle",
-      "meaning": "（難しい問題や課題に）取り組む・対処する",
-      "category": "ビジネス",
-      "scene": "問題解決",
-      "example": "We need to tackle high-priority security requests first."
-    },
-    {
-      "term": "lockout",
-      "meaning": "（パスワード誤入力等による）アカウント利用停止・締め出し",
+      "term": "abort",
+      "meaning": "（転送・打ち上げ・計画を）途中で中止・遮断する",
       "category": "IT・デジタル",
-      "scene": "認証トラブル",
-      "example": "Five sales reps reported VPN lockouts this morning."
+      "scene": "システム・運用",
+      "example": "The intrusion lock aborted the unauthorized data export mid-transfer."
     },
     {
-      "term": "malfunction",
-      "meaning": "誤作動・故障・機能不全",
-      "category": "IT・デジタル",
-      "scene": "機器・システム",
-      "example": "Report any printer malfunction through the support portal."
-    },
-    {
-      "term": "diagnose",
-      "meaning": "（故障や問題の原因を）診断する・特定する",
-      "category": "IT・デジタル",
-      "scene": "トラブル対応",
-      "example": "Screenshots help engineers diagnose errors much faster."
-    },
-    {
-      "term": "huddle",
-      "meaning": "短時間の立ち話ミーティング・打ち合わせ",
-      "category": "会議・交渉",
-      "scene": "チーム連絡",
-      "example": "We hold a ten-minute support huddle every morning."
-    },
-    {
-      "term": "recurring",
-      "meaning": "繰り返し発生する・再発する",
-      "category": "IT・デジタル",
-      "scene": "バグ・経費",
-      "example": "IT is investigating a recurring video-call audio bug."
-    },
-    {
-      "term": "fulfill",
-      "meaning": "（注文・要望・条件を）満たす・完了する",
+      "term": "statistical significance",
+      "meaning": "統計的有意性（新薬の効果が偶然ではないと証明される基準）",
       "category": "ビジネス",
-      "scene": "受注・社内申請",
-      "example": "New hardware requests are fulfilled within two business days."
+      "scene": "データ分析・治験",
+      "example": "The upfront fee depends on achieving statistical significance."
+    },
+    {
+      "term": "integrity",
+      "meaning": "（データの）完全性・改ざんされていない状態（誠実さ）",
+      "category": "IT・デジタル",
+      "scene": "監査・セキュリティ",
+      "example": "Hash checks confirmed the primary trial data retained full integrity."
+    },
+    {
+      "term": "milestone",
+      "meaning": "達成段階ごとの成功報酬（regulatory milestone）",
+      "category": "ビジネス",
+      "scene": "製薬ライセンス・契約",
+      "example": "The deal includes €650M in commercial and regulatory milestones."
+    },
+    {
+      "term": "intrusion",
+      "meaning": "不正侵入・割り込み",
+      "category": "IT・デジタル",
+      "scene": "サイバーセキュリティ",
+      "example": "Firewall logs captured an intrusion attempt at 23:41 GMT."
     }
   ],
   "questions": [
     {
-      "id": "d31_q1",
-      "part": "Part 2",
+      "id": "s3d31_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "Which support requests will the team handle first this morning?",
+      "prompt": "What risk does CamBio AI face if European regulators believe the trial blind was broken early?",
       "choices": [
-        "A) The urgent VPN lockouts.",
-        "B) The forty low-priority tickets.",
-        "C) New software license installations."
+        "A) Helvetia Pharma will demand a lower milestone fee.",
+        "B) The entire three-year clinical trial could be invalidated.",
+        "C) Dr. Priya Nair will have to relocate to Basel.",
+        "D) The company must switch from AI to traditional lab testing."
       ],
-      "answerIndex": 0,
-      "explanation": "let's clear out those urgent lockouts first と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "規制当局が予定前の盲検解除を疑えば3年間の治験全体が却下され得る（our entire three-year trial could be thrown out）ためBが正解です。"
     },
     {
-      "id": "d31_q2",
+      "id": "s3d31_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "After returning from a week-long business trip, Mr. Patel spent Tuesday morning _______ unanswered emails.",
+      "prompt": "Under Section 12, neither joint-venture partner may take _______ action to dissolve the board without thirty days' notice.",
       "choices": [
-        "A) catching up on",
-        "B) giving away to",
-        "C) dropping out of",
-        "D) looking down on"
+        "A) unilateral",
+        "B) staggered",
+        "C) perishable",
+        "D) spotless"
       ],
       "answerIndex": 0,
-      "explanation": "未返信メールの遅れを取り戻す（catching up on）が正解です。"
+      "explanation": "30日前の通知なしに一方的な（unilateral）解散行動を取ることはできないためAが正解です。"
     },
     {
-      "id": "d31_q3",
+      "id": "s3d31_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Please include your device serial number so technicians can _______ the hardware malfunction quickly.",
+      "prompt": "When sensors detected a hydraulic pressure drop, flight controllers immediately _______ the automated engine test.",
       "choices": [
-        "A) diagnose",
-        "B) postpone",
-        "C) reimburse",
-        "D) fluctuate"
+        "A) unveiled",
+        "B) aborted",
+        "C) underwrote",
+        "D) spliced"
       ],
-      "answerIndex": 0,
-      "explanation": "故障原因を診断・特定する（diagnose）が文脈に適合します。"
+      "answerIndex": 1,
+      "explanation": "圧力低下を検知してエンジン試験を即座に途中中止した（aborted）ためBが正解です。"
     },
     {
-      "id": "d31_q4",
+      "id": "s3d31_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "How long should an employee expect to wait for a response to a Priority 2 application error?",
+      "prompt": "Cross-referencing both documents, what reassuring fact does Document 1 establish about the March 15 incident?",
       "choices": [
-        "A) No more than four business hours.",
-        "B) Within thirty minutes.",
-        "C) Up to two business days.",
-        "D) By the following Monday morning."
+        "A) Helvetia Pharma agreed to pay €150M immediately.",
+        "B) Alpine BioMetrics Review is owned by the EMA.",
+        "C) The core patient outcome tables were not altered and the transfer was stopped.",
+        "D) Cohort B patients had already completed their final review."
       ],
-      "answerIndex": 0,
-      "explanation": "Priority 2 (Application Error): Target response within 4 business hours の言い換え A が正解です。"
+      "answerIndex": 2,
+      "explanation": "Document 1の 'aborted mid-transfer by automated intrusion lock. Integrity hash of primary patient outcome tables remains 100% unaltered' と一致するCが正解です。"
     }
   ]
 }

@@ -1,170 +1,157 @@
 {
   "day": 8,
-  "level": 800,
-  "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
-  "partFocus": "Part 3・7（発注・在庫確認・メール返信）",
-  "title": "Office Equipment Order & Delivery Tracking",
+  "level": 850,
+  "stageLabel": "Season 1 · 第2章 文化：リスボンの蝋管と古地図（Lv.850）",
+  "partFocus": "Ep.8 · Part 3・5・7（急ぐ後援者：オークション前の裏取引工作）",
+  "title": "A Sponsor in a Hurry",
   "listening": {
-    "title": "Phone Call: Checking on a Monitor Shipment",
-    "accent": "en-US",
-    "summaryJa": "総務担当者がIT機器サプライヤーに電話し、注文した大型モニターの配送状況を確認して、分納（split shipment）の手配を進める会話。",
-    "script": "Good morning, Apex Office Supplies, this is Hannah speaking. Hi Hannah, I'm calling from Thames Global regarding purchase order 8842 for twenty-five ergonomic monitors. They were supposed to arrive yesterday, so I wanted to follow up on the delivery status. Let me pull up your order record. Ah, I see that fifteen monitors are already out for delivery with our courier today, while the remaining ten are waiting for restock at our warehouse. Should we hold the whole order until Friday, or would you like us to send the first batch right away? Please ship the fifteen available units today so our new hires can get set up on Monday.",
+    "title": "Episode 8: A Sponsor in a Hurry (Lobby Confrontation)",
+    "accent": "en-GB",
+    "summaryJa": "オークション前夜、Arthur Sterlingが「文化遺産保護財団の寄付者」を装ってCasa Tejoの館長に接触し、明日の競売を取り下げて10万ユーロで直接買い取る裏取引を持ちかける。",
+    "script": "Mia, we have a problem—Arthur Sterling just cornered our auction house director in the courtyard. He's posing as a generous cultural philanthropist representing a foundation in Zurich. He offered to donate one hundred thousand euros toward our museum's restoration wing on one condition: that we pull Lot 27 from tomorrow's public sale immediately and hand over the entire wooden chest tonight under a private treaty sale. Our director is tempted because the museum is short on funding this year, and Sterling is pushing hard to wrap it up before morning. If we don't step in and prove a conflict of interest, that chart will disappear tonight.",
     "phoneticNotes": [
       {
-        "phrase": "purchase order",
-        "note": "POと略されることも多い発注書。r の連結に注意。"
+        "phrase": "cornered our auction house director",
+        "note": "corner（相手を捕まえて逃がさず話しかける・追い詰める）。"
       },
       {
-        "phrase": "pull up your order",
-        "note": "pull-up（画面に呼び出す）が連結し「プラップ」と聞こえます。"
+        "phrase": "posing as a generous",
+        "note": "pose as（〜のふりをする・装う）。"
       },
       {
-        "phrase": "out for delivery",
-        "note": "配送中を表す宅配・物流の定番フレーズ。"
+        "phrase": "pull Lot 27 from tomorrow's",
+        "note": "pull [出品] from（競売・販売から引き下げる・取り消す）。"
       },
       {
-        "phrase": "get set up",
-        "note": "t が連続し「ゲッ・セタップ」と短く発音されます。"
+        "phrase": "short on funding this year",
+        "note": "be short on（〜が不足している）。"
       }
     ]
   },
   "reading": {
-    "docType": "サプライヤー確認メール（Lv.800 標準長）",
-    "title": "Shipping Confirmation & Backorder Notice – PO #8842",
-    "text": "From: Hannah Brooks <h.brooks@apexsupplies.com>\nTo: Facilities Desk <facilities@thamesglobal.co.uk>\nSubject: Partial Shipment Confirmation – PO #8842\n\nDear Facilities Team,\n\nThank you for speaking with me earlier today regarding Purchase Order #8842. As requested, we have arranged a split shipment so your new employees can begin setting up their workstations on Monday morning.\n\nShipment 1 (Dispatched Today):\n- 15x UltraView 27-inch Ergonomic Monitors\n- Carrier: SwiftFreight Express (Tracking #: SF-90214)\n- Estimated Arrival: Today before 17:00\n\nShipment 2 (Backordered Items):\n- 10x UltraView 27-inch Ergonomic Monitors\n- Expected Dispatch Date: Friday, November 8\n\nPlease note that there is no extra delivery charge for splitting this order. Let me know if you need any further assistance.",
+    "docType": "館長への緊急覚書＋オークション規約抜粋（複数文書）",
+    "title": "Private Treaty Offer & Casa Tejo Auction Governance Rules",
+    "text": "[Document 1: Proposal Letter Handed to Casa Tejo Director – March 3]\nFrom: Zurich Maritime Heritage Trust (Authorized Agent: A. Sterling)\nSubject: Immediate Private Acquisition – Lot 27 (€100,000)\n\nTo preserve Portugal's fragile acoustic heritage from speculative commercial bidders, our Trust offers €100,000 for the immediate private acquisition of Lot 27, plus a €20,000 unrestricted grant to Casa Tejo's conservation lab. This offer expires at 21:00 WET tonight and requires immediate withdrawal of Lot 27 from tomorrow's catalogue.\n\n[Document 2: Casa Tejo Auction House Charter – Article 9.3]\n'Once an item has received at least one verified absentee bid prior to the published cutoff, Management may NOT withdraw the lot for a private treaty sale without written consent from all registered absentee bidders and the Consignor.'",
     "model3Points": {
-      "p1": "発注書#8842（モニター25台）を15台（本日配送）と10台（11月8日発送予定）の分納にする確認メール。",
-      "p2": "本日17時までに届く15台を受け取り、新入社員のセットアップを進めること。",
-      "p3": "注文を2回に分けて発送することによる追加配送料は一切かからない。"
+      "p1": "Sterlingが「チューリッヒ海洋遺産トラスト」を装い、今夜21時期限で10万ユーロ＋寄付2万ユーロによるLot 27の即時私的買い取りを持ちかけた文書。",
+      "p2": "館長は資金難から心が揺れているが、規約第9.3条により「既に事前入札が入った出品物は、全入札者と委託者の書面同意なしに競売から取り下げられない」。",
+      "p3": "Mia自身が18時締切前にThames Global名義で事前入札を1件登録すれば、規約を盾に今夜の裏取引を法的に阻止できる。"
     }
   },
   "vocab": [
     {
-      "term": "pull up",
-      "meaning": "（画面にデータや記録を）呼び出す・表示する",
-      "category": "IT・デジタル",
-      "scene": "顧客対応",
-      "example": "Let me pull up your order record on my screen."
+      "term": "pose as",
+      "meaning": "〜のふりをする・〜になりすます",
+      "category": "日常会話",
+      "scene": "詐欺・交渉・ドラマ",
+      "example": "Sterling is posing as a cultural philanthropist from Zurich."
     },
     {
-      "term": "purchase order",
-      "meaning": "発注書（略称：PO）",
+      "term": "be short on",
+      "meaning": "（資金・時間・人手が）不足している",
       "category": "ビジネス",
-      "scene": "購買・経理",
-      "example": "Please include the purchase order number on all invoices."
+      "scene": "予算・運営",
+      "example": "The museum is short on restoration funding this year."
     },
     {
-      "term": "backorder",
-      "meaning": "入荷待ち注文・在庫切れ商品の予約手配",
+      "term": "corner",
+      "meaning": "（人を捕まえて）話し込む・隅に追い詰める",
+      "category": "日常会話",
+      "scene": "会議・交渉",
+      "example": "The sponsor cornered the director in the courtyard."
+    },
+    {
+      "term": "private treaty",
+      "meaning": "相対取引・私的売買（公開競売を経ない直接売買）",
       "category": "ビジネス",
-      "scene": "物流・在庫",
-      "example": "Ten units are currently on backorder until Friday."
+      "scene": "オークション・不動産",
+      "example": "He pushed to acquire the chest via a private treaty sale."
     },
     {
-      "term": "dispatch",
-      "meaning": "（荷物・製品を）発送する・出荷する",
+      "term": "withdrawal",
+      "meaning": "取り下げ・撤回・引き出し",
       "category": "ビジネス",
-      "scene": "物流",
-      "example": "The first batch was dispatched via express courier today."
+      "scene": "契約・入札・銀行",
+      "example": "The offer required immediate withdrawal of Lot 27."
     },
     {
-      "term": "set up",
-      "meaning": "（機器・環境を）設定する・準備する",
-      "category": "IT・デジタル",
-      "scene": "IT準備",
-      "example": "New hires will get their computers set up on Monday."
-    },
-    {
-      "term": "courier",
-      "meaning": "宅配業者・急便",
+      "term": "speculative",
+      "meaning": "投機的な・推測に基づく",
       "category": "ビジネス",
-      "scene": "配送",
-      "example": "Fifteen monitors are out for delivery with our courier."
+      "scene": "金融・市場",
+      "example": "He claimed to protect the chest from speculative buyers."
     },
     {
-      "term": "restock",
-      "meaning": "再入荷する・在庫を補充する",
-      "category": "ビジネス",
-      "scene": "在庫管理",
-      "example": "Our central warehouse will restock the monitors tomorrow."
+      "term": "tempted",
+      "meaning": "心を動かされた・誘惑された",
+      "category": "日常会話",
+      "scene": "意思決定",
+      "example": "The director was tempted by the extra €20,000 grant."
     },
     {
-      "term": "batch",
-      "meaning": "（一度に処理・発送される）一団・ロット",
+      "term": "consignor",
+      "meaning": "出品委託者・荷送人",
       "category": "ビジネス",
-      "scene": "生産・出荷",
-      "example": "We decided to ship the first available batch immediately."
-    },
-    {
-      "term": "split",
-      "meaning": "分割する・分ける",
-      "category": "ビジネス",
-      "scene": "手配・精算",
-      "example": "There is no additional fee for splitting the shipment."
-    },
-    {
-      "term": "ergonomic",
-      "meaning": "人間工学に基づいた（疲労しにくい）",
-      "category": "ビジネス",
-      "scene": "オフィス機器",
-      "example": "The company ordered twenty-five ergonomic monitors."
+      "scene": "オークション・貿易",
+      "example": "Withdrawal requires written consent from the original consignor."
     }
   ],
   "questions": [
     {
-      "id": "d8_q1",
+      "id": "s1d8_q1",
       "part": "Part 3",
       "isAudio": true,
-      "prompt": "Why does the caller want fifteen monitors delivered right away?",
+      "prompt": "Why is the auction house director considering Sterling's sudden offer?",
       "choices": [
-        "A) New employees are starting next week.",
-        "B) The warehouse is closing on Friday.",
-        "C) The courier offered a discount."
+        "A) The wax cylinders are too damaged to display publicly.",
+        "B) The museum lacks sufficient funds for its restoration wing.",
+        "C) Sterling is a longtime member of the museum's board.",
+        "D) No other buyers showed interest in Lot 27."
       ],
-      "answerIndex": 0,
-      "explanation": "so our new hires can get set up on Monday と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "博物館の修復部門が今年資金不足（short on funding）であるため館長が心を動かされているというBが正解です。"
     },
     {
-      "id": "d8_q2",
+      "id": "s1d8_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "The customer service representative quickly _______ the client's account details on her computer.",
+      "prompt": "Security analysts warned staff about attackers _______ IT helpdesk technicians to obtain VPN passwords.",
       "choices": [
-        "A) pulled up",
-        "B) turned down",
-        "C) gave in",
-        "D) put off"
+        "A) pulling up",
+        "B) cutting down",
+        "C) posing as",
+        "D) stepping in"
       ],
-      "answerIndex": 0,
-      "explanation": "画面にデータを呼び出す（pull up）が正解です。"
+      "answerIndex": 2,
+      "explanation": "ITヘルプデスク技術者になりすます（posing as）攻撃者への警告なのでCが正解です。"
     },
     {
-      "id": "d8_q3",
+      "id": "s1d8_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "All replacement parts ordered before 3:00 p.m. will be _______ the same afternoon.",
+      "prompt": "Because the project team is _______ time ahead of Friday's audit, non-urgent feature requests have been paused.",
       "choices": [
-        "A) dispatched",
-        "B) postponed",
-        "C) withdrawn",
-        "D) subscribed"
+        "A) short on",
+        "B) in line with",
+        "C) subject to",
+        "D) contingent upon"
       ],
       "answerIndex": 0,
-      "explanation": "午後3時までに注文された部品は同日午後に発送される（dispatched）が文脈に合います。"
+      "explanation": "時間が不足している（short on time）という自然なコロケーションなのでAが正解です。"
     },
     {
-      "id": "d8_q4",
+      "id": "s1d8_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "What does Ms. Brooks mention about the partial shipment arrangement?",
+      "prompt": "Cross-referencing both documents, under what condition could Casa Tejo legally accept Sterling's private offer tonight?",
       "choices": [
-        "A) The client will not be billed extra for two deliveries.",
-        "B) All 25 monitors will arrive before 17:00 today.",
-        "C) The remaining items must be picked up at the warehouse.",
-        "D) A new purchase order number is required."
+        "A) If Sterling increases the conservation lab grant to €40,000.",
+        "B) If the London headquarters approves the transfer before 21:00.",
+        "C) If the 1894 chart is removed from the chest first.",
+        "D) If every registered absentee bidder and the consignor consent in writing."
       ],
-      "answerIndex": 0,
-      "explanation": "no extra delivery charge for splitting this order の言い換えである A が正解です。"
+      "answerIndex": 3,
+      "explanation": "Document 2の第9.3条 'without written consent from all registered absentee bidders and the Consignor' と一致するDが正解です。"
     }
   ]
 }

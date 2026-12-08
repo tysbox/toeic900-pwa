@@ -1,0 +1,157 @@
+{
+  "day": 89,
+  "level": 900,
+  "stageLabel": "Season 6 · 第18章 最終決戦：グローバルM&A公聴会と大団円（Lv.900+）",
+  "partFocus": "Ep.89 · Part 3・5・7（ハーグ最終仲裁裁定＆ブリュッセルM&A正式禁止決定）",
+  "title": "The Final Award",
+  "listening": {
+    "title": "Episode 89: The Final Award (The Hague & Brussels Simultaneous Rulings)",
+    "accent": "en-GB",
+    "summaryJa": "運命の金曜午後17時。ブリュッセルの欧州委員会はBorealの140億ユーロM&Aに対し「正式禁止決定（prohibition decision）」と巨額制裁金を下し、同時にハーグ常設仲裁裁判所も18億ドルの北極海請求を既判力付きで全面棄却する最終裁定を下す。ここに全6シーズンの悪のネットワークが完全に崩壊する。",
+    "script": "Mia, it's official—both hammers just came down in Brussels and The Hague! At 16:45 CEST, fifteen minutes ahead of the statutory deadline, the European Commission issued a formal prohibition decision blocking Boreal Sovereign's fourteen-billion-euro acquisition of RheinLitho AG, citing the sham Batavia divestiture and severe national-security risks from the hardware Trojan. Simultaneously, EU trade regulators slapped a four-hundred-and-twenty-million-euro fine on Boreal for intentional dual-use export violations, while Dutch prosecutors detained Henrik Lindholm at Schiphol Airport as he tried to board a flight to Panama. And at the Peace Palace in The Hague, the Arbitration Tribunal delivered its final award: dismissing Boreal's $1.8 billion Arctic toll claim with prejudice and ordering Boreal to pay full legal restitution to Nordic shipping lines. Case closed!",
+    "phoneticNotes": [
+      {
+        "phrase": "both hammers just came down in Brussels",
+        "note": "the hammer comes down（最終判決・制裁・決定が下される）。"
+      },
+      {
+        "phrase": "issued a formal prohibition decision blocking",
+        "note": "prohibition decision（EU競争法上のM&A正式禁止決定）。"
+      },
+      {
+        "phrase": "delivered its final award",
+        "note": "final award（国際仲裁廷の最終裁定＝通常の裁判の確定判決に相当）。"
+      },
+      {
+        "phrase": "Case closed!",
+        "note": "一件落着！・すべて解決！"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "欧州委員会M&A禁止決定プレスリリース＋ハーグ最終仲裁裁定主文（複数文書・Lv.900+）",
+    "title": "EU Merger Prohibition Decision & PCA Final Arbitral Award #2027-88",
+    "text": "[Document 1: European Commission (Brussels) – Press Release IP/27/2904 (May 29, 16:45 CEST)]\nThe European Commission has formally prohibited the proposed €14.0B acquisition of RheinLitho AG by Boreal Sovereign Resources Group under the EU Merger Regulation and FDI Security Framework. Regulators found that the last-minute 'Batavia Silicon NewCo' spin-off retained golden-share control in offshore trusts. Separately, Dutch and EU authorities imposed €420M in export-control penalties and froze €290M in Crown Meridian accounts.\n\n[Document 2: Permanent Court of Arbitration (The Hague) – Final Award Dispositif]\n1. Claimant's $1.8B Arctic Sector 3 toll and concession claims are dismissed in their entirety with prejudice.\n2. Claimant shall pay €38.5M in arbitral costs and legal restitution to the Nordic Maritime Transit Coalition and reimburse rescue fuel expenses for the May 23 container convoy.",
+    "model3Points": {
+      "p1": "金曜16:45 CEST（期限15分前）、欧州委員会がRheinLitho買収の正式禁止決定（prohibition decision）と輸出規制違反の制裁金4.2億ユーロを発令し、逃亡を図ったLindholmもスキポール空港で逮捕された。",
+      "p2": "同時にハーグ常設仲裁裁判所も最終裁定（final award）を下し、18億ドルの北極海独占請求を既判力付きで全面棄却、北欧海運連合への3,850万ユーロの訴訟費用・救助実費賠償を命じた。",
+      "p3": "全6シーズン（90日間）にわたるすべての国際危機・市場操縦・インフラ攻撃がここに完全決着（Case closed!）を迎えた。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "the hammer comes down",
+      "meaning": "（裁判所・当局の）最終決定・厳しい制裁が下される",
+      "category": "日常会話",
+      "scene": "判決・規制・締め切り",
+      "example": "Both hammers came down simultaneously in Brussels and The Hague."
+    },
+    {
+      "term": "final award",
+      "meaning": "最終仲裁裁定（国際商事・海事仲裁の確定判決に相当する拘束力ある判断）",
+      "category": "ビジネス",
+      "scene": "国際仲裁・法務",
+      "example": "The Peace Palace tribunal issued its binding final award today."
+    },
+    {
+      "term": "prohibition decision",
+      "meaning": "（EU競争当局によるM&Aの）正式禁止決定",
+      "category": "ビジネス",
+      "scene": "EU独禁法・M&A",
+      "example": "DG Competition issued a formal prohibition decision blocking the deal."
+    },
+    {
+      "term": "in its entirety",
+      "meaning": "全面的に・完全に・その全体において",
+      "category": "ビジネス",
+      "scene": "法務・契約・判決",
+      "example": "The tribunal dismissed the $1.8B claim in its entirety."
+    },
+    {
+      "term": "dispositif",
+      "meaning": "主文（判決書や仲裁裁定書の結論命令部分）",
+      "category": "ビジネス",
+      "scene": "国際法務・判決",
+      "example": "Section 4 sets out the operative dispositif of the award."
+    },
+    {
+      "term": "case closed",
+      "meaning": "一件落着・調査完了",
+      "category": "日常会話",
+      "scene": "達成・解決",
+      "example": "With Lindholm detained at Schiphol, the file is case closed."
+    },
+    {
+      "term": "reimburse",
+      "meaning": "（経費・実費を）払い戻す・弁済する",
+      "category": "ビジネス",
+      "scene": "経理・損害賠償",
+      "example": "Boreal must reimburse all fuel costs from the Arctic rescue."
+    },
+    {
+      "term": "arbitral",
+      "meaning": "仲裁の・仲裁廷による（arbitral costs / arbitral tribunal）",
+      "category": "ビジネス",
+      "scene": "国際法務",
+      "example": "Claimant was ordered to pay €38.5M in arbitral costs."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s6d89_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "Where was Henrik Lindholm detained by Dutch authorities?",
+      "choices": [
+        "A) Inside the Peace Palace in The Hague.",
+        "B) At Schiphol Airport while attempting to fly to Panama.",
+        "C) At RheinLitho AG's headquarters in Frankfurt.",
+        "D) Aboard MV Boreal Vanguard near Murmansk."
+      ],
+      "answerIndex": 1,
+      "explanation": "パナマ行きの便に搭乗しようとしていたスキポール空港でオランダ検察に拘束された（detained Henrik Lindholm at Schiphol Airport as he tried to board a flight to Panama）ためBが正解です。"
+    },
+    {
+      "id": "s6d89_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "After reviewing three years of customs audits, the appellate panel rejected the importer's tariff appeal _______.",
+      "choices": [
+        "A) in its entirety",
+        "B) out of pocket",
+        "C) on a hunch",
+        "D) behind closed doors"
+      ],
+      "answerIndex": 0,
+      "explanation": "輸入業者の関税不服申立を全面的に（in its entirety）棄却したためAが正解です。"
+    },
+    {
+      "id": "s6d89_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Following eighteen months of cross-border proceedings in Geneva, the three-member tribunal issued its binding _______ awarding damages to the manufacturer.",
+      "choices": [
+        "A) final award",
+        "B) break-up fee",
+        "C) deemed export",
+        "D) window dressing"
+      ],
+      "answerIndex": 0,
+      "explanation": "18ヶ月の審理を経て拘束力ある最終仲裁裁定（final award）を下したためAが正解です。"
+    },
+    {
+      "id": "s6d89_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, what total amount was Boreal Sovereign ordered to pay in EU export-control penalties?",
+      "choices": [
+        "A) €38.5 million.",
+        "B) €290 million.",
+        "C) €420 million.",
+        "D) €14.0 billion."
+      ],
+      "answerIndex": 2,
+      "explanation": "Document 1末尾の 'Dutch and EU authorities imposed €420M in export-control penalties' と一致するCが正解です。"
+    }
+  ]
+}

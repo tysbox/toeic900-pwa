@@ -1,170 +1,157 @@
 {
   "day": 23,
-  "level": 900,
-  "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
-  "partFocus": "Part 3・4（話者の暗示的意図問題・UK高速発話）",
-  "title": "Board Briefing: Supply Chain Diversification & Tariff Hedging",
+  "level": 850,
+  "stageLabel": "Season 2 · 第5章 食と気候：不作のコーヒー産地と商社の駆け引き（Lv.850）",
+  "partFocus": "Ep.23 · Part 3・5・7（サントス港の倉庫封鎖と不可抗力条項の応酬）",
+  "title": "Port of Santos",
   "listening": {
-    "title": "Executive Strategy Call: Mitigating Cross-Border Tariff Exposure",
-    "accent": "en-GB",
-    "summaryJa": "グローバル調達担当VPが、関税引き上げリスクを回避するため、単一国への製造依存を見直し、東欧および東南アジアの代替サプライヤーと二重調達契約を結ぶ戦略を高速で語る900点音声。",
-    "script": "Good morning, board members. Following last week's regulatory announcement on cross-border industrial tariffs, our procurement committee has stress-tested our component supply chain. Currently, sixty-eight percent of our precision sensors originate from a single assembly hub, leaving our gross margins vulnerable to sudden duty hikes. While shifting the entire volume overnight isn't feasible due to tooling certification requirements, we have already vetted two secondary suppliers in Poland and Malaysia. By onboarding both vendors under dual-sourcing agreements in Q1, we aim to cap single-country exposure at forty percent by year-end. Frankly, waiting for trade negotiations to settle would be wishful thinking.",
+    "title": "Episode 23: Port of Santos (Export Warehouse Dispute)",
+    "accent": "en-US",
+    "summaryJa": "買い叩きに失敗したAndes Horizonは報復に出る。昨年契約分の古い条項を盾に、サントス港の保税倉庫にある協同組合の輸出用コーヒー豆に差し押さえ（lien）をかけ、出荷を止めようとする。",
+    "script": "Mia, we just hit another roadblock at the Port of Santos. Twenty minutes after we turned down Andes Horizon's buyout offer, their local legal team slapped an emergency warehouse lien on fifteen thousand bags of our export-ready beans sitting in Terminal 4. They're claiming we owe them penalties for a minor delivery delay during last November's port workers' strike—even though they signed a force majeure waiver back in December! If those containers miss Friday's vessel cutoff for Hamburg, NordRoast's quality auditors will have to reschedule inspection, and we'll lose our shipping slot for three weeks.",
     "phoneticNotes": [
       {
-        "phrase": "stress-tested our component",
-        "note": "stress-test（負荷・耐久検証する）。高速で一単語のように読まれます。"
+        "phrase": "we just hit another roadblock",
+        "note": "hit a roadblock（新たな障壁・障害にぶつかる）。"
       },
       {
-        "phrase": "leaving our gross margins vulnerable to",
-        "note": "分詞構文＋leave O C（Oを〜な状態にさらす）の900点レベル構文。"
+        "phrase": "slapped an emergency warehouse lien on",
+        "note": "slap a [措置] on（制裁・差し押さえ・関税などを突然課す）。lien（先取特権・留置権）。"
       },
       {
-        "phrase": "vetted two secondary suppliers",
-        "note": "vet（適格性や背景を厳密に審査・調査する・英国ビジネス頻出動詞）。"
+        "phrase": "miss Friday's vessel cutoff",
+        "note": "vessel cutoff（本船積み込み締切日時）。"
       },
       {
-        "phrase": "would be wishful thinking",
-        "note": "「希望的観測に過ぎない（＝待っていても解決しない）」という話者の意図を問う重要表現。"
+        "phrase": "lose our shipping slot",
+        "note": "shipping slot（船腹予約枠）。"
       }
     ]
   },
   "reading": {
-    "docType": "複数文書形式（取締役会戦略メモ＋調達進捗表：Lv.900）",
-    "title": "Procurement Strategy Memo & Supplier Qualification Matrix",
-    "text": "[Document 1: Board Strategy Memorandum]\nTo: Board of Directors\nFrom: Alistair Finch, VP of Global Procurement\nSubject: Dual-Sourcing Initiative to Mitigate Tariff Volatility\n\nTo insulate our hardware division from impending import tariffs, Procurement is executing a phased diversification of precision sensor manufacturing. Because specialized ISO tooling certification requires 14 weeks per facility, immediate full-scale relocation is impractical. Instead, we will allocate 25% of Q2 volume to pre-vetted secondary facilities while maintaining primary production during certification.\n\n[Document 2: Secondary Supplier Qualification Status]\n- Vendor A (Gdansk, Poland): Technical audit passed; ISO tooling certification completes March 15; Max Q2 capacity: 15% of total demand.\n- Vendor B (Penang, Malaysia): Technical audit passed; ISO tooling certification completes April 10; Max Q2 capacity: 20% of total demand.\n- Vendor C (Brno, Czechia): Initial financial vetting underway; earliest certification Q3.",
+    "docType": "倉庫留置通知＋昨年12月の不可抗力免除合意書（複数文書）",
+    "title": "Warehouse Lien Notice & December Force Majeure Waiver",
+    "text": "[Document 1: Santos Bonded Warehouse #4 – Cargo Hold Notice (March 12)]\nClaimant: Andes Horizon Commodities Ltd.\nCargo Affected: 15,000 bags Grade-1 Arabica (Lot #CSM-2026-Q4)\nStated Basis: Unpaid liquidated damages ($180,000) arising from a 9-day shipment delay on Contract #AH-104 (November 2026). Warehouse management must freeze loading onto MV 'Atlantic Breeze' pending court release or proof of settlement.\n\n[Document 2: Signed Addendum to Contract #AH-104 – Dated December 4, 2026]\n'Whereas the November 2026 Port of Santos dockworkers' strike constituted a valid Force Majeure event under Clause 16, Andes Horizon Commodities hereby irrevocably waives all liquidated damages, storage fees, and lien rights associated with the 9-day delivery delay on Contract #AH-104.'\nSigned: M. Delgado (Managing Director, Andes Horizon) & S. Mendes (Cooperativa Sul de Minas)",
     "model3Points": {
-      "p1": "輸入関税リスク軽減のため、精密センサー調達をポーランド・マレーシアの代替工場へ段階分散する取締役会戦略メモ。",
-      "p2": "ISO金型認証に14週間かかるため即時全面移転は行わず、Q2は事前審査済みの代替工場へ全体の25%を割り当てる。",
-      "p3": "Q2中に認証が完了し供給可能なのはVendor A（ポーランド・3月15日完了・上限15%）とVendor B（マレーシア・4月10日完了・上限20%）のみ。"
+      "p1": "Andes Horizonが昨年11月の9日間遅延を理由に違約金18万ドルを主張し、サントス港保税倉庫のコーヒー15,000袋に緊急留置（lien）をかけた通知。",
+      "p2": "しかし昨年12月4日付の署名済み合意書で、Andes Horizonは港湾ストを不可抗力（Force Majeure）と認め、違約金および留置権を「取り消し不能で放棄（irrevocably waives）」していた。",
+      "p3": "この署名済み合意書をサントス海事裁判所と倉庫管理者へ即時提示すれば、悪質な嫌がらせ差し押さえを即座に解除できる。"
     }
   },
   "vocab": [
     {
-      "term": "vet",
-      "meaning": "（候補者・企業・計画の適格性を）厳密に審査・調査する",
+      "term": "hit a roadblock",
+      "meaning": "障壁・行き詰まりにぶつかる",
       "category": "ビジネス",
-      "scene": "調達・採用",
-      "example": "We have already vetted two secondary suppliers in Poland and Malaysia."
+      "scene": "プロジェクト・交渉",
+      "example": "Our export shipment hit a legal roadblock at the port."
     },
     {
-      "term": "insulate",
-      "meaning": "（悪影響やリスクから）保護する・隔離する",
+      "term": "slap ... on",
+      "meaning": "（制裁・関税・差し押さえなどを）突然課す・突きつける",
       "category": "ビジネス",
-      "scene": "リスク管理",
-      "example": "Dual sourcing helps insulate our margins from tariff hikes."
+      "scene": "貿易・法務報道",
+      "example": "The buyer slapped an emergency lien on fifteen thousand bags."
     },
     {
-      "term": "volatile / volatility",
-      "meaning": "不安定な・変動の激しい / 変動性",
+      "term": "lien",
+      "meaning": "留置権・先取特権（債務不履行時に貨物を差し押さえる権利）",
       "category": "ビジネス",
-      "scene": "市場・為替",
-      "example": "The plan mitigates exposure to cross-border tariff volatility."
+      "scene": "物流・金融法務",
+      "example": "Warehouse staff froze loading due to a commercial lien."
     },
     {
-      "term": "impending",
-      "meaning": "差し迫った・目前に迫った",
+      "term": "liquidated damages",
+      "meaning": "損害賠償予定額・契約上の定額違約金",
       "category": "ビジネス",
-      "scene": "法規制・危機",
-      "example": "We are preparing for impending changes in import regulations."
+      "scene": "契約法務",
+      "example": "The addendum waived all liquidated damages from the strike."
     },
     {
-      "term": "feasible",
-      "meaning": "実行可能な・実現できる",
+      "term": "bonded warehouse",
+      "meaning": "保税倉庫（通関前の輸出入貨物を保管する倉庫）",
       "category": "ビジネス",
-      "scene": "企画・評価",
-      "example": "Shifting all manufacturing overnight is not operationally feasible."
+      "scene": "貿易・物流",
+      "example": "Export-ready coffee lots are stored in Bonded Warehouse #4."
     },
     {
-      "term": "cap",
-      "meaning": "（金額・割合に）上限を設ける",
+      "term": "vessel cutoff",
+      "meaning": "本船搬入締切・コンテナカットオフ時刻",
       "category": "ビジネス",
-      "scene": "財務・契約",
-      "example": "We aim to cap single-country supply exposure at forty percent."
+      "scene": "海運・輸出実務",
+      "example": "Missing Friday's vessel cutoff delays delivery by three weeks."
     },
     {
-      "term": "gross margin",
-      "meaning": "売上総利益率（粗利率）",
+      "term": "force majeure",
+      "meaning": "不可抗力（天災・ストライキ等の免責事由）",
       "category": "ビジネス",
-      "scene": "財務分析",
-      "example": "Sudden duty increases could erode our hardware gross margins."
+      "scene": "国際契約",
+      "example": "The dockworkers' strike qualified as a valid force majeure event."
     },
     {
-      "term": "originate",
-      "meaning": "（製品やデータが）〜を起点とする・由来する",
+      "term": "irrevocably",
+      "meaning": "取り消し不能で・撤回できない形で",
       "category": "ビジネス",
-      "scene": "原産地・物流",
-      "example": "Nearly seventy percent of components originate from one hub."
-    },
-    {
-      "term": "wishful thinking",
-      "meaning": "希望的観測・甘い期待",
-      "category": "日常会話",
-      "scene": "議論・意思決定",
-      "example": "Assuming tariffs will be canceled without action is wishful thinking."
-    },
-    {
-      "term": "dual-sourcing",
-      "meaning": "二社購買・複数拠点調達",
-      "category": "ビジネス",
-      "scene": "サプライチェーン",
-      "example": "Dual-sourcing agreements reduce the risk of supply disruption."
+      "scene": "契約書文言",
+      "example": "Andes Horizon irrevocably waived all delay penalties."
     }
   ],
   "questions": [
     {
-      "id": "d23_q1",
-      "part": "Part 4",
+      "id": "s2d23_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "What does the speaker imply when he says, 'waiting for trade negotiations to settle would be wishful thinking'?",
+      "prompt": "What will happen if the coffee containers miss Friday's vessel cutoff?",
       "choices": [
-        "A) The company must act now rather than expect government talks to solve the issue.",
-        "B) Trade negotiations are scheduled to conclude next week.",
-        "C) The procurement committee prefers to delay supplier changes."
+        "A) NordRoast will cancel its Hamburg operations.",
+        "B) The cooperative will lose its shipping slot for three weeks.",
+        "C) The dockworkers at Terminal 4 will launch a new strike.",
+        "D) The beans will be auctioned off in Lisbon."
       ],
-      "answerIndex": 0,
-      "explanation": "900点レベルの意図問題。「交渉妥結を待つのは甘い期待だ」＝「政府間交渉に頼らず自社で今すぐ対策を打つべきだ」という A が正解です。"
+      "answerIndex": 1,
+      "explanation": "金曜のカットオフを逃すと3週間分の船腹枠を失う（lose our shipping slot for three weeks）ためBが正解です。"
     },
     {
-      "id": "d23_q2",
+      "id": "s2d23_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "All prospective subcontractors must be thoroughly _______ for financial stability and data compliance prior to contract signing.",
+      "prompt": "The cross-border merger _______ when antitrust regulators questioned the combined firm's share of the cloud storage market.",
       "choices": [
-        "A) vetted",
-        "B) waived",
-        "C) incurred",
-        "D) elapsed"
+        "A) hit a roadblock",
+        "B) breathed easy",
+        "C) paid off",
+        "D) checked out"
       ],
       "answerIndex": 0,
-      "explanation": "下請け業者の財務健全性と法令遵守を事前に厳密審査する（vetted）が正解です。"
+      "explanation": "独禁当局の審査により障壁にぶつかった（hit a roadblock）ためAが正解です。"
     },
     {
-      "id": "d23_q3",
+      "id": "s2d23_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Long-term fixed-rate energy contracts help _______ manufacturing plants against sudden utility price spikes.",
+      "prompt": "Imported medical instruments remain inside the airport's _______ until health ministry inspectors verify customs certificates.",
       "choices": [
-        "A) insulate",
-        "B) speculate",
-        "C) fluctuate",
-        "D) delegate"
+        "A) bonded warehouse",
+        "B) dry run",
+        "C) slide deck",
+        "D) blind spot"
       ],
       "answerIndex": 0,
-      "explanation": "insulate [対象] against [悪影響]（〜を急激な価格高騰から守る）が正解です。"
+      "explanation": "通関証明確認まで空港の保税倉庫（bonded warehouse）に留め置かれるためAが正解です。"
     },
     {
-      "id": "d23_q4",
+      "id": "s2d23_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Cross-referencing both documents, why can Vendor C NOT receive part of the 25% Q2 production allocation?",
+      "prompt": "Cross-referencing both documents, why is Andes Horizon's $180,000 lien claim invalid?",
       "choices": [
-        "A) Its ISO tooling certification will not be finished until Q3.",
-        "B) It failed the initial technical audit.",
-        "C) Its maximum capacity is capped at 15%.",
-        "D) It is located outside Europe and Asia."
+        "A) The cargo belongs to MV 'Atlantic Breeze' rather than the cooperative.",
+        "B) The November 2026 shipment was delayed by only two days.",
+        "C) Andes Horizon had already signed a binding waiver giving up those exact penalty and lien rights.",
+        "D) Santos Bonded Warehouse #4 does not store Grade-1 Arabica."
       ],
-      "answerIndex": 0,
-      "explanation": "文書1の「Q2に事前認証済み施設へ25%割り当て」と文書2の「Vendor Cは最短でもQ3認証完了」を照合するクロス問題です。"
+      "answerIndex": 2,
+      "explanation": "Document 2で昨年12月4日にAndes Horizonの社長自身が違約金・留置権の取り消し不能な放棄書に署名しているためCが正解です。"
     }
   ]
 }

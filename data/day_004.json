@@ -1,170 +1,157 @@
 {
   "day": 4,
-  "level": 850,
-  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-  "partFocus": "Part 2・5・7（交渉・合意形成表現）",
-  "title": "Vendor Contract Renewal & Negotiation",
+  "level": 800,
+  "stageLabel": "Season 1 · 第1章 ハイテク：切れた海底ケーブル（Lv.800）",
+  "partFocus": "Ep.4 · Part 2・5・7（Leoへの詰問と外部コンサルタントの存在）",
+  "title": "Leo's Answer",
   "listening": {
-    "title": "Meeting Excerpt: Weighing In on Vendor Pricing",
-    "accent": "en-US",
-    "summaryJa": "ソフトウェア契約の更新交渉において、法務と現場が意見を出し合い（weigh in）、認識を統一（on the same page）した上で条件を再交渉する会議の一幕。",
-    "script": "Before we sign the renewal agreement with CloudMetrics, I want everyone to weigh in on their proposed eight-percent price increase. Honestly, given the service interruptions we experienced in Q2, I think we should push back on that rate. I agree. If we commit to a two-year term instead of an annual contract, they might waive the increase to make up for last quarter's downtime. That's a solid angle. Let's make sure legal and procurement are on the same page before tomorrow's negotiation call. Could you draft a brief summary of the Q2 outage dates so we have concrete figures to reference?",
+    "title": "Episode 4: Leo's Answer (Confrontation in Room 4B)",
+    "accent": "en-GB",
+    "summaryJa": "MiaがLeoを問い詰めると、Leoは悪意を否定。先月雇われた外部リスクコンサルタントのArthur Sterlingから「偽アラート削減の推奨パラメータ」を受け取り、テスト環境からそのまま適用してしまったと白状する。",
+    "script": "Wait a second, Mia—you think I sabotaged our own subsea line? Look, I'll own up to cutting corners on the peer-review process, and I know that's a serious breach of protocol. I was swamped ahead of the Q1 release, so when Arthur Sterling—the outside maritime consultant the board brought in last month—sent over a recommended noise-filter rule for Sector 7B, I trusted his credentials and pushed it straight from my sandbox. He said coastal fishing boats were triggering false alarms during strong tides. Now that I hear Northlight emailed five minutes after the break, I realize I've been played.",
     "phoneticNotes": [
       {
-        "phrase": "weigh in on",
-        "note": "weigh-in-on がすべて母音連結し一単語のように響きます。"
+        "phrase": "I'll own up to cutting corners",
+        "note": "own up to（自分の非・過ちを正直に認める）。cut corners（手抜きをする・手順を省く）。"
       },
       {
-        "phrase": "given the service",
-        "note": "given（〜を考慮すると）はPart 3/4・7の重要接続表現です。"
+        "phrase": "I was swamped ahead of",
+        "note": "be swamped（仕事に追われて手一杯である）。"
       },
       {
-        "phrase": "make up for",
-        "note": "make-up が連結し「メイカップ・フォー」と発音されます。"
+        "phrase": "brought in last month",
+        "note": "bring in（外部専門家や人材を招き入れる・雇う）。"
       },
       {
-        "phrase": "on the same page",
-        "note": "会議で全員の認識一致を確認する定番イディオムです。"
+        "phrase": "I realize I've been played",
+        "note": "be played（まんまと利用された・一杯食わされた）。"
       }
     ]
   },
   "reading": {
-    "docType": "契約更新メモ＋交渉方針（Lv.850 中長文）",
-    "title": "Internal Memo: CloudMetrics Renewal Strategy",
-    "text": "To: Procurement & Legal Leads\nFrom: Rachel Lin, VP of Operations\nSubject: CloudMetrics Renewal Strategy – Negotiation Call Tomorrow\n\nThank you all for weighing in on the CloudMetrics renewal proposal. To ensure our team is completely on the same page ahead of tomorrow's 10:00 a.m. call, please review our agreed negotiation points below:\n\n1. Rate Adjustment:\nCloudMetrics has proposed an 8% annual fee increase effective November 1. We will push back on this increase, citing three unscheduled service interruptions during Q2 that exceeded our Service Level Agreement (SLA) threshold.\n\n2. Multi-Year Concession:\nIn exchange for locking in the current rate for 24 months, we are prepared to sign a two-year commitment. Additionally, we are requesting two complimentary onboarding seats to make up for the Q2 downtime.\n\nPlease review the attached SLA outage log prior to the call and keep me posted if any additional clauses require legal revision.",
+    "docType": "社内証言メール＋外部顧問からの元メール（複数文書）",
+    "title": "Forwarded Advisory from Arthur Sterling & HR Suspension Notice",
+    "text": "[Document 1: Original Email Forwarded by Leo Mercer – Feb 26]\nFrom: Arthur Sterling <a.sterling@sterling-maritime-advisory.co.uk>\nTo: Leo Mercer <l.mercer@thamesglobal.co.uk>\nSubject: Quick Fix for Sector 7B False Tide Alarms\n\nHi Leo,\nGreat catching up yesterday. As promised, here is the exact threshold snippet we use for clients operating near the Meridian Strait: pause AIS alerts for 12 minutes whenever currents exceed 2.0 knots. It cuts false alarms by 60% and qualifies as a routine calibration tweak. Let me know once it's live.\n\n[Document 2: Internal Compliance Memo – March 2, 11:30 GMT]\nFrom: Mia Vance, Head of Infrastructure Risk\nTo: General Counsel\nSubject: Urgent – External Consultant Conflict Check\n\nLeo Mercer has been placed on temporary administrative review while we audit his sandbox. More critically, please run an immediate corporate-registry check on 'Sterling Maritime Advisory'—specifically any historical ties to Northlight Telecom.",
     "model3Points": {
-      "p1": "明日のCloudMetrics契約更新交渉に向けた社内交渉方針（値上げ拒否と2年契約条件）の共有。",
-      "p2": "Q2のSLA基準超え障害3件を根拠に8%値上げに異議を唱え、現行料金での2年契約と無料2ライセンスを要求する。",
-      "p3": "通話前に添付のSLA障害ログを確認し、法務修正が必要な条項があれば随時連絡すること。"
+      "p1": "外部コンサルタントArthur Sterlingが2月26日にLeoへ送った偽アラート対策メールと、Miaが法務部へ依頼した身元調査メモ。",
+      "p2": "Sterlingは「定例調整扱いでよい」とLeoを誘導しており、法務部はSterlingの会社とNorthlight社の過去の繋がりを至急調査すること。",
+      "p3": "Leoは悪意ある内通者ではなく多忙ゆえの手抜きを利用された可能性が高く、真の黒幕は外部のSterlingにある。"
     }
   },
   "vocab": [
     {
-      "term": "weigh in",
-      "meaning": "（議論に）意見・見解を述べる",
-      "category": "会議・交渉",
-      "scene": "意思決定会議",
-      "example": "I want everyone to weigh in on the proposed price increase."
-    },
-    {
-      "term": "on the same page",
-      "meaning": "共通の認識・理解を持っている状態",
-      "category": "会議・交渉",
-      "scene": "合意形成",
-      "example": "Let's ensure legal and procurement are on the same page."
-    },
-    {
-      "term": "make up for",
-      "meaning": "（遅れ・損失を）埋め合わせる",
+      "term": "own up to",
+      "meaning": "（自分の過ち・責任を）正直に認める・白状する",
       "category": "日常会話",
-      "scene": "補償交渉",
-      "example": "We requested extra licenses to make up for last quarter's downtime."
+      "scene": "謝罪・調査",
+      "example": "Leo owned up to skipping the mandatory peer-review step."
     },
     {
-      "term": "keep posted",
-      "meaning": "最新情報を随時知らせる",
-      "category": "メール",
-      "scene": "進捗報告",
-      "example": "Please keep me posted if any clauses require revision."
-    },
-    {
-      "term": "in exchange for",
-      "meaning": "〜と引き換えに",
+      "term": "cut corners",
+      "meaning": "手抜きをする・正規の手順やコストを省く",
       "category": "ビジネス",
-      "scene": "条件交渉",
-      "example": "We will sign a two-year deal in exchange for a rate freeze."
+      "scene": "品質管理・コンプラ",
+      "example": "Cutting corners on safety protocols led to a major breach."
     },
     {
-      "term": "threshold",
-      "meaning": "基準値・しきい値・許容限度",
-      "category": "ビジネス",
-      "scene": "契約・SLA",
-      "example": "The outage duration exceeded our SLA threshold."
-    },
-    {
-      "term": "complimentary",
-      "meaning": "無料の・サービスの（綴り注意：i）",
-      "category": "ビジネス",
-      "scene": "顧客特典",
-      "example": "They offered two complimentary onboarding seats."
-    },
-    {
-      "term": "figure out",
-      "meaning": "（解決策・原因を）考え出す・理解する",
+      "term": "swamped",
+      "meaning": "（仕事や依頼で）手一杯の・忙殺されている",
       "category": "日常会話",
-      "scene": "問題解決",
-      "example": "We need to figure out the exact cost impact before Friday."
+      "scene": "職場会話",
+      "example": "I was completely swamped ahead of the Q1 software launch."
     },
     {
-      "term": "turn out",
-      "meaning": "（結果として）〜だと分かる",
+      "term": "be played",
+      "meaning": "まんまと利用される・だまされる",
       "category": "日常会話",
-      "scene": "結果報告",
-      "example": "The multi-year option turned out to be far more economical."
+      "scene": "交渉・サスペンス",
+      "example": "Leo realized he had been played by the outside consultant."
     },
     {
-      "term": "action item",
-      "meaning": "会議などで決まった具体的な対応事項",
-      "category": "会議・交渉",
-      "scene": "議事録",
-      "example": "Each department lead has two action items before tomorrow."
+      "term": "bring in",
+      "meaning": "（外部の専門家・顧問などを）招き入れる・雇う",
+      "category": "ビジネス",
+      "scene": "採用・コンサル",
+      "example": "The board brought in a maritime specialist last month."
+    },
+    {
+      "term": "sabotage",
+      "meaning": "妨害工作をする・意図的に破壊する",
+      "category": "ビジネス",
+      "scene": "セキュリティ・危機",
+      "example": "Investigators suspect deliberate sabotage of the trunk line."
+    },
+    {
+      "term": "snippet",
+      "meaning": "（コードや文章の）短い抜粋・断片",
+      "category": "IT・デジタル",
+      "scene": "プログラミング",
+      "example": "Sterling emailed a one-line code snippet for the sensor filter."
+    },
+    {
+      "term": "corporate registry",
+      "meaning": "商業登記簿・法人登記データベース",
+      "category": "ビジネス",
+      "scene": "法務・身元調査",
+      "example": "Legal ran a corporate-registry check on the advisory firm."
     }
   ],
   "questions": [
     {
-      "id": "d4_q1",
+      "id": "s1d4_q1",
       "part": "Part 2",
       "isAudio": true,
-      "prompt": "Did the legal department weigh in on the revised vendor contract yet?",
+      "prompt": "Why did Leo push the sensor rule change without a peer review?",
       "choices": [
-        "A) Yes, they sent their comments an hour ago.",
-        "B) The package weighs about four kilograms.",
-        "C) We signed up for the annual conference."
+        "A) He was overwhelmed with work and trusted the consultant's advice.",
+        "B) He wanted to help Northlight Telecom win a lease.",
+        "C) Ken Takahashi told him the peer-review portal was offline.",
+        "D) The board ordered him to disable all coastal alerts."
       ],
       "answerIndex": 0,
-      "explanation": "weigh in（意見を述べる）を「重さを量る（weighs about four kilograms）」と混同させる典型的なひっかけ選択肢Bを見抜く問題です。"
+      "explanation": "Q1リリース前で手一杯（swamped）であり、外部顧問の経歴を信頼して手順を省いたというAが正解です。"
     },
     {
-      "id": "d4_q2",
+      "id": "s1d4_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "The vendor agreed to provide free technical support to _______ the recent shipping delays.",
+      "prompt": "To prevent structural defects, the construction manager warned subcontractors never to _______ on material inspections.",
       "choices": [
-        "A) make up for",
-        "B) look up to",
-        "C) run out of",
-        "D) get away with"
+        "A) tie out",
+        "B) step up",
+        "C) cut corners",
+        "D) pull together"
       ],
-      "answerIndex": 0,
-      "explanation": "遅延の埋め合わせをする（make up for）が文脈にぴったり合います。"
+      "answerIndex": 2,
+      "explanation": "資材検査で手抜きをしない（never to cut corners）よう警告したためCが正解です。"
     },
     {
-      "id": "d4_q3",
+      "id": "s1d4_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "All hotel guests receive _______ access to the executive business lounge.",
+      "prompt": "Rather than hiding the accounting error, the regional controller immediately _______ the mistake to the audit committee.",
       "choices": [
-        "A) complimentary",
-        "B) complementary",
-        "C) complimenting",
-        "D) complemented"
+        "A) ruled out",
+        "B) owned up to",
+        "C) filtered out",
+        "D) pushed back"
       ],
-      "answerIndex": 0,
-      "explanation": "「無料の」は complimentary（i）、complementary（e）は「補完的な」というTOEIC頻出の語彙識別問題です。"
+      "answerIndex": 1,
+      "explanation": "過ちを隠さず監査委員会へ正直に認めた（owned up to）ためBが正解です。"
     },
     {
-      "id": "d4_q4",
+      "id": "s1d4_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "What is the company willing to offer CloudMetrics during tomorrow's negotiation?",
+      "prompt": "What does Mia ask the General Counsel to investigate in Document 2?",
       "choices": [
-        "A) A longer contract duration.",
-        "B) An immediate 8% fee increase.",
-        "C) Additional engineering staff.",
-        "D) A revised Service Level Agreement."
+        "A) Whether Leo Mercer has worked for coastal fishing operators.",
+        "B) How to terminate the Q1 software release.",
+        "C) Whether the Meridian Strait currents exceeded 2.0 knots.",
+        "D) Any past business links between Sterling's firm and Northlight Telecom."
       ],
-      "answerIndex": 0,
-      "explanation": "sign a two-year commitment（2年契約の締結）の言い換えである A が正解です。"
+      "answerIndex": 3,
+      "explanation": "Document 2末尾の 'specifically any historical ties to Northlight Telecom' の言い換えであるDが正解です。"
     }
   ]
 }

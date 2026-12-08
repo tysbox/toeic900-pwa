@@ -1,170 +1,157 @@
 {
   "day": 9,
-  "level": 800,
-  "stageLabel": "Stage 1: 800点台突破（基礎スピード・現代IT語彙導入）",
-  "partFocus": "Part 4・6（社内研修案内・文脈接続）",
-  "title": "Cybersecurity & Phishing Awareness Training",
+  "level": 850,
+  "stageLabel": "Season 1 · 第2章 文化：リスボンの蝋管と古地図（Lv.850）",
+  "partFocus": "Ep.9 · Part 3・5・7（緊迫の公開競売：予算上限と心理戦）",
+  "title": "Going Once",
   "listening": {
-    "title": "IT Security Announcement: Mandatory Phishing Drill",
+    "title": "Episode 9: Going Once (Live Auction Floor, Lisbon)",
     "accent": "en-GB",
-    "summaryJa": "情報セキュリティ担当者が、巧妙化するフィッシングメール対策として、全社員対象のオンライン受講と不審メール報告ボタンの使い方を周知するアナウンス。",
-    "script": "Good afternoon, everyone. This is a quick reminder from the Information Security team. Over the past few weeks, several firms in our sector have been targeted by realistic phishing emails pretending to be invoice requests. To keep our network secure, all employees must complete a thirty-minute online security module by next Friday. You can access the training directly from the Learning Hub on our intranet. In addition, we have added a new 'Report Phishing' button to your email toolbar. If you ever come across a suspicious attachment or urgent payment link, please do not click it—simply use that button to alert our security desk immediately.",
+    "summaryJa": "Miaの事前入札により裏取引を阻止し、翌日の公開競売へ。会場の最後列に現れたSterlingとMiaが一騎打ちで値を釣り上げる中、Thames GlobalのCFO承認予算上限が迫る。",
+    "script": "We are now at Lot twenty-seven, the 1894 Portuguese wax cylinders and hydrographic survey chart. Opening bid stands at forty thousand euros. Do I hear fifty? Thank you, paddle twelve in the front row. Sixty thousand from the telephone bidder on line three. Seventy-five thousand—paddle twelve is back in. Ninety thousand from the gentleman in the back row! Mia, that's Sterling—he's bidding in person now! Our CFO capped our emergency bidding authorization at one hundred and twenty thousand euros. Wait—the telephone bidder on line three just dropped out at one hundred and ten. It's down to us and Sterling. One hundred and twenty thousand—going once, going twice...",
     "phoneticNotes": [
       {
-        "phrase": "Over the past few weeks",
-        "note": "現在完了形とセットで使われる時間表現。一気に滑らかに発音されます。"
+        "phrase": "Opening bid stands at",
+        "note": "stand at [数値]（現在の価格・水準が〜にある）。"
       },
       {
-        "phrase": "pretending to be",
-        "note": "「〜のふりをする」。to が弱く発音されます。"
+        "phrase": "is back in",
+        "note": "be back in（再び競争・入札に加わる）。"
       },
       {
-        "phrase": "come across",
-        "note": "「（偶然）出くわす・見つける」。come-across が連結します。"
+        "phrase": "just dropped out at",
+        "note": "drop out（競争・入札から降りる・撤退する）。dropped-out-at が連結します。"
       },
       {
-        "phrase": "alert our security desk",
-        "note": "alert-our が連結し「アラータウア」と発音されます。"
+        "phrase": "It's down to us and Sterling",
+        "note": "be down to（最終的に〜だけが残る・〜次第になる）。"
       }
     ]
   },
   "reading": {
-    "docType": "ITセキュリティ通達（Lv.800 標準長）",
-    "title": "Mandatory Action: Annual Cybersecurity Training & New Toolbar Feature",
-    "text": "From: Information Security <infosec@thamesglobal.co.uk>\nTo: All Global Employees\nSubject: Mandatory Action: Cybersecurity Training Due November 15\n\nDear Team,\n\nProtecting client and corporate data is a shared responsibility. As part of our annual security program, all staff members are required to complete the 'Phishing & Data Hygiene' training module on the Learning Hub by Friday, November 15.\n\nNew Email Reporting Tool:\nStarting today, you will notice a shield-shaped 'Report Suspicious Email' icon in the top-right corner of your email client. Whenever you receive an unexpected message asking for login credentials or urgent wire transfers, click this icon instead of forwarding the email to colleagues.\n\nPlease note that staff who have not completed the module by November 15 will have their external remote access temporarily restricted until the course is finished.",
+    "docType": "リアルタイム社内チャット＋競売結果記録（複数文書）",
+    "title": "CFO Emergency Authorization & Auction Hammer Report",
+    "text": "[Document 1: Encrypted Chat – London CFO & Mia Vance (14:18 WET)]\nMia: Sterling is here in person. Bidding just hit €110,000. Telephone bidder dropped out.\nCFO (London): Do NOT exceed €120,000 under any circumstances—board risk rules cap discretionary cash bids there. If he goes higher, let him have the chart, but make sure Elena has already photographed it under archival preservation rights.\nMia: Understood.Wait—he just bid €125,000. I have to fold.\n\n[Document 2: Casa Tejo Official Sale Receipt – Lot 27]\nHammer Price: €125,000 (plus 18% buyer's premium = €147,500 total)\nWinning Paddle: #88 (A. Sterling, acting for Meridian Horizon Fund)\nArchival Note: Per Portuguese Cultural Heritage Law Article 14, Casa Tejo retains full legal right to retain high-resolution digital copies of the 1894 chart and audio transfers of all twelve wax cylinders prior to export clearance.",
     "model3Points": {
-      "p1": "11月15日締切のサイバーセキュリティ必須研修と、メール画面右上の「不審メール報告」ボタン追加の通知。",
-      "p2": "Learning Hubで研修を完了し、怪しいメールは同僚に転送せず新アイコンから報告すること。",
-      "p3": "11月15日までに未受講の場合、完了するまで外部からのリモートアクセスが一時制限される。"
+      "p1": "公開競売でMiaは予算上限12万ユーロまで粘ったが、Sterlingが12万5千ユーロ（手数料込14万7,500ユーロ）で落札した。",
+      "p2": "しかしポルトガル文化財保護法第14条により、輸出許可前にオークション側が古地図の高解像度スキャンと蝋管12本の音声デジタル化を行う法的権利がある。",
+      "p3": "Sterlingは現物を手に入れたが、ElenaとMiaは音声データと地図コピーを合法的に確保する逆転の布石を打った。"
     }
   },
   "vocab": [
     {
-      "term": "come across",
-      "meaning": "（偶然）見つける・出くわす",
+      "term": "drop out",
+      "meaning": "（競争・入札・計画から）降りる・撤退する",
+      "category": "ビジネス",
+      "scene": "入札・競争",
+      "example": "The telephone bidder dropped out at 110,000 euros."
+    },
+    {
+      "term": "be down to",
+      "meaning": "最終的に〜だけが残る・〜次第になる",
       "category": "日常会話",
-      "scene": "メール・調査",
-      "example": "Alert IT immediately if you come across a suspicious link."
+      "scene": "勝負・意思決定",
+      "example": "With two rivals gone, the auction was down to us and Sterling."
     },
     {
-      "term": "credentials",
-      "meaning": "ログイン認証情報（ID・パスワード等）・資格",
-      "category": "IT・デジタル",
-      "scene": "セキュリティ",
-      "example": "Never share your login credentials via email."
-    },
-    {
-      "term": "mandatory",
-      "meaning": "義務的な・必須の",
-      "category": "ビジネス",
-      "scene": "社内研修・規定",
-      "example": "All employees must complete the mandatory training module."
-    },
-    {
-      "term": "suspicious",
-      "meaning": "不審な・疑わしい",
-      "category": "IT・デジタル",
-      "scene": "セキュリティ",
-      "example": "Do not open attachments from suspicious senders."
-    },
-    {
-      "term": "alert",
-      "meaning": "（危険や異常を）知らせる・警告する",
-      "category": "IT・デジタル",
-      "scene": "緊急連絡",
-      "example": "Click the shield icon to alert our security desk."
-    },
-    {
-      "term": "restrict",
-      "meaning": "制限する・限定する",
-      "category": "IT・デジタル",
-      "scene": "アクセス管理",
-      "example": "Remote access will be restricted for overdue accounts."
-    },
-    {
-      "term": "wire transfer",
-      "meaning": "電信送金・銀行振込",
-      "category": "ビジネス",
-      "scene": "経理・詐欺対策",
-      "example": "Be cautious of urgent emails requesting wire transfers."
-    },
-    {
-      "term": "intranet",
-      "meaning": "社内ネットワーク・イントラネット",
-      "category": "IT・デジタル",
-      "scene": "社内ポータル",
-      "example": "The training video is available on the company intranet."
-    },
-    {
-      "term": "sector",
-      "meaning": "（産業・経済の）分野・業界",
-      "category": "ビジネス",
-      "scene": "業界動向",
-      "example": "Several firms in our sector reported similar incidents."
-    },
-    {
-      "term": "pretend",
-      "meaning": "〜のふりをする・装う",
+      "term": "fold",
+      "meaning": "（ポーカーや交渉・入札で）降りる・手を引く",
       "category": "日常会話",
-      "scene": "注意喚起",
-      "example": "Fraudulent emails often pretend to be official invoices."
+      "scene": "交渉・駆け引き",
+      "example": "Once bidding passed our CFO's cap, Mia had to fold."
+    },
+    {
+      "term": "hammer price",
+      "meaning": "落札価格（手数料を含まない競り落とし価格）",
+      "category": "ビジネス",
+      "scene": "オークション・取引",
+      "example": "The hammer price reached €125,000 before buyer's fees."
+    },
+    {
+      "term": "buyer's premium",
+      "meaning": "買主手数料（オークション会社に支払う上乗せ手数料）",
+      "category": "ビジネス",
+      "scene": "オークション・金融",
+      "example": "An 18% buyer's premium brought the total to €147,500."
+    },
+    {
+      "term": "in person",
+      "meaning": "直接本人が・対面で",
+      "category": "ビジネス",
+      "scene": "会議・出席",
+      "example": "Surprisingly, Arthur Sterling attended the sale in person."
+    },
+    {
+      "term": "export clearance",
+      "meaning": "輸出許可・通関認可",
+      "category": "ビジネス",
+      "scene": "貿易・文化財",
+      "example": "Digitization must be completed prior to export clearance."
+    },
+    {
+      "term": "stand at",
+      "meaning": "（数値・価格・状況が現在〜の）水準にある",
+      "category": "ビジネス",
+      "scene": "市況・報告",
+      "example": "Opening bids for Lot 27 currently stand at €40,000."
     }
   ],
   "questions": [
     {
-      "id": "d9_q1",
-      "part": "Part 4",
+      "id": "s1d9_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "What new feature has been added to employees' email software?",
+      "prompt": "What happened when bidding reached 110,000 euros?",
       "choices": [
-        "A) A button to report suspicious messages.",
-        "B) An automatic invoice payment tool.",
-        "C) A calendar reminder for training."
+        "A) Mia's CFO raised the emergency authorization cap.",
+        "B) The auctioneer suspended Lot 27 due to a dispute.",
+        "C) The bidder on telephone line three withdrew from the auction.",
+        "D) Arthur Sterling left the auction floor."
       ],
-      "answerIndex": 0,
-      "explanation": "added a new 'Report Phishing' button to your email toolbar と一致する A が正解です。"
+      "answerIndex": 2,
+      "explanation": "電話入札者（line three）が11万ユーロで降りた（dropped out）ためCが正解です。"
     },
     {
-      "id": "d9_q2",
+      "id": "s1d9_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "If you _______ any formatting errors in the draft report, please highlight them in yellow.",
+      "prompt": "Two regional contractors _______ of the bridge-renovation tender after steel prices jumped fifteen percent.",
       "choices": [
-        "A) come across",
-        "B) put up with",
-        "C) look forward",
-        "D) drop out"
+        "A) dropped out",
+        "B) kicked in",
+        "C) tied out",
+        "D) signed off"
       ],
       "answerIndex": 0,
-      "explanation": "「（エラーなどを）見つける・出くわす」を表す come across が正解です。"
+      "explanation": "鋼材価格高騰により2社の業者が入札から撤退した（dropped out）ためAが正解です。"
     },
     {
-      "id": "d9_q3",
+      "id": "s1d9_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Attendance at Friday's compliance briefing is _______ for all newly hired managers.",
+      "prompt": "Under no circumstances _______ regional managers exceed approved quarterly capital limits without CFO approval.",
       "choices": [
-        "A) mandatory",
-        "B) hesitant",
-        "C) portable",
-        "D) vacant"
+        "A) they may",
+        "B) may",
+        "C) are they",
+        "D) may they to"
       ],
-      "answerIndex": 0,
-      "explanation": "新任マネージャー全員にとって出席が必須（mandatory）であるというTOEIC頻出形容詞です。"
+      "answerIndex": 1,
+      "explanation": "否定語句 Under no circumstances の文頭配置による倒置構文（may + 主語 + 動詞原形 exceed）のためBが正解です。"
     },
     {
-      "id": "d9_q4",
+      "id": "s1d9_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "What consequence will employees face if they miss the November 15 deadline?",
+      "prompt": "Cross-referencing both documents, why is Mia's loss at the auction NOT a complete defeat?",
       "choices": [
-        "A) Their ability to connect remotely will be paused.",
-        "B) Their email accounts will be permanently deleted.",
-        "C) They must attend an in-person seminar in London.",
-        "D) Their line managers will have to take the test."
+        "A) Sterling failed to pay the 18% buyer's premium on time.",
+        "B) Portuguese law allows the auction house to keep digital copies of the chart and audio.",
+        "C) The CFO agreed to reimburse Sterling €147,500.",
+        "D) The 1894 survey chart was removed before bidding began."
       ],
-      "answerIndex": 0,
-      "explanation": "have their external remote access temporarily restricted の言い換えである A が正解です。"
+      "answerIndex": 1,
+      "explanation": "Document 2のArchival Noteにある通り、ポルトガル文化財保護法第14条により輸出許可前に地図スキャンと蝋管音声コピーを合法的に保持できるためBが正解です。"
     }
   ]
 }

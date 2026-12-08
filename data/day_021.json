@@ -1,170 +1,157 @@
 {
   "day": 21,
   "level": 850,
-  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-  "partFocus": "Part 2・5・7（採用面接・候補者評価ミーティング）",
-  "title": "Hiring Panel Debrief & Offer Approval",
+  "stageLabel": "Season 2 · 第5章 食と気候：不作のコーヒー産地と商社の駆け引き（Lv.850）",
+  "partFocus": "Ep.21 · Part 3・5・7（ミナスジェライス高地の霜害実態と商社の揺さぶり）",
+  "title": "Black Frost",
   "listening": {
-    "title": "Hiring Sync: Comparing Finalist Candidates",
-    "accent": "en-GB",
-    "summaryJa": "採用責任者と部門マネージャーが、シニアデータアナリスト職の最終候補者2名を比較評価し、即戦力となる候補者へ内定オファーを出す判断をする会話。",
-    "script": "Now that we've wrapped up final-round interviews for the Senior Data Analyst role, I'd like to hear everyone's thoughts on our top two candidates. Both had strong SQL skills, but Daniel really impressed me during the case-study exercise. He zeroed in on the revenue anomaly right away and explained his findings clearly without getting bogged down in technical jargon. I completely agree. While the other finalist has slightly more years in finance, Daniel's ability to communicate insights to non-technical stakeholders sets him apart. Let's reach out to HR today to draw up an offer package before he accepts another role.",
+    "title": "Episode 21: Black Frost (Varginha Coffee Cooperative, Brazil)",
+    "accent": "en-US",
+    "summaryJa": "ブラジル・ミナスジェライス州へ到着したMiaは協同組合のSofiaと合流。商社Andes Horizonの現地バイヤーが「今年は豊作で相場が暴落するぞ、今すぐ売った方が得だ」と農家を脅して買い叩こうとしている実態を知る。",
+    "script": "Welcome to Varginha, Mia—I'm glad you made it in time. Come look out over the eastern ridge. On Monday night, a rare black frost swept across the upper valleys, scorching nearly thirty-five percent of our flowering Arabica trees. Normally, news like this sends global coffee prices soaring. Yet yesterday morning, a buyer from Andes Horizon walked into our cooperative hall claiming that satellite data shows a bumper harvest across neighboring states and warning that prices are about to crash. He offered to take our entire remaining stock off our hands at a fixed price—if we sign by five o'clock today. My board members are terrified of being left empty-handed.",
     "phoneticNotes": [
       {
-        "phrase": "zeroed in on",
-        "note": "zero in on（核心・目標にピタリと焦点を絞る）。zeroed-in-on が連結します。"
+        "phrase": "swept across the upper valleys",
+        "note": "sweep across（嵐・寒波・流行が一帯を襲う・席巻する）。"
       },
       {
-        "phrase": "getting bogged down in",
-        "note": "get bogged down in（細部や泥沼にはまり込んで身動きが取れなくなる）。"
+        "phrase": "shows a bumper harvest",
+        "note": "bumper harvest / bumper crop（大豊作）。"
       },
       {
-        "phrase": "sets him apart",
-        "note": "set [人] apart（他と一線を画す・際立たせる）。sets-him-apart が連結します。"
+        "phrase": "take our entire remaining stock off our hands",
+        "note": "take [物] off someone's hands（厄介な在庫や負担を引き取ってあげる）。"
       },
       {
-        "phrase": "draw up an offer",
-        "note": "draw up（契約書・オファーレターなどを作成する）。draw-up-an が連結します。"
+        "phrase": "being left empty-handed",
+        "note": "empty-handed（手ぶらで・何の利益も得られずに）。"
       }
     ]
   },
   "reading": {
-    "docType": "採用委員会評価メモ＋オファー承認依頼（Lv.850 中長文）",
-    "title": "Hiring Decision Summary: Senior Data Analyst (Req #418)",
-    "text": "To: Human Resources & Compensation Committee\nFrom: David Miller, Analytics Lead\nSubject: Offer Approval Request – Daniel Mercer (Senior Data Analyst)\n\nFollowing unanimous feedback from our four-person interview panel, we recommend extending an immediate employment offer to Daniel Mercer for the Senior Data Analyst position.\n\nCandidate Assessment:\n- Technical Proficiency: Scored in the top 5% on our practical SQL and dashboard modeling assessment.\n- Executive Communication: During the live case study, Daniel quickly zeroed in on key margin discrepancies and presented actionable recommendations without getting bogged down in unnecessary jargon.\n\nProposed Terms:\n- Start Date: Monday, January 13\n- Compensation: Band 6 base salary (£68,000) plus standard performance bonus.\n\nBecause Daniel mentioned he is in final-stage discussions with another London firm, please draw up the formal offer letter by 16:00 today so we can present it promptly.",
+    "docType": "商社の緊急買付提案書＋農園被害調査メモ（複数文書）",
+    "title": "Andes Horizon Buyout Term Sheet & Agronomist Field Report",
+    "text": "[Document 1: Andes Horizon Commodities – 24-Hour Fixed-Price Offer]\nTo: Board of Cooperativa Sul de Minas\nOffer Price: $2.05 / lb (FOB Port of Santos) for 60,000 bags (60 kg each) of Grade-1 Arabica.\nRationale Cited: 'Preliminary regional satellite models indicate a 12% bumper surplus across northern Paraná and Espírito Santo; spot prices are projected to fall below $1.75 / lb once official reports publish Friday.'\nAcceptance Deadline: Today, March 12 at 17:00 BRT.\n\n[Document 2: Independent Agronomist Field Inspection – Minas Gerais]\nPrepared for: Sofia Mendes (March 12, 08:30 BRT)\nPhysical sampling across 48 high-altitude plots confirms severe black-frost leaf necrosis affecting 34% to 38% of next season's cherry yield. Combined with prolonged drought in Ethiopia's Sidama region, global specialty Arabica supply is facing a severe structural deficit—not a surplus.",
     "model3Points": {
-      "p1": "シニアデータアナリスト職としてDaniel Mercer氏への内定オファー発行を人事・報酬委員会へ承認依頼するメモ。",
-      "p2": "他社とも最終選考中のため、本日16:00までに正式なオファーレターを作成すること（入社予定1月13日・年俸68,000ポンド）。",
-      "p3": "実技上位5%の技術力に加え、専門用語に溺れず経営層に分かりやすく説明できる点が採用の決め手となった。"
+      "p1": "Andes Horizonが「近隣州は大豊作で金曜には価格暴落する」と虚偽の衛星分析を盾に、1ポンド2.05ドルでの全量買い取り（本日17時期限）を迫っている提案書。",
+      "p2": "しかし現地農学者の実地調査では、ミナスジェライス高地の34〜38%が霜害で壊滅し、エチオピアの干ばつと重なって世界的な供給不足（deficit）が確実視されている。",
+      "p3": "衛星の公開データ停止を悪用し、不作の真実を知っている商社側が「豊作」と嘘をついて農園から安値で買い叩く手口が露呈した。"
     }
   },
   "vocab": [
     {
-      "term": "zero in on",
-      "meaning": "（核心・問題点・目標に）ピタリと焦点を絞る",
+      "term": "take off someone's hands",
+      "meaning": "（在庫・物件・負担を）引き取ってあげる",
       "category": "ビジネス",
-      "scene": "分析・問題解決",
-      "example": "Daniel zeroed in on the revenue discrepancy right away."
+      "scene": "商社・不動産交渉",
+      "example": "The buyer offered to take the entire coffee harvest off their hands."
     },
     {
-      "term": "get bogged down",
-      "meaning": "（細部や困難に）はまり込んで停滞する",
+      "term": "bumper",
+      "meaning": "大豊作の・記録的な（bumper harvest / bumper profits）",
       "category": "ビジネス",
-      "scene": "会議・作業",
-      "example": "He explained the data without getting bogged down in jargon."
+      "scene": "農業・経済報道",
+      "example": "Andes Horizon falsely claimed neighboring states had a bumper crop."
     },
     {
-      "term": "set apart",
-      "meaning": "（他と）際立たせる・一線を画す",
+      "term": "empty-handed",
+      "meaning": "手ぶらで・何の成果も得られずに",
+      "category": "日常会話",
+      "scene": "交渉・営業",
+      "example": "Small farmers feared being left empty-handed if prices crashed."
+    },
+    {
+      "term": "sweep across",
+      "meaning": "（寒波・嵐・ブームが地域全体を）襲う・席巻する",
       "category": "ビジネス",
-      "scene": "評価・競争優位",
-      "example": "Her clear communication skills truly set her apart."
+      "scene": "気象・ニュース",
+      "example": "An unexpected black frost swept across the coffee highlands."
     },
     {
-      "term": "draw up",
-      "meaning": "（契約書・計画書・書類を）作成する・起草する",
+      "term": "scorch",
+      "meaning": "（霜や熱波が作物を）枯らす・焦がす",
       "category": "ビジネス",
-      "scene": "人事・法務",
-      "example": "HR will draw up the formal offer letter this afternoon."
+      "scene": "気候・農業",
+      "example": "Sub-zero air scorched thirty-five percent of flowering trees."
     },
     {
-      "term": "unanimous",
-      "meaning": "満場一致の・全員一致の",
-      "category": "会議・交渉",
-      "scene": "意思決定",
-      "example": "The panel reached a unanimous decision to hire Daniel."
-    },
-    {
-      "term": "anomaly",
-      "meaning": "異常値・例外・変則",
-      "category": "IT・デジタル",
-      "scene": "データ分析",
-      "example": "The analyst spotted an anomaly in Q3 shipping figures."
-    },
-    {
-      "term": "jargon",
-      "meaning": "専門用語・業界用語",
+      "term": "deficit",
+      "meaning": "不足・赤字（対義語：surplus＝余剰・黒字）",
       "category": "ビジネス",
-      "scene": "プレゼン・説明",
-      "example": "Avoid technical jargon when presenting to clients."
+      "scene": "需給・財政",
+      "example": "Global specialty Arabica markets face a structural supply deficit."
     },
     {
-      "term": "stakeholder",
-      "meaning": "利害関係者・関係部署の担当者",
+      "term": "FOB (Free on Board)",
+      "meaning": "本船渡し条件（輸出港で船に積み込むまでの費用を売主が負担する貿易条件）",
       "category": "ビジネス",
-      "scene": "プロジェクト管理",
-      "example": "We must align all key stakeholders before launch."
+      "scene": "国際貿易・商社",
+      "example": "Prices were quoted at $2.05 per pound FOB Port of Santos."
     },
     {
-      "term": "debrief",
-      "meaning": "（面接・視察後の）結果報告・振り返りミーティング",
+      "term": "prolonged",
+      "meaning": "長期化した・長引く",
       "category": "ビジネス",
-      "scene": "採用・営業",
-      "example": "The hiring team held a 15-minute debrief after the interview."
-    },
-    {
-      "term": "actionable",
-      "meaning": "実行可能な・具体的な行動につながる",
-      "category": "ビジネス",
-      "scene": "提案・分析",
-      "example": "She provided actionable recommendations to reduce churn."
+      "scene": "気象・交渉",
+      "example": "Prolonged drought in Ethiopia further tightened global supply."
     }
   ],
   "questions": [
     {
-      "id": "d21_q1",
+      "id": "s2d21_q1",
       "part": "Part 3",
       "isAudio": true,
-      "prompt": "Why do the speakers want to contact Human Resources today?",
+      "prompt": "What tactic is the Andes Horizon buyer using to pressure the cooperative board?",
       "choices": [
-        "A) To prepare a job offer before the candidate takes another job.",
-        "B) To schedule a third round of technical interviews.",
-        "C) To revise the job description for the analyst role."
+        "A) Offering to fund frost-resistant irrigation equipment.",
+        "B) Warning that a huge harvest elsewhere will soon cause prices to drop.",
+        "C) Threatening to close the Port of Santos for two weeks.",
+        "D) Promising to match Friday's official spot market price."
       ],
-      "answerIndex": 0,
-      "explanation": "draw up an offer package before he accepts another role と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "近隣州が大豊作（bumper harvest）で価格が暴落すると脅して本日17時までの即決を迫っているためBが正解です。"
     },
     {
-      "id": "d21_q2",
+      "id": "s2d21_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Rather than discussing minor details, the committee _______ the primary cause of the production bottleneck.",
+      "prompt": "Thanks to mild spring rains, vineyards in northern Spain are forecasting a _______ grape harvest this autumn.",
       "choices": [
-        "A) zeroed in on",
-        "B) looked down on",
-        "C) came up with",
-        "D) ran out of"
+        "A) void",
+        "B) fragile",
+        "C) bumper",
+        "D) stranded"
       ],
-      "answerIndex": 0,
-      "explanation": "生産ボトルネックの主因に焦点を絞った（zeroed in on）が正解です。"
+      "answerIndex": 2,
+      "explanation": "記録的な大豊作（bumper grape harvest）を予測しているためCが正解です。"
     },
     {
-      "id": "d21_q3",
+      "id": "s2d21_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Legal counsel has been asked to _______ a revised non-disclosure agreement for our new partners.",
+      "prompt": "A _______ strike at regional container terminals forced electronics importers to switch to air freight.",
       "choices": [
-        "A) draw up",
-        "B) break out",
-        "C) give away",
-        "D) turn in"
+        "A) prolonged",
+        "B) complimentary",
+        "C) retroactive",
+        "D) prepaid"
       ],
       "answerIndex": 0,
-      "explanation": "秘密保持契約書を作成・起草する（draw up）が文脈に適合します。"
+      "explanation": "長期化したストライキ（prolonged strike）のためAが正解です。"
     },
     {
-      "id": "d21_q4",
+      "id": "s2d21_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "What strength helped Daniel Mercer stand out during the interview process?",
+      "prompt": "Cross-referencing both documents, how does the agronomist's report contradict Andes Horizon's rationale?",
       "choices": [
-        "A) Explaining complex findings in plain language.",
-        "B) Having more years of finance experience than any other applicant.",
-        "C) Developing the company's current SQL database.",
-        "D) Working previously at the London headquarters."
+        "A) It shows Ethiopia's Sidama region produced a 12% surplus.",
+        "B) It proves Port of Santos shipping fees fell below $1.75.",
+        "C) It states that no frost occurred in Minas Gerais on Monday night.",
+        "D) It confirms severe crop loss pointing to a global supply shortage."
       ],
-      "answerIndex": 0,
-      "explanation": "presented actionable recommendations without getting bogged down in unnecessary jargon の言い換え A が正解です。"
+      "answerIndex": 3,
+      "explanation": "Document 1（豊作による余剰・下落予測）に対し、Document 2は34〜38%の霜害とエチオピア干ばつによる深刻な供給不足（severe structural deficit）を示しているためDが正解です。"
     }
   ]
 }

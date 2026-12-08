@@ -1,170 +1,157 @@
 {
   "day": 26,
-  "level": 900,
-  "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
-  "partFocus": "Part 2・6・7（データプライバシー規制・GDPRデータ削除要請）",
-  "title": "GDPR Data Erasure Request & Multi-System Purge",
+  "level": 850,
+  "stageLabel": "Season 2 · 第6章 金融・貿易：ロイズ保険市場と先物（Lv.850）",
+  "partFocus": "Ep.26 · Part 3・5・7（ロイズ保険審査会：虚偽請求の追及と補償拒絶）",
+  "title": "The Underwriting Room",
   "listening": {
-    "title": "Compliance Escalation: Handling a Right-to-Erasure Ticket",
-    "accent": "en-US",
-    "summaryJa": "データ保護責任者（DPO）とエンジニアが、欧州顧客から届いたGDPRの「忘れられる権利（データ削除要請）」に対し、30日の法定期限内に本番DBと分析倉庫から完全消去する手順を確認する会話。",
-    "script": "Hi Priya, we just received a formal GDPR data-erasure request from a former enterprise user in Germany. Under EU privacy law, we have a strict thirty-day statutory window to purge their personal identifiers across all production databases and third-party analytics tools. Have we verified their identity yet? Yes, compliance confirmed the request this morning. The tricky part is that their email address is also embedded in archived support transcripts. Our script can scrub the primary database tonight, but engineering will need to run a separate anonymization job on the cold-storage backups by Friday so we stay fully compliant.",
+    "title": "Episode 26: The Underwriting Room (Lloyd's of London)",
+    "accent": "en-GB",
+    "summaryJa": "ロンドン・ロイズ保険のアンダーライティング・ルーム。Verdant Orbitの弁護士は「回避噴射で燃料を2.5%余計に消費し衛星寿命が縮んだ」と今度は1,500万ドルの部分損害請求をゴリ押ししてくるが、Claireが反撃する。",
+    "script": "Let's cut to the chase, Mr. Cross. Last week your firm tried to claim eighty-five million dollars for a constructive total loss based on a spoofed fuel gauge. Now that AgriSat-7 is safely back in orbit, your solicitors are back at my box in Lloyd's demanding fifteen million dollars for 'partial life reduction' caused by the avoidance burn. Under English marine and space insurance law, every policy rests on the duty of utmost good faith. Because your own operations dashboard concealed twenty percent of onboard fuel while an affiliated entity stole crop imagery, Syndicate 42 isn't paying a single penny. In fact, we're moving to rescind the entire policy from inception.",
     "phoneticNotes": [
       {
-        "phrase": "statutory window",
-        "note": "statutory（法令で定められた）。"
+        "phrase": "Let's cut to the chase",
+        "note": "cut to the chase（前置きを省いて本題に入る）。"
       },
       {
-        "phrase": "embedded in archived",
-        "note": "embedded-in の d が連結し「エンベディディン」と発音されます。"
+        "phrase": "back at my box in Lloyd's",
+        "note": "box（ロイズ保険市場の伝統的な引受人ブース・交渉席）。"
       },
       {
-        "phrase": "scrub the primary database",
-        "note": "scrub（不要・機密データを完全に消去・洗浄する、ITセキュリティ用語）。"
+        "phrase": "duty of utmost good faith",
+        "note": "最大善意の義務（保険法の基本原則：虚偽申告があれば契約自体が取消可能）。"
       },
       {
-        "phrase": "cold-storage backups",
-        "note": "コールドストレージ（低頻度アクセス用の長期保存バックアップ）。"
+        "phrase": "rescind the entire policy from inception",
+        "note": "rescind（契約を最初から無効・取消にする）。from inception（契約開始時点に遡って）。"
       }
     ]
   },
   "reading": {
-    "docType": "複数文書形式（GDPR削除チケット＋データ保持規定抜粋：Lv.900）",
-    "title": "Privacy Ticket #GDPR-914 & Corporate Data Retention Policy",
-    "text": "[Document 1: Data Protection Escalation Ticket #GDPR-914]\nSubmitted Date: December 2\nRequester: Lukas Weber (Munich, Germany)\nVerification Status: Identity Verified on December 3\nScope: Complete erasure of personal profile, login logs, and support chat transcripts.\nStatutory Deadline: January 1 (30 calendar days from receipt)\n\nEngineering Action Notes:\n- Primary CRM & Billing DB: Automated scrub scheduled for December 4 at 02:00 GMT.\n- Cold-Storage Analytics Archive: Manual anonymization script required by December 12.\n- Exception Check: Requester's employer (Bavaria Motors) had an active paid invoice in 2024.\n\n[Document 2: Corporate Data Retention & Privacy Policy – Section 8.4]\n'When a verified data-erasure request is received, all personal identifiers must be scrubbed within 30 calendar days. However, statutory tax and accounting regulations override deletion requests solely with respect to financial invoices, which must be retained in immutable audit storage for seven (7) years from the fiscal year-end.'",
+    "docType": "ロイズ保険の正式補償拒絶・契約取消通知（Lv.850）",
+    "title": "Formal Notice of Claim Declinature & Policy Rescission – Policy #SP-4490",
+    "text": "LLOYD'S SYNDICATE 42 – CLAIMS & LEGAL DIVISION\nTo: Board of Directors, Verdant Orbit Ltd.\nDate: March 15, 10:00 GMT\nSubject: Declinature of Partial Loss Claim ($15M) & Rescission of Policy #SP-4490\n\nDear Directors,\n\nSyndicate 42 formally declines Verdant Orbit's revised $15,000,000 partial-life claim for AgriSat-7. Our forensic audit established that:\n1. Material Misrepresentation: Verdant's March 10 Notice of Loss cited 4.1% fuel when raw downlink confirmed 24.3%.\n2. Fraudulent Device: A display-spoofing script was deployed on Harwell servers prior to the claim.\n\nPursuant to the UK Insurance Act 2015 (Breach of Duty of Fair Presentation & Fraudulent Claims), Syndicate 42 hereby exercises its statutory right to rescind Policy #SP-4490 ab initio (from inception) and retain all paid premiums without refund.",
     "model3Points": {
-      "p1": "ドイツの元ユーザー（Lukas Weber氏）からのGDPRデータ削除要請（期限1月1日）に関するエンジニア対応チケットと社内保持規定。",
-      "p2": "12月4日にCRM・請求DBを消去し、12月12日までにコールドストレージの匿名化スクリプトを実行すること。",
-      "p3": "ただし、第8.4条により税法・会計法上の義務が優先されるため、2024年の財務請求書記録だけは7年間保持する必要がある。"
+      "p1": "ロイズ保険シンジケート42がVerdant Orbitの修正部分損害請求（1,500万ドル）を正式に拒絶（declinature）し、保険契約自体を遡及取消（rescind）する通知。",
+      "p2": "英国2015年保険法の「公正な情報提示義務違反・詐欺的請求」に基づき、支払い済み保険料の返還なしに契約開始時点から無効とする。",
+      "p3": "保険金詐欺の退路を完全に断ったことで、Julianが背後の黒幕を白状せざるを得ない状況へ追い込んだ。"
     }
   },
   "vocab": [
     {
-      "term": "scrub",
-      "meaning": "（データや記録から機密・個人情報を）完全消去する・浄化する",
-      "category": "IT・デジタル",
-      "scene": "プライバシー・セキュリティ",
-      "example": "The automated job will scrub personal identifiers tonight."
+      "term": "cut to the chase",
+      "meaning": "前置きを省いて単刀直入に本題に入る",
+      "category": "会議・交渉",
+      "scene": "交渉・会議",
+      "example": "Let's cut to the chase and discuss the spoofed fuel audit."
     },
     {
-      "term": "statutory",
-      "meaning": "法令で定められた・法定の",
+      "term": "rescind",
+      "meaning": "（契約・許可・決定を）取り消す・白紙撤回する",
       "category": "ビジネス",
-      "scene": "法務・コンプラ",
-      "example": "We must respond within the thirty-day statutory window."
+      "scene": "法務・保険",
+      "example": "Syndicate 42 moved to rescind the satellite policy from inception."
     },
     {
-      "term": "override",
-      "meaning": "（他の規定・決定に）優先する・覆す",
+      "term": "misrepresentation",
+      "meaning": "虚偽表示・事実の不実告知",
       "category": "ビジネス",
-      "scene": "法務・システム",
-      "example": "Tax retention laws override deletion requests for invoices."
+      "scene": "法務・保険・金融",
+      "example": "Material misrepresentation invalidates an insurance contract."
     },
     {
-      "term": "anonymize / anonymization",
-      "meaning": "匿名化する / 匿名化処理",
-      "category": "IT・デジタル",
-      "scene": "データ保護",
-      "example": "We run an anonymization script on archived analytics logs."
-    },
-    {
-      "term": "immutable",
-      "meaning": "変更不可能な・改ざんできない",
-      "category": "IT・デジタル",
-      "scene": "監査・ストレージ",
-      "example": "Tax records are stored in immutable audit archives."
-    },
-    {
-      "term": "identifier",
-      "meaning": "識別子（氏名・メール・IDなど個人を特定する情報）",
-      "category": "IT・デジタル",
-      "scene": "プライバシー",
-      "example": "All personal identifiers must be removed from CRM tables."
-    },
-    {
-      "term": "transcript",
-      "meaning": "（会話・チャットの）文字起こし記録・議事録",
+      "term": "good faith",
+      "meaning": "善意・誠実（in good faith＝誠意を持って / utmost good faith＝最大善意）",
       "category": "ビジネス",
-      "scene": "サポート・会議",
-      "example": "Support chat transcripts are archived for ninety days."
+      "scene": "契約・交渉",
+      "example": "Insurance contracts rely on the principle of utmost good faith."
     },
     {
-      "term": "erasure",
-      "meaning": "消去・削除（right to erasure＝忘れられる権利）",
+      "term": "inception",
+      "meaning": "開始・発足・契約始期（from inception＝当初から）",
       "category": "ビジネス",
-      "scene": "GDPR・法務",
-      "example": "Compliance logged a formal GDPR data-erasure request."
+      "scene": "契約・プロジェクト",
+      "example": "The policy was voided retroactively from inception."
     },
     {
-      "term": "embed",
-      "meaning": "埋め込む・組み込む",
-      "category": "IT・デジタル",
-      "scene": "データ構造",
-      "example": "User emails were embedded inside historical support logs."
+      "term": "declinature",
+      "meaning": "（保険会社による保険金支払いの）正式拒絶・謝絶",
+      "category": "ビジネス",
+      "scene": "英国保険実務",
+      "example": "The broker received a formal letter of claim declinature."
     },
     {
-      "term": "cold storage",
-      "meaning": "コールドストレージ（長期保管用の低コスト保存領域）",
-      "category": "IT・デジタル",
-      "scene": "インフラ・バックアップ",
-      "example": "Cold-storage backups require a separate cleanup procedure."
+      "term": "solicitor",
+      "meaning": "事務弁護士（英国で契約・企業法務を扱う弁護士）",
+      "category": "ビジネス",
+      "scene": "英国法務",
+      "example": "Verdant's solicitors submitted a revised $15M demand."
+    },
+    {
+      "term": "retain",
+      "meaning": "（受領済みの保険料や権利を）保持する・返還せず留保する",
+      "category": "ビジネス",
+      "scene": "保険・契約",
+      "example": "In fraud cases, insurers may legally retain paid premiums."
     }
   ],
   "questions": [
     {
-      "id": "d26_q1",
+      "id": "s2d26_q1",
       "part": "Part 3",
       "isAudio": true,
-      "prompt": "Why does the speaker mention archived support transcripts?",
+      "prompt": "Why did Verdant Orbit's solicitors return to Lloyd's after AgriSat-7 was saved?",
       "choices": [
-        "A) They require a separate cleanup process from the main database.",
-        "B) They are deleted automatically every twenty-four hours.",
-        "C) They were lost during a recent server migration."
+        "A) To apologize for the Svalbard uplink error.",
+        "B) To renew Policy #SP-4490 for another five years.",
+        "C) To demand $15 million for reduced satellite lifespan.",
+        "D) To insure NordRoast's coffee shipment from Santos."
       ],
-      "answerIndex": 0,
-      "explanation": "separate anonymization job on the cold-storage backups と一致する A が正解です。"
+      "answerIndex": 2,
+      "explanation": "回避噴射による部分的な寿命短縮（partial life reduction）を理由に1,500万ドルを要求しに来たためCが正解です。"
     },
     {
-      "id": "d26_q2",
+      "id": "s2d26_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Emergency evacuation protocols _______ standard building access rules whenever a fire alarm is triggered.",
+      "prompt": "With only fifteen minutes left in the meeting, the CEO decided to _______ and ask for the final budget estimate.",
       "choices": [
-        "A) override",
-        "B) subside",
-        "C) reimburse",
-        "D) fluctuate"
+        "A) fly blind",
+        "B) cut to the chase",
+        "C) hit a roadblock",
+        "D) run on fumes"
       ],
-      "answerIndex": 0,
-      "explanation": "非常避難手順が通常の入館ルールに優先する（override）が正解です。"
+      "answerIndex": 1,
+      "explanation": "残り15分のため前置きを省いて本題に入った（cut to the chase）ためBが正解です。"
     },
     {
-      "id": "d26_q3",
+      "id": "s2d26_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Financial institutions are required by _______ law to verify the identity of all new corporate account holders.",
+      "prompt": "The board voted to _______ the tentative acquisition offer after due diligence uncovered undisclosed tax debts.",
       "choices": [
-        "A) statutory",
-        "B) tentative",
-        "C) complimentary",
-        "D) portable"
+        "A) rescind",
+        "B) underwrite",
+        "C) splice",
+        "D) rebound"
       ],
       "answerIndex": 0,
-      "explanation": "法定の法律（statutory law）により本人確認が義務付けられているというTOEIC高得点帯のコロケーションです。"
+      "explanation": "未公開の税務負債が見つかったため仮の買収提案を白紙撤回した（rescind）ためAが正解です。"
     },
     {
-      "id": "d26_q4",
+      "id": "s2d26_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Cross-referencing both documents, which record related to Mr. Weber must NOT be deleted on December 4?",
+      "prompt": "According to the formal notice, what happens to the premiums Verdant Orbit already paid under Policy #SP-4490?",
       "choices": [
-        "A) The 2024 financial invoice for Bavaria Motors.",
-        "B) His primary CRM user profile.",
-        "C) His support chat transcripts.",
-        "D) His login timestamps."
+        "A) They will be refunded in full within thirty days.",
+        "B) They will be credited toward a new weather satellite policy.",
+        "C) Half will be transferred to Cooperativa Sul de Minas.",
+        "D) Syndicate 42 will keep them without issuing a refund."
       ],
-      "answerIndex": 0,
-      "explanation": "文書1の「2024年の有効な請求書あり」と文書2の「財務請求書は7年間保持が義務付けられ削除要請に優先する」を照合する900点問題です。"
+      "answerIndex": 3,
+      "explanation": "末尾の 'retain all paid premiums without refund' と一致するDが正解です。"
     }
   ]
 }

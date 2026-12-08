@@ -1,170 +1,157 @@
 {
   "day": 56,
   "level": 900,
-  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-  "partFocus": "Part 2・5・7（新規市場参入・現地パートナー販売代理店契約）",
-  "title": "APAC Channel Partner Agreement & Minimum Quota Clauses",
+  "stageLabel": "Season 4 · 第12章 世界情勢：ロンドン最終決着（Lv.900）",
+  "partFocus": "Ep.56 · Part 3・5・7（ギルドホール最終プレゼンと直前の妨害動議）",
+  "title": "The Final Pitch",
   "listening": {
-    "title": "Channel Sales Call: Evaluating Exclusive Territory Requests",
-    "accent": "en-US",
-    "summaryJa": "チャネル営業ディレクターとアジア太平洋地域責任者が、韓国のIT販売代理店から求められた「独占販売権（exclusivity）」に対し、高い年間最低販売ノルマと専任エンジニア育成を条件に付与する交渉を話す会話。",
-    "script": "I just wrapped up our second round of talks with Hanbit Systems in Seoul regarding a channel distribution partnership. They have deep relationships with Korean manufacturing conglomerates, so they could accelerate our enterprise footprint significantly. However, they're pushing hard for a two-year exclusive territory clause. Normally we steer clear of exclusivity in new markets, but if they commit to a one-point-five-million-dollar annual sales quota and certify at least six dedicated solutions engineers by Q2, granting conditional exclusivity makes strategic sense.",
+    "title": "Episode 56: The Final Pitch (Guildhall, City of London)",
+    "accent": "en-GB",
+    "summaryJa": "ロンドン歴史地区ギルドホールでの2030年大会最終プレゼンテーションと放映権公開入札の前日。ところがApexの残党代理人が「ロンドン招致委員会はMiaの民間調査を使って競争を歪めた」と最後の泥仕合（procedural objection）を仕掛けてくる。",
+    "script": "Good morning from Guildhall, everyone. Both London and Valencia have delivered outstanding final pitches emphasizing sustainable legacy venues and transparent public budgets. However, just before the Federation's Executive Board moves to certify the final voting slate, a last-ditch procedural objection was lodged by minority bondholders linked to Apex Civic Media. They allege that London's Ethics Committee improperly relied on private risk investigators—namely Thames Global and Lloyd's—to derail a rival commercial bidder. Sir Geoffrey isn't fazed in the slightest; he's invited both Mia and the Valencia municipal auditor to testify jointly this afternoon. Nothing shuts down a bad-faith objection faster than two rival cities standing shoulder to shoulder.",
     "phoneticNotes": [
       {
-        "phrase": "deep relationships with Korean manufacturing conglomerates",
-        "note": "conglomerate（複合企業・財閥系大企業）。"
+        "phrase": "a last-ditch procedural objection",
+        "note": "last-ditch（土壇場の・最後のあがきの）。procedural objection（手続き上の異議）。"
       },
       {
-        "phrase": "accelerate our enterprise footprint",
-        "note": "footprint（事業拠点・市場プレゼンス・足跡）。"
+        "phrase": "to derail a rival commercial bidder",
+        "note": "derail（計画・入札・交渉を脱線させる・頓挫させる）。"
       },
       {
-        "phrase": "steer clear of exclusivity",
-        "note": "steer clear of（〜を避ける・敬遠する）。"
+        "phrase": "isn't fazed in the slightest",
+        "note": "not be fazed（少しも動じない・ひるまない）。in the slightest（微塵も〜ない）。"
       },
       {
-        "phrase": "makes strategic sense",
-        "note": "make sense（理にかなっている・妥当である）。"
+        "phrase": "standing shoulder to shoulder",
+        "note": "shoulder to shoulder（肩を並べて・一致団結して）。"
       }
     ]
   },
   "reading": {
-    "docType": "複数文書形式（販売代理店契約ドラフト＋四半期達成目標表：Lv.900）",
-    "title": "Channel Distribution Agreement – Schedule B (Exclusivity & Quotas)",
-    "text": "[Document 1: Channel Partner Agreement – Clause 3.2 (Conditional Exclusivity)]\n'Thames Global appoints Hanbit Systems Co., Ltd. as its exclusive commercial reseller in the Republic of Korea for an initial term of 24 months. Notwithstanding the foregoing, Thames Global reserves the right to convert Partner's appointment to non-exclusive status upon 30 days' written notice if Partner fails to: (i) achieve at least 85% of its cumulative semi-annual net bookings quota, or (ii) maintain a minimum of six (6) Thames-certified engineers on staff.'\n\n[Document 2: Schedule B – Year 1 Minimum Net Bookings Quotas]\n- Q1 Target: $250,000 | Q2 Target: $350,000 (Cumulative H1 Quota = $600,000)\n- Q3 Target: $400,000 | Q4 Target: $500,000 (Full-Year Quota = $1,500,000)",
+    "docType": "土壇場の手続き異議申立＋ロンドン・バレンシア共同声明（複数文書・Lv.900）",
+    "title": "Last-Ditch Procedural Motion & Joint London–Valencia Statement",
+    "text": "[Document 1: Minority Bondholder Petition – Filed at Guildhall (April 10, 09:00 GMT)]\nPetitioners: Cayman Offshore Creditors of Apex Civic Media S.à r.l.\nMotion Requested: Postpone the April 11 Host City Vote and $5B Broadcast Tender by 90 days, alleging improper private-sector collusion between London 2030, Thames Global, and BBC Sport to disqualify a competing Package B bidder.\n\n[Document 2: Joint Declaration – London 2030 & Valencia 2030 Bid Committees (April 10, 14:30 GMT)]\n'As competing candidate cities, London and Valencia unequivocally reject the 90-day deferral motion. Every forensic audit presented in Lausanne and Geneva—from the tampered portal score to the hidden stadium cost overruns and illegal AI voice cloning—was corroborated independently by European courts, FINMA, and our respective municipal auditors. Both cities urge the Federation to proceed with tomorrow's clean vote without delay.'",
     "model3Points": {
-      "p1": "韓国Hanbit Systems社との24ヶ月間の条件付き独占販売代理店契約（第3.2条）と年間150万ドル販売ノルマ表。",
-      "p2": "独占権を維持するため、半期累計ノルマの85%以上達成と認定エンジニア6名以上の常時在籍を満たすこと。",
-      "p3": "上半期（H1）累計ノルマは60万ドルであるため、その85%にあたる51万ドルを下回ると30日前の通知で非独占契約へ変更される。"
+      "p1": "Apexのケイマン債権者グループが投票前日に「民間企業同士の共謀」を主張して90日間の投票延期を求める土壇場の妨害動議を提出。",
+      "p2": "これに対し、本来ライバル同士であるロンドンとバレンシアの両招致委員会が肩を並べて共同声明を発表し、すべての証拠は欧州司法・規制当局が独立裏付け済みとして延期動議を一蹴した。",
+      "p3": "競合都市同士の異例の結束により妨害工作は完全に封じられ、いよいよ明日のEvelyn証言と最終決着を迎える。"
     }
   },
   "vocab": [
     {
-      "term": "steer clear of",
-      "meaning": "（危険・トラブル・不都合な条件を）避ける・敬遠する",
+      "term": "last-ditch",
+      "meaning": "土壇場の・最後のあがきの・決死の",
+      "category": "ビジネス",
+      "scene": "交渉・訴訟・危機",
+      "example": "Creditors filed a last-ditch procedural motion to delay the vote."
+    },
+    {
+      "term": "derail",
+      "meaning": "（計画・交渉・入札を）脱線させる・頓挫させる",
+      "category": "ビジネス",
+      "scene": "M&A・プロジェクト",
+      "example": "The petition failed to derail Friday's clean host-city vote."
+    },
+    {
+      "term": "faze",
+      "meaning": "動揺させる・ひるませる（not fazed＝少しも動じない）",
       "category": "日常会話",
-      "scene": "交渉・リスク管理",
-      "example": "We usually steer clear of granting exclusivity in new territories."
+      "scene": "交渉・リーダーシップ",
+      "example": "Sir Geoffrey was not fazed in the slightest by the objection."
     },
     {
-      "term": "footprint",
-      "meaning": "（企業の）事業展開範囲・拠点網・プレゼンス",
-      "category": "ビジネス",
-      "scene": "海外展開・戦略",
-      "example": "The partnership will expand our enterprise footprint in Korea."
+      "term": "shoulder to shoulder",
+      "meaning": "肩を並べて・一致団結して",
+      "category": "日常会話",
+      "scene": "提携・協調",
+      "example": "Both rival bid committees stood shoulder to shoulder at Guildhall."
     },
     {
-      "term": "notwithstanding",
-      "meaning": "〜にもかかわらず（契約書の超頻出前置詞・接続副詞）",
+      "term": "collusion",
+      "meaning": "共謀・談合・結託",
       "category": "ビジネス",
-      "scene": "法務文書",
-      "example": "Notwithstanding the foregoing, Licensor retains audit rights."
+      "scene": "独禁法・入札・法務",
+      "example": "The bondholders falsely alleged private-sector collusion."
     },
     {
-      "term": "the foregoing",
-      "meaning": "前述の事項・上記の規定（契約書定型表現）",
+      "term": "procedural",
+      "meaning": "手続き上の・議事進行上の",
       "category": "ビジネス",
-      "scene": "法務・公式文書",
-      "example": "Subject to the foregoing, the agreement takes effect immediately."
+      "scene": "会議・法務",
+      "example": "The chair dismissed the procedural objection within ten minutes."
     },
     {
-      "term": "conglomerate",
-      "meaning": "複合企業・コングロマリット・大手企業グループ",
+      "term": "slate",
+      "meaning": "（投票・選挙の）候補者リスト・最終候補一覧",
       "category": "ビジネス",
-      "scene": "国際ビジネス",
-      "example": "Hanbit supplies software to major industrial conglomerates."
+      "scene": "取締役会・国際投票",
+      "example": "The Executive Board certified the final two-city voting slate."
     },
     {
-      "term": "reseller",
-      "meaning": "販売代理店・リセラー",
+      "term": "respective",
+      "meaning": "それぞれの・各自の",
       "category": "ビジネス",
-      "scene": "チャネル営業",
-      "example": "Authorized resellers receive dedicated partner discounts."
-    },
-    {
-      "term": "cumulative",
-      "meaning": "累計の・累積的な",
-      "category": "ビジネス",
-      "scene": "売上・目標管理",
-      "example": "Bonuses are calculated based on cumulative semi-annual sales."
-    },
-    {
-      "term": "net bookings",
-      "meaning": "純受注高（キャンセル等を除いた新規契約受注額）",
-      "category": "ビジネス",
-      "scene": "SaaS・営業指標",
-      "example": "The partner exceeded its Q1 net bookings target by 12%."
-    },
-    {
-      "term": "semi-annual",
-      "meaning": "半期ごとの・年2回の",
-      "category": "ビジネス",
-      "scene": "報告・評価",
-      "example": "Channel partners undergo semi-annual performance reviews."
-    },
-    {
-      "term": "conditional",
-      "meaning": "条件付きの",
-      "category": "ビジネス",
-      "scene": "契約・承認",
-      "example": "Management approved conditional exclusivity for 24 months."
+      "scene": "公式文書・国際協力",
+      "example": "Both cities relied on their respective municipal auditors."
     }
   ],
   "questions": [
     {
-      "id": "d56_q1",
-      "part": "Part 2",
+      "id": "s4d56_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "What are Hanbit Systems asking for in the partnership negotiations?",
+      "prompt": "Why is Sir Geoffrey confident that the last-ditch procedural objection will fail?",
       "choices": [
-        "A) Sole rights to sell the software in South Korea for two years.",
-        "B) A fifty-percent reduction in wholesale software prices.",
-        "C) Funding to open a new office in London."
+        "A) Because both London and Valencia are testifying together against the delay.",
+        "B) Because minority bondholders forgot to pay their filing fee.",
+        "C) Because the Federation already canceled the 2030 Games.",
+        "D) Because Thames Global bought out Apex Civic Media's debt."
       ],
       "answerIndex": 0,
-      "explanation": "pushing hard for a two-year exclusive territory clause と一致する A が正解です。"
+      "explanation": "ライバルである2都市（ロンドンとバレンシア）が肩を並べて共同証言するほど悪質な異議を封じるものはない（two rival cities standing shoulder to shoulder）ためAが正解です。"
     },
     {
-      "id": "d56_q2",
+      "id": "s4d56_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Experienced contract negotiators generally _______ open-ended liability clauses that expose the firm to unpredictable losses.",
+      "prompt": "Despite aggressive questioning from equity analysts during the earnings call, the newly appointed CFO was not _______.",
       "choices": [
-        "A) steer clear of",
-        "B) give rise to",
-        "C) catch up on",
-        "D) look up to"
+        "A) fazed",
+        "B) aborted",
+        "C) enjoined",
+        "D) diverted"
       ],
       "answerIndex": 0,
-      "explanation": "無期限の賠償責任条項を一般的に避ける（steer clear of）が正解です。"
+      "explanation": "アナリストの厳しい質問にも全く動じなかった（was not fazed）ためAが正解です。"
     },
     {
-      "id": "d56_q3",
+      "id": "s4d56_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "_______ any minor delays in customs clearance, the vendor guarantees final installation by the end of the fiscal quarter.",
+      "prompt": "Antitrust investigators opened a formal inquiry into alleged price _______ among three regional cement suppliers.",
       "choices": [
-        "A) Notwithstanding",
-        "B) Nevertheless",
-        "C) Consequently",
-        "D) Provided"
+        "A) collusion",
+        "B) restitution",
+        "C) candor",
+        "D) cadence"
       ],
       "answerIndex": 0,
-      "explanation": "前置詞として名詞句 any minor delays を目的語に取れる「〜にもかかわらず（Notwithstanding）」が正解です（Nevertheless は副詞、Provided は接続詞）。"
+      "explanation": "価格談合・共謀（price collusion）の疑いで独禁当局が調査を開始したためAが正解です。"
     },
     {
-      "id": "d56_q4",
+      "id": "s4d56_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Cross-referencing both documents, what minimum net bookings must Hanbit Systems achieve during the first half of Year 1 to keep exclusivity?",
+      "prompt": "Cross-referencing both documents, what specific delay did the Cayman offshore creditors ask the Federation to grant?",
       "choices": [
-        "A) $510,000.",
-        "B) $600,000.",
-        "C) $1,275,000.",
-        "D) $250,000."
+        "A) A 72-hour delay to review BBC audio watermarks.",
+        "B) A 90-day postponement of both the Host City Vote and the $5B Broadcast Tender.",
+        "C) A six-month suspension of Valencia's municipal auditor.",
+        "D) A 15-year extension on stadium naming rights."
       ],
-      "answerIndex": 0,
-      "explanation": "文書2のH1累計目標（$250,000 + $350,000 = $600,000）× 文書1の85%基準 ＝ $510,000 を計算する900点問題です。"
+      "answerIndex": 1,
+      "explanation": "Document 1の 'Postpone the April 11 Host City Vote and $5B Broadcast Tender by 90 days' と一致するBが正解です。"
     }
   ]
 }

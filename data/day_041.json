@@ -1,170 +1,157 @@
 {
   "day": 41,
-  "level": 850,
-  "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
-  "partFocus": "Part 2・5・7（法人営業・価格割引と承認エスカレーション）",
-  "title": "Enterprise Deal Desk: Multi-Year Discount Approval",
+  "level": 900,
+  "stageLabel": "Season 3 · 第9章 国際物流：極低温輸送と航空便の攻防（Lv.900）",
+  "partFocus": "Ep.41 · Part 3・5・7（ヒースロー貨物ターミナルでの偽装通関差し止め）",
+  "title": "Heathrow Cargo Bay 9",
   "listening": {
-    "title": "Sales Deal Desk: Structuring a Three-Year Enterprise Quote",
+    "title": "Episode 41: Heathrow Cargo Bay 9 (05:15 GMT Pre-Flight Check)",
     "accent": "en-GB",
-    "summaryJa": "エンタープライズ営業担当者がディールデスク（価格承認部門）と相談し、競合他社からの乗り換え顧客に対して22%割引と無償データ移行を提示して年内に成約させる会話。",
-    "script": "Hi Oliver, I'm working on a three-year enterprise quote for Sterling Logistics, who are looking to switch over from a rival vendor before year-end. To win the deal, they're asking for a twenty-two-percent discount off our list price plus complimentary data migration. Since anything above fifteen percent falls outside standard sales authority, can Deal Desk sign off on that? Given that it's a three-year upfront commitment worth over two hundred thousand pounds, Finance is willing to meet them halfway—we can approve a twenty-percent discount and waive the migration fee if they sign by December 18.",
+    "summaryJa": "ケンブリッジ大学から借りた6基の液体窒素シッパーがヒースロー空港へ到着。アムステルダム行きとフランクフルト行きの2便に分けて積み込もうとした瞬間、貨物代理店に「危険物申告不備による航空保安差し止め」の偽装メッセージが割り込む。",
+    "script": "Mia, we've got trouble at Heathrow Cargo Bay 9! Lots one through three are already cleared onto the Amsterdam flight, which pushes back in twenty minutes. However, the ground handling supervisor just pulled Lots four through six off the Frankfurt freighter! Someone sent a fraudulent electronic notice to the airline's Dangerous Goods desk claiming our liquid-nitrogen shippers contain 'unabsorbed free-flowing cryogen'—a Class 2.2 hazard that's banned on passenger-belly flights. The supervisor says he can't override a Dangerous Goods red flag without an official IATA physical inspection certificate signed on the tarmac. If we miss this Frankfurt departure, the next direct medical-cargo flight isn't until 11:30—cutting it razor-thin for EMA's noon deadline.",
     "phoneticNotes": [
       {
-        "phrase": "switch over from a rival",
-        "note": "switch over（他社・別製品へ乗り換える）。switch-over-from が連結します。"
+        "phrase": "which pushes back in twenty minutes",
+        "note": "push back（航空機が出発のため駐機場から押し出される・プッシュバックする）。"
       },
       {
-        "phrase": "falls outside standard",
-        "note": "fall outside（基準・権限の範囲外になる）。"
+        "phrase": "passenger-belly flights",
+        "note": "belly cargo（旅客機の床下貨物室を使った航空輸送）。"
       },
       {
-        "phrase": "meet them halfway",
-        "note": "「相手と歩み寄る・妥協点を見出す」（ビジネス交渉の超重要イディオム）。"
+        "phrase": "signed on the tarmac",
+        "note": "tarmac（空港の駐機場・滑走路舗装面）。"
       },
       {
-        "phrase": "if they sign by December",
-        "note": "sign-by が連結し「サインバイ」と滑らかに発音されます。"
+        "phrase": "cutting it razor-thin for EMA's",
+        "note": "cut it razor-thin / cut it fine（時間や余裕がギリギリすぎる）。"
       }
     ]
   },
   "reading": {
-    "docType": "営業ディールデスク承認通知（Lv.850 中長文）",
-    "title": "Deal Desk Approval #DD-774: Sterling Logistics 3-Year Proposal",
-    "text": "To: Oliver Grant, Senior Account Executive\nFrom: Commercial Deal Desk <dealdesk@thamesglobal.co.uk>\nSubject: Approved Commercial Terms – Sterling Logistics (36-Month Term)\n\nYour non-standard pricing request for Sterling Logistics has been reviewed by Commercial Finance. While a 22% unit discount exceeds our quarterly margin floor, we have approved the following counteroffer to close the agreement before year-end:\n\n- Subscription Discount: 20% off standard list price for a 36-month non-cancelable term (£72,000/year; £216,000 total contract value).\n- Onboarding Concession: Full waiver of the £6,500 legacy data-migration fee.\n- Payment Schedule: Annual invoicing in advance, Net 30 days.\n\nExpiration Clause:\nThis special pricing authorization expires automatically on Friday, December 18 at 17:00 GMT. If the signed order form is not returned by that timestamp, pricing reverts to standard 15% maximum discount tiers.",
+    "docType": "航空貨物保安保留通知＋IATA分類証明書（複数文書・Lv.900）",
+    "title": "Airline Dangerous Goods Hold #DG-512 & IATA Special Provision A152",
+    "text": "[Document 1: EuroAir Cargo – Dangerous Goods Hold Notice (05:10 GMT)]\nFlight: EA-402 (London Heathrow → Frankfurt, Departure 06:00 GMT)\nConsignment: Lots #REF-04, #REF-05, #REF-06 (3x CryoVault Dry-Vapor Shippers)\nHold Reason: Anonymous compliance portal alert flagged 'Potential Unabsorbed Liquid Nitrogen (UN 1977)'. Cargo offloaded pending physical verification of IATA Special Provision A152 exemption.\n\n[Document 2: IATA Dangerous Goods Regulations – Special Provision A152]\n'Insulated packagings containing refrigerated liquid nitrogen fully absorbed in a porous material are NOT subject to Dangerous Goods Regulations, provided the package design does not allow pressure buildup and prevents release of free liquid regardless of orientation. Certified manufacturer serial tag + dry-tilt check on the tarmac suffices for immediate release.'",
     "model3Points": {
-      "p1": "Sterling Logistics向け3年契約（総額216,000ポンド）に対する特別価格条件（20%割引＋移行費6,500ポンド無料）の承認通知。",
-      "p2": "12月18日（金）17:00 GMTまでに署名済み注文書を回収すること（期限超過時は標準上限15%割引へ戻る）。",
-      "p3": "顧客要求の22%割引は粗利下限を超えるため見送ったが、折衷案として20%割引と初期移行費全額免除を承認した。"
+      "p1": "アムステルダム便（#01〜03）は順調に出発準備に入る一方、フランクフルト便（#04〜06）に対し「非吸収の液体窒素（危険物）」という虚偽通報が入り積み下ろされた。",
+      "p2": "次便は11:30発で木曜正午のEMA締切に到底間に合わないため、06:00の現便を逃すわけにはいかない。",
+      "p3": "IATA特別規定A152により、駐機場での「傾斜漏れなし確認（dry-tilt check）」と製造シリアルタグ提示だけで即時積込再開が可能であり、Miaは現場で即時検証を迫る。"
     }
   },
   "vocab": [
     {
-      "term": "meet someone halfway",
-      "meaning": "（交渉相手と）歩み寄る・妥協する",
-      "category": "会議・交渉",
-      "scene": "条件・価格交渉",
-      "example": "Finance agreed to meet the client halfway with a 20% discount."
+      "term": "cut it razor-thin",
+      "meaning": "（時間・予算の余裕を）ギリギリにする・際どい状態にする",
+      "category": "日常会話",
+      "scene": "スケジュール・締切",
+      "example": "Taking the later flight would cut it razor-thin for EMA's deadline."
     },
     {
-      "term": "switch over",
-      "meaning": "（他社製品・新方式へ）乗り換える・切り替える",
+      "term": "push back",
+      "meaning": "（航空機が駐機場から）出発移動する（期限延期の意味も）",
       "category": "ビジネス",
-      "scene": "営業・IT導入",
-      "example": "Sterling Logistics plans to switch over from a rival platform."
+      "scene": "航空・物流",
+      "example": "The Amsterdam flight pushes back from Gate 9 in twenty minutes."
     },
     {
-      "term": "fall outside",
-      "meaning": "（規定・権限・基準の）範囲外になる",
+      "term": "offload",
+      "meaning": "（貨物や乗客を）積み下ろす（業務・リスクを他へ移す）",
       "category": "ビジネス",
-      "scene": "承認・コンプラ",
-      "example": "Discounts over 15% fall outside standard sales authority."
+      "scene": "航空・海運・IT",
+      "example": "Handlers offloaded three shippers after a bogus hazard alert."
     },
     {
-      "term": "revert to",
-      "meaning": "（元の状態・標準価格に）戻る",
+      "term": "tarmac",
+      "meaning": "空港の駐機場・エプロン舗装面",
       "category": "ビジネス",
-      "scene": "契約・システム",
-      "example": "After December 18, quotes revert to standard discount tiers."
+      "scene": "航空・出張",
+      "example": "The inspector conducted a quick tilt check right on the tarmac."
     },
     {
-      "term": "list price",
-      "meaning": "定価・標準価格表の価格",
+      "term": "belly cargo",
+      "meaning": "ベリー貨物（旅客機の床下貨物室に積む航空貨物）",
       "category": "ビジネス",
-      "scene": "営業・見積もり",
-      "example": "We offered twenty percent off our published list price."
+      "scene": "航空物流",
+      "example": "Urgent pharmaceuticals often travel as passenger-belly cargo."
     },
     {
-      "term": "concession",
-      "meaning": "譲歩・妥協・特別割引特典",
-      "category": "会議・交渉",
-      "scene": "交渉",
-      "example": "Waiving the setup fee was our final commercial concession."
-    },
-    {
-      "term": "non-cancelable",
-      "meaning": "途中解約不可の",
+      "term": "orientation",
+      "meaning": "（容器の）向き・姿勢（新入社員研修の意味も）",
       "category": "ビジネス",
-      "scene": "SaaS・リース契約",
-      "example": "The discount requires a 36-month non-cancelable commitment."
+      "scene": "輸送・包装",
+      "example": "Dry shippers leak zero liquid regardless of box orientation."
     },
     {
-      "term": "Net 30",
-      "meaning": "請求書発行後30日以内払い（国際取引の定番支払条件）",
+      "term": "buildup",
+      "meaning": "（圧力・在庫・氷などの）蓄積・増大",
       "category": "ビジネス",
-      "scene": "経理・契約",
-      "example": "Standard payment terms are annual invoicing, Net 30 days."
+      "scene": "安全・設備",
+      "example": "Vent valves prevent dangerous internal pressure buildup."
     },
     {
-      "term": "margin floor",
-      "meaning": "利益率の最低許容ライン（下限）",
+      "term": "exempt / exemption",
+      "meaning": "免除された / 適用除外・免除",
       "category": "ビジネス",
-      "scene": "財務・価格設定",
-      "example": "A 22% discount fell below our quarterly margin floor."
-    },
-    {
-      "term": "rival",
-      "meaning": "競合の・ライバルの（名詞：競合他社）",
-      "category": "ビジネス",
-      "scene": "競争・営業",
-      "example": "The buyer is migrating away from a rival software vendor."
+      "scene": "通関・規制",
+      "example": "Special Provision A152 grants full regulatory exemption."
     }
   ],
   "questions": [
     {
-      "id": "d41_q1",
-      "part": "Part 2",
+      "id": "s3d41_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "Why couldn't Oliver approve the twenty-two-percent discount on his own?",
+      "prompt": "Why is it critical to resolve the Dangerous Goods hold before the 06:00 GMT Frankfurt flight departs?",
       "choices": [
-        "A) It exceeded his standard approval limit.",
-        "B) The client wanted a one-year contract instead.",
-        "C) Data migration was already free for all buyers."
+        "A) The Amsterdam flight has already been canceled due to fog.",
+        "B) Waiting for the 11:30 flight leaves almost no margin to meet EMA's noon cutoff.",
+        "C) The dry-vapor shippers lose cooling power after two hours.",
+        "D) Frankfurt Airport closes all medical customs lanes at 08:00 GMT."
       ],
-      "answerIndex": 0,
-      "explanation": "anything above fifteen percent falls outside standard sales authority と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "次便の11:30まで待つと正午のEMA締切に対してギリギリすぎる（cutting it razor-thin）ためBが正解です。"
     },
     {
-      "id": "d41_q2",
+      "id": "s3d41_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Although the supplier initially refused to lower shipping rates, they eventually _______ by offering free insurance.",
+      "prompt": "When weight limits were exceeded due to strong headwinds, ground crew had to _______ two non-priority mail containers.",
       "choices": [
-        "A) met us halfway",
-        "B) fell behind schedule",
-        "C) ran out of stock",
-        "D) looked down on us"
+        "A) offload",
+        "B) uphold",
+        "C) fabricate",
+        "D) countersign"
       ],
       "answerIndex": 0,
-      "explanation": "無料保険を付けることで歩み寄った（met us halfway）が正解です。"
+      "explanation": "重量制限超過のため優先度の低い郵便コンテナ2基を積み下ろした（offload）ためAが正解です。"
     },
     {
-      "id": "d41_q3",
+      "id": "s3d41_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "If promotional terms are not accepted within ten business days, the quote automatically _______ standard pricing.",
+      "prompt": "Scheduling customs clearance just forty minutes before the trade-show opening is _______; let's ship the display booth a day earlier.",
       "choices": [
-        "A) reverts to",
-        "B) accounts for",
-        "C) presides over",
-        "D) dispenses with"
+        "A) pulling the plug",
+        "B) cutting it razor-thin",
+        "C) blowing past",
+        "D) rolling over"
       ],
-      "answerIndex": 0,
-      "explanation": "標準価格に戻る（reverts to）が文脈に適合します。"
+      "answerIndex": 1,
+      "explanation": "展示会開幕の40分前に通関を組むのは時間的にギリギリすぎる（cutting it razor-thin）ためBが正解です。"
     },
     {
-      "id": "d41_q4",
+      "id": "s3d41_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "What total amount will Sterling Logistics pay over the full 36-month contract?",
+      "prompt": "Cross-referencing both documents, how can Mia get Lots #REF-04 through #REF-06 cleared back onto Flight EA-402 immediately?",
       "choices": [
-        "A) £216,000.",
-        "B) £72,000.",
-        "C) £222,500.",
-        "D) £6,500."
+        "A) By transferring the vials into standard dry-ice cardboard boxes.",
+        "B) By paying a Class 2.2 hazardous cargo surcharge at the gate.",
+        "C) By presenting the manufacturer serial tag and passing a quick tarmac tilt check.",
+        "D) By rerouting the Frankfurt boxes onto the Amsterdam passenger flight."
       ],
-      "answerIndex": 0,
-      "explanation": "£72,000/year; £216,000 total contract value（移行費 £6,500 は免除）と一致する A が正解です。"
+      "answerIndex": 2,
+      "explanation": "Document 2の 'Certified manufacturer serial tag + dry-tilt check on the tarmac suffices for immediate release' と一致するCが正解です。"
     }
   ]
 }

@@ -1,0 +1,157 @@
+{
+  "day": 65,
+  "level": 900,
+  "stageLabel": "Season 5 · 第13章 エネルギー防衛：北海送電網の周波数異常（Lv.900+）",
+  "partFocus": "Ep.65 · Part 3・5・7（第13章完結：ウィーン文化遺産トラストの謎とElenaの再登場）",
+  "title": "The Vienna Key",
+  "listening": {
+    "title": "Episode 65: The Vienna Key (Brussels–Lisbon Video Call)",
+    "accent": "en-GB",
+    "summaryJa": "第13章の幕切れ。ウィーンの『ドナウ文化遺産トラスト』を調査するため、Miaはリスボンの古文書専門家Elenaへ連絡を取る。すると同トラストは来週ウィーンで開かれる「欧州文化財返還外交サミット」の公式デジタル鑑定機関であり、莫大な美術品担保融資と暗号トークン化を裏で進めていた。",
+    "script": "Elena, I'm so glad I caught you before you left Lisbon. We just stopped a cyberattack on the North Sea power grid—and bizarrely, the attackers signed their rogue turbine firmware using a digital certificate belonging to the Danube Heritage Preservation Trust in Vienna. Do you know anything about them? Oh, Mia—I know them all too well, and I'm flying to Vienna myself tomorrow! The Danube Trust was appointed official digital appraiser for next week's European Cultural Repatriation Summit, where museums are returning nineteen-century colonial maritime instruments and cartographic archives to their countries of origin. Behind closed doors, however, the Trust's chairman is pushing to 'tokenize' those contested artifacts into fractional digital bonds—using the exact same Zurich custodian bank that funded Boreal Sovereign. You need to meet me in Vienna.",
+    "phoneticNotes": [
+      {
+        "phrase": "I'm so glad I caught you before",
+        "note": "catch [人]（出発前・退社前にちょうど連絡が取れる・捕まえる）。"
+      },
+      {
+        "phrase": "I know them all too well",
+        "note": "all too well（嫌というほどよく知っている・痛いほど承知している）。"
+      },
+      {
+        "phrase": "Behind closed doors",
+        "note": "非公開で・密室で・裏で。"
+      },
+      {
+        "phrase": "fractional digital bonds",
+        "note": "小口分割化されたデジタル債券（文化財や不動産の所有権をトークン分割した金融商品）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "ウィーン文化財返還サミット議事日程＋トラスト財務メモ（複数文書・第13章完結）",
+    "title": "Vienna Repatriation Summit Agenda & Art-Backed Tokenization Brief",
+    "text": "[Document 1: European Cultural Repatriation Summit – Hofburg Palace, Vienna (May 12)]\nKey Agenda Item: Restitution of the 'Habsburg Maritime & Astronomical Collection' (42 historic brass astrolabes, sextants, and 18th-century navigation charts valued at €120M) to partner museums in Lisbon, Athens, and Alexandria.\nAppointed Digital Verifier: Danube Heritage Preservation & Digitization Trust (3D laser-scanning & blockchain provenance registry).\n\n[Document 2: Confidential Alert from Elena Costa]\nMia, here is the real scandal: before physical repatriation occurs, the Danube Trust wants diplomatic delegates to sign a 'Digital Stewardship Escrow' allowing it to issue €120M in fractional art-backed tokens—which Boreal Sovereign's Zurich custodian plans to pledge as collateral for next week's Central Bank Digital Currency (CBDC) liquidity pilot!",
+    "model3Points": {
+      "p1": "北海送電網攻撃に使われた電子証明書の持ち主『ドナウ文化遺産トラスト』は、来週ウィーンで開かれる欧州文化財返還サミットの公式デジタル鑑定機関だった。",
+      "p2": "同トラストは1.2億ユーロ相当の歴史的航海機器コレクションの本国返還前に、文化財を裏付けとした小口デジタルトークン債券を発行しようとしている。",
+      "p3": "さらにそのトークンをBoreal Sovereignのチューリッヒ保管銀行が「中央銀行デジタル通貨（CBDC）流動性パイロットの担保（collateral）」に差し出す計画が判明し、第14章（ウィーン文化財外交）へ直結する。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "all too well",
+      "meaning": "嫌というほどよく・痛いほど十分に",
+      "category": "日常会話",
+      "scene": "経験・警告",
+      "example": "Elena knows the Vienna foundation's tactics all too well."
+    },
+    {
+      "term": "behind closed doors",
+      "meaning": "非公開で・密室で・舞台裏で",
+      "category": "ビジネス",
+      "scene": "外交・経営交渉",
+      "example": "Behind closed doors, the chairman lobbied for tokenization."
+    },
+    {
+      "term": "tokenize",
+      "meaning": "（美術品・不動産・債券をブロックチェーン上で）トークン化する・デジタル証券化する",
+      "category": "IT・デジタル",
+      "scene": "フィンテック・資産運用",
+      "example": "The trust proposed to tokenize contested museum artifacts."
+    },
+    {
+      "term": "fractional",
+      "meaning": "小口分割された・端数の（fractional ownership＝小口共同所有）",
+      "category": "ビジネス",
+      "scene": "金融・不動産・アート",
+      "example": "Fractional digital bonds split a €120M collection into small units."
+    },
+    {
+      "term": "pledge as collateral",
+      "meaning": "担保として差し入れる・質入れする",
+      "category": "ビジネス",
+      "scene": "銀行融資・金融市場",
+      "example": "The custodian planned to pledge art tokens as CBDC collateral."
+    },
+    {
+      "term": "appraiser",
+      "meaning": "鑑定人・査定人（不動産や美術品の評価専門家）",
+      "category": "ビジネス",
+      "scene": "保険・美術・不動産",
+      "example": "Independent appraisers questioned the €120M valuation."
+    },
+    {
+      "term": "cartographic",
+      "meaning": "地図製作の・古地図に関する",
+      "category": "ビジネス",
+      "scene": "文化・海洋史",
+      "example": "The collection includes rare 18th-century cartographic archives."
+    },
+    {
+      "term": "custodian bank",
+      "meaning": "カストディアン銀行（機関投資家の有価証券・資産を保管管理する専門銀行）",
+      "category": "ビジネス",
+      "scene": "国際金融・決済",
+      "example": "A Zurich custodian bank manages the trust's escrow accounts."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s5d65_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What is the Danube Heritage Preservation Trust trying to do behind closed doors in Vienna?",
+      "choices": [
+        "A) Cancel the physical return of all European maritime instruments.",
+        "B) Turn contested museum artifacts into fractional digital bonds.",
+        "C) Purchase forty offshore wind turbines from NordWind Energy.",
+        "D) Move the European Cultural Repatriation Summit to Lisbon."
+      ],
+      "answerIndex": 1,
+      "explanation": "返還対象の文化財を小口分割のデジタル債券へトークン化（tokenize those contested artifacts into fractional digital bonds）しようとしているためBが正解です。"
+    },
+    {
+      "id": "s5d65_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "To secure the €25 million working-capital credit line, the shipping group agreed to _______ two modern container vessels _______ collateral.",
+      "choices": [
+        "A) probe ... into",
+        "B) skim ... off",
+        "C) pledge ... as",
+        "D) trip ... out"
+      ],
+      "answerIndex": 2,
+      "explanation": "pledge [資産] as collateral（〜を担保として差し入れる）が正解のためCです。"
+    },
+    {
+      "id": "s5d65_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Although public statements sounded optimistic, trade diplomats struggled _______ to resolve semiconductor export quotas.",
+      "choices": [
+        "A) behind closed doors",
+        "B) dead in its tracks",
+        "C) by a narrow margin",
+        "D) at the open"
+      ],
+      "answerIndex": 0,
+      "explanation": "表向きの声明は楽観的だったが、非公開の舞台裏（behind closed doors）では難航していたためAが正解です。"
+    },
+    {
+      "id": "s5d65_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, how does Boreal Sovereign's Zurich custodian bank intend to use the €120M in art-backed tokens?",
+      "choices": [
+        "A) To pay reparations directly to Lisbon, Athens, and Alexandria.",
+        "B) To fund 3D laser-scanning equipment for Hofburg Palace.",
+        "C) To settle Boreal Grid Solutions' €11.4M Frankfurt power loss.",
+        "D) To post them as collateral in next week's Central Bank Digital Currency pilot."
+      ],
+      "answerIndex": 3,
+      "explanation": "Document 2末尾の 'pledge as collateral for next week's Central Bank Digital Currency (CBDC) liquidity pilot' と一致するDが正解です。"
+    }
+  ]
+}

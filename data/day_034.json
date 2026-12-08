@@ -1,170 +1,157 @@
 {
   "day": 34,
-  "level": 800,
-  "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
-  "partFocus": "Part 2・5・7（社内文書管理・クラウドフォルダ権限整理）",
-  "title": "Shared Drive Permissions & Folder Archiving Cleanup",
+  "level": 850,
+  "stageLabel": "Season 3 · 第7章 医療テック：新薬データと国際提携（Lv.850）",
+  "partFocus": "Ep.34 · Part 2・5・7（独立モニタリング委員会の開封：劇的な統計結果）",
+  "title": "Unblinding Day",
   "listening": {
-    "title": "Operations Sync: Tidying Up Project Folders",
-    "accent": "en-US",
-    "summaryJa": "プロジェクトマネージャーが、共有クラウドドライブの権限設定を見直し、完了済み案件のフォルダをアーカイブ領域へ移動する作業をチームに依頼する会話。",
-    "script": "Hi everyone, before we kick off next quarter's projects, IT asked us to tidy up our shared team drive. Right now, we have dozens of folders from 2024 and 2025 cluttering up the main directory, and several external contractors still have edit permissions on old files. Could each project lead go through their completed folders this week, switch external access to view-only, and move inactive projects into the 'Archive' subfolder? That way, everyone can find active documents right away without digging through outdated drafts.",
+    "title": "Episode 34: Unblinding Day (Cambridge & Basel Joint Call)",
+    "accent": "en-GB",
+    "summaryJa": "運命の金曜日。独立データモニタリング委員会（DSMB）がウィーンの劣化ロットを正当に除外したうえで盲検を解除。CB-902は認知機能低下を38%抑制する歴史的結果を叩き出し、バーゼルとの提携が急前進する。",
+    "script": "Good morning, everyone. I am chairing the Independent Data Monitoring Committee for Trial CB-902. After reviewing the Vienna thermal-excursion audit, the committee unanimously approved excluding the quarantined Batch 409-V cohort from the primary efficacy dataset. We have now formally unlocked the double-blind vault covering the remaining twenty-nine European hospitals—one thousand seven hundred and forty patients in total. The results are unequivocal: patients receiving CB-902 showed a thirty-eight-percent slowdown in cognitive decline compared with placebo, with a p-value well below zero-point-zero-zero-one. Dr. Nair, Dr. Weber—this drug didn't just clear the bar; it blew past every clinical benchmark we set.",
     "phoneticNotes": [
       {
-        "phrase": "tidy up our shared",
-        "note": "tidy up（整理整頓する・きれいにする）。tidy-up-our が連結します。"
+        "phrase": "The results are unequivocal",
+        "note": "unequivocal（一点の疑いもない・明白な・紛れもない）。"
       },
       {
-        "phrase": "cluttering up",
-        "note": "clutter up（散らかす・ごちゃごちゃにする）。"
+        "phrase": "compared with placebo",
+        "note": "placebo（偽薬・プラセボ）。"
       },
       {
-        "phrase": "go through their completed",
-        "note": "go through（一通り調べる・目を通す）。"
+        "phrase": "didn't just clear the bar",
+        "note": "clear the bar（合格基準・ハードルをクリアする）。"
       },
       {
-        "phrase": "digging through outdated",
-        "note": "dig through（かき分けて探す・徹底的に調べる）。"
+        "phrase": "blew past every clinical benchmark",
+        "note": "blow past（目標・基準・記録を軽々と大幅に上回る）。"
       }
     ]
   },
   "reading": {
-    "docType": "社内情報管理ポリシー（Lv.800 標準長）",
-    "title": "Action Required: Annual Shared Drive Permission & Archive Audit",
-    "text": "From: Information Governance <infogov@thamesglobal.co.uk>\nTo: All Department Folder Owners\nSubject: Q4 Cloud Drive Cleanup & External Access Review\n\nDear Folder Owners,\n\nAs part of our year-end data hygiene initiative, all department leads are requested to audit their CloudWorkspace directories by Friday, December 13.\n\nRequired Cleanup Steps:\n1. Archive Closed Projects: Move any project folders inactive for more than six months into your department's '_ARCHIVE' directory.\n2. Revoke Outdated External Access: Review the 'Shared Externally' tab and remove edit permissions for vendors or freelancers whose contracts have concluded.\n3. Standardize Naming: Ensure active folders follow the 'YYYY-ProjectName-Client' convention.\n\nFolders left unreviewed after December 13 will automatically have external editing disabled by IT Security.",
+    "docType": "DSMB公式結果通知＋Helvetia社即決メール（複数文書）",
+    "title": "DSMB Unblinding Certification & Basel Signing Confirmation",
+    "text": "[Document 1: Independent Data Monitoring Committee – Official Readout (March 21)]\nTrial ID: CB-902 Phase III (29 Validated EU Sites; n = 1,740)\nPrimary Endpoint (18-Month Cognitive Score): 38.4% reduction in progression vs. placebo (p < 0.0004; target threshold was >= 22%).\nSafety Profile: Adverse events statistically indistinguishable from placebo.\nRecommendation: Proceed immediately to European Medicines Agency (EMA) Marketing Authorization Application.\n\n[Document 2: Email from Dr. Lukas Weber – Helvetia Pharma, Basel]\nTo: Dr. Priya Nair & Mia Vance | Subject: Full Green Light – Signing Monday in Basel\n\nPriya, Mia—extraordinary results! Our board has lifted all holds and authorized the full €800M licensing agreement for signature on Monday morning in Basel. One heads-up: our patent attorneys in Munich just flagged an unexpected urgent filing at the European Patent Office targeting CB-902's core molecule. We need to review it before Monday's ceremony.",
     "model3Points": {
-      "p1": "12月13日（金）期限の共有クラウドドライブ整理および外部共有権限の棚卸し依頼。",
-      "p2": "6ヶ月以上非稼働のフォルダを'_ARCHIVE'へ移動し、契約終了済み外部業者の編集権限を削除すること。",
-      "p3": "12月13日までに未確認のフォルダは、ITセキュリティ部門により外部編集権限が自動的に無効化される。"
+      "p1": "独立委員会が29病院（1,740名）の盲検を正式解除し、目標基準22%を大きく上回る38.4%の認知低下抑制（副作用は偽薬と同等）を確認。",
+      "p2": "バーゼルのHelvetia Pharmaは保留を完全解除し、月曜朝の8億ユーロ提携契約署名へゴーサインを出した。",
+      "p3": "しかし直後、ミュンヘンの特許弁護士から「欧州特許庁（EPO）にCB-902の中核分子に対する謎の緊急異議申立が提出された」との警告が届く。"
     }
   },
   "vocab": [
     {
-      "term": "tidy up",
-      "meaning": "整理整頓する・きれいに片付ける",
-      "category": "日常会話",
-      "scene": "データ・オフィス整理",
-      "example": "IT asked all teams to tidy up their shared cloud folders."
-    },
-    {
-      "term": "go through",
-      "meaning": "（書類・データ・一覧に）一通り目を通す・精査する",
+      "term": "clear the bar",
+      "meaning": "（合格基準・要求水準を）クリアする・満たす",
       "category": "ビジネス",
-      "scene": "確認作業",
-      "example": "Please go through your completed folders this week."
+      "scene": "審査・業績目標",
+      "example": "CB-902 cleared the regulatory bar with room to spare."
     },
     {
-      "term": "dig through",
-      "meaning": "（大量の資料やデータを）かき分けて探す・精査する",
-      "category": "日常会話",
-      "scene": "調査・検索",
-      "example": "Archiving old files saves time digging through outdated drafts."
-    },
-    {
-      "term": "clutter up",
-      "meaning": "（場所や画面を）散らかす・ごちゃごちゃにする",
-      "category": "日常会話",
-      "scene": "整理・UI",
-      "example": "Dozens of inactive folders are cluttering up the main drive."
-    },
-    {
-      "term": "outdated",
-      "meaning": "時代遅れの・古くなった・期限切れの",
+      "term": "blow past",
+      "meaning": "（予想・目標・基準を）軽々と大幅に上回る",
       "category": "ビジネス",
-      "scene": "情報・システム",
-      "example": "Remove edit permissions for outdated vendor accounts."
+      "scene": "業績・研究開発",
+      "example": "Quarterly revenue blew past Wall Street's highest estimates."
     },
     {
-      "term": "convention",
-      "meaning": "慣例・命名規則・大会（naming convention＝命名ルール）",
-      "category": "IT・デジタル",
-      "scene": "データ管理",
-      "example": "Follow the standard file naming convention."
-    },
-    {
-      "term": "hygiene",
-      "meaning": "衛生管理（data hygiene＝データの健全性・整理維持）",
-      "category": "IT・デジタル",
-      "scene": "セキュリティ・DB",
-      "example": "Annual folder audits are part of our data hygiene program."
-    },
-    {
-      "term": "conclude",
-      "meaning": "終了する・結論を下す",
+      "term": "unequivocal",
+      "meaning": "明白な・曖昧さのない・一点の疑いもない",
       "category": "ビジネス",
-      "scene": "契約・会議",
-      "example": "Revoke access for contractors whose agreements have concluded."
+      "scene": "科学・法務・発表",
+      "example": "The clinical trial delivered unequivocal proof of efficacy."
     },
     {
-      "term": "view-only",
-      "meaning": "閲覧専用の（編集不可）",
-      "category": "IT・デジタル",
-      "scene": "権限設定",
-      "example": "Switch external contractor access from edit to view-only."
+      "term": "indistinguishable",
+      "meaning": "見分けがつかない・（統計上）差がない",
+      "category": "ビジネス",
+      "scene": "データ・品質比較",
+      "example": "Side effects were statistically indistinguishable from placebo."
     },
     {
-      "term": "subfolder",
-      "meaning": "サブフォルダ（階層下のフォルダ）",
-      "category": "IT・デジタル",
-      "scene": "ファイル管理",
-      "example": "Move completed projects into the Archive subfolder."
+      "term": "adverse event",
+      "meaning": "有害事象・副作用（治験・医療の定番用語）",
+      "category": "ビジネス",
+      "scene": "製薬・安全管理",
+      "example": "All clinics must log adverse events within twenty-four hours."
+    },
+    {
+      "term": "placebo",
+      "meaning": "偽薬・プラセボ",
+      "category": "ビジネス",
+      "scene": "臨床試験",
+      "example": "Patients on the active drug outperformed the placebo group."
+    },
+    {
+      "term": "benchmark",
+      "meaning": "基準点・ベンチマーク・比較指標",
+      "category": "ビジネス",
+      "scene": "業績・評価",
+      "example": "The therapy surpassed every clinical benchmark set by the board."
+    },
+    {
+      "term": "progression",
+      "meaning": "（病気の）進行・（計画の）進展",
+      "category": "ビジネス",
+      "scene": "医療・プロジェクト",
+      "example": "The compound slowed cognitive progression by thirty-eight percent."
     }
   ],
   "questions": [
     {
-      "id": "d34_q1",
+      "id": "s3d34_q1",
       "part": "Part 2",
       "isAudio": true,
-      "prompt": "What should project leads do with external contractors' file permissions?",
+      "prompt": "How did CB-902 perform compared with the clinical benchmarks?",
       "choices": [
-        "A) Change their access level to view-only.",
-        "B) Delete all contractor accounts immediately.",
-        "C) Grant them administrator rights for 2026."
+        "A) It barely met the twenty-two-percent minimum target.",
+        "B) It significantly exceeded every target benchmark.",
+        "C) It required six more months of testing in Vienna.",
+        "D) It showed no measurable difference from placebo."
       ],
-      "answerIndex": 0,
-      "explanation": "switch external access to view-only と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "didn't just clear the bar; it blew past every clinical benchmark（基準を軽々と大幅に上回った）ためBが正解です。"
     },
     {
-      "id": "d34_q2",
+      "id": "s3d34_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Before submitting the quarterly audit report, the senior accountant _______ every receipt to verify tax calculations.",
+      "prompt": "Driven by strong Asian enterprise adoption, fourth-quarter software bookings _______ analysts' consensus forecasts.",
       "choices": [
-        "A) went through",
-        "B) gave away",
-        "C) ran out",
-        "D) turned down"
+        "A) blew past",
+        "B) stood down",
+        "C) dropped out",
+        "D) fell for"
       ],
       "answerIndex": 0,
-      "explanation": "すべての領収書に目を通し精査した（went through）が正解です。"
+      "explanation": "アナリスト予想を大幅に上回った（blew past）ためAが正解です。"
     },
     {
-      "id": "d34_q3",
+      "id": "s3d34_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Employees should replace _______ product brochures in the lobby with the newly printed spring catalog.",
+      "prompt": "The board issued an _______ denial of media rumors regarding a hostile takeover bid.",
       "choices": [
-        "A) outdated",
-        "B) adjacent",
-        "C) unanimous",
-        "D) complimentary"
+        "A) opaque",
+        "B) unequivocal",
+        "C) fragile",
+        "D) stranded"
       ],
-      "answerIndex": 0,
-      "explanation": "古くなった製品パンフレット（outdated product brochures）が文脈に適合します。"
+      "answerIndex": 1,
+      "explanation": "買収の噂に対する一点の曖昧さもない明確な否定（unequivocal denial）のためBが正解です。"
     },
     {
-      "id": "d34_q4",
+      "id": "s3d34_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "What will occur if a department lead does not review their folders by December 13?",
+      "prompt": "Cross-referencing both documents, what sudden legal threat emerged right before Monday's signing in Basel?",
       "choices": [
-        "A) Outside users will automatically lose permission to edit files.",
-        "B) All files inactive for six months will be permanently deleted.",
-        "C) The folder owner will be locked out of CloudWorkspace.",
-        "D) IT Security will rename every file in the directory."
+        "A) The EMA refused to accept 29-site clinical data.",
+        "B) Alpine ColdExpress sued CamBio AI for unpaid fees.",
+        "C) Helvetia Pharma's board withdrew its €800M authorization.",
+        "D) An urgent challenge was filed against CB-902's core patent in Munich."
       ],
-      "answerIndex": 0,
-      "explanation": "automatically have external editing disabled by IT Security の言い換え A が正解です。"
+      "answerIndex": 3,
+      "explanation": "Document 2末尾の 'urgent filing at the European Patent Office targeting CB-902's core molecule' と一致するDが正解です。"
     }
   ]
 }

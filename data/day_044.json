@@ -1,170 +1,157 @@
 {
   "day": 44,
-  "level": 850,
-  "stageLabel": "Month 2 · Stage 2: Lv.850（高速連音適応・交渉と危機管理）",
-  "partFocus": "Part 4・6（社内研修・クロスファンクショナル連携の効率化）",
-  "title": "Breaking Down Departmental Silos & Async Updates",
+  "level": 900,
+  "stageLabel": "Season 3 · 第9章 国際物流：極低温輸送と航空便の攻防（Lv.900）",
+  "partFocus": "Ep.44 · Part 3・5・7（国際コールドチェーン標準化とHelios Apexの資金枯渇）",
+  "title": "Closing the Net",
   "listening": {
-    "title": "Operations Podcast: Replacing Status Meetings with Async Updates",
-    "accent": "en-US",
-    "summaryJa": "オペレーション部門長が、会議過多による生産性低下を防ぐため、単なる進捗報告会議を廃止して非同期の書面アップデート（async updates）へ切り替えた成功事例を語る音声。",
-    "script": "Over the past year, we noticed our product managers were spending nearly twenty hours a week in recurring status meetings, leaving very little time for deep strategic work. To break down departmental silos without clogging everyone's calendars, we introduced a new rule: routine progress updates must be posted asynchronously in our project hub every Wednesday afternoon. Live meetings are now reserved strictly for active problem-solving and decision-making. Within two months, meeting hours dropped by thirty-five percent while cross-team alignment actually improved.",
+    "title": "Episode 44: Closing the Net (Joint Press & Regulatory Debrief, London)",
+    "accent": "en-GB",
+    "summaryJa": "ロンドンへ戻ったMiaたち。3連続で巨額の相場操縦計画を阻止されたHelios Apexは資金繰りが急速に悪化し、投資家からの解約殺到（redemptions）で事実上の解体寸前へ追い込まれる。",
+    "script": "Mia, you've dealt Helios Apex three consecutive body blows in as many months—first the Meridian Strait accounts, then the $31M coffee futures freeze, and now a forty-million-euro wipeout on biotech put options. City sources tell me Helios's limited partners are heading for the exits, filing mass redemption notices to pull their capital out before the fund collapses under regulatory fines. Meanwhile, IATA and the European Medicines Agency asked CamBio and Thames Global to co-author a new European Biologic Cold-Chain Security Charter, incorporating both liquid-nitrogen redundancy and anti-jamming flash logs. Evelyn Thorne's empire is crumbling—yet SFO analysts warn she still controls one last undisclosed special-purpose vehicle registered in Luxembourg.",
     "phoneticNotes": [
       {
-        "phrase": "break down departmental silos",
-        "note": "silo（縦割り組織・他部署との壁）。break down silos（縦割りを打破する）。"
+        "phrase": "three consecutive body blows in as many months",
+        "note": "in as many months（同じ数の月＝わずか3ヶ月で3回）。body blow（痛烈な打撃）。"
       },
       {
-        "phrase": "clogging everyone's calendars",
-        "note": "clog（詰まらせる・いっぱいにする）。"
+        "phrase": "are heading for the exits",
+        "note": "head for the exits（投資家などが一斉に撤退・解約へ走る）。"
       },
       {
-        "phrase": "posted asynchronously",
-        "note": "asynchronously（非同期で＝各自が都合の良い時間に）。"
+        "phrase": "filing mass redemption notices",
+        "note": "redemption（ファンドや債券の解約・償還請求）。"
       },
       {
-        "phrase": "reserved strictly for",
-        "note": "「〜専用に限定されている」。"
+        "phrase": "undisclosed special-purpose vehicle",
+        "note": "SPV（特別目的事業体＝特定案件の買収や入札のために設立される法人）。"
       }
     ]
   },
   "reading": {
-    "docType": "社内働き方改革ガイドライン（Lv.850 中長文）",
-    "title": "Meeting Efficiency Charter: Shifting to Asynchronous Status Reporting",
-    "text": "From: Operations Excellence Team\nTo: All Global Project Leads & Managers\nSubject: New Meeting Charter – 'No-Agenda, No-Meeting' & Async Wednesdays\n\nTo reclaim focused work blocks across global time zones, Thames Global is adopting two core meeting standards starting January 11:\n\n1. Asynchronous Weekly Status Posts:\nRoutine project status updates will no longer be read aloud in live calls. Instead, project leads must post a concise 3-bullet update (Completed, In Progress, Blockers) in the Project Hub every Wednesday by 15:00 local time.\n\n2. 'No-Agenda, No-Meeting' Policy:\nCalendar invitations for live meetings must include a clear decision objective and pre-read links at least 24 hours in advance. Invitees are empowered to decline meetings lacking an agenda.\n\nAdditionally, Wednesday mornings (09:00–12:00) are designated as 'Focus Hours' with zero internal meetings permitted.",
+    "docType": "金融紙報道＋SFO最終追跡メモ（複数文書・Lv.900）",
+    "title": "Financial Times Brief: Helios Apex Redemptions & Luxembourg SPV Alert",
+    "text": "[Document 1: Financial Times – City Desk (March 28)]\nCayman-based hedge fund Helios Apex Master Fund has invoked an emergency 'redemption gate', temporarily freezing investor withdrawals after losing €40M on expired European biotech options following earlier UK court asset freezes. Industry insiders say the fund's remaining institutional backers are demanding an immediate wind-down.\n\n[Document 2: UK Serious Fraud Office – Intelligence Brief to Mia Vance]\nWhile Helios Apex's main trading pool is effectively immobilized, Luxembourg corporate filings reveal Evelyn Thorne transferred €18M into an undisclosed special-purpose vehicle ('Apex Civic Media S.à r.l.') six weeks ago. Its stated corporate purpose has nothing to do with cables, coffee, or medicine: 'International Sports Hosting Advisory & Global Broadcast Rights Acquisition.'",
     "model3Points": {
-      "p1": "1月11日導入の会議効率化憲章（定例進捗報告の非同期化とアジェンダ必須ルール）の通知。",
-      "p2": "毎週水曜15時までにProject Hubへ3項目報告を投稿し、会議招待は24時間前までに議題・事前資料を添付すること。",
-      "p3": "アジェンダのない会議招待は参加者が辞退でき、水曜午前（9:00〜12:00）は社内会議禁止の集中時間帯となる。"
+      "p1": "3連続の失敗で4,000万ユーロの損失を出したHelios Apexに投資家の解約請求が殺到し、ファンド側が緊急の解約制限（redemption gate）を発動して崩壊寸前となった金融紙報道。",
+      "p2": "一方でIATAとEMAは、MiaとPriyaに新しい欧州バイオ医薬品コールドチェーン保安憲章の共同執筆を依頼した。",
+      "p3": "しかしSFOの情報により、Evelynが6週間前にルクセンブルクの特別目的会社（Apex Civic Media）へ1,800万ユーロを移し、「国際スポーツ大会招致と放映権獲得」へ動いていることが判明する。"
     }
   },
   "vocab": [
     {
-      "term": "break down",
-      "meaning": "（障壁・縦割り・データを）打破する・細分化する",
+      "term": "head for the exits",
+      "meaning": "（投資家・関係者が危機を察知して）一斉に撤退・解約へ走る",
       "category": "ビジネス",
-      "scene": "組織改革・分析",
-      "example": "Shared project hubs help break down departmental silos."
+      "scene": "金融市場・投資",
+      "example": "Limited partners headed for the exits after the €40M option loss."
     },
     {
-      "term": "silo",
-      "meaning": "縦割り組織・閉鎖的な部門（silo mentality＝セクショナリズム）",
+      "term": "redemption",
+      "meaning": "（ファンドの）解約・（債券の）償還",
       "category": "ビジネス",
-      "scene": "組織論・経営",
-      "example": "Cross-functional teams eliminate communication silos."
+      "scene": "資産運用・金融",
+      "example": "The hedge fund imposed a gate to halt mass investor redemptions."
     },
     {
-      "term": "asynchronous",
-      "meaning": "非同期の（リアルタイムではなく各自のタイミングで進める）",
-      "category": "IT・デジタル",
-      "scene": "リモートワーク",
-      "example": "We shifted routine status checks to asynchronous written posts."
-    },
-    {
-      "term": "clog",
-      "meaning": "詰まらせる・ふさぐ",
-      "category": "日常会話",
-      "scene": "スケジュール・物流",
-      "example": "Unnecessary status calls were clogging everyone's calendars."
-    },
-    {
-      "term": "blocker",
-      "meaning": "進行を妨げる障害・ボトルネック課題",
-      "category": "IT・デジタル",
-      "scene": "アジャイル・進捗",
-      "example": "Highlight any technical blockers in your Wednesday update."
-    },
-    {
-      "term": "pre-read",
-      "meaning": "会議前に目を通しておく事前配布資料",
+      "term": "body blow",
+      "meaning": "痛烈な打撃・深刻なダメージ",
       "category": "ビジネス",
-      "scene": "会議運営",
-      "example": "Attach all pre-read documents 24 hours before the call."
+      "scene": "経営・競争報道",
+      "example": "Losing three consecutive bets dealt the fund a severe body blow."
     },
     {
-      "term": "charter",
-      "meaning": "憲章・基本方針・設立趣意書（チャーター便の意味も）",
+      "term": "special-purpose vehicle (SPV)",
+      "meaning": "特別目的事業体（特定案件の投資・入札用に設立される法人）",
       "category": "ビジネス",
-      "scene": "ガバナンス・規定",
-      "example": "The new meeting charter takes effect on January 11."
+      "scene": "金融・M&A・インフラ",
+      "example": "Evelyn shifted €18M into a Luxembourg special-purpose vehicle."
     },
     {
-      "term": "empower",
-      "meaning": "権限を与える・自律的に行動できるようにする",
+      "term": "crumble",
+      "meaning": "（帝国・組織・計画が）崩壊する・崩れ落ちる",
       "category": "ビジネス",
-      "scene": "マネジメント",
-      "example": "Staff are empowered to decline meetings without an agenda."
+      "scene": "経営・ニュース",
+      "example": "Once regulators froze its accounts, the trading empire crumbled."
     },
     {
-      "term": "alignment",
-      "meaning": "足並みが揃うこと・意見や方針の一致",
-      "category": "会議・交渉",
-      "scene": "組織連携",
-      "example": "Written updates improved alignment across global offices."
-    },
-    {
-      "term": "reclaim",
-      "meaning": "（時間・権利・資源を）取り戻す・回収する",
+      "term": "in as many",
+      "meaning": "同数の〜で（three blows in as many months＝3ヶ月で3度の打撃）",
       "category": "ビジネス",
-      "scene": "時間管理・IT",
-      "example": "The policy helps engineers reclaim uninterrupted focus hours."
+      "scene": "報道・プレゼン",
+      "example": "The firm opened four Asian hubs in as many years."
+    },
+    {
+      "term": "limited partner",
+      "meaning": "リミテッド・パートナー（ファンドに出資する有限責任投資家）",
+      "category": "ビジネス",
+      "scene": "ファンド・VC",
+      "example": "Institutional limited partners demanded an immediate wind-down."
+    },
+    {
+      "term": "immobilize",
+      "meaning": "（資金・車両・組織を）身動きできなくする・凍結する",
+      "category": "ビジネス",
+      "scene": "規制・物流",
+      "example": "Court injunctions effectively immobilized the main trading pool."
     }
   ],
   "questions": [
     {
-      "id": "d44_q1",
-      "part": "Part 4",
+      "id": "s3d44_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "What are live meetings now primarily used for according to the speaker?",
+      "prompt": "Why are Helios Apex's limited partners filing mass redemption notices?",
       "choices": [
-        "A) Solving problems and making decisions.",
-        "B) Reading weekly progress reports aloud.",
-        "C) Training newly hired project managers."
+        "A) To reinvest their profits into CB-902 clinical trials.",
+        "B) To withdraw their money before regulatory fines collapse the fund.",
+        "C) To fund the new European Biologic Cold-Chain Security Charter.",
+        "D) Because Evelyn Thorne was appointed chairwoman of IATA."
       ],
-      "answerIndex": 0,
-      "explanation": "reserved strictly for active problem-solving and decision-making と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "規制当局の制裁金でファンドが崩壊する前に資金を引き揚げる（pull their capital out before the fund collapses under regulatory fines）ためBが正解です。"
     },
     {
-      "id": "d44_q2",
+      "id": "s3d44_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "To _______ communication barriers between engineering and sales, the company introduced joint product workshops.",
+      "prompt": "Following the accounting scandal, institutional investors _______, causing the holding company's stock to fall thirty percent.",
       "choices": [
-        "A) break down",
-        "B) give in to",
-        "C) fall behind",
-        "D) turn down"
+        "A) headed for the exits",
+        "B) cleared the bar",
+        "C) breathed easy",
+        "D) met halfway"
       ],
       "answerIndex": 0,
-      "explanation": "部署間のコミュニケーションの壁を打破する（break down）が正解です。"
+      "explanation": "会計不祥事を受けて機関投資家が一斉に撤退・売却へ走った（headed for the exits）ためAが正解です。"
     },
     {
-      "id": "d44_q3",
+      "id": "s3d44_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "All meeting organizers must distribute _______ materials at least one day ahead so attendees can prepare questions.",
+      "prompt": "The infrastructure consortium established a dedicated _______ in Amsterdam to finance the offshore wind project separately from parent assets.",
       "choices": [
-        "A) pre-read",
-        "B) prepaid",
-        "C) retroactive",
-        "D) perishable"
+        "A) special-purpose vehicle",
+        "B) bonded warehouse",
+        "C) dry run",
+        "D) retraction"
       ],
       "answerIndex": 0,
-      "explanation": "事前配布資料（pre-read materials）が文脈に適合します。"
+      "explanation": "親会社資産と切り離して洋上風力発電を資金調達するための特別目的事業体（special-purpose vehicle）を設立したためAが正解です。"
     },
     {
-      "id": "d44_q4",
+      "id": "s3d44_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "What are employees permitted to do if they receive a meeting invitation without an agenda?",
+      "prompt": "Cross-referencing both documents, what industry is Evelyn Thorne's Luxembourg vehicle targeting next?",
       "choices": [
-        "A) Turn down the invitation.",
-        "B) Reschedule the meeting for Wednesday morning.",
-        "C) Forward the invitation to Operations Excellence.",
-        "D) Attend only the first fifteen minutes."
+        "A) European pharmaceutical cold-chain freight.",
+        "B) Agricultural satellite insurance syndicates.",
+        "C) International sports hosting and global broadcast rights.",
+        "D) Subsea fiber-optic cable manufacturing."
       ],
-      "answerIndex": 0,
-      "explanation": "Invitees are empowered to decline meetings lacking an agenda の言い換え A が正解です。"
+      "answerIndex": 2,
+      "explanation": "Document 2の 'International Sports Hosting Advisory & Global Broadcast Rights Acquisition' と一致するCが正解です。"
     }
   ]
 }

@@ -1,0 +1,157 @@
+{
+  "day": 86,
+  "level": 900,
+  "stageLabel": "Season 6 · 第18章 最終決戦：グローバルM&A公聴会と大団円（Lv.900+）",
+  "partFocus": "Ep.86 · Part 3・5・7（ブリュッセルDG COMP公聴会：偽りの「欧州半導体主権」演説の論破）",
+  "title": "The Brussels Hearing",
+  "listening": {
+    "title": "Episode 86: The Brussels Hearing (DG Competition Oral Hearing)",
+    "accent": "en-GB",
+    "summaryJa": "木曜午前、ブリュッセル欧州競争総局のM&A口頭聴聞会。Henrik Lindholmは「米国・アジア勢に対抗する欧州独自の半導体チャンピオン誕生だ」と美辞麗句を並べるが、Miaは資金の68%がケイマン諸島の正体不明シンジケートから出ている事実を突きつける。",
+    "script": "Commissioners, thank you for convening this Phase II oral hearing on Case M.11904. Mr. Lindholm has just wrapped his €14 billion takeover of RheinLitho AG in the flag of 'European technological sovereignty,' promising new research labs in Frankfurt and Eindhoven. That rhetoric doesn't square with the balance sheet. According to Swiss and Luxembourg banking filings subpoenaed this month, sixty-eight percent of Boreal's acquisition financing—nine-point-five billion euros—originates from opaque Cayman holding vehicles controlled by Crown Meridian Capital, the exact syndicate whose accounts were frozen across London, Zurich, and The Hague for market manipulation and export-control evasion. Handing Europe's premier lithography toolmaker to an unvetted offshore shell network isn't technological sovereignty—it's a Trojan horse.",
+    "phoneticNotes": [
+      {
+        "phrase": "wrapped his €14 billion takeover ... in the flag of",
+        "note": "wrap [政策・取引] in the flag of ~（愛国心や大義名分を隠れ蓑にする）。"
+      },
+      {
+        "phrase": "That rhetoric doesn't square with the balance sheet",
+        "note": "not square with（〜と一致しない・辻褄が合わない）。"
+      },
+      {
+        "phrase": "subpoenaed this month",
+        "note": "subpoena（裁判所・当局が文書提出命令・召喚令状を出す、発音注意：bは発音せずサピーナ）。"
+      },
+      {
+        "phrase": "it's a Trojan horse",
+        "note": "Trojan horse（トロイの木馬＝味方を装って内部から崩壊させる仕掛け）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "ブリュッセル公聴会提出証拠表＋EU外資審査委員会意見書（複数文書・Lv.900+）",
+    "title": "DG COMP Oral Hearing Exhibit #EU-86 & FDI Security Opinion",
+    "text": "[Document 1: Acquisition Capital Structure Audit – Case #M.11904]\nTotal Purchase Consideration: €14.0 Billion\n- Boreal Sovereign Corporate Cash: €1.8B (12.9%)\n- European Bank Bridge Loans: €2.7B (19.3%)\n- Cayman Offshore Syndicated Notes (Crown Meridian Residual Vehicles): €9.5B (67.8% — beneficial owners masked behind bearer trusts).\n\n[Document 2: EU Foreign Direct Investment (FDI) Screening Committee – Urgent Opinion (May 28)]\nPursuant to EU FDI Screening Regulation 2019/452 Article 4, critical dual-use semiconductor lithography equipment directly affects Union security and public order. Because 67.8% of bidder financing traces to sanctioned offshore entities implicated in hardware-Trojan export violations, the Committee recommends formal prohibition on national-security grounds.",
+    "model3Points": {
+      "p1": "ブリュッセル公聴会でHenrik Lindholmが「欧州技術主権」を掲げて演説したのに対し、Miaは買収資金140億ユーロの67.8%（95億ユーロ）が制裁対象のケイマン系オフショア資金である矛盾を暴いた。",
+      "p2": "美辞麗句と貸借対照表が全く一致せず（does not square with）、欧州最大の半導体露光装置メーカーをトロイの木馬（Trojan horse）として乗っ取る工作であることを立証。",
+      "p3": "EU対内直接投資（FDI）審査委員会も国家安全保障上の理由から買収禁止を勧告する意見書を提出した。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "square with",
+      "meaning": "（主張・説明が事実や数字と）一致する・辻褄が合う",
+      "category": "ビジネス",
+      "scene": "監査・議論・分析",
+      "example": "Lindholm's sovereignty rhetoric does not square with the filings."
+    },
+    {
+      "term": "Trojan horse",
+      "meaning": "トロイの木馬（味方や有益な提案を装って内部から破壊する仕掛け）",
+      "category": "IT・デジタル",
+      "scene": "セキュリティ・M&A",
+      "example": "The €14B takeover functioned as a corporate Trojan horse."
+    },
+    {
+      "term": "subpoena",
+      "meaning": "（文書提出命令・召喚令状で）提出を命じる・召喚する（発音：サピーナ）",
+      "category": "ビジネス",
+      "scene": "法務・当局調査",
+      "example": "Regulators subpoenaed confidential Luxembourg banking records."
+    },
+    {
+      "term": "rhetoric",
+      "meaning": "美辞麗句・修辞・大げさな演説",
+      "category": "ビジネス",
+      "scene": "広報・政治・スピーチ",
+      "example": "Commissioners looked past the CEO's lofty sovereignty rhetoric."
+    },
+    {
+      "term": "evasion",
+      "meaning": "回避・脱法行為（tax evasion / export-control evasion）",
+      "category": "ビジネス",
+      "scene": "法務・税務・貿易",
+      "example": "The syndicate was cited for repeated export-control evasion."
+    },
+    {
+      "term": "bearer",
+      "meaning": "持参人払いの・無記名の（bearer trust / bearer bond＝匿名性の高い証券・信託）",
+      "category": "ビジネス",
+      "scene": "金融・オフショア",
+      "example": "Beneficial owners hid behind unregistered bearer trusts."
+    },
+    {
+      "term": "implicate",
+      "meaning": "（不正・事件に）関与していることを示す・巻き込む",
+      "category": "ビジネス",
+      "scene": "捜査・監査",
+      "example": "The offshore lenders were implicated in hardware-Trojan exports."
+    },
+    {
+      "term": "public order",
+      "meaning": "公の秩序・治安（security and public order＝安全保障と公序）",
+      "category": "ビジネス",
+      "scene": "EU法・国際規制",
+      "example": "Semiconductor lithography affects European security and public order."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s6d86_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "Why does Mia argue that Boreal's takeover of RheinLitho would harm rather than help European technological sovereignty?",
+      "choices": [
+        "A) Because RheinLitho plans to stop manufacturing lithography machines.",
+        "B) Because 68% of the funding comes from an opaque offshore syndicate linked to export violations.",
+        "C) Because Frankfurt and Eindhoven have no qualified semiconductor engineers.",
+        "D) Because the European Central Bank banned all-cash corporate mergers."
+      ],
+      "answerIndex": 1,
+      "explanation": "買収資金の68%（95億ユーロ）が相場操縦や輸出規制違反で凍結されたケイマン諸島の不透明なシンジケート由来であり、欧州技術主権どころかトロイの木馬になるためBが正解です。"
+    },
+    {
+      "id": "s6d86_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Internal auditors rejected the regional manager's expense summary because the reported travel totals did not _______ credit-card receipts.",
+      "choices": [
+        "A) square with",
+        "B) cry foul over",
+        "C) push ahead with",
+        "D) sneak past"
+      ],
+      "answerIndex": 0,
+      "explanation": "報告された出張合計がクレジットカード明細と一致しなかった（did not square with）ためAが正解です。"
+    },
+    {
+      "id": "s6d86_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Parliamentary investigators _______ ten years of internal correspondence from the telecommunications monopoly during the antitrust inquiry.",
+      "choices": [
+        "A) subpoenaed",
+        "B) etched",
+        "C) remitted",
+        "D) thawed"
+      ],
+      "answerIndex": 0,
+      "explanation": "独禁調査中に通信独占企業から10年分の社内文書を令状により提出させた（subpoenaed）ためAが正解です。"
+    },
+    {
+      "id": "s6d86_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, what percentage of the €14.0B acquisition price is financed by European bank bridge loans?",
+      "choices": [
+        "A) 12.9%.",
+        "B) 19.3%.",
+        "C) 45.8%.",
+        "D) 67.8%."
+      ],
+      "answerIndex": 1,
+      "explanation": "Document 1の 'European Bank Bridge Loans: €2.7B (19.3%)' と一致するBが正解です。"
+    }
+  ]
+}

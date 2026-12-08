@@ -1,170 +1,157 @@
 {
   "day": 54,
   "level": 900,
-  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-  "partFocus": "Part 2・6・7（サプライヤー倫理規定・内部通報と監査是正措置）",
-  "title": "Supplier Code of Conduct Audit & Corrective Action Plan (CAP)",
+  "stageLabel": "Season 4 · 第11章 メディア＆AI：配信独占権と著作権（Lv.900）",
+  "partFocus": "Ep.54 · Part 2・5・7（ジュネーブ国際メディア仲裁：緊急差止命令の審理）",
+  "title": "The Geneva Injunction",
   "listening": {
-    "title": "Procurement Ethics Call: Addressing Factory Overtime Findings",
-    "accent": "en-US",
-    "summaryJa": "サステナブル調達責任者が、アジアの委託製造工場の定期社会監査で発見された時間外労働の上限超過について、即座の取引停止ではなく90日間の是正措置計画（CAP）と再監査で改善を促す方針を話す会話。",
-    "script": "We just received the independent social-compliance audit report for our electronics assembly partner in Penang. While workplace safety and wage records were spotless, the auditors flagged excessive overtime hours during peak October production. Rather than cutting ties immediately—which would leave workers without livelihoods—our Supplier Code of Conduct calls for a ninety-day Corrective Action Plan. We've instructed the factory management to cap weekly shifts at sixty hours and hire twenty additional technicians, and we'll send auditors back in April to verify compliance.",
+    "title": "Episode 54: The Geneva Injunction (Emergency Arbitration Hearing)",
+    "accent": "en-GB",
+    "summaryJa": "ジュネーブの国際メディア仲裁廷で開かれた緊急審理。Apex側の弁護士は「遅延バッファは単なるテスト用機能だった」と必死に言い逃れを図るが、仲裁団は電子透かしとジブラルタル直結仕様を重く見て、配信差止命令と入札失格の仮処分を下す。",
+    "script": "Order in the tribunal, please. Having reviewed the sworn forensic evidence submitted jointly by the Global Broadcasters Union, VocalForge Prague, and Ms. Vance's risk desk, this emergency arbitration panel is ready to deliver its interim ruling. Apex Civic Media's contention that the six-second public buffer and Gibraltar raw-feed tap were merely 'unused diagnostic routines' does not hold water. Combined with clear evidence of deliberate EU copyright opt-out stripping, the panel hereby grants an immediate cross-border injunction barring deployment of VoxGlobal AI across all 2030 Games venues. Furthermore, we recommend that the Federation's Executive Board disqualify Apex Civic Media from the five-billion-dollar tender prior to next week's London summit.",
     "phoneticNotes": [
       {
-        "phrase": "wage records were spotless",
-        "note": "spotless（一点の曇りもない・完璧な）。"
+        "phrase": "deliver its interim ruling",
+        "note": "interim ruling（暫定裁定・仮処分決定）。"
       },
       {
-        "phrase": "Rather than cutting ties immediately",
-        "note": "cut ties（関係を断つ・取引を打ち切る）。"
+        "phrase": "Apex Civic Media's contention that",
+        "note": "contention（法廷・議論での主張・言い分）。"
       },
       {
-        "phrase": "calls for a ninety-day",
-        "note": "call for（〜を要求する・必要とする）。calls-for-a が連結します。"
+        "phrase": "does not hold water",
+        "note": "not hold water（主張や言い訳が筋が通らない・根拠が崩れる）。"
       },
       {
-        "phrase": "to verify compliance",
-        "note": "法令・規定の遵守を検証する。"
+        "phrase": "grants an immediate cross-border injunction",
+        "note": "injunction（差止命令）。"
       }
     ]
   },
   "reading": {
-    "docType": "複数文書形式（サプライヤー監査報告書＋是正計画承諾書：Lv.900）",
-    "title": "Social Audit #SA-882 & Penang Facility Corrective Action Plan",
-    "text": "[Document 1: Independent Social Compliance Audit – Finding Summary]\nFacility: Penang Precision Assembly Sdn. Bhd. (Malaysia)\nAudit Date: January 15, 2027\n- Health & Fire Safety: Fully Compliant (Zero findings)\n- Living Wage & Benefits: Fully Compliant (Zero findings)\n- Working Hours (Finding #WH-01 – Major Non-Conformance): Payroll logs from October 2026 showed 18 assembly staff worked 68–72 hours/week, exceeding Thames Global's 60-hour maximum threshold.\nRequired Action: Submit a binding Corrective Action Plan (CAP) within 14 days and pass an unannounced follow-up audit within 90 days.\n\n[Document 2: Factory Management CAP Commitment Letter]\nFrom: Dato' Lim Wei Jie, Managing Director, Penang Precision Assembly\nDate: January 24, 2027\nWe acknowledge Finding #WH-01 and have already onboarded 22 additional assembly operators this week to eliminate peak-season overtime spikes. Biometric shift-clock locks have been programmed to prevent any employee from logging more than 60 hours per week.",
+    "docType": "ジュネーブ国際仲裁廷の暫定裁定書（Lv.900）",
+    "title": "Geneva Media Arbitration Panel – Interim Injunction Order #ARB-2030-9",
+    "text": "COURT OF ARBITRATION FOR SPORTS & MEDIA (GENEVA)\nCase #ARB-2030-9 | Claimants: Global Broadcasters Union & London 2030 Ethics Committee\nRespondent: Apex Civic Media S.à r.l. (Luxembourg)\n\nOperative Interim Order (Effective Immediately, April 7):\n1. Injunction Granted: Respondent is enjoined from licensing, demonstrating, or deploying VoxGlobal AI within any Federation-sanctioned competition pending full copyright restitution.\n2. Tender Disqualification Recommendation: Given substantiated breaches of EU AI Act Article 53 and Media Integrity Rule 24 (latency asymmetry), the Panel recommends immediate disqualification of Respondent's $2.1B Package B bid.\n3. Asset Preservation: Luxembourg and Gibraltar banking authorities are notified to freeze €18M in bid-bond escrows pending cost awards.",
     "model3Points": {
-      "p1": "ペナン委託工場の社会監査で判明した10月繁忙期の労働時間超過（週68〜72時間、上限60時間超）に関する監査報告と是正承諾書。",
-      "p2": "14日以内のCAP提出と90日以内の抜き打ち再監査合格により取引を継続すること。",
-      "p3": "工場側は既に22名の作業員を追加採用し、生体認証タイムカードで週60時間超の打刻を自動ロックする対策を実施済み。"
+      "p1": "ジュネーブ国際メディア仲裁廷が、Apex側の「テスト用機能」という言い訳を退け（does not hold water）、VoxGlobal AIの即時使用差止命令（injunction）を発令。",
+      "p2": "同時に連盟理事会へPackage B（21億ドル入札）の即時失格を勧告し、ルクセンブルクとジブラルタルの金融当局へ入札保証金1,800万ユーロの凍結を通知した。",
+      "p3": "EU AI法違反と賭博不正の二重の証拠が完璧に噛み合い、Evelynのメディア戦略は法廷で完膚なきまでに粉砕された。"
     }
   },
   "vocab": [
     {
-      "term": "cut ties",
-      "meaning": "（企業・人物との）関係を断つ・取引を打ち切る",
+      "term": "not hold water",
+      "meaning": "（主張・理屈・言い訳が）筋が通らない・根拠薄弱で通用しない",
+      "category": "会議・交渉",
+      "scene": "法廷・議論・審査",
+      "example": "Apex's excuse about diagnostic routines did not hold water."
+    },
+    {
+      "term": "interim",
+      "meaning": "暫定の・中間の・仮の（interim ruling＝仮処分 / interim CEO＝暫定CEO）",
       "category": "ビジネス",
-      "scene": "調達・パートナー関係",
-      "example": "We prefer helping suppliers improve rather than cutting ties immediately."
+      "scene": "法務・経営",
+      "example": "The Geneva panel issued an immediate interim injunction."
     },
     {
-      "term": "call for",
-      "meaning": "（規定・状況が〜を）要求する・必要とする",
+      "term": "contention",
+      "meaning": "（議論・訴訟での）主張・論点・争点",
       "category": "ビジネス",
-      "scene": "規定・提言",
-      "example": "Our ethics policy calls for a 90-day corrective action plan."
+      "scene": "法務・交渉",
+      "example": "Arbitrators rejected the respondent's contention on jurisdiction."
     },
     {
-      "term": "spotless",
-      "meaning": "一点の曇りもない・完璧な・清潔な",
-      "category": "日常会話",
-      "scene": "監査・評価",
-      "example": "The factory's fire safety and wage records were spotless."
-    },
-    {
-      "term": "unannounced",
-      "meaning": "予告なしの・抜き打ちの",
+      "term": "enjoin",
+      "meaning": "（裁判所が特定行為を）差し止める・法的に禁じる",
       "category": "ビジネス",
-      "scene": "監査・視察",
-      "example": "Auditors will conduct an unannounced follow-up inspection."
+      "scene": "法務・訴訟",
+      "example": "The respondent was enjoined from deploying VoxGlobal AI."
     },
     {
-      "term": "non-conformance",
-      "meaning": "不適合・規定違反（non-conformityと同義）",
+      "term": "substantiated",
+      "meaning": "証拠によって立証された・裏付けられた",
       "category": "ビジネス",
-      "scene": "品質・社会監査",
-      "example": "Excessive overtime was logged as a major non-conformance."
+      "scene": "監査・裁判",
+      "example": "Substantiated violations of Rule 24 triggered disqualification."
     },
     {
-      "term": "binding",
-      "meaning": "法的拘束力のある・義務を伴う",
+      "term": "restitution",
+      "meaning": "原状回復・損害賠償・返還",
       "category": "ビジネス",
-      "scene": "契約・合意",
-      "example": "Suppliers must sign a binding Corrective Action Plan."
+      "scene": "法務・文化財・知財",
+      "example": "Broadcasters sought full copyright restitution and legal costs."
     },
     {
-      "term": "biometric",
-      "meaning": "生体認証の（指紋・顔認証など）",
-      "category": "IT・デジタル",
-      "scene": "セキュリティ・勤怠",
-      "example": "Biometric time clocks enforce weekly shift limits."
-    },
-    {
-      "term": "acknowledge",
-      "meaning": "（事実・受領・指摘を）認める・受領通知する",
+      "term": "bid bond",
+      "meaning": "入札保証金（大規模入札の履行を担保する預託金）",
       "category": "ビジネス",
-      "scene": "公式文書・謝罪",
-      "example": "Factory management formally acknowledged the audit finding."
+      "scene": "公共入札・インフラ",
+      "example": "Authorities froze €18M held in Luxembourg bid-bond escrows."
     },
     {
-      "term": "livelihood",
-      "meaning": "生計・暮らしの糧",
+      "term": "tribunal",
+      "meaning": "仲裁廷・特別法廷・審判所",
       "category": "ビジネス",
-      "scene": "ESG・社会影響",
-      "example": "Sudden contract termination can harm local workers' livelihoods."
-    },
-    {
-      "term": "Code of Conduct",
-      "meaning": "行動規範・倫理規定",
-      "category": "ビジネス",
-      "scene": "コンプラ・調達",
-      "example": "All tier-one vendors must sign our Supplier Code of Conduct."
+      "scene": "国際法務・仲裁",
+      "example": "Three senior arbitrators presided over the Geneva tribunal."
     }
   ],
   "questions": [
     {
-      "id": "d54_q1",
-      "part": "Part 3",
+      "id": "s4d54_q1",
+      "part": "Part 2",
       "isAudio": true,
-      "prompt": "Why did Thames Global decide not to cancel its contract with the Penang factory right away?",
+      "prompt": "How did the arbitration panel view Apex Civic Media's explanation for the six-second video buffer?",
       "choices": [
-        "A) Doing so would negatively affect the factory workers' income.",
-        "B) No other suppliers in Asia manufacture precision sensors.",
-        "C) The audit found zero issues with working hours."
+        "A) They accepted it as a harmless diagnostic feature.",
+        "B) They dismissed it as unconvincing and granted an injunction.",
+        "C) They delayed their decision until after the London summit.",
+        "D) They ordered BBC and NHK to pay Apex's legal fees."
       ],
-      "answerIndex": 0,
-      "explanation": "which would leave workers without livelihoods と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "言い訳は筋が通らない（does not hold water）として即時差止命令を下したためBが正解です。"
     },
     {
-      "id": "d54_q2",
+      "id": "s4d54_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Following the data breach investigation, the retail chain _______ all ties with the third-party payment processor.",
+      "prompt": "Once auditors reviewed the customs timestamps, the distributor's claim of unavoidable port weather delays simply did not _______.",
       "choices": [
-        "A) cut",
-        "B) drew",
-        "C) held",
-        "D) met"
+        "A) blow past",
+        "B) clear the bar",
+        "C) hold water",
+        "D) cut corners"
       ],
-      "answerIndex": 0,
-      "explanation": "cut ties with（〜との関係を断つ）が正解です。"
+      "answerIndex": 2,
+      "explanation": "通関タイムスタンプ照合の結果、天候遅延という主張は筋が通らなかった（did not hold water）ためCが正解です。"
     },
     {
-      "id": "d54_q3",
+      "id": "s4d54_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "To ensure objective quality verification, government health inspectors conduct _______ visits to food processing facilities.",
+      "prompt": "While the board conducts an international search for a permanent chief executive, the CFO will serve as _______ CEO.",
       "choices": [
-        "A) unannounced",
-        "B) retroactive",
-        "C) complimentary",
-        "D) portable"
+        "A) interim",
+        "B) obscure",
+        "C) defiant",
+        "D) inaudible"
       ],
       "answerIndex": 0,
-      "explanation": "抜き打ちの・予告なしの訪問（unannounced visits）が文脈に適合します。"
+      "explanation": "正式CEO選定までの暫定CEO（interim CEO）を務めるためAが正解です。"
     },
     {
-      "id": "d54_q4",
+      "id": "s4d54_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Cross-referencing both documents, how is the Penang factory enforcing the 60-hour weekly work limit?",
+      "prompt": "According to the interim order, what financial step are banking authorities in Luxembourg and Gibraltar notified to take?",
       "choices": [
-        "A) By programming automated restrictions into its shift-clock system.",
-        "B) By closing the assembly floor every Friday afternoon.",
-        "C) By reducing base hourly wages for overtime shifts.",
-        "D) By outsourcing peak orders to a facility in London."
+        "A) Transfer $2.1B directly to the Global Broadcasters Union.",
+        "B) Release €18M back to Apex Civic Media immediately.",
+        "C) Freeze €18M in bid-bond escrow accounts pending cost awards.",
+        "D) Refund all municipal stadium bonds issued by Valencia."
       ],
-      "answerIndex": 0,
-      "explanation": "文書2の 'Biometric shift-clock locks have been programmed to prevent any employee from logging more than 60 hours per week' と一致する A が正解です。"
+      "answerIndex": 2,
+      "explanation": "Item 3の 'freeze €18M in bid-bond escrows pending cost awards' と一致するCが正解です。"
     }
   ]
 }

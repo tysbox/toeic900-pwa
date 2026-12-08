@@ -1,0 +1,157 @@
+{
+  "day": 71,
+  "level": 900,
+  "stageLabel": "Season 5 · 第15章 金融主権：中央銀行デジタル通貨と為替介入（Lv.900+）",
+  "partFocus": "Ep.71 · Part 3・5・7（フランクフルトECB司令室：原子時計同期による防御構築）",
+  "title": "Project Aurora",
+  "listening": {
+    "title": "Episode 71: Project Aurora (ECB Frankfurt Command Floor)",
+    "accent": "en-GB",
+    "summaryJa": "フランクフルトのECB決済司令室。日曜夜、MiaとKenはECB・英中銀・スイス中銀の決済技術責任者へNovakの作戦書を提示。公衆NTP時刻同期を遮断し、衛星GPSと原子時計の二重独立検証（atomic clock consensus）へ切り替える緊急防御を構築する。",
+    "script": "Thank you for granting us emergency access to the ECB settlement floor on a Sunday evening, Director Lindner. Based on Viktor Novak's decrypted blueprint, Boreal Sovereign plans to attack Project Aurora's 09:00 CET opening tomorrow—not by breaking your blockchain cryptography, but by feeding a four-hundred-millisecond time lag into Frankfurt's public Network Time Protocol relays. If Frankfurt's EUR ledger thinks it's four-tenths of a second behind Zurich and London, Boreal's eighty-five-million-euro Tier-2 node can cherry-pick stale FX quotes during volatile opening minutes. To neutralize that vector without postponing Europe's flagship launch, Ken recommends cutting public NTP feeds tonight and locking all three central bank nodes to independent optical atomic clocks via dedicated fiber.",
+    "phoneticNotes": [
+      {
+        "phrase": "cherry-pick stale FX quotes",
+        "note": "cherry-pick（自分に都合の良い条件・有利な価格だけをつまみ食い・選別する）。"
+      },
+      {
+        "phrase": "To neutralize that vector",
+        "note": "neutralize（脅威や攻撃経路を無力化する）。vector（サイバー攻撃の侵入経路）。"
+      },
+      {
+        "phrase": "without postponing Europe's flagship launch",
+        "note": "看板プロジェクトの開始を延期せずに。"
+      },
+      {
+        "phrase": "independent optical atomic clocks",
+        "note": "独立した光原子時計（ナノ秒精度の時刻基準）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "3中央銀行合同緊急技術変更指令（Lv.900+）",
+    "title": "Project Aurora – Pre-Launch Timing Hardening Order #ECB-71",
+    "text": "JOINT TECHNICAL DIRECTIVE – ECB / BANK OF ENGLAND / SWISS NATIONAL BANK\nIssued: Sunday, May 17, 22:30 CET | Effective Prior to May 18, 09:00 CET Launch\n\n1. Decoupling Public Time Feeds: All Project Aurora EUR, GBP, and CHF validator nodes shall immediately disconnect from public internet NTP pools and synchronize exclusively via dedicated PTB/NPL optical atomic-clock fiber links (maximum allowable drift: < 5 milliseconds).\n2. Tier-2 Node Surveillance: Zurich Tier-2 Pilot Account #CH-T2-09 (linked to Boreal Sovereign's custodian) shall remain active under 'Silent Shadow Monitoring'—rather than being suspended early—so central bank regulators can capture binding forensic proof if an active arbitrage exploit is attempted tomorrow morning.",
+    "model3Points": {
+      "p1": "ECB・英中銀・スイス中銀が日曜22:30に緊急技術指令を発出し、公衆NTP時刻同期を遮断して許容誤差5ミリ秒未満の専用光原子時計リンクへ切り替えた。",
+      "p2": "さらにBoreal関連のチューリッヒ口座（#CH-T2-09）は事前停止せず、あえて『サイレント監視（Silent Shadow Monitoring）』下に残す高度な罠を張った。",
+      "p3": "明日09:00の開始と同時にBorealが攻撃を仕掛けてきた決定的瞬間を現行犯で捕捉し、背後組織を完全に法廷へ引きずり出す作戦である。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "cherry-pick",
+      "meaning": "（自分に都合の良いデータ・条件・価格だけを）つまみ食いする・いいとこ取りする",
+      "category": "ビジネス",
+      "scene": "金融・統計・交渉",
+      "example": "Clock drift allows bots to cherry-pick stale exchange rates."
+    },
+    {
+      "term": "neutralize",
+      "meaning": "（脅威・攻撃・悪影響を）無力化する・無効にする",
+      "category": "IT・デジタル",
+      "scene": "サイバー防衛・リスク管理",
+      "example": "Optical atomic clocks neutralize external NTP spoofing vectors."
+    },
+    {
+      "term": "vector",
+      "meaning": "（サイバー攻撃の）侵入経路・攻撃手段（attack vector）",
+      "category": "IT・デジタル",
+      "scene": "サイバーセキュリティ",
+      "example": "Engineers closed the timing attack vector before Monday's open."
+    },
+    {
+      "term": "decouple",
+      "meaning": "（依存関係・システム・経済を）切り離す・分離する",
+      "category": "ビジネス",
+      "scene": "IT設計・国際経済",
+      "example": "Central banks decoupled settlement nodes from public NTP pools."
+    },
+    {
+      "term": "hardening",
+      "meaning": "（システムの）堅牢化・セキュリティ強化",
+      "category": "IT・デジタル",
+      "scene": "インフラ防衛",
+      "example": "Sunday's hardening order cut maximum clock drift below 5 ms."
+    },
+    {
+      "term": "validator node",
+      "meaning": "バリデータノード（分散台帳の取引正当性を検証・承認するサーバー）",
+      "category": "IT・デジタル",
+      "scene": "CBDC・ブロックチェーン",
+      "example": "All three central bank validator nodes passed atomic sync tests."
+    },
+    {
+      "term": "exploit",
+      "meaning": "（システムの脆弱性を突く）悪用行為・攻撃手法（動詞：悪用する）",
+      "category": "IT・デジタル",
+      "scene": "セキュリティ・金融",
+      "example": "Silent monitoring will record any attempted arbitrage exploit."
+    },
+    {
+      "term": "four-tenths of a second",
+      "meaning": "0.4秒（400ミリ秒）",
+      "category": "ビジネス",
+      "scene": "数値・高速取引",
+      "example": "Even four-tenths of a second creates massive FX arbitrage gaps."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s5d71_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "How does Ken propose stopping Boreal's clock-drift attack without delaying Monday's CBDC launch?",
+      "choices": [
+        "A) By locking all three central bank nodes to dedicated optical atomic clocks.",
+        "B) By banning all Swiss franc settlements during the opening hour.",
+        "C) By shutting down the North Sea power interconnector until Tuesday.",
+        "D) By replacing blockchain cryptography with paper wire transfers."
+      ],
+      "answerIndex": 0,
+      "explanation": "公衆NTPを切って3中銀ノードを専用光ファイバー経由の独立光原子時計にロックする（locking all three central bank nodes to independent optical atomic clocks）ためAが正解です。"
+    },
+    {
+      "id": "s5d71_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Auditors warned that the regional sales team could not _______ only its strongest three branches when reporting nationwide revenue growth.",
+      "choices": [
+        "A) decouple",
+        "B) cherry-pick",
+        "C) neutralize",
+        "D) authenticate"
+      ],
+      "answerIndex": 1,
+      "explanation": "好調な3支店だけをつまみ食いして（cherry-pick）全国成長率を報告してはならないためBが正解です。"
+    },
+    {
+      "id": "s5d71_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "To reduce supply vulnerabilities, European electronics makers are gradually _______ critical battery assembly from single-country hubs.",
+      "choices": [
+        "A) minting",
+        "B) decoupling",
+        "C) skimming",
+        "D) striking"
+      ],
+      "answerIndex": 1,
+      "explanation": "単一国拠点から重要電池組立を段階的に切り離している（decoupling）ためBが正解です。"
+    },
+    {
+      "id": "s5d71_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "According to Document 1, why did central bank regulators decide NOT to suspend Zurich Account #CH-T2-09 on Sunday night?",
+      "choices": [
+        "A) Because Boreal Sovereign holds diplomatic immunity in Switzerland.",
+        "B) Because the ECB lacked authority to freeze Tier-2 liquidity.",
+        "C) To gather binding legal evidence if an attack is attempted during Monday's live session.",
+        "D) Because Account #CH-T2-09 was already closed after the Vienna summit."
+      ],
+      "answerIndex": 2,
+      "explanation": "Item 2の 'so central bank regulators can capture binding forensic proof if an active arbitrage exploit is attempted tomorrow morning' と一致するCが正解です。"
+    }
+  ]
+}

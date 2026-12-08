@@ -1,0 +1,157 @@
+{
+  "day": 78,
+  "level": 900,
+  "stageLabel": "Season 6 · 第16章 国際海事仲裁：北極海航路の通行料独占（Lv.900+）",
+  "partFocus": "Ep.78 · Part 2・5・7（流氷に閉じ込められたコンテナ船団と海難救助義務の駆け引き）",
+  "title": "The Stranded Convoy",
+  "listening": {
+    "title": "Episode 78: The Stranded Convoy (Arctic Rescue Coordination)",
+    "accent": "en-GB",
+    "summaryJa": "仲裁審理の最中、突然の北極低気圧による流氷移動で、ロッテルダムから横浜へ向かうコンテナ船3隻がSector 3の氷縁に閉じ込められる。わずか20海里先にいるBorealの砕氷船は「18億ドル仲裁の異議取り下げ書に署名しなければ救助しない」と人質交渉に出る。",
+    "script": "Mia, drop everything—we have a live maritime emergency in Sector 3! An unexpected polar squall pushed heavy pack ice across the shipping lane an hour ago, trapping three Europe–Asia container ships carrying medical supplies and precision machinery. Boreal's heavy icebreaker, the MV Boreal Vanguard, is anchored just twenty nautical miles away. Yet when the convoy captain radioed for assistance, Boreal's bridge refused to weigh anchor unless the shipping line signed an emergency waiver acknowledging Boreal's exclusive toll jurisdiction! That is a blatant violation of the International Salvage Convention, which obligates every master at sea to render assistance to vessels in distress without preconditions. I'm putting the Norwegian Coast Guard and the Hague Tribunal President on the line right now.",
+    "phoneticNotes": [
+      {
+        "phrase": "refused to weigh anchor unless",
+        "note": "weigh anchor（錨を上げて出航する）。"
+      },
+      {
+        "phrase": "That is a blatant violation of",
+        "note": "blatant（露骨な・あからさまな・言語道断の）。"
+      },
+      {
+        "phrase": "render assistance to vessels in distress",
+        "note": "render assistance（援助・救助を提供する）。in distress（遭難・危機状態にある）。"
+      },
+      {
+        "phrase": "without preconditions",
+        "note": "無条件で・事前条件なしに。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "Boreal砕氷船の無線要求文＋国際海難救助条約抜粋（複数文書・Lv.900+）",
+    "title": "VHF Radio Transcript #ARC-99 & International Salvage Convention Article 10",
+    "text": "[Document 1: Recorded VHF Maritime Radio – MV Boreal Vanguard (May 23, 14:12 UTC)]\nTo: Master, MV Nordic Express (Convoy Lead)\nMessage: 'Boreal Vanguard is standing by at 74°N. Given pending litigation at The Hague, our underwriters prohibit uninsured ice-breaking operations. Transmit signed Form BS-9 (acknowledging Sector 3 private pilotage fees and waiving legal claims) via satellite fax to initiate immediate tow and channel clearance.'\n\n[Document 2: International Convention on Salvage (1989) – Article 10 & PCA Emergency Order]\nArticle 10(1): 'Every master is bound, so far as he can do so without serious danger to his vessel and persons thereon, to render assistance to any person in danger of being lost at sea.'\nPCA Tribunal Emergency Directive (14:40 UTC): The Tribunal orders Claimant Boreal Sovereign to dispatch MV Boreal Vanguard immediately and unconditionally to assist the stranded convoy; failure to comply within 30 minutes will result in immediate dismissal of Case #PCA-2027-88 with prejudice.",
+    "model3Points": {
+      "p1": "北極海で流氷に閉じ込められたコンテナ船団3隻に対し、20海里先にいるBorealの砕氷船が「通行料承認と法的請求放棄書（Form BS-9）への署名がなければ救助しない」と人質交渉を仕掛けた。",
+      "p2": "1989年国際海難救助条約第10条は「海上の船長は人命・船舶の危機に対し無条件で救助を行う義務」を定めており、露骨な条約違反（blatant violation）である。",
+      "p3": "ハーグ仲裁廷は「30分以内に無条件で救助に出動しなければ仲裁申立を『既判力付きで即時棄却（dismissal with prejudice）』する」緊急命令を下し、砕氷船を出動させた。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "weigh anchor",
+      "meaning": "錨を上げて出航する・出発する",
+      "category": "ビジネス",
+      "scene": "海運・物流",
+      "example": "The icebreaker refused to weigh anchor without a signed fee waiver."
+    },
+    {
+      "term": "blatant",
+      "meaning": "露骨な・あからさまな・言語道断の",
+      "category": "ビジネス",
+      "scene": "法務・コンプラ・報道",
+      "example": "Refusing distress aid was a blatant breach of maritime law."
+    },
+    {
+      "term": "render assistance",
+      "meaning": "（遭難船や危機にある相手へ）援助・救助を提供する",
+      "category": "ビジネス",
+      "scene": "海事法・国際協力",
+      "example": "Ship masters are legally bound to render assistance in distress."
+    },
+    {
+      "term": "in distress",
+      "meaning": "遭難して・危機的状況に陥って（financial distress＝経営危機）",
+      "category": "ビジネス",
+      "scene": "海運・企業再建",
+      "example": "Three cargo vessels in distress radioed for icebreaker support."
+    },
+    {
+      "term": "with prejudice",
+      "meaning": "既判力付きで（同一事案での再提訴を永久に禁じる形で棄却すること）",
+      "category": "ビジネス",
+      "scene": "国際法務・仲裁",
+      "example": "Non-compliance triggers immediate dismissal with prejudice."
+    },
+    {
+      "term": "convoy",
+      "meaning": "船団・輸送隊・護送車列",
+      "category": "ビジネス",
+      "scene": "海運・物流",
+      "example": "A three-ship container convoy was trapped by shifting pack ice."
+    },
+    {
+      "term": "precondition",
+      "meaning": "前提条件（without preconditions＝無条件で）",
+      "category": "ビジネス",
+      "scene": "外交・契約交渉",
+      "example": "Emergency rescue must be provided without commercial preconditions."
+    },
+    {
+      "term": "squall",
+      "meaning": "スコール・突風を伴う激しい嵐",
+      "category": "ビジネス",
+      "scene": "気象・海運",
+      "example": "A sudden polar squall pushed heavy ice across the lane."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s6d78_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "Why did the captain of the MV Boreal Vanguard initially refuse to help the trapped container ships?",
+      "choices": [
+        "A) The icebreaker had run out of fuel near Murmansk.",
+        "B) Boreal demanded the shipping company first sign a waiver accepting its toll authority.",
+        "C) The Norwegian Coast Guard ordered all vessels to stay anchored.",
+        "D) Severe fog prevented the icebreaker from locating the convoy."
+      ],
+      "answerIndex": 1,
+      "explanation": "海運会社がBorealの排他的通行料管轄権を認める緊急放棄書に署名しない限り錨を上げない（refused to weigh anchor unless the shipping line signed an emergency waiver）と拒んだためBが正解です。"
+    },
+    {
+      "id": "s6d78_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Exporting restricted dual-use semiconductors without a government license constitutes a _______ violation of international trade regulations.",
+      "choices": [
+        "A) blatant",
+        "B) dormant",
+        "C) tentative",
+        "D) staggered"
+      ],
+      "answerIndex": 0,
+      "explanation": "無許可での軍民両用半導体輸出は国際貿易規制への露骨な・あからさまな違反（blatant violation）であるためAが正解です。"
+    },
+    {
+      "id": "s6d78_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Because the plaintiff repeatedly ignored court discovery orders, the judge dismissed the lawsuit _______, barring any future refiling.",
+      "choices": [
+        "A) on a hunch",
+        "B) in limbo",
+        "C) with prejudice",
+        "D) off the record"
+      ],
+      "answerIndex": 2,
+      "explanation": "将来の再提訴を永久に禁じる既判力付きの棄却（dismissed ... with prejudice）としたためCが正解です。"
+    },
+    {
+      "id": "s6d78_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, how long did the Hague Tribunal give Boreal Sovereign to dispatch its icebreaker before dismissing its $1.8B claim?",
+      "choices": [
+        "A) Twenty minutes.",
+        "B) Within 30 minutes.",
+        "C) Twenty-four hours.",
+        "D) Until May 24 at noon."
+      ],
+      "answerIndex": 1,
+      "explanation": "Document 2末尾の 'failure to comply within 30 minutes will result in immediate dismissal of Case #PCA-2027-88 with prejudice' と一致するBが正解です。"
+    }
+  ]
+}

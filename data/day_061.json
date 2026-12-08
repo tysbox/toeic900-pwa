@@ -1,0 +1,157 @@
+{
+  "day": 61,
+  "level": 900,
+  "stageLabel": "Season 5 · 第13章 エネルギー防衛：北海送電網の周波数異常（Lv.900+）",
+  "partFocus": "Ep.61 · Part 3・5・7（北海海底送電網の微小周波数振動と電力卸売市場の異変）",
+  "title": "Fifty Hertz",
+  "listening": {
+    "title": "Episode 61: Fifty Hertz (Brussels Grid Operations Command)",
+    "accent": "en-GB",
+    "summaryJa": "欧州インフラ強靭化評議会（EIRC）の独立委員長に就任したMiaとKen。初仕事として、英国・ノルウェー・ドイツを結ぶ北海海底連系送電線（North Sea Interconnector）で深夜に繰り返される50Hzからの微小な周波数振動（oscillation）を調査する。",
+    "script": "Welcome to Brussels, Chairwoman Vance. I wish your first week at the European Infrastructure Resilience Council were quieter, but our Nordic grid monitors picked up something unprecedented at 02:14 CET. Across the high-voltage subsea interconnector linking Blyth in northern England to western Norway and northern Germany, grid frequency oscillated sharply between 49.72 and 50.28 hertz for eleven consecutive seconds. That may sound trivial to a layperson, yet European turbines automatically trip offline if deviations breach half a hertz. Even stranger, right as balancing reserves kicked in to stabilize the grid, intraday wholesale electricity prices in Frankfurt spiked thirty-four percent for a single fifteen-minute settlement block. This wasn't a sudden drop in North Sea wind—someone is probing our automatic frequency-response relays.",
+    "phoneticNotes": [
+      {
+        "phrase": "picked up something unprecedented",
+        "note": "pick up（センサーや監視網が異常を感知・捕捉する）。unprecedented（前例のない）。"
+      },
+      {
+        "phrase": "sound trivial to a layperson",
+        "note": "layperson（専門家ではない一般人・門外漢）。"
+      },
+      {
+        "phrase": "automatically trip offline",
+        "note": "trip offline（保護装置が作動して発電機や送電線が自動遮断・停止する）。"
+      },
+      {
+        "phrase": "probing our automatic frequency-response",
+        "note": "probe（システムの弱点や反応を探る・打診する）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "欧州送電運用者会議（ENTSO-E）異常報告＋電力市場約定記録（複数文書・Lv.900+）",
+    "title": "North Sea Interconnector Telemetry & EPEX Spot Intraday Spike",
+    "text": "[Document 1: ENTSO-E Grid Stability Bulletin – Incident #NS-501 (May 4)]\nCorridor: North Sea HVDC Interconnector (1.4 GW Capacity: UK ↔ Norway ↔ Germany)\nEvent Window: 02:14:03 – 02:14:14 CET (Duration: 11 seconds)\nTelemetry: Frequency swung ±0.28 Hz despite steady 14 m/s offshore wind readings. Automated Fast Frequency Response (FFR) batteries discharged 320 MWh to prevent cascading turbine trips.\n\n[Document 2: EPEX SPOT Intraday Power Exchange – Settlement Alert]\nDuring the 02:15–02:30 CET delivery block immediately following the frequency dip, automated algorithmic desks cleared 1,800 MWh of peak-reserve electricity at €218/MWh (up 34% from the €162/MWh overnight baseline). Notably, 62% of those high-priced reserve offers were submitted by a single newly licensed Nordic virtual power plant aggregator—just ninety seconds before the oscillation began.",
+    "model3Points": {
+      "p1": "北海海底連系送電線で11秒間の異常な周波数振動（±0.28Hz）が発生し、停電防止用の自動調整電源（FFR）が作動した。",
+      "p2": "直後の15分間電力市場で卸売価格が34%急騰（162→218ユーロ/MWh）し、その高値予備電力の62%が振動開始の90秒前に新興の北欧仮想発電所（VPP）業者から出品されていた。",
+      "p3": "風力変動ではなく、電力卸売価格を人為的に吊り上げるために送電網の保護リレーを意図的に揺さぶるサイバー・市場複合攻撃の疑いが濃厚。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "trip offline",
+      "meaning": "（発電機・送電設備が保護装置により）自動遮断・停止する",
+      "category": "IT・デジタル",
+      "scene": "電力インフラ・設備運用",
+      "example": "Turbines automatically trip offline if frequency breaches 0.5 Hz."
+    },
+    {
+      "term": "probe",
+      "meaning": "（システムの弱点・相手の反応を）探る・調査する",
+      "category": "IT・デジタル",
+      "scene": "サイバー防衛・監査",
+      "example": "Attackers were probing the interconnector's response relays."
+    },
+    {
+      "term": "layperson",
+      "meaning": "門外漢・専門家ではない一般人",
+      "category": "ビジネス",
+      "scene": "プレゼン・解説",
+      "example": "A 0.28-hertz swing sounds minor to a layperson, not to engineers."
+    },
+    {
+      "term": "cascading",
+      "meaning": "連鎖的な（cascading failure＝ドミノ倒し式の大規模停電・障害）",
+      "category": "IT・デジタル",
+      "scene": "インフラ・金融危機",
+      "example": "Grid batteries discharged immediately to prevent cascading trips."
+    },
+    {
+      "term": "intraday",
+      "meaning": "日中取引の・当日時間内の（intraday power market＝時間前電力市場）",
+      "category": "ビジネス",
+      "scene": "エネルギー・金融市場",
+      "example": "Intraday electricity prices spiked 34% for one 15-minute block."
+    },
+    {
+      "term": "aggregator",
+      "meaning": "アグリゲーター（多数の小規模電源やデータを束ねて取引する事業者）",
+      "category": "ビジネス",
+      "scene": "再エネ・VPP・IT",
+      "example": "A newly licensed Nordic aggregator supplied 62% of reserve bids."
+    },
+    {
+      "term": "unprecedented",
+      "meaning": "前例のない・かつてない",
+      "category": "ビジネス",
+      "scene": "ニュース・危機報告",
+      "example": "Grid monitors logged an unprecedented sub-second oscillation."
+    },
+    {
+      "term": "trivial",
+      "meaning": "些細な・取るに足らない",
+      "category": "ビジネス",
+      "scene": "評価・リスク分析",
+      "example": "Never dismiss seemingly trivial voltage anomalies on HVDC lines."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s5d61_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "Why does the speaker say the 0.28-hertz oscillation was NOT caused by a sudden drop in wind?",
+      "choices": [
+        "A) Wind turbines in northern England were offline for maintenance.",
+        "B) Offshore wind speeds remained steady while wholesale prices spiked right afterward.",
+        "C) European grids never experience wind fluctuations at night.",
+        "D) Balancing batteries failed to discharge during the eleven-second window."
+      ],
+      "answerIndex": 1,
+      "explanation": "北海の風速は安定していたにもかかわらず周波数振動が起き、直後に15分枠の電力価格が34%急騰したことから、自然現象ではなくリレーへの探り（probing）と判断しているためBが正解です。"
+    },
+    {
+      "id": "s5d61_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "To prevent a _______ blackout across neighboring regions, automated switches isolated the damaged substation within forty milliseconds.",
+      "choices": [
+        "A) trivial",
+        "B) cascading",
+        "C) murky",
+        "D) interim"
+      ],
+      "answerIndex": 1,
+      "explanation": "連鎖的な大規模停電（cascading blackout）を防ぐために損傷変電所を切り離したためBが正解です。"
+    },
+    {
+      "id": "s5d61_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Because the technical briefing will be attended by municipal policymakers, please avoid jargon and explain the grid architecture in _______ terms.",
+      "choices": [
+        "A) layperson's",
+        "B) custodian's",
+        "C) scrutineer's",
+        "D) consignor's"
+      ],
+      "answerIndex": 0,
+      "explanation": "専門家ではない一般人にも分かる言葉で（in layperson's terms）説明するよう求めているためAが正解です。"
+    },
+    {
+      "id": "s5d61_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, what suspicious timing links the Nordic aggregator to Incident #NS-501?",
+      "choices": [
+        "A) It submitted 62% of the high-priced reserve offers 90 seconds before the oscillation started.",
+        "B) It reduced its offshore wind generation 15 minutes after prices fell.",
+        "C) It refused to supply electricity to Frankfurt during the 02:15–02:30 block.",
+        "D) It purchased 320 MWh from ENTSO-E at the €162/MWh overnight baseline."
+      ],
+      "answerIndex": 0,
+      "explanation": "Document 2末尾の '62% of those high-priced reserve offers were submitted by a single newly licensed Nordic virtual power plant aggregator—just ninety seconds before the oscillation began' と一致するAが正解です。"
+    }
+  ]
+}

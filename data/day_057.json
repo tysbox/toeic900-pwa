@@ -1,170 +1,157 @@
 {
   "day": 57,
   "level": 900,
-  "stageLabel": "Month 2 · Stage 3: Lv.900（本番高難度・話者意図と複数文書精密照合）",
-  "partFocus": "Part 3・4（意図問題・株主アクティビズムと自社株買い・配当政策）",
-  "title": "Capital Allocation Briefing: Share Buyback vs. R&D Reinvestment",
+  "stageLabel": "Season 4 · 第12章 世界情勢：ロンドン最終決着（Lv.900）",
+  "partFocus": "Ep.57 · Part 3・5・7（4シーズン全資金ルートの完全包囲と最終口座の凍結）",
+  "title": "The Sovereign Trail",
   "listening": {
-    "title": "Treasury Strategy Call: Returning Excess Cash to Shareholders",
-    "accent": "en-GB",
-    "summaryJa": "財務担当VPが、潤沢な手元フリーキャッシュフローの使途について、AI製品開発へのR&D投資を最優先しつつ、余剰資金で総額3,000万ポンドの自社株買い（share buyback）を実施する資本配分方針を説明する高速音声。",
-    "script": "Good morning, everyone. Following another year of strong cash conversion, Thames Global ended FY2026 with ninety-five million pounds in unrestricted cash on the balance sheet. Several institutional shareholders have asked how we intend to deploy that surplus liquidity. Our capital-allocation hierarchy remains clear: first, we fund high-return organic R&D and cloud infrastructure; second, we evaluate bolt-on acquisitions; and third, we return excess capital to shareholders. Accordingly, the board has authorized a thirty-million-pound share repurchase program to be executed over the next twelve months.",
+    "title": "Episode 57: The Sovereign Trail (Joint SFO–FINMA–Luxembourg War Room)",
+    "accent": "en-US",
+    "summaryJa": "公聴会を翌日に控え、Kenと英・瑞・ルクセンブルクの合同金融捜査班は、Season 1（海底ケーブル）からSeason 4（放映権）まで全4件の工作資金を一気通貫で結ぶ巨大なマネーフロー図を完成させる。",
+    "script": "Mia, take a look at this unified ledger we just built with SFO, FINMA, and Luxembourg's financial intelligence unit. For the first time, all four seasons connect into a single financial blueprint. Every shell entity we ran into—Meridian Horizon in Lisbon, Andes Horizon in Brazil, the Vaduz patent foundation in Munich, and Apex Civic Media in Geneva—drew liquidity from one master clearing facility backed by an unregulated offshore syndicate called 'Crown Meridian Capital.' Even better, Evelyn's decision to turn state's evidence wasn't out of remorse: her backers cut her loose last week and tried to pin all four regulatory investigations solely on her. By locking down Crown Meridian's European correspondent accounts tonight, we close the loop before Friday's gavel drops.",
     "phoneticNotes": [
       {
-        "phrase": "strong cash conversion",
-        "note": "キャッシュコンバージョン（利益を実際の現金へ転換する効率）。"
+        "phrase": "turn state's evidence",
+        "note": "turn state's evidence（共犯者が司法取引で検察側の証人に転じる）。"
       },
       {
-        "phrase": "deploy that surplus liquidity",
-        "note": "surplus liquidity（余剰手元流動性・余剰資金）。"
+        "phrase": "wasn't out of remorse",
+        "note": "out of remorse（良心の呵責・後悔から）。"
       },
       {
-        "phrase": "high-return organic R&D",
-        "note": "organic growth / R&D（M&Aではなく自社内部での開発・成長）。"
+        "phrase": "her backers cut her loose last week",
+        "note": "cut [人] loose（見捨てる・トカゲの尻尾切りをする・縁を切る）。"
       },
       {
-        "phrase": "bolt-on acquisitions",
-        "note": "ボルトオン買収（既存事業を補完・強化する中小型企業の買収）。"
+        "phrase": "pin all four regulatory investigations solely on her",
+        "note": "pin [罪・責任] on [人]（罪や責任を〜に押し付ける・なすりつける）。"
       }
     ]
   },
   "reading": {
-    "docType": "複数文書形式（RNS規制開示プレスリリース＋証券アナリストノート：Lv.900）",
-    "title": "Regulatory News Announcement: £30M Share Repurchase & Capital Policy",
-    "text": "[Document 1: London Regulatory News Service (RNS) Announcement]\nThames Global plc – Commencement of £30 Million Share Buyback Programme\nLondon, February 4, 2027: Thames Global plc announces that, pursuant to shareholder authority granted at its AGM, it has instructed Barclays Capital to execute an irrevocable, non-discretionary share repurchase program of up to £30,000,000 commencing February 8, 2027 and concluding no later than February 7, 2028. Repurchased ordinary shares will be canceled to reduce issued share capital.\n\n[Document 2: Equity Research Note – Sterling Securities]\n'Thames Global's £30M buyback represents roughly 3.5% of its current market capitalization. Importantly, even after funding the buyback and £18M in planned FY2027 AI R&D capex, the company retains £47M in cash reserves—leaving ample dry powder for bolt-on European SaaS acquisitions.'",
+    "docType": "国際合同金融捜査・資金連関サマリー（Lv.900）",
+    "title": "Cross-Border Asset Freeze Summary – 'Crown Meridian Capital' Network",
+    "text": "JOINT FINANCIAL INTELLIGENCE BRIEF – SFO (UK) / FINMA (CH) / CRF (LU)\nDate: April 10, 21:00 GMT | Classification: Law Enforcement & Court Use\n\nMaster Funding Architecture Uncovered:\n1. Season 1 (Meridian Strait Subsea Outage): Funded via Meridian Horizon Fund → £41.6M short gains frozen by UK High Court.\n2. Season 2 (AgriSat-7 & Brazilian Coffee Futures): Funded via Andes Horizon Commodities → $31.4M ICE gains frozen.\n3. Season 3 (CB-902 Clinical & EPO Forgery): Funded via Liechtenstein Trust → €40.0M put options expired worthless.\n4. Season 4 (2030 Games Broadcast & Ad Monopoly): Funded via Apex Civic Media → €18.0M bid bond frozen in Luxembourg.\n\nCoordinated Action Tonight:\nEuropean banking regulators have simultaneously frozen €290M in unallocated reserves held by parent syndicate 'Crown Meridian Capital' across Zurich, Luxembourg, and Gibraltar pending Evelyn Thorne's sworn testimony tomorrow.",
     "model3Points": {
-      "p1": "Thames Global社による総額3,000万ポンドの自社株買いプログラム（2027年2月8日〜2028年2月7日）のロンドン市場開示と証券アナリスト分析。",
-      "p2": "Barclays Capitalに委託して自社株買いを実行し、取得した普通株式は消却（cancel）して発行済株式数を減らすこと。",
-      "p3": "自社株買い（3,000万ポンド）とAI研究開発設備投資（1,800万ポンド）を差し引いても4,700万ポンドの現金が残り、今後の買収余力（dry powder）も十分確保されている。"
+      "p1": "英・スイス・ルクセンブルク3カ国当局の合同捜査により、Season 1〜4の全工作を統括していた親シンジケート『Crown Meridian Capital』の全体資金網が解明された。",
+      "p2": "Evelynが自主出頭・司法取引（turn state's evidence）に踏み切った真の理由は後悔ではなく、背後勢力が彼女をトカゲの尻尾切り（cut her loose）にして全責任を押し付けようとしたため。",
+      "p3": "今夜、欧州3拠点にある親シンジケートの未配分資金2億9,000万ユーロが一斉凍結され、包囲網が完全に閉じた。"
     }
   },
   "vocab": [
     {
-      "term": "bolt-on",
-      "meaning": "既存事業に付け加えて補完する（bolt-on acquisition＝補完的M&A）",
-      "category": "ビジネス",
-      "scene": "M&A・経営戦略",
-      "example": "We retain cash reserves for selective bolt-on acquisitions."
+      "term": "cut loose",
+      "meaning": "（都合の悪くなった部下や協力者を）見捨てる・切り捨てる",
+      "category": "日常会話",
+      "scene": "組織・不祥事",
+      "example": "Once the Geneva ruling hit, her backers cut Evelyn loose."
     },
     {
-      "term": "liquidity",
-      "meaning": "流動性・手元資金（surplus liquidity＝余剰資金）",
-      "category": "ビジネス",
-      "scene": "財務・金融",
-      "example": "Management plans to deploy surplus liquidity into R&D and buybacks."
+      "term": "pin ... on",
+      "meaning": "（罪・失敗・責任を特定の人物へ）押し付ける・なすりつける",
+      "category": "日常会話",
+      "scene": "監査・社内政治",
+      "example": "The syndicate tried to pin all four investigations solely on her."
     },
     {
-      "term": "organic",
-      "meaning": "自社本来の・内部成長による（M&Aによる外部成長の対義語）",
+      "term": "turn state's evidence",
+      "meaning": "（共犯者が減刑と引き換えに）検察側証人に転じる",
       "category": "ビジネス",
-      "scene": "経営・業績分析",
-      "example": "Organic revenue grew eleven percent excluding recent acquisitions."
+      "scene": "司法取引・法務",
+      "example": "Faced with abandonment, Evelyn agreed to turn state's evidence."
     },
     {
-      "term": "pursuant to",
-      "meaning": "〜に従って・〜に基づいて（法務・開示文書の超頻出前置詞句）",
-      "category": "ビジネス",
-      "scene": "英国法務・IR",
-      "example": "The buyback is conducted pursuant to shareholder approval."
+      "term": "remorse",
+      "meaning": "深い後悔・良心の呵責",
+      "category": "日常会話",
+      "scene": "法廷・報道",
+      "example": "She cooperated out of self-preservation, not out of remorse."
     },
     {
-      "term": "irrevocable",
-      "meaning": "取り消し不能の・変更できない",
+      "term": "close the loop",
+      "meaning": "（調査・手続き・連絡の）輪を閉じる・最終完了させる",
       "category": "ビジネス",
-      "scene": "金融・契約",
-      "example": "The bank was given an irrevocable mandate to repurchase shares."
+      "scene": "プロジェクト・監査",
+      "example": "Freezing the Gibraltar accounts closed the loop on the inquiry."
     },
     {
-      "term": "capex (capital expenditure)",
-      "meaning": "設備投資・資本的支出（対義語：opex＝運営費）",
+      "term": "gavel",
+      "meaning": "（裁判長・議長・競売人が叩く）木槌・ガベル",
       "category": "ビジネス",
-      "scene": "財務・会計",
-      "example": "FY2027 AI infrastructure capex is budgeted at £18 million."
+      "scene": "法廷・総会・競売",
+      "example": "All four accounts were locked before Friday's gavel dropped."
     },
     {
-      "term": "market capitalization",
-      "meaning": "株式時価総額",
+      "term": "unregulated",
+      "meaning": "規制対象外の・監督の目が届かない",
       "category": "ビジネス",
-      "scene": "株式市場・IR",
-      "example": "The buyback equals 3.5% of the firm's market capitalization."
+      "scene": "金融・オフショア",
+      "example": "Liquidity flowed from an unregulated offshore syndicate."
     },
     {
-      "term": "dry powder",
-      "meaning": "（買収や投資のために温存している）待機資金・投資余力",
+      "term": "blueprint",
+      "meaning": "青写真・全体設計図",
       "category": "ビジネス",
-      "scene": "投資・M&A",
-      "example": "The balance sheet holds ample dry powder for future deals."
-    },
-    {
-      "term": "unrestricted",
-      "meaning": "使途制限のない・自由に使用できる",
-      "category": "ビジネス",
-      "scene": "財務諸表",
-      "example": "The firm holds £95M in unrestricted cash and equivalents."
-    },
-    {
-      "term": "hierarchy",
-      "meaning": "優先順位・階層構造",
-      "category": "ビジネス",
-      "scene": "経営・組織",
-      "example": "R&D sits at the top of our capital-allocation hierarchy."
+      "scene": "戦略・建築",
+      "example": "The unified ledger exposed a single four-part financial blueprint."
     }
   ],
   "questions": [
     {
-      "id": "d57_q1",
-      "part": "Part 4",
+      "id": "s4d57_q1",
+      "part": "Part 3",
       "isAudio": true,
-      "prompt": "What is Thames Global's top priority for using its cash reserves?",
+      "prompt": "According to Ken, why did Evelyn Thorne agree to testify for UK prosecutors?",
       "choices": [
-        "A) Investing in internal research and cloud infrastructure.",
-        "B) Repurchasing thirty million pounds of company stock.",
-        "C) Acquiring competing software companies in Asia."
+        "A) She felt deep remorse for hurting Brazilian coffee farmers.",
+        "B) Her financial backers abandoned her and tried to blame her for everything.",
+        "C) She wanted to help London win the 2030 Host City vote.",
+        "D) Luxembourg authorities offered her €18 million in bid bonds."
       ],
-      "answerIndex": 0,
-      "explanation": "first, we fund high-return organic R&D and cloud infrastructure と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "後悔（remorse）からではなく、背後勢力が見捨てて（cut her loose）全4件の責任を彼女1人に押し付けようとした（pin ... solely on her）ためBが正解です。"
     },
     {
-      "id": "d57_q2",
+      "id": "s4d57_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "_______ Section 12 of the Corporate Governance Code, all independent directors must stand for annual re-election.",
+      "prompt": "Rather than accepting management accountability, the former director attempted to _______ the compliance failure _______ junior IT staff.",
       "choices": [
-        "A) Pursuant to",
-        "B) Inasmuch as",
-        "C) Irrespective",
-        "D) Notwithstanding that"
+        "A) comb ... through",
+        "B) siphon ... off",
+        "C) pin ... on",
+        "D) bundle ... into"
       ],
-      "answerIndex": 0,
-      "explanation": "企業統治コード第12条に従って（Pursuant to）が正解です。"
+      "answerIndex": 2,
+      "explanation": "不祥事の責任を若手ITスタッフへ押し付けようとした（pin ... on）ためCが正解です。"
     },
     {
-      "id": "d57_q3",
+      "id": "s4d57_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Rather than pursuing large mergers, the software group focuses on small _______ acquisitions that add specialized AI features.",
+      "prompt": "Before publishing the final merger integration report, please send an email to regional directors to _______ on outstanding HR questions.",
       "choices": [
-        "A) bolt-on",
-        "B) perishable",
-        "C) retroactive",
-        "D) vacant"
+        "A) close the loop",
+        "B) go dark",
+        "C) fly blind",
+        "D) back down"
       ],
       "answerIndex": 0,
-      "explanation": "既存事業を補完する小型買収（bolt-on acquisitions）が文脈に適合します。"
+      "explanation": "残っている人事課題に最終的な区切りをつける・完了させる（close the loop）ためAが正解です。"
     },
     {
-      "id": "d57_q4",
+      "id": "s4d57_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Cross-referencing both documents, what will happen to the shares bought back by Barclays Capital?",
+      "prompt": "According to the Joint Financial Intelligence Brief, how much in unallocated parent syndicate reserves was frozen across Zurich, Luxembourg, and Gibraltar?",
       "choices": [
-        "A) They will be permanently canceled.",
-        "B) They will be distributed to employees as performance bonuses.",
-        "C) They will be transferred to Sterling Securities.",
-        "D) They will be held until February 2028 and resold."
+        "A) €18 million.",
+        "B) €40 million.",
+        "C) €290 million.",
+        "D) £41.6 million."
       ],
-      "answerIndex": 0,
-      "explanation": "文書1の 'Repurchased ordinary shares will be canceled to reduce issued share capital' と一致する A が正解です。"
+      "answerIndex": 2,
+      "explanation": "Coordinated Action Tonightの 'simultaneously frozen €290M in unallocated reserves held by parent syndicate Crown Meridian Capital' と一致するCが正解です。"
     }
   ]
 }

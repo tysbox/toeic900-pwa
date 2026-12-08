@@ -1,170 +1,157 @@
 {
   "day": 15,
   "level": 850,
-  "stageLabel": "Stage 2: 850点台突破（速度強化・会議交渉と障害対応）",
-  "partFocus": "Part 3・7（顧客クレーム対応・SLA違反補償）",
-  "title": "Enterprise Client SLA Credit & Retention Call",
+  "stageLabel": "Season 1 · 第3章 経済・世界情勢：封鎖された海峡（Lv.850）",
+  "partFocus": "Ep.15 · Part 3・4・5・7（Season 1 完結：海峡再開と次シーズンへの伏線）",
+  "title": "The Real Route",
   "listening": {
-    "title": "Account Review: Addressing Service Latency with a Key Client",
+    "title": "Episode 15: The Real Route (Season 1 Finale – London & Lisbon)",
     "accent": "en-GB",
-    "summaryJa": "アカウントマネージャーが重要顧客に対し、先月のAPI応答遅延について陳謝し、契約上のサービスクレジット（利用料減額）と専任技術サポートの割り当てを提案する会話。",
-    "script": "Thank you for making time for this call, Mr. Henderson. I want to address the API latency spikes your team experienced last Tuesday. First, please accept our sincere apologies for the disruption to your order-processing workflow. Although our engineers rolled out a permanent fix within four hours, the incident briefly dipped below our ninety-nine-point-nine-percent uptime guarantee. Accordingly, we are applying an automatic fifteen-percent service credit to your December invoice. In addition, we've assigned a dedicated solutions architect to review your integration setup next week at no charge, just to ensure everything runs seamlessly going forward.",
+    "summaryJa": "FCAがMeridian Horizonの口座を凍結し、沿岸2国も海峡の商業航行とケーブル修理船の入域を再開。Thames Globalのケーブルは復旧し、Elenaの博物館へ古地図も返還される見通しとなるが、Miaの元へ「軌道上の衛星」に関する新たな異常警報が届く。",
+    "script": "Well, Mia, we can finally breathe easy—at least for today. Following our joint briefing with the Financial Conduct Authority, UK courts froze Meridian Horizon Fund's trading accounts this morning, and Arthur Sterling was detained at Zurich Airport. Better yet, once coastal regulators verified that the seismic readings came from natural thermal vents—not a pipeline leak—they lifted the Meridian Strait closure at noon. Our repair vessel is already splicing Trunk Line #4, and full London–Singapore capacity will be restored by tomorrow evening. Elena also sent her thanks from Lisbon; Portuguese authorities are reclaiming Lot 27 as protected national heritage. Wait—before we celebrate, Ken just flagged an odd message from our maritime insurer at Lloyd's: an agricultural monitoring satellite operated by a Meridian affiliate is drifting off-orbit toward a commercial relay...",
     "phoneticNotes": [
       {
-        "phrase": "making time for this call",
-        "note": "「お時間を割いていただく」。for が弱く短く発音されます。"
+        "phrase": "we can finally breathe easy",
+        "note": "breathe easy（ようやくホッとする・安心する）。"
       },
       {
-        "phrase": "dipped below our",
-        "note": "「（基準を）下回った」。dipped-below の d が飲み込まれます。"
+        "phrase": "lifted the Meridian Strait closure",
+        "note": "lift a closure/ban（封鎖・禁止措置を解除する）。"
       },
       {
-        "phrase": "ninety-nine-point-nine-percent",
-        "note": "数値・パーセンテージの高速読み上げに耳を慣らすポイント。"
+        "phrase": "already splicing Trunk Line #4",
+        "note": "splice（切れた光ファイバーケーブルを精密に接続・融着する）。"
       },
       {
-        "phrase": "going forward",
-        "note": "「今後は・これから先」（現代ビジネス英語の定番句）。"
+        "phrase": "drifting off-orbit toward",
+        "note": "drift off-orbit（軌道から外れて漂流する）。Season 2『Orbital Harvest』への伏線。"
       }
     ]
   },
   "reading": {
-    "docType": "顧客向け正式謝罪＋補償通知（Lv.850 中長文）",
-    "title": "Service Level Review & December Billing Credit – Account #TH-309",
-    "text": "Dear Mr. Henderson,\n\nFollowing our telephone discussion earlier today, I am writing to formally confirm the remedial measures Thames Global is taking regarding the API latency incident on November 19.\n\nRoot Cause & Resolution:\nAn unexpected surge in database queries caused response times to exceed 1,200 milliseconds between 10:15 and 13:45 GMT. Our infrastructure team isolated the bottleneck and deployed an automated load-balancing patch, fully restoring normal performance.\n\nAccount Compensation:\n1. SLA Service Credit: Because monthly availability fell to 99.78%—below our contractual 99.9% threshold—a 15% credit (£1,350) has been applied to your upcoming December invoice.\n2. Complimentary Architecture Review: Senior Solutions Architect Priya Nair will conduct a two-hour optimization session with your developers on November 28.\n\nWe value our partnership and remain committed to delivering reliable infrastructure going forward.",
+    "docType": "公式プレスリリース＋ロイズ保険からの緊急予告メール（複数文書・Season 1完結）",
+    "title": "Strait Reopening Announcement & Lloyd's Orbital Risk Alert",
+    "text": "[Document 1: Thames Global plc – Market Update (March 7, 16:00 GMT)]\nThames Global confirms that maritime authorities have lifted the temporary closure of the Meridian Strait. Our contracted cable-repair ship 'CS Sovereign' is currently on site splicing Subsea Trunk Line #4, with 100% network restoration projected for March 8 at 18:00 GMT. No long-term capacity leases with third-party carriers were required. The company continues to cooperate fully with the FCA's ongoing investigation.\n\n[Document 2: Urgent Email – Lloyd's Space & Maritime Syndicate]\nFrom: Claire Ashford, Senior Underwriter <c.ashford@lloyds-syndicate42.co.uk>\nTo: Mia Vance\nSubject: Heads-Up: Orbital Collision Warning – AgriSat-7\n\nMia, congratulations on resolving the Meridian incident. However, we need your risk team's eyes on a developing situation: AgriSat-7—a crop-monitoring satellite insured through our syndicate and partly backed by a Cayman affiliate—just suffered an unexplained thruster anomaly. It is drifting toward a key global weather relay right ahead of Brazil's coffee harvest forecast.",
     "model3Points": {
-      "p1": "11月19日のAPI応答遅延（稼働率99.78%でSLA基準99.9%を下回った件）に対する原因報告と補償通知。",
-      "p2": "12月請求書への15%（1,350ポンド）クレジット適用と、11月28日の無料技術最適化セッションの実施。",
-      "p3": "遅延原因はデータベースクエリ急増だったが、負荷分散パッチ配備により既に完全復旧済み。"
+      "p1": "メリディアン海峡の封鎖解除と海底ケーブル#4の復旧見込み（3月8日18時）、およびFCAによるMeridian Horizon口座凍結の報告。",
+      "p2": "Thames Globalは競合との長期契約を回避し、リスボンのLot 27もポルトガル文化財として回収される見通しとなった。",
+      "p3": "直後にロイズ保険の引受人から「ブラジルのコーヒー収穫予測直前に農業観測衛星AgriSat-7が異常漂流している」との連絡が入り、Season 2（宇宙ビジネス×食と気候×ロイズ保険）へ繋がる。"
     }
   },
   "vocab": [
     {
-      "term": "going forward",
-      "meaning": "今後は・これから先は",
-      "category": "ビジネス",
-      "scene": "方針・挨拶",
-      "example": "We will monitor your API throughput closely going forward."
+      "term": "breathe easy",
+      "meaning": "ホッとする・ようやく安心する",
+      "category": "日常会話",
+      "scene": "危機解決後",
+      "example": "With the strait reopened, logistics teams can finally breathe easy."
     },
     {
-      "term": "dip below",
-      "meaning": "（基準・水準を）わずかに下回る",
+      "term": "lift",
+      "meaning": "（封鎖・禁止・制裁・保留を）解除する",
       "category": "ビジネス",
-      "scene": "業績・SLA",
-      "example": "Monthly uptime briefly dipped below our 99.9% guarantee."
+      "scene": "外交・規制",
+      "example": "Coastal authorities lifted the transit suspension at noon."
     },
     {
-      "term": "remedial",
-      "meaning": "是正の・改善のための・救済の",
-      "category": "ビジネス",
-      "scene": "障害・監査対応",
-      "example": "The letter outlines our remedial measures after the outage."
-    },
-    {
-      "term": "uptime",
-      "meaning": "（サーバーやシステムの）正常稼働時間・稼働率",
+      "term": "splice",
+      "meaning": "（切断されたケーブルやフィルムを）つなぎ合わせる・融着接続する",
       "category": "IT・デジタル",
-      "scene": "SLA・インフラ",
-      "example": "Our enterprise contract guarantees 99.9% monthly uptime."
+      "scene": "通信インフラ",
+      "example": "Engineers are splicing the severed fiber optic trunk line."
     },
     {
-      "term": "isolate",
-      "meaning": "（原因・問題箇所を）特定して切り離す",
-      "category": "IT・デジタル",
-      "scene": "障害調査",
-      "example": "Engineers quickly isolated the database bottleneck."
-    },
-    {
-      "term": "load-balancing",
-      "meaning": "負荷分散（アクセスを複数サーバーに振り分けること）",
-      "category": "IT・デジタル",
-      "scene": "システム設計",
-      "example": "We deployed an automated load-balancing patch."
-    },
-    {
-      "term": "accordingly",
-      "meaning": "それに応じて・したがって",
+      "term": "detain",
+      "meaning": "（空港や当局が）拘束する・引き留める",
       "category": "ビジネス",
-      "scene": "論理接続",
-      "example": "Accordingly, a 15% credit has been applied to your bill."
+      "scene": "ニュース・法務",
+      "example": "Authorities detained the consultant at Zurich Airport."
     },
     {
-      "term": "seamlessly",
-      "meaning": "滞りなく・継ぎ目なくスムーズに",
-      "category": "IT・デジタル",
-      "scene": "システム連携",
-      "example": "We want to ensure your integration runs seamlessly."
-    },
-    {
-      "term": "dedicated",
-      "meaning": "専任の・専用の",
+      "term": "underwriter",
+      "meaning": "（ロイズ保険などの）保険引受人・アンダーライター",
       "category": "ビジネス",
-      "scene": "顧客サポート",
-      "example": "We assigned a dedicated solutions architect to your account."
+      "scene": "金融・保険",
+      "example": "A senior underwriter at Lloyd's sent an urgent risk alert."
     },
     {
-      "term": "disruption",
-      "meaning": "混乱・中断・支障",
+      "term": "syndicate",
+      "meaning": "シンジケート（保険引受団・融資団・企業連合）",
       "category": "ビジネス",
-      "scene": "障害・物流",
-      "example": "Please accept our apologies for the workflow disruption."
+      "scene": "ロンドン金融・保険",
+      "example": "The satellite is insured through a specialized Lloyd's syndicate."
+    },
+    {
+      "term": "affiliate",
+      "meaning": "関連会社・提携先",
+      "category": "ビジネス",
+      "scene": "企業グループ",
+      "example": "The spacecraft is backed by a Cayman financial affiliate."
+    },
+    {
+      "term": "drift",
+      "meaning": "（軌道や方針から）漂流する・徐々に外れる",
+      "category": "ビジネス",
+      "scene": "宇宙・海運・経営",
+      "example": "AgriSat-7 began drifting off-orbit after a thruster glitch."
     }
   ],
   "questions": [
     {
-      "id": "d15_q1",
+      "id": "s1d15_q1",
       "part": "Part 3",
       "isAudio": true,
-      "prompt": "What are the speakers mainly discussing?",
+      "prompt": "Why did coastal authorities decide to reopen the Meridian Strait at noon?",
       "choices": [
-        "A) Compensation for a recent system slowdown.",
-        "B) Upgrading to a higher-tier subscription plan.",
-        "C) Canceling a software contract in December."
+        "A) Northlight Telecom agreed to pay for environmental inspections.",
+        "B) Thames Global paid a transit security deposit.",
+        "C) They confirmed the seismic readings came from natural thermal vents.",
+        "D) Commercial shipping firms threatened to cancel port contracts."
       ],
-      "answerIndex": 0,
-      "explanation": "API遅延への謝罪と15%クレジット・無料技術レビューの提案を話しているため A が正解です。"
+      "answerIndex": 2,
+      "explanation": "地殻データの異常がパイプライン漏れではなく自然の熱水噴出孔によるものだと確認されたため封鎖を解除したというCが正解です。"
     },
     {
-      "id": "d15_q2",
+      "id": "s1d15_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Customer satisfaction scores _______ slightly in August before rebounding strongly in the fourth quarter.",
+      "prompt": "Following two months of constructive trade negotiations, both governments agreed to _______ temporary import restrictions on agricultural machinery.",
       "choices": [
-        "A) dipped",
-        "B) soared",
-        "C) merged",
-        "D) complied"
+        "A) lift",
+        "B) pose",
+        "C) incur",
+        "D) slip"
       ],
       "answerIndex": 0,
-      "explanation": "8月にわずかに低下した（dipped）が第4四半期に回復したという文脈に適合します。"
+      "explanation": "一時的な輸入制限を解除する（lift restrictions）ためAが正解です。"
     },
     {
-      "id": "d15_q3",
+      "id": "s1d15_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "To prevent future shipping delays, we will require dual supplier verification _______.",
+      "prompt": "Before issuing a maritime policy covering winter Arctic routes, the senior _______ reviewed ten years of ice-chart data.",
       "choices": [
-        "A) going forward",
-        "B) behind schedule",
-        "C) out of order",
-        "D) on the contrary"
+        "A) consignor",
+        "B) underwriter",
+        "C) exhibitor",
+        "D) registrar"
       ],
-      "answerIndex": 0,
-      "explanation": "「今後は（going forward）」二重のサプライヤー確認を義務付けるという現代ビジネス英語の定番表現です。"
+      "answerIndex": 1,
+      "explanation": "海上保険証券を発行する前に審査を行う保険引受人（underwriter）が正解です。"
     },
     {
-      "id": "d15_q4",
+      "id": "s1d15_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Why did Mr. Henderson's company qualify for a £1,350 invoice reduction?",
+      "prompt": "According to Document 2, why is the timing of AgriSat-7's anomaly particularly sensitive?",
       "choices": [
-        "A) System availability fell short of the promised standard.",
-        "B) They agreed to extend their contract by two years.",
-        "C) Engineers took more than 24 hours to fix the issue.",
-        "D) They referred a new enterprise client to Thames Global."
+        "A) It occurred just before Brazil's coffee harvest forecast.",
+        "B) It disrupted repair work on CS Sovereign in the Meridian Strait.",
+        "C) It prevented the FCA from freezing Meridian Horizon's accounts.",
+        "D) It delayed the return of Lot 27 to Lisbon."
       ],
       "answerIndex": 0,
-      "explanation": "availability fell to 99.78%—below our contractual 99.9% threshold の言い換え A が正解です。"
+      "explanation": "Document 2末尾の 'right ahead of Brazil's coffee harvest forecast' と一致するAが正解です。"
     }
   ]
 }

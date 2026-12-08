@@ -1,0 +1,157 @@
+{
+  "day": 63,
+  "level": 900,
+  "stageLabel": "Season 5 · 第13章 エネルギー防衛：北海送電網の周波数異常（Lv.900+）",
+  "partFocus": "Ep.63 · Part 3・5・7（北欧VPP業者の正体と電力網サイバー保険の危機）",
+  "title": "The Virtual Plant",
+  "listening": {
+    "title": "Episode 63: The Virtual Plant (Lloyd's Energy Syndicate Call)",
+    "accent": "en-GB",
+    "summaryJa": "ロイズのClaireが合流。周波数異常の90秒前に高値予備電力を出品した北欧VPP業者『Boreal Grid Solutions』を調べると、同社は欧州の電力サイバー保険の抜け穴を突き、さらに本格的な「欧州広域ブラックアウト」を匂わせて大手電力会社に高額な防御契約を売りつけようとしていた。",
+    "script": "Mia, I just ran Boreal Grid Solutions through our Lloyd's energy-underwriting database, and the pattern is chillingly familiar. Boreal isn't just skimming quick profits off intraday power spikes. Two days ago, their Zurich parent company—a shadowy industrial consortium called Boreal Sovereign—approached three German regional utilities offering 'guaranteed grid-stabilization derivatives' at exorbitant premiums. Meanwhile, under standard European cyber-insurance policies, non-destructive frequency manipulation falls into a grey zone—neither physical sabotage nor traditional ransomware—leaving utilities exposed to massive balancing penalties. If Boreal repeats that wobble during next week's peak evening load, they could trigger a genuine multi-country blackout by miscalculation alone!",
+    "phoneticNotes": [
+      {
+        "phrase": "skimming quick profits off",
+        "note": "skim off（上澄み利益をかすめ取る・手早く儲ける）。"
+      },
+      {
+        "phrase": "at exorbitant premiums",
+        "note": "exorbitant（法外な・べらぼうに高い価格や料金）。"
+      },
+      {
+        "phrase": "falls into a grey zone",
+        "note": "grey zone（法律や保険約款の境界領域・グレーゾーン）。"
+      },
+      {
+        "phrase": "by miscalculation alone",
+        "note": "miscalculation（誤算・計算違い）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "電力会社向けサイバー保険免責条項＋Boreal社提案書（複数文書・Lv.900+）",
+    "title": "Utility Cyber Policy Gap & Boreal Sovereign Hedge Proposal",
+    "text": "[Document 1: Standard European Utility Cyber Policy – Exclusion 7(c)]\nCoverage applies to 'physical equipment destruction or data-encryption ransomware.' Non-destructive control-signal manipulation resulting solely in wholesale market balancing penalties without hardware damage is classified as 'Market Volatility Risk' and falls outside standard cyber-indemnity coverage.\n\n[Document 2: Commercial Pitch – Boreal Sovereign AG (Zurich) to German Utilities]\nProduct: 'GridShield Parametric Frequency Hedge' (Annual Premium: €14M per utility)\nPayout Trigger: Automatically pays €50M whenever North Sea frequency deviates beyond ±0.25 Hz for more than 10 seconds during peak settlement blocks.\nNote: Boreal Sovereign's chief technical advisor is listed as Dr. Viktor Novak—the same Austrian cloud architect who cross-signed the Vienna museum certificate onto NordWind's portal.",
+    "model3Points": {
+      "p1": "通常の電力サイバー保険は物理破壊やランサムウェアのみ対象で、機器を壊さず市場ペナルティだけ発生させる周波数操作はグレーゾーン（補償対象外）になっていた。",
+      "p2": "新興コンソーシアム『Boreal Sovereign』は自ら周波数異常を起こす一方で、ドイツ電力会社へ年額1,400万ユーロの法外な「周波数ヘッジ金融商品」を売りつけるマッチポンプを仕掛けていた。",
+      "p3": "同社の技術顧問Dr. Viktor Novakは、ウィーン博物館の電子証明書を風力ポータルへ連鎖署名したオーストリア人技術者本人と判明。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "skim off",
+      "meaning": "（売上・資金・市場から利益の上澄みを）かすめ取る",
+      "category": "ビジネス",
+      "scene": "金融・不正調査",
+      "example": "Boreal wasn't merely skimming profits off intraday power spikes."
+    },
+    {
+      "term": "exorbitant",
+      "meaning": "法外な・べらぼうに高い（価格・料金・金利）",
+      "category": "ビジネス",
+      "scene": "交渉・契約・報道",
+      "example": "Utilities balked at the consortium's exorbitant €14M premiums."
+    },
+    {
+      "term": "grey zone",
+      "meaning": "グレーゾーン（規則・保険・法解釈の曖昧な境界領域）",
+      "category": "ビジネス",
+      "scene": "法務・保険・安全保障",
+      "example": "Non-destructive grid spoofing falls into an insurance grey zone."
+    },
+    {
+      "term": "parametric",
+      "meaning": "パラメトリック型の（実損査定ではなく、震度・周波数など客観指標の達成で自動支払いする保険・金融商品）",
+      "category": "ビジネス",
+      "scene": "先端保険・金融",
+      "example": "Parametric hedges pay out automatically once thresholds breach."
+    },
+    {
+      "term": "miscalculation",
+      "meaning": "誤算・計算違い",
+      "category": "ビジネス",
+      "scene": "危機管理・経営",
+      "example": "A slight miscalculation during peak load could black out Germany."
+    },
+    {
+      "term": "shadowy",
+      "meaning": "正体不明の・闇に包まれた・不透明な",
+      "category": "日常会話",
+      "scene": "報道・調査",
+      "example": "Boreal Grid Solutions is owned by a shadowy Zurich consortium."
+    },
+    {
+      "term": "indemnity",
+      "meaning": "損害補償・免責・保険金給付",
+      "category": "ビジネス",
+      "scene": "保険・契約法務",
+      "example": "Market volatility falls outside standard cyber-indemnity cover."
+    },
+    {
+      "term": "peak load",
+      "meaning": "ピーク負荷・最大電力需要時間帯",
+      "category": "ビジネス",
+      "scene": "電力・インフラ",
+      "example": "Grid stability is most fragile during winter evening peak load."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s5d63_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "What major risk does Claire warn could happen if Boreal repeats the frequency wobble during evening peak load?",
+      "choices": [
+        "A) An accidental miscalculation could cause a widespread blackout across multiple countries.",
+        "B) Offshore wind speeds in the North Sea will drop to zero.",
+        "C) German utilities will cancel their standard ransomware insurance.",
+        "D) Wholesale electricity prices will turn negative in Frankfurt."
+      ],
+      "answerIndex": 0,
+      "explanation": "夕方のピーク負荷時に同じ揺らぎを繰り返せば、わずかな誤算だけで複数国にまたがる本格停電（a genuine multi-country blackout by miscalculation alone）を起こしかねないと警告しているためAが正解です。"
+    },
+    {
+      "id": "s5d63_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Small retailers protested the shopping mall operator's _______ forty-percent rent increase ahead of the holiday season.",
+      "choices": [
+        "A) trivial",
+        "B) exorbitant",
+        "C) dormant",
+        "D) unbroken"
+      ],
+      "answerIndex": 1,
+      "explanation": "40%という法外な家賃値上げ（exorbitant forty-percent rent increase）に抗議したためBが正解です。"
+    },
+    {
+      "id": "s5d63_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Unlike traditional indemnity policies, _______ weather insurance pays farmers automatically whenever regional rainfall falls below a set millimeter limit.",
+      "choices": [
+        "A) shadowy",
+        "B) procedural",
+        "C) parametric",
+        "D) anachronistic"
+      ],
+      "answerIndex": 2,
+      "explanation": "降水量という客観指標で自動支払いするパラメトリック保険（parametric weather insurance）のためCが正解です。"
+    },
+    {
+      "id": "s5d63_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, what links Boreal Sovereign AG directly to the compromised Vienna museum certificate?",
+      "choices": [
+        "A) Boreal Sovereign owns the EPEX SPOT exchange in Frankfurt.",
+        "B) Its chief technical advisor, Dr. Viktor Novak, cross-signed the Vienna certificate onto NordWind's portal.",
+        "C) German utilities hired the Vienna museum to manage their cyber policies.",
+        "D) Exclusion 7(c) was drafted by Austrian cloud contractors."
+      ],
+      "answerIndex": 1,
+      "explanation": "Document 2末尾の 'chief technical advisor is listed as Dr. Viktor Novak—the same Austrian cloud architect who cross-signed the Vienna museum certificate onto NordWind's portal' と一致するBが正解です。"
+    }
+  ]
+}

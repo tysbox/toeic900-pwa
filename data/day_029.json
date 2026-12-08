@@ -1,170 +1,157 @@
 {
   "day": 29,
-  "level": 900,
-  "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
-  "partFocus": "Part 3・4・6（AI導入ガバナンス・社内利用ポリシー）",
-  "title": "Enterprise AI Governance & Proprietary Data Safeguards",
+  "level": 850,
+  "stageLabel": "Season 2 · 第6章 金融・貿易：ロイズ保険市場と先物（Lv.850）",
+  "partFocus": "Ep.29 · Part 3・5・7（宇宙保険の新基準策定とブラジル・ロンドン国際協調）",
+  "title": "New Rules of Orbit",
   "listening": {
-    "title": "CTO Briefing: Approved Generative AI Workflow",
+    "title": "Episode 29: New Rules of Orbit (Lloyd's Market Reform Panel)",
     "accent": "en-GB",
-    "summaryJa": "CTOが、社員によるAIツール利用に関する新しい社内ガバナンス規定を発表し、公開版AIへの機密・顧客データ入力を厳禁する一方、社内専用サンドボックス環境の提供開始を伝える音声。",
-    "script": "Good afternoon, everyone. Over the past few months, many teams have been experimenting with generative AI tools to summarize meeting notes and draft code. While we strongly encourage productivity innovation, pasting proprietary source code or client financial records into public web tools poses an unacceptable intellectual-property risk. Effective immediately, all staff must transition to our private enterprise AI gateway, which guarantees zero external data retention. Before using AI-generated outputs in client deliverables, team leads are still accountable for fact-checking every figure and citation. Full usage guidelines are now live on the intranet.",
+    "summaryJa": "事件の教訓を受け、ロイズ保険市場と欧州宇宙監視機関が合同パネルを開催。ClaireとMiaは「第三者による生テレメトリの常時検証」と「異常接近時の自動保険連動」を盛り込んだ新しい宇宙保険プロトコルを発表する。",
+    "script": "Good morning, fellow underwriters and aerospace executives. Last week's near-collision involving AgriSat-7 exposed a glaring vulnerability in modern space and commodity markets: when critical Earth-observation data goes dark for even seventy-two hours, bad actors can weaponize information gaps across global exchanges. Starting next quarter, Syndicate 42 and European Space Surveillance are rolling out a new 'Verified Telemetry Standard' for all insured commercial satellites. Every policy will require tamper-proof raw fuel logs and independent dual-key authorization for orbital maneuvers. By closing that blind spot, we protect not only billion-dollar spacecraft, but also farmers and food supply chains on the ground.",
     "phoneticNotes": [
       {
-        "phrase": "pasting proprietary source code",
-        "note": "proprietary（自社独自の・専有の・機密の）。"
+        "phrase": "exposed a glaring vulnerability",
+        "note": "glaring（誰の目にも明らかな・際立った欠陥）。"
       },
       {
-        "phrase": "poses an unacceptable",
-        "note": "pose a risk（リスクをもたらす）。poses-an が連結します。"
+        "phrase": "weaponize information gaps",
+        "note": "weaponize（情報・制度・技術などを攻撃手段・武器として悪用する）。"
       },
       {
-        "phrase": "zero external data retention",
-        "note": "外部でのデータ保持ゼロ（学習利用されない保証）。"
+        "phrase": "tamper-proof raw fuel logs",
+        "note": "tamper-proof（改ざん防止仕様の）。"
       },
       {
-        "phrase": "accountable for fact-checking",
-        "note": "be accountable for（〜に対して最終責任を負う）。"
+        "phrase": "closing that blind spot",
+        "note": "close a blind spot（死角・盲点を塞ぐ・解消する）。"
       }
     ]
   },
   "reading": {
-    "docType": "複数文書形式（CTOポリシー通知＋利用許可マトリクス：Lv.900）",
-    "title": "Corporate Generative AI Policy & Data Classification Matrix",
-    "text": "[Document 1: Executive Policy Directive – Generative AI Usage]\nFrom: Office of the Chief Technology Officer\nSubject: Mandatory Transition to Thames Enterprise AI Gateway\n\nTo harness AI productivity while safeguarding client confidentiality, public consumer AI websites are now blocked on corporate networks. All employees must access approved language models exclusively through the Thames Enterprise AI Gateway (ai.thamesglobal.internal), which operates under a strict zero-data-retention enterprise agreement.\n\nHuman-in-the-Loop Requirement:\nEmployees remain fully accountable for the accuracy of any AI-assisted work product. AI-drafted client proposals or financial summaries must undergo manual verification prior to external distribution.\n\n[Document 2: Data Classification & Permitted AI Usage]\n- Level 1 (Public Marketing Copy): Permitted on Enterprise Gateway; standard peer review required.\n- Level 2 (Internal Operational Memos): Permitted on Enterprise Gateway; department lead review required.\n- Level 3 (Client PII, M&A Financials & Source Code): Permitted ONLY within isolated sandbox instances with explicit CISO authorization; strictly prohibited on standard gateway.",
+    "docType": "ロイズ市場新基準プレスリリース（Lv.850）",
+    "title": "Lloyd's Space Syndicates Unveil 'Verified Telemetry Standard' for Q2",
+    "text": "LONDON — Following a joint market review with the UK Space Agency and ICE Clear Europe, a coalition of fourteen Lloyd's space syndicates today unveiled new underwriting standards aimed at safeguarding commercial Earth-observation satellites from cyber and financial manipulation.\n\nMandatory Policy Conditions (Effective July 1):\n1. Tamper-Proof Telemetry: Insured operators must stream cryptographically signed propellant and attitude logs directly to an independent escrow server.\n2. Dual-Key Maneuver Control: Unscheduled orbital thruster burns require cryptographic sign-off from both the operator and an independent flight-safety officer.\n3. Premium Incentives: Satellite operators adopting the standard ahead of schedule will qualify for an 8% reduction in annual orbital liability premiums.",
     "model3Points": {
-      "p1": "公開AIサイトを社内ネットワークで遮断し、データ保持ゼロの社内専用AIゲートウェイへ完全移行するCTO通達とデータ分類表。",
-      "p2": "AI生成物を社外へ出す前には必ず人間によるファクトチェックを行い、機密データ（Level 3）はCISO承認済みの隔離環境でのみ扱うこと。",
-      "p3": "顧客個人情報・M&A財務・ソースコード（Level 3）は、社内標準ゲートウェイであっても入力が厳しく禁止されている。"
+      "p1": "ロイズの宇宙保険シンジケート14団体が、7月1日施行の新基準「Verified Telemetry Standard」を共同発表したプレスリリース。",
+      "p2": "改ざん防止の暗号署名付き生テレメトリ送信と、予定外噴射における独立安全官との二重鍵承認（dual-key）を義務化する。",
+      "p3": "期限前に先行導入する衛星運用企業には年間賠償責任保険料の8%割引が適用される。"
     }
   },
   "vocab": [
     {
-      "term": "proprietary",
-      "meaning": "自社独自の・専有の・著作権や営業秘密で保護された",
+      "term": "glaring",
+      "meaning": "誰の目にも明らかな・際立って目立つ（欠陥や矛盾）",
+      "category": "ビジネス",
+      "scene": "監査・改革",
+      "example": "The incident exposed a glaring vulnerability in satellite monitoring."
+    },
+    {
+      "term": "weaponize",
+      "meaning": "（情報・規制・データを）武器として悪用する",
+      "category": "ビジネス",
+      "scene": "地政学・金融報道",
+      "example": "Speculators tried to weaponize a 72-hour data blackout."
+    },
+    {
+      "term": "tamper-proof",
+      "meaning": "改ざん防止の・不正操作できない",
       "category": "IT・デジタル",
-      "scene": "知財・セキュリティ",
-      "example": "Never paste proprietary source code into public AI tools."
+      "scene": "セキュリティ・包装",
+      "example": "New policies mandate tamper-proof fuel telemetry logs."
     },
     {
-      "term": "accountable",
-      "meaning": "説明責任がある・最終的な責任を負う",
+      "term": "unveil",
+      "meaning": "（新基準・新製品・計画を）発表する・お披露目する",
       "category": "ビジネス",
-      "scene": "マネジメント・ガバナンス",
-      "example": "Team leads remain accountable for verifying AI-drafted figures."
+      "scene": "プレス発表",
+      "example": "Fourteen Lloyd's syndicates unveiled new space underwriting rules."
     },
     {
-      "term": "harness",
-      "meaning": "（技術・力・資源を）うまく活用する・制御して利用する",
+      "term": "coalition",
+      "meaning": "連合・企業連合・連立",
       "category": "ビジネス",
-      "scene": "技術導入・戦略",
-      "example": "Our policy helps teams harness AI safely and effectively."
+      "scene": "業界団体・外交",
+      "example": "A coalition of insurers partnered with the UK Space Agency."
     },
     {
-      "term": "safeguard",
-      "meaning": "保護する・守る（名詞：安全策・保護措置）",
+      "term": "escrow",
+      "meaning": "エスクロー（第三者預託・独立した中立保管機構）",
+      "category": "ビジネス",
+      "scene": "金融・IT・M&A",
+      "example": "Signed telemetry streams directly to a neutral escrow server."
+    },
+    {
+      "term": "bad actor",
+      "meaning": "悪意ある行為者・不正実行者（サイバー・金融用語）",
       "category": "IT・デジタル",
-      "scene": "セキュリティ",
-      "example": "Strict access controls safeguard client confidentiality."
+      "scene": "セキュリティ・規制",
+      "example": "Dual-key controls stop bad actors from hijacking satellites."
     },
     {
-      "term": "confidentiality",
-      "meaning": "機密性・守秘義務",
+      "term": "ahead of schedule",
+      "meaning": "予定より早く・前倒しで",
       "category": "ビジネス",
-      "scene": "法務・契約",
-      "example": "All contractors must sign a confidentiality agreement."
-    },
-    {
-      "term": "exclusively",
-      "meaning": "独占的に・〜だけに限って",
-      "category": "ビジネス",
-      "scene": "規定・契約",
-      "example": "Approved models must be accessed exclusively via the gateway."
-    },
-    {
-      "term": "explicit",
-      "meaning": "明示的な・はっきりとした",
-      "category": "ビジネス",
-      "scene": "承認・契約",
-      "example": "Level 3 data requires explicit CISO authorization."
-    },
-    {
-      "term": "intellectual property",
-      "meaning": "知的財産（略称：IP）",
-      "category": "ビジネス",
-      "scene": "法務・開発",
-      "example": "Uncontrolled uploads create intellectual-property risks."
-    },
-    {
-      "term": "sandbox",
-      "meaning": "サンドボックス（外部から隔離された安全な検証・実行環境）",
-      "category": "IT・デジタル",
-      "scene": "セキュリティ・開発",
-      "example": "Sensitive code is tested inside an isolated sandbox instance."
-    },
-    {
-      "term": "pose",
-      "meaning": "（問題・危険・質問を）もたらす・提起する",
-      "category": "ビジネス",
-      "scene": "リスク分析",
-      "example": "Outdated software poses a major security risk to the network."
+      "scene": "プロジェクト管理",
+      "example": "Firms adopting the standard ahead of schedule receive an 8% discount."
     }
   ],
   "questions": [
     {
-      "id": "d29_q1",
+      "id": "s2d29_q1",
       "part": "Part 4",
       "isAudio": true,
-      "prompt": "What is required before AI-generated content is included in client materials?",
+      "prompt": "According to the speaker, what broader group benefits from closing satellite telemetry blind spots?",
       "choices": [
-        "A) A team leader must verify all numbers and references.",
-        "B) The client must sign a separate waiver form.",
-        "C) The text must be uploaded to a public web tool."
+        "A) Agricultural producers and global food supply chains.",
+        "B) Offshore hedge funds trading in Cayman accounts.",
+        "C) Commercial airlines flying over northern Norway.",
+        "D) Manufacturers of traditional optical cameras."
       ],
       "answerIndex": 0,
-      "explanation": "team leads are still accountable for fact-checking every figure and citation と一致する A が正解です。"
+      "explanation": "億ドル規模の衛星だけでなく地上の農家や食料サプライチェーンも守る（protect ... farmers and food supply chains on the ground）ためAが正解です。"
     },
     {
-      "id": "d29_q2",
+      "id": "s2d29_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Department directors are held directly _______ for ensuring their teams comply with updated data-privacy guidelines.",
+      "prompt": "The independent safety audit uncovered a _______ omission in the factory's emergency ventilation checklist.",
       "choices": [
-        "A) accountable",
-        "B) hesitant",
-        "C) portable",
-        "D) consecutive"
+        "A) complimentary",
+        "B) gradual",
+        "C) glaring",
+        "D) staggered"
       ],
-      "answerIndex": 0,
-      "explanation": "be held accountable for（〜に対して責任を問われる・負う）は900点必須の語法です。"
+      "answerIndex": 2,
+      "explanation": "誰の目にも明らかな重大な記載漏れ（glaring omission）が見つかったためCが正解です。"
     },
     {
-      "id": "d29_q3",
+      "id": "s2d29_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "The software firm filed a lawsuit to protect its _______ algorithms from unauthorized duplication.",
+      "prompt": "Next Tuesday in Geneva, the automaker will _______ its first commercial truck powered entirely by green hydrogen.",
       "choices": [
-        "A) proprietary",
-        "B) complimentary",
-        "C) perishable",
-        "D) tentative"
+        "A) rescind",
+        "B) unveil",
+        "C) detain",
+        "D) plunge"
       ],
-      "answerIndex": 0,
-      "explanation": "自社独自のアルゴリズム（proprietary algorithms）が文脈に適合します。"
+      "answerIndex": 1,
+      "explanation": "ジュネーブで初の水素トラックを発表・お披露目する（unveil）ためBが正解です。"
     },
     {
-      "id": "d29_q4",
+      "id": "s2d29_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Cross-referencing both documents, where may an engineer analyze proprietary source code using AI?",
+      "prompt": "How can a satellite operator earn an 8% discount on its annual orbital liability insurance?",
       "choices": [
-        "A) Only in a CISO-approved isolated sandbox environment.",
-        "B) Anywhere on the standard Thames Enterprise AI Gateway.",
-        "C) On public consumer AI websites after peer review.",
-        "D) Source code cannot be analyzed with AI under any conditions."
+        "A) By joining the UK Space Agency's board of directors.",
+        "B) By insuring at least fourteen satellites simultaneously.",
+        "C) By implementing the Verified Telemetry Standard before July 1.",
+        "D) By switching to a longer five-year coverage period."
       ],
-      "answerIndex": 0,
-      "explanation": "文書2のLevel 3（Source Code）の欄「isolated sandbox instances with explicit CISO authorization」と一致する A が正解です。"
+      "answerIndex": 2,
+      "explanation": "Item 3の 'adopting the standard ahead of schedule will qualify for an 8% reduction'（7月1日施行前の先行導入）と一致するCが正解です。"
     }
   ]
 }

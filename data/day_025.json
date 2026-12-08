@@ -1,170 +1,157 @@
 {
   "day": 25,
-  "level": 900,
-  "stageLabel": "Stage 3: 900点突破（本番高難度・暗示的意図と高速情報処理）",
-  "partFocus": "Part 3・4（財務決算説明・為替影響と利益率分析）",
-  "title": "Q3 Earnings Call: Currency Headwinds & SaaS ARR Growth",
+  "level": 850,
+  "stageLabel": "Season 2 · 第5章 食と気候：不作のコーヒー産地と商社の駆け引き（Lv.850）",
+  "partFocus": "Ep.25 · Part 2・5・7（第5章完結：衛星データ復旧と真実の公開）",
+  "title": "Clear Skies",
   "listening": {
-    "title": "Investor Relations Briefing: Q3 Financial Performance",
+    "title": "Episode 25: Clear Skies (AgriSat-7 Public Feed Restored)",
     "accent": "en-GB",
-    "summaryJa": "CFOが投資家向け決算説明会で、ポンド高による為替逆風（currency headwinds）を受けつつも、経常収益（ARR）の伸びと販管費抑制により営業利益率を維持した決算内容を解説する高速音声。",
-    "script": "Good afternoon, analysts, and thank you for joining Thames Global's third-quarter earnings call. On a constant-currency basis, total revenue grew eleven-point-four percent year over year, driven primarily by strong enterprise adoption of our cloud analytics suite. However, appreciation of the British pound against the US dollar created a roughly two-hundred-basis-point headwind on reported top-line figures. Despite that foreign-exchange drag, disciplined cost management and lower customer-acquisition costs enabled us to expand operating margins by ninety basis points. Looking ahead to Q4, our pipeline remains robust, though we are taking a measured approach to discretionary hiring until macroeconomic visibility improves.",
+    "summaryJa": "72時間が経過し、AgriSat-7の公開赤外線データがついに復旧。ブラジルの深刻な霜害が世界に公式証明され、偽レポートの嘘が暴かれる。しかし真の決着は、4,000枚の先物を底値で買い集めたロンドン市場での攻防へ移る。",
+    "script": "Mia, AgriSat-7's optical recalibration just wrapped up two hours ahead of schedule, and the verified Minas Gerais frost map is now live on the European Space portal! The purple frost damage matches Sofia's agronomist report down to the square kilometer. Within five minutes, Bloomberg and Reuters issued formal retractions on yesterday's leaked PDF, and Arabica futures rebounded eighteen percent to three dollars and twelve cents a pound. Sofia's cooperative is going to receive fair market value from NordRoast on Monday. Now comes the final piece: whoever bought those four thousand long contracts during yesterday's fake flash crash is sitting on a thirty-million-dollar windfall in London—unless Claire and I freeze their clearing account before Monday's settlement.",
     "phoneticNotes": [
       {
-        "phrase": "On a constant-currency basis",
-        "note": "「恒常為替レートベースで（為替変動の影響を除いた実質ベースで）」。"
+        "phrase": "down to the square kilometer",
+        "note": "down to the [単位]（〜単位まで寸分違わず精密に）。"
       },
       {
-        "phrase": "two-hundred-basis-point headwind",
-        "note": "basis point（ベーシスポイント＝0.01%、200bp＝2%）。headwind（逆風）。"
+        "phrase": "issued formal retractions on",
+        "note": "retraction（報道の公式な訂正・撤回）。"
       },
       {
-        "phrase": "foreign-exchange drag",
-        "note": "drag（足を引っ張る要因・重荷）。"
+        "phrase": "sitting on a thirty-million-dollar windfall",
+        "note": "sit on [利益・資産]（莫大な利益や資産を懐に抱えている）。"
       },
       {
-        "phrase": "taking a measured approach to",
-        "note": "measured approach（慎重で節度あるアプローチ）。"
+        "phrase": "before Monday's settlement",
+        "note": "settlement（金融取引の決済・受渡し精算）。"
       }
     ]
   },
   "reading": {
-    "docType": "複数文書形式（決算プレスリリース＋アナリストQ&A議事録：Lv.900）",
-    "title": "Q3 Financial Highlights & Earnings Call Q&A Excerpt",
-    "text": "[Document 1: Q3 Financial Results Summary]\n- Reported Revenue: £84.2M (+9.4% YoY; +11.4% on a constant-currency basis)\n- Annual Recurring Revenue (ARR): £318.0M (+14.2% YoY)\n- Operating Margin: 22.8% (up from 21.9% in Q3 prior year)\n- Net Dollar Retention Rate: 112%\n\n[Document 2: Earnings Call Q&A Transcript]\nAnalyst (Barclays): 'Your operating margin expanded by 90 basis points despite currency headwinds. Should we expect similar margin expansion in Q4?'\nCFO (Thames Global): 'We remain focused on profitable growth. While Q4 typically carries higher seasonal marketing expenses for our annual user conference in London, pausing non-essential recruitment and automating tier-one onboarding should allow us to hold operating margins steady around 22.5% to 23.0%.'",
+    "docType": "公開衛星データ速報＋協同組合感謝メール（複数文書・第5章完結）",
+    "title": "Official AgriSat-7 Verification & Grower Cooperative Update",
+    "text": "[Document 1: European Agri-Monitoring Portal – Official Release (March 14)]\nVerified infrared imagery from AgriSat-7 confirms 36.2% severe frost canopy loss across southern Minas Gerais—directly contradicting the doctored PDF circulated yesterday. Verdant Orbit has publicly disavowed the leaked document and confirmed its cooperation with UK financial and space authorities.\n\n[Document 2: Email from Sofia Mendes – Cooperativa Sul de Minas]\nTo: Mia Vance\nSubject: MV Atlantic Breeze Departed – Thank You\n\nMia, our 15,000 bags cleared Santos customs and sailed for Hamburg this morning! With Monday's ICE settlement projected above $3.10/lb, our 420 family farms will earn nearly $8 million more than Andes Horizon's below-market buyout offer—enough to replant every frost-damaged slope. Good luck in London stopping them from cashing in on their futures trade!",
     "model3Points": {
-      "p1": "Q3決算報告（売上8,420万ポンド・恒常為替ベース+11.4%増、ARR 3.18億ポンド、営業利益率22.8%）とQ4利益率見通し。",
-      "p2": "Q4はロンドン年次ユーザー会議の販促費が増えるものの、不要な採用凍結と初期導入自動化により営業利益率22.5〜23.0%を維持する方針。",
-      "p3": "ポンド高による2%（200bp）の為替逆風を受けながらも、顧客獲得コスト低下により前年同期比で営業利益率が0.9%（90bp）改善した。"
+      "p1": "AgriSat-7の公式データ復旧により36.2%の霜害が確定し、メディアが偽レポートを撤回。コーヒー先物は3.12ドルへ急反発した。",
+      "p2": "Sofiaの協同組合はNordRoast社向け輸出船が出港し、買い叩き案より約800万ドル多い正当な収益を確保して再植林資金を得た。",
+      "p3": "舞台は第6章（ロイズ保険市場とロンドン先物取引所）へ移り、偽の急落時に底値買いされた4,000枚の先物決済（3,000万ドルの不正利益）を月曜決済前に凍結する決戦へ。"
     }
   },
   "vocab": [
     {
-      "term": "headwind",
-      "meaning": "（業績や経済に対する）逆風・阻害要因（対義語：tailwind）",
+      "term": "retraction",
+      "meaning": "（報道・発表・発言の）公式な撤回・訂正",
       "category": "ビジネス",
-      "scene": "財務・市場分析",
-      "example": "Currency fluctuations created a 200-basis-point headwind."
+      "scene": "広報・メディア",
+      "example": "Financial news outlets issued formal retractions on the leaked PDF."
     },
     {
-      "term": "drag",
-      "meaning": "足を引っ張る要因・重荷",
+      "term": "disavow",
+      "meaning": "（関与・文書・責任を）公式に否定する・無関係と宣言する",
       "category": "ビジネス",
-      "scene": "業績報告",
-      "example": "Foreign-exchange movements acted as a drag on reported revenue."
+      "scene": "広報・法務",
+      "example": "Verdant Orbit publicly disavowed the doctored forecast."
     },
     {
-      "term": "discretionary",
-      "meaning": "裁量的な・必須ではない（削ろうと思えば削れる）",
-      "category": "ビジネス",
-      "scene": "予算・採用",
-      "example": "Management paused discretionary hiring during Q4."
+      "term": "sit on",
+      "meaning": "（莫大な利益・現金・情報を）抱えている・寝かせている",
+      "category": "日常会話",
+      "scene": "金融・経営",
+      "example": "The speculators are sitting on a $30M unrealized windfall."
     },
     {
-      "term": "measured",
-      "meaning": "慎重な・節度ある・計算された",
-      "category": "ビジネス",
-      "scene": "経営判断",
-      "example": "We are taking a measured approach to capital expenditures."
+      "term": "down to",
+      "meaning": "〜の細部に至るまで・〜単位まで正確に",
+      "category": "日常会話",
+      "scene": "精度・検証",
+      "example": "Satellite scans matched ground reports down to the kilometer."
     },
     {
-      "term": "recurring",
-      "meaning": "定期的に発生する・継続的な（ARR＝年間経常収益）",
+      "term": "rebound",
+      "meaning": "（価格・需要・業績が）急反発する・回復する",
       "category": "ビジネス",
-      "scene": "SaaS・財務",
-      "example": "Annual recurring revenue rose fourteen percent year over year."
+      "scene": "金融・市場",
+      "example": "Coffee futures rebounded eighteen percent after verified scans aired."
     },
     {
-      "term": "appreciation",
-      "meaning": "（通貨・資産価値の）上昇・値上がり（感謝の意味も）",
+      "term": "canopy",
+      "meaning": "（森林・作物の）樹冠・葉の覆い（建築の天蓋）",
       "category": "ビジネス",
-      "scene": "為替・金融",
-      "example": "Appreciation of the pound reduced overseas revenue in GBP."
+      "scene": "環境・衛星観測",
+      "example": "Infrared scans measured 36% canopy loss across the ridge."
     },
     {
-      "term": "top-line",
-      "meaning": "売上高の（損益計算書の一番上の行から。bottom-lineは最終利益）",
-      "category": "ビジネス",
-      "scene": "決算説明",
-      "example": "Strong enterprise sales boosted top-line growth."
+      "term": "slope",
+      "meaning": "斜面・傾斜地（コーヒー栽培地など）",
+      "category": "日常会話",
+      "scene": "地理・農業",
+      "example": "Fair revenue lets farmers replant frost-damaged mountain slopes."
     },
     {
-      "term": "basis point",
-      "meaning": "ベーシスポイント（0.01%、100bp＝1%）",
+      "term": "sail for",
+      "meaning": "〜へ向けて出港する",
       "category": "ビジネス",
-      "scene": "金融・利益率",
-      "example": "Operating margins expanded by ninety basis points."
-    },
-    {
-      "term": "pipeline",
-      "meaning": "（進行中の）商談案件群・開発予定案件",
-      "category": "ビジネス",
-      "scene": "営業・企画",
-      "example": "Our enterprise sales pipeline remains robust heading into Q4."
-    },
-    {
-      "term": "visibility",
-      "meaning": "（将来の業績や市場の）見通し・透明性",
-      "category": "ビジネス",
-      "scene": "経営予測",
-      "example": "We will resume hiring once macroeconomic visibility improves."
+      "scene": "海運・物流",
+      "example": "The container ship cleared customs and sailed for Hamburg."
     }
   ],
   "questions": [
     {
-      "id": "d25_q1",
-      "part": "Part 4",
+      "id": "s2d25_q1",
+      "part": "Part 2",
       "isAudio": true,
-      "prompt": "What does the speaker say about hiring plans for Q4?",
+      "prompt": "Why do Mia and Claire need to act quickly back in London before Monday?",
       "choices": [
-        "A) The company is limiting non-essential recruitment for now.",
-        "B) Aggressive hiring will begin immediately across all hubs.",
-        "C) The HR department is laying off ten percent of staff."
+        "A) To prevent the manipulators from collecting $30M in futures profits.",
+        "B) To renegotiate NordRoast's quality differential.",
+        "C) To shut down AgriSat-7's infrared camera permanently.",
+        "D) To file an insurance claim for MV Atlantic Breeze."
       ],
       "answerIndex": 0,
-      "explanation": "taking a measured approach to discretionary hiring の言い換えである A が正解です。"
+      "explanation": "月曜の決済前に不正な底値買い先物（3,000万ドルの利益）の清算口座を凍結するためAが正解です。"
     },
     {
-      "id": "d25_q2",
+      "id": "s2d25_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Rising raw material costs served as a significant _______ on manufacturing profitability throughout the first half of the year.",
+      "prompt": "After independent tests disproved the safety rumor, the magazine published a front-page _______ and apologized to the automaker.",
       "choices": [
-        "A) drag",
-        "B) perk",
-        "C) surge",
-        "D) truce"
+        "A) shortfall",
+        "B) retraction",
+        "C) lien",
+        "D) buyout"
       ],
-      "answerIndex": 0,
-      "explanation": "製造業の収益性の重荷・足かせ（drag）となったという文脈が適合します。"
+      "answerIndex": 1,
+      "explanation": "誤報に対する1面の公式訂正・撤回（retraction）を掲載したためBが正解です。"
     },
     {
-      "id": "d25_q3",
+      "id": "s2d25_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Until quarterly revenue stabilizes, department heads must obtain CFO approval for all _______ travel and entertainment expenses.",
+      "prompt": "Consumer electronics shares _______ sharply this morning following stronger-than-expected quarterly chip exports.",
       "choices": [
-        "A) discretionary",
-        "B) mandatory",
-        "C) consecutive",
-        "D) hereditary"
+        "A) plunged",
+        "B) vanished",
+        "C) rebounded",
+        "D) drifted"
       ],
-      "answerIndex": 0,
-      "explanation": "必須ではない裁量的な経費（discretionary expenses）が正解です。"
+      "answerIndex": 2,
+      "explanation": "好調な半導体輸出を受けて株価が今朝急反発した（rebounded）ためCが正解です。"
     },
     {
-      "id": "d25_q4",
+      "id": "s2d25_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "Based on both documents, how did foreign currency exchange affect Q3 reported revenue growth?",
+      "prompt": "According to Sofia's email, how much extra revenue will the 420 farms earn compared with Andes Horizon's buyout offer?",
       "choices": [
-        "A) It lowered reported growth by two percentage points.",
-        "B) It increased operating margins by 90 basis points.",
-        "C) It boosted ARR growth to 14.2%.",
-        "D) It had no measurable impact on Q3 figures."
+        "A) Approximately $180,000.",
+        "B) Roughly $30 million.",
+        "C) About $3.10 per container.",
+        "D) Nearly $8 million."
       ],
-      "answerIndex": 0,
-      "explanation": "文書1の「報告ベース+9.4% vs 恒常為替ベース+11.4%（差は2.0%）」と音声の200bp headwindが一致する A が正解です。"
+      "answerIndex": 3,
+      "explanation": "Document 2の 'earn nearly $8 million more than Andes Horizon's below-market buyout offer' と一致するDが正解です。"
     }
   ]
 }

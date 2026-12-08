@@ -1,0 +1,157 @@
+{
+  "day": 87,
+  "level": 900,
+  "stageLabel": "Season 6 · 第18章 最終決戦：グローバルM&A公聴会と大団円（Lv.900+）",
+  "partFocus": "Ep.87 · Part 3・5・7（見せかけの事業分離案＝Remedy Package の見破り）",
+  "title": "The Remedy Package",
+  "listening": {
+    "title": "Episode 87: The Remedy Package (DG COMP Late-Night Technical Review)",
+    "accent": "en-GB",
+    "summaryJa": "木曜夜、追い詰められたHenrik Lindholmは「問題視されたNordic Quantum Foundryを独立新会社へスピンオフ（分離売却）する」という構造的是正措置（remedy package）を土壇場で提出してくる。しかしKenが新会社の株主構成を調べると、議決権信託を通じて依然としてLindholmが支配する見せかけの分離だった。",
+    "script": "Mia, Lindholm just pulled one last rabbit out of his hat at 21:00 CEST. To rescue tomorrow's merger vote, Boreal filed a formal 'structural remedy package' with DG Competition: they're offering to spin off Nordic Quantum Foundry into a standalone Dutch entity before closing, promising zero operational overlap with RheinLitho. On paper, a clean divestiture looks like a textbook antitrust compromise. However, Ken just parsed the spin-off's articles of incorporation filed in Amsterdam this afternoon: while public pension funds hold non-voting preferred shares, one hundred percent of the Class B voting shares are vested in a Jersey foundation managed by Lindholm's former Zurich law firm! It's window dressing—he's trying to keep control through the back door.",
+    "phoneticNotes": [
+      {
+        "phrase": "pulled one last rabbit out of his hat",
+        "note": "pull a rabbit out of a hat（土壇場で奇策・秘策を繰り出す）。"
+      },
+      {
+        "phrase": "offer to spin off Nordic Quantum Foundry",
+        "note": "spin off（特定部門を分離・独立会社化する）。"
+      },
+      {
+        "phrase": "a clean divestiture looks like",
+        "note": "divestiture（事業売却・資産切り離し＝独禁審査での典型的是正策）。"
+      },
+      {
+        "phrase": "It's window dressing",
+        "note": "window dressing（見せかけだけの対策・粉飾・体裁繕い）。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "Boreal是正措置提案書＋新会社定款議決権分析（複数文書・Lv.900+）",
+    "title": "Proposed Divestiture Remedy #M.11904-R1 & Spin-Off Governance Audit",
+    "text": "[Document 1: Boreal Sovereign Remedy Submission – Filed May 28, 21:00 CEST]\nCommitment: Prior to RheinLitho closing, Boreal shall divest 85% of economic equity in Nordic Quantum Foundry B.V. to an independent Dutch holding entity ('Batavia Silicon NewCo'), eliminating vertical integration concerns.\n\n[Document 2: Amsterdam Chamber of Commerce – 'Batavia Silicon NewCo' Articles (Article 7)]\n- Class A Shares (85% Economic Equity): Non-voting preferred shares offered to passive institutional investors.\n- Class B Golden Shares (15% Economic Equity / 100% Board Voting Control): Held exclusively by 'Stichting Aurora-Jersey', a private foundation whose sole protector is Henrik Lindholm's longtime fiduciary agent.\nEIRC Assessment: Sham divestiture; violates EU Merger Remedies Notice requirement for 'full, irreversible structural independence.'",
+    "model3Points": {
+      "p1": "木曜21時、Lindholmは独禁審査を通過するため「Nordic Quantum Foundryの株式85%を新会社へ分離売却（divestiture）する」是正措置パッケージを提出した。",
+      "p2": "しかしKenが新会社の定款第7条を解析した結果、外部投資家に渡る85%は「議決権のない優先株（Class A）」であり、取締役会支配権100%を握る「黄金株（Class B）」はLindholmの代理人が管理するジャージー島財団に握られていた。",
+      "p3": "完全に不可逆的な独立を求めるEU合併是正措置基準に違反する「見せかけの分離（window dressing / sham divestiture）」であることが暴かれた。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "window dressing",
+      "meaning": "見せかけだけの対策・体裁繕い・粉飾",
+      "category": "ビジネス",
+      "scene": "ガバナンス・監査・IR",
+      "example": "The proposed spin-off was pure regulatory window dressing."
+    },
+    {
+      "term": "spin off",
+      "meaning": "（特定事業・子会社を）分離独立させる・スピンオフする",
+      "category": "ビジネス",
+      "scene": "M&A・企業再編",
+      "example": "Boreal offered to spin off its Eindhoven chip design unit."
+    },
+    {
+      "term": "divestiture",
+      "meaning": "事業売却・資産切り離し（独禁審査での是正措置など）",
+      "category": "ビジネス",
+      "scene": "M&A・独禁法",
+      "example": "EU regulators require a clean, irreversible divestiture."
+    },
+    {
+      "term": "pull a rabbit out of a hat",
+      "meaning": "土壇場で奇策・秘策を繰り出す",
+      "category": "日常会話",
+      "scene": "交渉・競争",
+      "example": "Lindholm tried to pull a rabbit out of his hat at 21:00 CEST."
+    },
+    {
+      "term": "non-voting",
+      "meaning": "議決権のない（non-voting preferred shares＝無議決権優先株）",
+      "category": "ビジネス",
+      "scene": "株式・コーポレートファイナンス",
+      "example": "Outside investors received only non-voting Class A shares."
+    },
+    {
+      "term": "vest in",
+      "meaning": "（権利・権限・財産が特定の主体に）帰属する・付与される",
+      "category": "ビジネス",
+      "scene": "法務・信託",
+      "example": "Full board voting power was vested in a Jersey foundation."
+    },
+    {
+      "term": "sham",
+      "meaning": "見せかけの・偽りの・いんちきな（sham divestiture）",
+      "category": "ビジネス",
+      "scene": "法務・監査",
+      "example": "Commissioners rejected the filing as a sham divestiture."
+    },
+    {
+      "term": "fiduciary",
+      "meaning": "受託者の・信認義務を負う（fiduciary agent / fiduciary duty）",
+      "category": "ビジネス",
+      "scene": "金融・信託・取締役責任",
+      "example": "A fiduciary agent controlled the golden voting shares."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s6d87_q1",
+      "part": "Part 3",
+      "isAudio": true,
+      "prompt": "Why does Ken describe Boreal's proposed spin-off of Nordic Quantum Foundry as 'window dressing'?",
+      "choices": [
+        "A) Because the Eindhoven building is undergoing exterior renovations.",
+        "B) Because Henrik Lindholm's associates would still hold 100% of the voting shares.",
+        "C) Because Dutch pension funds refused to buy preferred stock.",
+        "D) Because DG Competition already approved the merger yesterday."
+      ],
+      "answerIndex": 1,
+      "explanation": "外部投資家には無議決権優先株しか渡らず、取締役会議決権100%のClass B株はLindholmの旧法律事務所が管理する財団に帰属する見せかけの分離であるためBが正解です。"
+    },
+    {
+      "id": "s6d87_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Consumer advocates dismissed the airline's voluntary carbon-offset pledge as mere _______ lacking measurable emission cuts.",
+      "choices": [
+        "A) window dressing",
+        "B) vertical integration",
+        "C) due regard",
+        "D) atomic swap"
+      ],
+      "answerIndex": 0,
+      "explanation": "具体的な排出削減を伴わない単なる見せかけの対策（mere window dressing）と一蹴されたためAが正解です。"
+    },
+    {
+      "id": "s6d87_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "To win antitrust clearance for the mega-merger, the telecom conglomerate agreed to _______ three regional broadband subsidiaries.",
+      "choices": [
+        "A) spin off",
+        "B) square with",
+        "C) levy on",
+        "D) fall apart"
+      ],
+      "answerIndex": 0,
+      "explanation": "独禁承認を得るため地域ブロードバンド子会社3社を分離売却する（spin off）ことに合意したためAが正解です。"
+    },
+    {
+      "id": "s6d87_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, what percentage of economic equity in 'Batavia Silicon NewCo' carries 100% of board voting control?",
+      "choices": [
+        "A) 85%.",
+        "B) 67.8%.",
+        "C) 15%.",
+        "D) 45.8%."
+      ],
+      "answerIndex": 2,
+      "explanation": "Document 2の 'Class B Golden Shares (15% Economic Equity / 100% Board Voting Control)' と一致するCが正解です。"
+    }
+  ]
+}

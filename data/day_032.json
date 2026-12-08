@@ -1,170 +1,157 @@
 {
   "day": 32,
-  "level": 800,
-  "stageLabel": "Month 2 · Stage 1: Lv.800（実務定着・現代ワークフロー速度強化）",
-  "partFocus": "Part 3・7（顧客オンボーディング・初期設定セッション）",
-  "title": "New Client Kickoff & Data Import Walkthrough",
+  "level": 850,
+  "stageLabel": "Season 3 · 第7章 医療テック：新薬データと国際提携（Lv.850）",
+  "partFocus": "Ep.32 · Part 3・5・7（統計データの異常値とバーゼル製薬大手の懸念）",
+  "title": "The Outlier Clinic",
   "listening": {
-    "title": "Client Call: Preparing CSV Templates for Software Onboarding",
-    "accent": "en-US",
-    "summaryJa": "カスタマーサクセス担当者が新規導入企業の担当者に対し、来週のデータ移行に向けて既存顧客リストをCSVテンプレートに整理する手順を案内する会話。",
-    "script": "Hi Rachel, welcome aboard! We're excited to get your team started on our analytics platform next week. Before Tuesday's setup session, could you fill in the standard CSV import template I emailed over yesterday? Make sure all date columns use the year-month-day format so the system doesn't reject any rows. If you run into formatting snags with your legacy database export, just send a sample file over to our onboarding specialist, and we'll clean it up for you before Tuesday morning.",
+    "title": "Episode 32: The Outlier Clinic (Video Call with Basel)",
+    "accent": "en-GB",
+    "summaryJa": "バーゼルのHelvetia Pharmaライセンス責任者Dr. Lukas Weberとのビデオ会議。Lukasは「不正アクセス自体は未遂でも、東欧の1つの治験クリニックだけ副作用報告が極端に偏っている」と指摘し、署名延期を示唆する。",
+    "script": "Priya, Mia—let me be completely candid. Our board in Basel is thrilled with CB-902's mechanism of action, and we still want to close this deal on Monday. However, our biostatistics team flagged two issues that have given our executive committee cold feet. First, the firewall intrusion using Alpine BioMetrics' guest token raises compliance questions. Second, even without breaking the blind, blinded safety summaries show one single trial site—Clinic 14 in Vienna—logged four times as many patient dropouts as the other twenty-nine European hospitals combined. Unless we get to the bottom of why Clinic 14 is such a glaring outlier before Friday's readout, Basel will have to put the licensing deal on ice.",
     "phoneticNotes": [
       {
-        "phrase": "welcome aboard",
-        "note": "「ようこそ仲間へ・ご契約ありがとうございます」。welcome-aboard が連結します。"
+        "phrase": "let me be completely candid",
+        "note": "candid（率直な・包み隠さない）。"
       },
       {
-        "phrase": "fill in the standard",
-        "note": "fill in（項目に記入する・入力する）。fill-in が連結します。"
+        "phrase": "have given our executive committee cold feet",
+        "note": "get/give cold feet（直前になって尻込みする・怖気づく）。"
       },
       {
-        "phrase": "formatting snags",
-        "note": "snag（ちょっとした支障・引っかかり）。"
+        "phrase": "get to the bottom of why",
+        "note": "get to the bottom of（真相・根本原因を突き止める）。"
       },
       {
-        "phrase": "clean it up for you",
-        "note": "clean up（データや資料をきれいに整える）。clean-it-up が連結します。"
+        "phrase": "put the licensing deal on ice",
+        "note": "put [計画・契約] on ice（一時棚上げ・凍結にする）。"
       }
     ]
   },
   "reading": {
-    "docType": "新規顧客向け導入案内メール（Lv.800 標準長）",
-    "title": "Welcome to Thames Analytics – Pre-Kickoff Checklist",
-    "text": "From: Customer Success <onboarding@thamesglobal.co.uk>\nTo: Rachel Kim <r.kim@northbridge-retail.com>\nSubject: Pre-Kickoff Checklist for Tuesday's Onboarding Session\n\nDear Rachel,\n\nWe look forward to hosting your team's kickoff workshop on Tuesday, December 10 at 14:00 GMT. To ensure a smooth setup, please complete the following steps by Monday at 12:00 GMT:\n\n1. Upload Employee Roster: Populate the attached CSV template with user names, departments, and work email addresses.\n2. Confirm Admin Permissions: Designate two primary system administrators who will manage billing and user access.\n3. Verify Firewall Whitelisting: Ask your IT team to allow automated notification emails from '@thamesglobal.co.uk'.\n\nIf you encounter any data-formatting snags, upload a 10-row sample to your secure onboarding folder and our specialists will format the file for you.",
+    "docType": "治験施設別脱落率サマリー＋Lukasからの覚書（複数文書）",
+    "title": "Blinded Safety Overview (30 Sites) & Helvetia Pre-Signing Condition",
+    "text": "[Document 1: Phase III CB-902 – Blinded Site Retention Summary]\nTotal Enrolled Patients: 1,800 across 30 European University Hospitals (60 patients/site)\n- Sites 1–13 & 15–30 (29 Hospitals): Average dropout rate = 6.2% (consistent with historical Alzheimer's trials).\n- Site 14 (Danube Clinical Center, Vienna): Dropout rate = 26.7% (16 of 60 patients withdrew between February 18 and March 10 citing 'mild recurring dizziness').\n\n[Document 2: Internal Note from Dr. Lukas Weber (Helvetia Pharma, Basel)]\nTo: Dr. Priya Nair | CC: Mia Vance\nSubject: Pre-Signing Verification – Site 14 Anomaly\n\nPriya, a 26.7% dropout rate at a single clinic can skew statistical power enough to miss the EMA primary endpoint. Furthermore, our legal desk checked 'Alpine BioMetrics Review'—Helvetia Pharma never hired them for due diligence! Someone forged our vendor onboarding letter to enter your Cambridge network.",
     "model3Points": {
-      "p1": "12月10日（火）14:00 GMTのキックオフ研修に向けた事前準備チェックリスト（月曜12:00 GMT締切）。",
-      "p2": "CSVテンプレートへの社員名簿入力、システム管理者2名の指定、社内ファイアウォールでの通知メール受信許可設定を行うこと。",
-      "p3": "データ形式に不具合がある場合は、10行分のサンプルを専用フォルダへ保存すれば専門スタッフが整形を代行する。"
+      "p1": "バーゼルのHelvetia Pharmaは、ウィーンの第14治験施設のみ患者脱落率が26.7%（他29病院平均6.2%の4倍超）と異常に高い点を問題視し、契約棚上げを示唆。",
+      "p2": "さらに衝撃の事実として、不正アクセスに使われたチューリッヒの審査会社『Alpine BioMetrics』はHelvetia Pharmaが雇った会社ではなく、紹介状自体が偽造だった。",
+      "p3": "ウィーンの施設14の異常な脱落率急増と、偽の審査会社によるデータ窃取未遂は、新薬承認を潰すための連動工作である可能性が濃厚となった。"
     }
   },
   "vocab": [
     {
-      "term": "fill in",
-      "meaning": "（書類・表・テンプレートに）記入する・入力する",
-      "category": "ビジネス",
-      "scene": "事務手続き",
-      "example": "Please fill in the standard CSV template before Tuesday."
-    },
-    {
-      "term": "clean up",
-      "meaning": "（データや文書を）整理する・不備を修正する",
-      "category": "IT・デジタル",
-      "scene": "データ移行",
-      "example": "Our specialist will clean up the legacy export file for you."
-    },
-    {
-      "term": "snag",
-      "meaning": "予想外の小さな支障・引っかかり",
+      "term": "get cold feet",
+      "meaning": "直前になって尻込みする・怖気づく",
       "category": "日常会話",
-      "scene": "プロジェクト進行",
-      "example": "Let us know if you hit any data-formatting snags."
+      "scene": "交渉・契約直前",
+      "example": "The security alert gave Basel's executive committee cold feet."
     },
     {
-      "term": "populate",
-      "meaning": "（表・データベースにデータを）入力する・埋める",
-      "category": "IT・デジタル",
-      "scene": "システム設定",
-      "example": "Populate the spreadsheet with each user's work email address."
-    },
-    {
-      "term": "designate",
-      "meaning": "指定する・任命する",
+      "term": "get to the bottom of",
+      "meaning": "（謎・問題の）真相や根本原因を突き止める",
       "category": "ビジネス",
-      "scene": "役割分担",
-      "example": "Please designate two primary system administrators."
+      "scene": "調査・問題解決",
+      "example": "We must get to the bottom of Clinic 14's high dropout rate."
     },
     {
-      "term": "whitelist",
-      "meaning": "（通信や送信元を）許可リストに登録する",
-      "category": "IT・デジタル",
-      "scene": "セキュリティ設定",
-      "example": "Ask IT to whitelist automated emails from our domain."
-    },
-    {
-      "term": "roster",
-      "meaning": "名簿・勤務表・担当者一覧",
+      "term": "put on ice",
+      "meaning": "（計画・交渉・案件を）一時凍結する・棚上げにする",
       "category": "ビジネス",
-      "scene": "人事・導入",
-      "example": "Upload the updated employee roster to the portal."
+      "scene": "M&A・プロジェクト",
+      "example": "Helvetia threatened to put the €800M deal on ice."
     },
     {
-      "term": "welcome aboard",
-      "meaning": "ようこそ（新入社員や新規契約顧客への歓迎表現）",
-      "category": "日常会話",
-      "scene": "挨拶・オンボーディング",
-      "example": "Welcome aboard! We are thrilled to partner with your firm."
-    },
-    {
-      "term": "kickoff",
-      "meaning": "開始・キックオフ（プロジェクトや研修の初回会議）",
-      "category": "ビジネス",
-      "scene": "プロジェクト開始",
-      "example": "Our kickoff workshop takes place on Tuesday afternoon."
-    },
-    {
-      "term": "reject",
-      "meaning": "（データや申請を）拒否する・弾く",
+      "term": "outlier",
+      "meaning": "外れ値・他と極端にかけ離れた異常データ",
       "category": "IT・デジタル",
-      "scene": "エラー処理",
-      "example": "Use the YYYY-MM-DD format so the importer does not reject rows."
+      "scene": "統計・データ分析",
+      "example": "Clinic 14 stood out as a glaring statistical outlier."
+    },
+    {
+      "term": "candid",
+      "meaning": "率直な・遠慮のない・包み隠さない",
+      "category": "会議・交渉",
+      "scene": "経営陣対話",
+      "example": "Let me be completely candid about our board's concerns."
+    },
+    {
+      "term": "skew",
+      "meaning": "（統計結果や判断を）歪める・偏らせる",
+      "category": "ビジネス",
+      "scene": "データ分析・調査",
+      "example": "Excessive dropouts at one hospital can skew trial statistics."
+    },
+    {
+      "term": "endpoint",
+      "meaning": "（臨床試験の）主要評価項目・達成目標（ITでは接続端）",
+      "category": "ビジネス",
+      "scene": "製薬・治験",
+      "example": "The drug must meet its primary cognitive endpoint for approval."
+    },
+    {
+      "term": "forge",
+      "meaning": "（文書・署名・紹介状を）偽造する",
+      "category": "ビジネス",
+      "scene": "法務・セキュリティ",
+      "example": "Someone forged a Helvetia onboarding letter to gain access."
     }
   ],
   "questions": [
     {
-      "id": "d32_q1",
+      "id": "s3d32_q1",
       "part": "Part 3",
       "isAudio": true,
-      "prompt": "What should Rachel do if she has trouble formatting her database file?",
+      "prompt": "Why might Helvetia Pharma delay signing the licensing agreement on Monday?",
       "choices": [
-        "A) Send a sample file to the onboarding team for assistance.",
-        "B) Postpone Tuesday's setup session until next month.",
-        "C) Enter all customer records manually during the meeting."
+        "A) CB-902 failed to show any biological mechanism of action.",
+        "B) One Vienna trial site has an unusually high patient dropout rate.",
+        "C) All thirty European hospitals reported identical dizziness rates.",
+        "D) The European Medicines Agency rejected CamBio's application."
       ],
-      "answerIndex": 0,
-      "explanation": "send a sample file over to our onboarding specialist, and we'll clean it up for you と一致する A が正解です。"
+      "answerIndex": 1,
+      "explanation": "ウィーンのClinic 14だけ他29病院の4倍の患者脱落率を示しており、原因を突き止めなければ契約を棚上げ（put on ice）せざるを得ないためBが正解です。"
     },
     {
-      "id": "d32_q2",
+      "id": "s3d32_q2",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "All workshop participants are asked to _______ the online feedback form before leaving the conference room.",
+      "prompt": "Just hours before signing the commercial lease, the retail startup _______ and requested a shorter two-year term.",
       "choices": [
-        "A) fill in",
-        "B) turn down",
-        "C) break into",
-        "D) put off"
+        "A) broke the blind",
+        "B) hit a roadblock",
+        "C) cut to the chase",
+        "D) got cold feet"
       ],
-      "answerIndex": 0,
-      "explanation": "オンラインアンケート用紙に記入する（fill in）が正解です。"
+      "answerIndex": 3,
+      "explanation": "契約署名の数時間前に尻込みした（got cold feet）ためDが正解です。"
     },
     {
-      "id": "d32_q3",
+      "id": "s3d32_q3",
       "part": "Part 5",
       "isAudio": false,
-      "prompt": "Each regional branch must _______ a safety coordinator to oversee monthly fire drills.",
+      "prompt": "Including two unusually large government orders would _______ our average monthly sales figure for small businesses.",
       "choices": [
-        "A) designate",
-        "B) fluctuate",
-        "C) subside",
-        "D) reimburse"
+        "A) skew",
+        "B) abort",
+        "C) rescind",
+        "D) detain"
       ],
       "answerIndex": 0,
-      "explanation": "安全管理担当者を指定・任命する（designate）が文脈に適合します。"
+      "explanation": "極端に大きな政府注文2件を含めると平均値が歪んでしまう（skew）ためAが正解です。"
     },
     {
-      "id": "d32_q4",
+      "id": "s3d32_q4",
       "part": "Part 7",
       "isAudio": false,
-      "prompt": "By when must Rachel complete the three pre-kickoff items?",
+      "prompt": "Cross-referencing both documents, what startling fact did Helvetia Pharma's legal desk uncover about Alpine BioMetrics Review?",
       "choices": [
-        "A) Monday at noon GMT.",
-        "B) Tuesday at 14:00 GMT.",
-        "C) Yesterday afternoon.",
-        "D) Friday evening."
+        "A) It operates Danube Clinical Center in Vienna.",
+        "B) It was never authorized or hired by Helvetia Pharma.",
+        "C) It submitted the EMA application on CamBio's behalf.",
+        "D) It recommended lowering the upfront fee to €100M."
       ],
-      "answerIndex": 0,
-      "explanation": "complete the following steps by Monday at 12:00 GMT の言い換え A が正解です。"
+      "answerIndex": 1,
+      "explanation": "Document 2の 'Helvetia Pharma never hired them for due diligence! Someone forged our vendor onboarding letter' と一致するBが正解です。"
     }
   ]
 }

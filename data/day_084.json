@@ -1,0 +1,157 @@
+{
+  "day": 84,
+  "level": 900,
+  "stageLabel": "Season 6 · 第17章 技術覇権：量子暗号と半導体輸出規制（Lv.900+）",
+  "partFocus": "Ep.84 · Part 2・5・7（欧州委員会の緊急輸出停止命令とBorealの法的反撃）",
+  "title": "Export Freeze",
+  "listening": {
+    "title": "Episode 84: Export Freeze (European Commission Trade Directorate, Brussels)",
+    "accent": "en-GB",
+    "summaryJa": "オランダ経済省と欧州委員会貿易総局は、Nordic Quantum Foundryに対する緊急輸出停止命令と設計資産の保全差し押さえを発令。これに対しBorealのCEO・Henrik Lindholmは「国家安全保障を口実にした保護主義だ」と記者会見で反発し、金曜のM&A承認強行へ突き進む。",
+    "script": "Good afternoon from Brussels. Acting on joint forensic findings from Eindhoven and the European Infrastructure Resilience Council, the Dutch Ministry of Economic Affairs and the European Commission have imposed an immediate export suspension on Nordic Quantum Foundry, freezing all cross-border server transfers and revoking its general export privileges. Predictably, Boreal Sovereign's CEO Henrik Lindholm held a press conference an hour ago crying foul—accusing regulators of 'protectionist overreach' and claiming the 140-gate override circuit was merely an 'internal factory diagnostic test loop.' His spin won't hold up under cross-examination, yet because EU merger deadlines operate on a strict statutory clock, DG Competition must still rule on the €14 billion RheinLitho acquisition by Friday at 17:00 CEST.",
+    "phoneticNotes": [
+      {
+        "phrase": "held a press conference an hour ago crying foul",
+        "note": "cry foul（不当だ・ルール違反だと声高に抗議する）。"
+      },
+      {
+        "phrase": "accusing regulators of 'protectionist overreach'",
+        "note": "overreach（権限の行き過ぎ・越権行為）。"
+      },
+      {
+        "phrase": "His spin won't hold up under cross-examination",
+        "note": "spin（都合の良い世論操作・言い繕い）。cross-examination（反対尋問）。"
+      },
+      {
+        "phrase": "operate on a strict statutory clock",
+        "note": "法定の厳格な審査時計（期限）に従って動く。"
+      }
+    ]
+  },
+  "reading": {
+    "docType": "欧州委員会輸出停止告示＋DG COMP審査期限通知（複数文書・Lv.900+）",
+    "title": "EU Export Suspension Order #TRD-84 & DG Competition Statutory Deadline",
+    "text": "[Document 1: European Commission & Kingdom of the Netherlands – Joint Enforcement Notice]\nSubject: Immediate Export Suspension & Asset Preservation – Nordic Quantum Foundry B.V.\nEffective May 26, all physical and electronic exports of cryptographic semiconductor designs by Nordic Quantum Foundry are suspended under EU Regulation 2021/821 Article 16. Criminal indictments for intentional misclassification and 41 counts of unlicensed deemed export have been filed in The Hague.\n\n[Document 2: Directorate-General for Competition (DG COMP) – Merger Case #M.11904]\nTransaction: Acquisition of Sole Control of RheinLitho AG by Boreal Sovereign Resources Group (€14.0B).\nStatutory Phase II Decision Deadline: Friday, May 29 at 17:00 CEST.\nNotice: Unless documented structural or national-security grounds establish lasting harm to competition and European critical infrastructure, automatic statutory clearance takes effect upon deadline expiration.",
+    "model3Points": {
+      "p1": "オランダと欧州委員会がNordic Quantum Foundryへ即時輸出停止命令と41件のみなし輸出違反による刑事起訴を発令した。",
+      "p2": "BorealのCEOは「保護主義の越権行為だ」と不当を訴える（cry foul）世論操作に出たが、最大の焦点は金曜17:00 CESTに迫る140億ユーロM&Aの法定審査期限にある。",
+      "p3": "EU合併規則では期限までに明確な禁止決定を下さなければ「自動承認（automatic statutory clearance）」が成立してしまうため、残り72時間が天王山となる。"
+    }
+  },
+  "vocab": [
+    {
+      "term": "cry foul",
+      "meaning": "（不公平・不当・ルール違反だと）声高に抗議する・異議を唱える",
+      "category": "日常会話",
+      "scene": "報道・スポーツ・交渉",
+      "example": "Boreal's CEO held a press briefing crying foul over the export freeze."
+    },
+    {
+      "term": "overreach",
+      "meaning": "権限の行き過ぎ・越権行為・やり過ぎ",
+      "category": "ビジネス",
+      "scene": "規制・経営戦略",
+      "example": "Counsel accused trade officials of regulatory overreach."
+    },
+    {
+      "term": "spin",
+      "meaning": "（都合の良い解釈・世論操作のための）言い繕い・情報操作",
+      "category": "ビジネス",
+      "scene": "広報・政治報道",
+      "example": "Lindholm's PR spin collapsed under technical cross-examination."
+    },
+    {
+      "term": "cross-examination",
+      "meaning": "反対尋問（法廷や公聴会で相手側証人を厳しく追及すること）",
+      "category": "ビジネス",
+      "scene": "法廷・公聴会",
+      "example": "The diagnostic-loop excuse failed under cross-examination."
+    },
+    {
+      "term": "indictment",
+      "meaning": "起訴・起訴状（criminal indictment＝刑事起訴）",
+      "category": "ビジネス",
+      "scene": "法務・ニュース",
+      "example": "Prosecutors filed criminal indictments for 41 deemed exports."
+    },
+    {
+      "term": "protectionist",
+      "meaning": "保護主義的な（自由貿易に反して自国産業を過剰保護する）",
+      "category": "ビジネス",
+      "scene": "国際貿易・WTO",
+      "example": "Exporters criticized protectionist barriers on high-tech goods."
+    },
+    {
+      "term": "expiration",
+      "meaning": "満了・期限切れ（upon deadline expiration＝期限満了と同時に）",
+      "category": "ビジネス",
+      "scene": "契約・規制審査",
+      "example": "Automatic clearance occurs upon statutory deadline expiration."
+    },
+    {
+      "term": "lasting harm",
+      "meaning": "永続的な損害・回復困難な悪影響",
+      "category": "ビジネス",
+      "scene": "独禁法・環境規制",
+      "example": "Regulators must prove lasting harm to block a merger."
+    }
+  ],
+  "questions": [
+    {
+      "id": "s6d84_q1",
+      "part": "Part 2",
+      "isAudio": true,
+      "prompt": "How did Henrik Lindholm explain the 140-gate override circuit during his press conference?",
+      "choices": [
+        "A) He claimed it was merely a factory diagnostic test loop.",
+        "B) He admitted it was designed to decrypt central bank transfers.",
+        "C) He blamed the Dutch Ministry of Economic Affairs for installing it.",
+        "D) He announced that Boreal was withdrawing its RheinLitho bid."
+      ],
+      "answerIndex": 0,
+      "explanation": "社内工場の診断テスト用ループに過ぎない（merely an internal factory diagnostic test loop）と言い繕ったためAが正解です。"
+    },
+    {
+      "id": "s6d84_q2",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "After losing the government software contract to a lower bidder, the incumbent vendor _______ and demanded a formal procurement review.",
+      "choices": [
+        "A) cried foul",
+        "B) weighed anchor",
+        "C) clicked into place",
+        "D) fell apart"
+      ],
+      "answerIndex": 0,
+      "explanation": "より安い入札者に敗れた既存業者が「不当だ」と声高に抗議し（cried foul）再審査を求めたためAが正解です。"
+    },
+    {
+      "id": "s6d84_q3",
+      "part": "Part 5",
+      "isAudio": false,
+      "prompt": "Unless either party submits written notice of termination prior to the contract's _______ date, the lease renews automatically for twelve months.",
+      "choices": [
+        "A) indictment",
+        "B) expiration",
+        "C) lithography",
+        "D) coercion"
+      ],
+      "answerIndex": 1,
+      "explanation": "契約満了日（expiration date）より前に解約通知を出さない限り自動更新されるためBが正解です。"
+    },
+    {
+      "id": "s6d84_q4",
+      "part": "Part 7",
+      "isAudio": false,
+      "prompt": "Cross-referencing both documents, what will happen on Friday, May 29 at 17:00 CEST if DG Competition takes no formal action?",
+      "choices": [
+        "A) Nordic Quantum Foundry's export privileges will be restored.",
+        "B) Boreal Sovereign's €14.0B acquisition of RheinLitho AG will automatically receive statutory clearance.",
+        "C) The Hague criminal indictments will be dismissed with prejudice.",
+        "D) RheinLitho AG will be fined €9.5 billion."
+      ],
+      "answerIndex": 1,
+      "explanation": "Document 2の 'automatic statutory clearance takes effect upon deadline expiration'（金曜17:00 CESTの期限満了で自動承認が発効）と一致するBが正解です。"
+    }
+  ]
+}
