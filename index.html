@@ -647,6 +647,7 @@
   let listenDay = null;
   let listenChunks = [];
   let listenChunkIndex = 0;
+  let listenPaused = false;
 
   // --- Speech helpers -------------------------------------------------------
   // Chrome/Android silently drops an utterance spoken immediately after
@@ -1224,8 +1225,8 @@
   function setPlayPauseLabel() {
     const btn = document.getElementById('playPauseBtn');
     if (!btn) return;
-    if (listenUtterance && speechSynthesis.paused) btn.textContent = '▶ 再開';
-    else if (listenUtterance && speechSynthesis.speaking) btn.textContent = '⏸ 一時停止';
+    if (listenUtterance && listenPaused) btn.textContent = '▶ 再開';
+    else if (listenUtterance) btn.textContent = '⏸ 一時停止';
     else btn.textContent = '▶ 再生';
   }
 
@@ -1233,18 +1234,18 @@
     const pack = getCurrentPack();
     if (!pack) return;
     // Same lesson already loaded: pause/resume in place (no restart).
+    // Track paused explicitly: speechSynthesis.paused is unreliable
+    // across browsers and left the button stuck on "一時停止".
     if (listenUtterance && listenDay === Number(pack.day)) {
-      if (speechSynthesis.paused) {
-        speechSynthesis.resume();
-      } else if (speechSynthesis.speaking) {
-        speechSynthesis.pause();
+      if (listenPaused) {
+        listenPaused = false;
+        try { speechSynthesis.resume(); } catch (e) {}
       } else {
-        // Finished (or errored): fall through and replay from the start.
-        listenUtterance = null;
-        listenDay = null;
-        listenChunks = [];
+        listenPaused = true;
+        try { speechSynthesis.pause(); } catch (e) {}
       }
-      if (listenUtterance) { setPlayPauseLabel(); return; }
+      setPlayPauseLabel();
+      return;
     }
     primeSpeech();
     stopEarPlayer();
@@ -1252,6 +1253,7 @@
     listenDay = Number(pack.day);
     listenChunks = splitSpeechText(pack.listening.script);
     listenChunkIndex = 0;
+    listenPaused = false;
     speakListenChunk();
   }
 
@@ -1269,6 +1271,7 @@
       listenUtterance = null;
       listenDay = null;
       listenChunks = [];
+      listenPaused = false;
       stopSpeechKeepAlive();
       setPlayPauseLabel();
       return;
@@ -1285,6 +1288,7 @@
       listenUtterance = null;
       listenDay = null;
       listenChunks = [];
+      listenPaused = false;
       stopSpeechKeepAlive();
       setPlayPauseLabel();
       if (!e || e.error !== 'interrupted') {
@@ -1302,6 +1306,7 @@
     listenDay = null;
     listenChunks = [];
     listenChunkIndex = 0;
+    listenPaused = false;
     stopSpeechKeepAlive();
     try { speechSynthesis.cancel(); } catch (e) {}
     setPlayPauseLabel();

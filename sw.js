@@ -1,4 +1,4 @@
-const CACHE_NAME = 'toeic900-pwa-v7';
+const CACHE_NAME = 'toeic900-pwa-v8';
 const CORE_ASSETS = [
   './',
   './index.html',
