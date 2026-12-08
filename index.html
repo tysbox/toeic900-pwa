@@ -1038,19 +1038,67 @@
 
     if (!entries.length) return safe;
 
-    // Build regex matching exact term or simple verb/noun inflection on first/last word
-    const patternParts = entries.map(v => {
-      const escaped = v.term.replace(/[.*+?^${}()|[\]\\]/g, '\$&');
-      return escaped.replace(/\s+/g, '\s+');
-    });
-
-    const regex = new RegExp(`\b(${patternParts.join('|')})(?:s|es|ed|ing)?\b`, 'gi');
+    // Build regex matching the term plus common inflections of its FIRST
+    // word (went dark / kicked in / sets off / backing up), since scripts
+    // rarely use the dictionary form. Irregular stems (go->went) are
+    // handled via a small alias map keyed by the full term.
+    const INFLECTION_ALIASES = {
+      'go dark': ['went dark', 'gone dark', 'goes dark'],
+      'kick in': ['kicked in', 'kicks in', 'kicking in'],
+      'back up': ['backed up', 'backs up', 'backing up'],
+      'set off alarm bells': ['sets off alarm bells', 'set off alarm bells', 'setting off alarm bells']
+    };
+    const escapeRe = (t) => t.replace(/\\/g, '\\\\').replace(/[.*+?^${}()|[\]]/g, '\\$&').replace(/\s+/g, '\\s+');
+    const patternParts = [];
+    const termByPattern = new Map();
+    for (const v of entries) {
+      const lowerTerm = v.term.toLowerCase();
+      const variants = new Set([lowerTerm]);
+      (INFLECTION_ALIASES[lowerTerm] || []).forEach(a => variants.add(a));
+      const words = lowerTerm.split(/\s+/);
+      if (words.length > 1) {
+        const first = words[0];
+        const tail = words.slice(1).join(' ');
+        const stem = first.replace(/(ing|ed|es|s)$/, '');
+        const stemE = stem.endsWith('e') ? stem.slice(0, -1) : stem;
+        [first + 's', first + 'es', first + 'ed', first + 'ing',
+         stem + 'ed', stem + 'ing', stemE + 'ing', stemE + 'ed'].forEach(w => variants.add(w + ' ' + tail));
+        // trailing-word plural (e.g. alarm bells -> alarm bell)
+        const last = words[words.length - 1];
+        if (last.endsWith('s') && last.length > 3) {
+          variants.add(words.slice(0, -1).join(' ') + ' ' + last.slice(0, -1));
+        }
+      } else {
+        const w = words[0];
+        const stem = w.replace(/(ing|ed|es|s)$/, '');
+        [w + 's', w + 'es', w + 'ed', w + 'ing', stem + 'ed', stem + 'ing'].forEach(x => variants.add(x));
+      }
+      for (const variant of variants) {
+        const pat = escapeRe(variant);
+        patternParts.push(pat);
+        termByPattern.set(pat, v);
+      }
+    }
+    // Longest variants first so multi-word phrases win over single words.
+    const ordered = patternParts
+      .map(pat => ({ pat, len: pat.length }))
+      .sort((a, b) => b.len - a.len)
+      .map(x => x.pat);
+    const regex = new RegExp(`\\b(${ordered.join('|')})\\b`, 'gi');
     return safe.replace(regex, (match) => {
       const lower = match.toLowerCase();
-      // Find best matching vocab entry
+      // Find best matching vocab entry via the variant that matched.
       let matched = candidateMap.get(lower);
       if (!matched) {
-        matched = entries.find(v => lower.startsWith(v.term.toLowerCase()));
+        // Match by full-phrase stem (every word stemmed), never first word
+        // alone: "backing up" must map to "back up", not "back down".
+        const stemPhrase = (t) => t.toLowerCase().split(/\s+/).map(w => w.replace(/(ing|ed|es|s)$/, '')).join(' ');
+        const lowerStem = stemPhrase(lower);
+        matched = entries.find(v => {
+          const lt = v.term.toLowerCase();
+          return stemPhrase(lt) === lowerStem ||
+            (INFLECTION_ALIASES[lt] || []).includes(lower);
+        });
       }
       if (!matched) return match;
       const key = matched.term.toLowerCase();
