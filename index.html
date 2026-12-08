@@ -690,10 +690,11 @@
     return chunks.length ? chunks : [String(text || '')];
   }
 
-  // Installed PWAs (standalone) often stay silent unless speech is
-  // unlocked by a real user gesture. Unlock with a silent utterance on
-  // first tap. Voice choice stays as before: pickVoice() selects the
-  // en-GB / en-US voice matching the accent button.
+  // Speech must be unlocked by a real tap on every device. The unlock
+  // utterance is queued FIRST and the real speech right after it in the
+  // same tap handler — never cancel() in between (that drops speech on
+  // many Android browsers). Voice choice stays as before: pickVoice()
+  // selects the en-GB / en-US voice matching the accent button.
   let speechUnlocked = false;
   let speechKeepAliveId = null;
   function primeSpeech() {
@@ -754,12 +755,9 @@
         if (opts.track) opts.track(u);
         try { speechSynthesis.speak(u); } catch (e) { done(false); }
       };
-      // Speak synchronously in the tap handler; only cancel first when
-      // something is actually playing (cancel+speak in the same tick is
-      // dropped by Chrome/Android, hence the guard).
-      if (speechSynthesis.speaking || speechSynthesis.pending) {
-        try { speechSynthesis.cancel(); } catch (e) {}
-      }
+      // Queue right after the unlock utterance in the same tap handler.
+      // Do not cancel() here: on other devices that silently drops the
+      // speech queued in the same tick.
       speakNext(0);
     });
   }
@@ -1294,12 +1292,7 @@
       }
     };
     listenUtterance = u;
-    if (listenChunkIndex === 0) {
-      if (speechSynthesis.speaking || speechSynthesis.pending) {
-        try { speechSynthesis.cancel(); } catch (e) {}
-      }
-      startSpeechKeepAlive();
-    }
+    if (listenChunkIndex === 0) startSpeechKeepAlive();
     try { speechSynthesis.speak(u); } catch (e) {}
     setPlayPauseLabel();
   }
@@ -1873,7 +1866,24 @@
 
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => {
-      navigator.serviceWorker.register('./sw.js').catch(() => {});
+      navigator.serviceWorker.register('./sw.js').then((reg) => {
+        // Auto-update: check for a new SW on load, on focus, and hourly.
+        // The new SW calls skipWaiting + clients.claim, so the next
+        // reload (or an automatic one below) picks up fresh assets.
+        const checkUpdate = () => { try { reg.update(); } catch (e) {} };
+        checkUpdate();
+        window.addEventListener('focus', checkUpdate);
+        document.addEventListener('visibilitychange', () => {
+          if (document.visibilityState === 'visible') checkUpdate();
+        });
+        setInterval(checkUpdate, 60 * 60 * 1000);
+        let refreshing = false;
+        navigator.serviceWorker.addEventListener('controllerchange', () => {
+          if (refreshing) return;
+          refreshing = true;
+          window.location.reload();
+        });
+      }).catch(() => {});
     });
   }
 
