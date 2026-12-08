@@ -10,6 +10,7 @@
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/svg+xml" href="./icon.svg" />
   <link rel="apple-touch-icon" href="./icon.svg" />
+  <script src="./data/lessons.js"></script>
   <style>
     :root {
       --bg: #f6f7f5;
@@ -514,7 +515,7 @@
     <div class="card">
       <h2>1. 学習データフォルダ管理（<code>data/</code>）</h2>
       <p class="muted">
-        Cloudflare Pages の <code>data/</code> フォルダに <code>day_000_1.json</code>〜<code>day_000_10.json</code>（耳鳴らしニュース編）や <code>day_001.json</code>〜<code>day_060.json</code> を入れてデプロイすると自動読込されます。
+        リポジトリの全教材（耳鳴らし編＋Day 1〜60）は <code>data/lessons.js</code> としてPWAにプリセット同梱されています。ファイル選択なしでそのまま使えます。
       </p>
       <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
         <button class="btn btn-primary btn-sm" onclick="copyAiDataPrompt(800)">Lv.800 生成プロンプトコピー</button>
@@ -522,7 +523,12 @@
         <button class="btn btn-accent btn-sm" onclick="copyAiDataPrompt(900)">Lv.900 生成プロンプトコピー</button>
       </div>
       <div class="muted" style="margin-bottom:8px;">
-        ※ デプロイ前に端末内へ複数JSONファイルをまとめて一括仮追加することも可能です：
+        <strong>ワンタッチ追加（再デプロイ不要）：</strong>生成した教材JSONを貼り付けるかファイルを選ぶだけで、その場で使えるようになります。恒久化するには <code>data/day_061.json</code> としてリポジトリにpushしてください（<code>lessons.js</code> / <code>catalog.json</code> / <code>sw.js</code> はGitHub Actionsが自動再生成します）。
+      </p>
+      <textarea id="pasteLessonJson" rows="5" placeholder="教材JSONをここに貼り付け（day_061.json の中身）" style="width:100%; box-sizing:border-box; margin-bottom:8px; font-family:monospace; font-size:12px;"></textarea>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
+        <button class="btn btn-primary btn-sm" onclick="importPastedLesson()">貼り付けたJSONを追加</button>
+        <button class="btn btn-secondary btn-sm" onclick="downloadPresetBundle()">プリセット一式をJSONで保存</button>
       </div>
       <input type="file" id="importLessonFile" accept=".json" multiple onchange="importMultipleLessonFiles(event)" />
     </div>
@@ -622,6 +628,78 @@
   // Listen-page speech state (script playback only; pause/resume without restart)
   let listenUtterance = null;
   let listenDay = null;
+  let listenChunks = [];
+  let listenChunkIndex = 0;
+
+  // --- Speech helpers -------------------------------------------------------
+  // Chrome/Android silently drops an utterance spoken immediately after
+  // cancel() (and long utterances stop mid-way). So: cancel, wait a tick,
+  // pick a real voice for the language, and speak long text in chunks.
+  let cachedVoices = [];
+  function refreshVoices() {
+    try { cachedVoices = speechSynthesis.getVoices() || []; } catch (e) { cachedVoices = []; }
+  }
+  refreshVoices();
+  if ('speechSynthesis' in window) {
+    speechSynthesis.addEventListener('voiceschanged', refreshVoices);
+  }
+
+  function pickVoice(lang) {
+    const wanted = String(lang || '').toLowerCase();
+    const exact = cachedVoices.find(v => v.lang && v.lang.toLowerCase() === wanted);
+    if (exact) return exact;
+    const prefix = wanted.split('-')[0];
+    return cachedVoices.find(v => v.lang && v.lang.toLowerCase().startsWith(prefix)) || null;
+  }
+
+  function splitSpeechText(text, maxLen = 180) {
+    const sentences = String(text || '').match(/[^.!?]+[.!?]+["']?\s*|[^.!?]+$/g) || [];
+    const chunks = [];
+    let cur = '';
+    for (const s of sentences) {
+      const piece = s.trim();
+      if (!piece) continue;
+      if (piece.length > maxLen) {
+        if (cur) { chunks.push(cur); cur = ''; }
+        for (let i = 0; i < piece.length; i += maxLen) chunks.push(piece.slice(i, i + maxLen).trim());
+      } else if ((cur + ' ' + piece).trim().length > maxLen) {
+        chunks.push(cur);
+        cur = piece;
+      } else {
+        cur = (cur + ' ' + piece).trim();
+      }
+    }
+    if (cur) chunks.push(cur);
+    return chunks.length ? chunks : [String(text || '')];
+  }
+
+  function speakText(text, lang, rate, opts = {}) {
+    return new Promise(resolve => {
+      if (!('speechSynthesis' in window)) { resolve(false); return; }
+      const chunks = splitSpeechText(text);
+      let settled = false;
+      const done = (ok) => { if (!settled) { settled = true; resolve(ok); } };
+      const speakNext = (i) => {
+        if (i >= chunks.length) { done(true); return; }
+        const u = new SpeechSynthesisUtterance(chunks[i]);
+        u.lang = lang;
+        u.rate = rate;
+        const voice = pickVoice(lang);
+        if (voice) u.voice = voice;
+        if (opts.onStart && i === 0) u.onstart = opts.onStart;
+        u.onend = () => speakNext(i + 1);
+        u.onerror = (e) => {
+          if (e && e.error === 'interrupted') { done(false); return; }
+          if (opts.onError) opts.onError(e);
+          done(false);
+        };
+        if (opts.track) opts.track(u);
+        try { speechSynthesis.speak(u); } catch (e) { done(false); }
+      };
+      try { speechSynthesis.cancel(); } catch (e) {}
+      setTimeout(() => speakNext(0), 60);
+    });
+  }
 
   // Ear-Training Player State
   let earPlaying = false;
@@ -698,11 +776,19 @@
   async function loadDataFolder() {
     const loadedMap = new Map();
 
+    // Preset bundle shipped with the PWA (data/lessons.js): all repo lessons,
+    // no file picker or network fetch needed. Regenerate via tools/build_lessons_js.py.
+    for (const pack of (window.TOEIC_PRESET_LESSONS || [])) {
+      if (pack && pack.day !== undefined) loadedMap.set(Number(pack.day), pack);
+    }
+
+    // Pick up any newer lessons deployed under data/ (catalog + probing).
     try {
       const res = await fetch('./data/catalog.json', { cache: 'no-store' });
       if (res.ok) {
         const catalog = await res.json();
         for (const item of (catalog.lessons || [])) {
+          if (loadedMap.has(Number(item.day))) continue;
           try {
             const lRes = await fetch(`./data/${item.file}`, { cache: 'no-store' });
             if (lRes.ok) {
@@ -912,28 +998,24 @@
     stopEarPlayer();
     listenUtterance = null;
     listenDay = null;
-    speechSynthesis.cancel();
+    listenChunks = [];
     setPlayPauseLabel();
-    const u1 = new SpeechSynthesisUtterance(v.term);
-    u1.lang = 'en-GB';
-    u1.rate = 0.9;
-    const u2 = new SpeechSynthesisUtterance(v.example);
-    u2.lang = 'en-GB';
-    u2.rate = currentRate;
-    speechSynthesis.speak(u1);
-    speechSynthesis.speak(u2);
+    speakText(v.term, 'en-GB', 0.9).then(ok => {
+      if (ok) return speakText(v.example, 'en-GB', currentRate);
+    }).then(ok => {
+      if (!ok) showToast('音声を再生できませんでした（端末の音声設定を確認してください）');
+    });
   }
 
   function speakSinglePhrase(text) {
     if (earPlaying) return;
     listenUtterance = null;
     listenDay = null;
-    speechSynthesis.cancel();
+    listenChunks = [];
     setPlayPauseLabel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'en-GB';
-    u.rate = 0.92;
-    speechSynthesis.speak(u);
+    speakText(text, 'en-GB', 0.92).then(ok => {
+      if (!ok) showToast('音声を再生できませんでした（端末の音声設定を確認してください）');
+    });
   }
 
   function renderAll() {
@@ -1099,29 +1181,64 @@
         // Finished (or errored): fall through and replay from the start.
         listenUtterance = null;
         listenDay = null;
+        listenChunks = [];
       }
       if (listenUtterance) { setPlayPauseLabel(); return; }
     }
     stopEarPlayer();
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(pack.listening.script);
+    listenUtterance = null;
+    listenDay = Number(pack.day);
+    listenChunks = splitSpeechText(pack.listening.script);
+    listenChunkIndex = 0;
+    speakListenChunk();
+  }
+
+  function speakListenChunk() {
+    const pack = getCurrentPack();
+    if (!pack || listenDay !== Number(pack.day)) return;
+    if (listenChunkIndex >= listenChunks.length) {
+      listenUtterance = null;
+      listenDay = null;
+      listenChunks = [];
+      setPlayPauseLabel();
+      return;
+    }
+    const u = new SpeechSynthesisUtterance(listenChunks[listenChunkIndex]);
     u.lang = currentAccent;
     u.rate = currentRate;
+    const voice = pickVoice(currentAccent);
+    if (voice) u.voice = voice;
     u.onend = () => {
-      if (listenUtterance === u) { listenUtterance = null; listenDay = null; }
-      setPlayPauseLabel();
+      if (listenUtterance !== u) return;
+      listenChunkIndex++;
+      speakListenChunk();
     };
-    u.onerror = u.onend;
+    u.onerror = (e) => {
+      if (listenUtterance !== u) return;
+      listenUtterance = null;
+      listenDay = null;
+      listenChunks = [];
+      setPlayPauseLabel();
+      if (!e || e.error !== 'interrupted') {
+        showToast('音声を再生できませんでした（端末の音声設定を確認してください）');
+      }
+    };
     listenUtterance = u;
-    listenDay = Number(pack.day);
-    speechSynthesis.speak(u);
-    setPlayPauseLabel();
+    try { speechSynthesis.cancel(); } catch (e) {}
+    setTimeout(() => {
+      if (listenUtterance === u) {
+        try { speechSynthesis.speak(u); } catch (e) {}
+        setPlayPauseLabel();
+      }
+    }, 60);
   }
 
   function stopSpeak() {
     listenUtterance = null;
     listenDay = null;
-    speechSynthesis.cancel();
+    listenChunks = [];
+    listenChunkIndex = 0;
+    try { speechSynthesis.cancel(); } catch (e) {}
     setPlayPauseLabel();
   }
 
@@ -1211,11 +1328,11 @@
     stopEarPlayer();
     listenUtterance = null;
     listenDay = null;
-    speechSynthesis.cancel();
+    listenChunks = [];
     setPlayPauseLabel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = currentAccent;
-    speechSynthesis.speak(u);
+    speakText(text, currentAccent, 1.0).then(ok => {
+      if (!ok) showToast('音声を再生できませんでした（端末の音声設定を確認してください）');
+    });
   }
 
   function answerQuiz(qId, cIdx) {
@@ -1292,7 +1409,7 @@
     earPlaying = false;
     earRunToken++;
     clearTimeout(earTimerId);
-    speechSynthesis.cancel();
+    try { speechSynthesis.cancel(); } catch (e) {}
     const btn = document.getElementById('earPlayBtn');
     if (btn) btn.textContent = '▶ 連続再生';
     const badge = document.getElementById('earStepBadge');
@@ -1306,7 +1423,7 @@
     if (earPlaying) {
       earRunToken++;
       clearTimeout(earTimerId);
-      speechSynthesis.cancel();
+      try { speechSynthesis.cancel(); } catch (e) {}
       playEarItem(earRunToken);
     } else {
       updateEarHeader();
@@ -1327,16 +1444,8 @@
   }
 
   function speakAsync(text, lang, rate, token) {
-    return new Promise(resolve => {
-      if (!earPlaying || token !== earRunToken) return resolve(false);
-      speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(text);
-      u.lang = lang;
-      u.rate = rate;
-      u.onend = () => resolve(earPlaying && token === earRunToken);
-      u.onerror = () => resolve(earPlaying && token === earRunToken);
-      speechSynthesis.speak(u);
-    });
+    if (!earPlaying || token !== earRunToken) return Promise.resolve(false);
+    return speakText(text, lang, rate).then(ok => ok && earPlaying && token === earRunToken);
   }
 
   function waitAsync(ms, token) {
@@ -1534,29 +1643,65 @@
     });
   }
 
+  function saveCustomLesson(pack) {
+    const custom = JSON.parse(localStorage.getItem(CUSTOM_LESSONS_KEY) || '[]');
+    const idx = custom.findIndex(x => Number(x.day) === Number(pack.day));
+    if (idx >= 0) custom[idx] = pack; else custom.push(pack);
+    localStorage.setItem(CUSTOM_LESSONS_KEY, JSON.stringify(custom));
+  }
+
+  function isValidLessonPack(pack) {
+    return pack && pack.day !== undefined && pack.listening && pack.reading;
+  }
+
   async function importMultipleLessonFiles(event) {
     const files = Array.from(event.target.files || []);
     if (!files.length) return;
-    const custom = JSON.parse(localStorage.getItem(CUSTOM_LESSONS_KEY) || '[]');
     let added = 0;
     for (const file of files) {
       try {
-        const text = await file.text();
-        const pack = JSON.parse(text);
-        if (pack.day !== undefined && pack.listening && pack.reading) {
-          const idx = custom.findIndex(x => Number(x.day) === Number(pack.day));
-          if (idx >= 0) custom[idx] = pack; else custom.push(pack);
-          added++;
-        }
+        const pack = JSON.parse(await file.text());
+        if (isValidLessonPack(pack)) { saveCustomLesson(pack); added++; }
       } catch (err) {}
     }
     if (added > 0) {
-      localStorage.setItem(CUSTOM_LESSONS_KEY, JSON.stringify(custom));
       await loadDataFolder();
       showToast(`${added} ファイルの教材を一括追加しました`);
     } else {
       showToast('有効な教材JSONが見つかりませんでした');
     }
+  }
+
+  async function importPastedLesson() {
+    const ta = document.getElementById('pasteLessonJson');
+    const text = (ta.value || '').trim();
+    if (!text) { showToast('教材JSONを貼り付けてください'); return; }
+    let pack;
+    try {
+      pack = JSON.parse(text);
+    } catch (e) {
+      showToast('JSONの形式が正しくありません');
+      return;
+    }
+    if (!isValidLessonPack(pack)) {
+      showToast('教材JSON（day / listening / reading が必要）が見つかりませんでした');
+      return;
+    }
+    saveCustomLesson(pack);
+    ta.value = '';
+    await loadDataFolder();
+    state.currentDay = Number(pack.day);
+    saveLocalState(false);
+    renderAll();
+    showToast(`Day ${pack.day} を追加しました`);
+  }
+
+  function downloadPresetBundle() {
+    const blob = new Blob([JSON.stringify(allLessons, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `toeic900_lessons_${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
   }
 
   function isValidGasUrl(url) {
