@@ -293,6 +293,22 @@
       background: var(--surface-alt); border-radius: 12px; padding: 10px; text-align: center;
     }
     .stat-num { font-size: 1.35em; font-weight: 800; color: var(--primary); }
+
+    /* Portrait: keep top bar on top and bottom nav at the bottom,
+       with safe-area padding so nothing is hidden or flipped. */
+    @media (orientation: portrait) {
+      body {
+        padding-top: calc(var(--bar-h) + env(safe-area-inset-top, 0px));
+        padding-bottom: calc(var(--nav-h) + env(safe-area-inset-bottom, 0px) + 28px);
+      }
+      .topbar { top: 0; bottom: auto; }
+      .bottom-nav { bottom: 0; top: auto; }
+      .audio-dock { bottom: calc(var(--nav-h) + env(safe-area-inset-bottom, 0px)); }
+      .container { max-width: 720px; margin: 0 auto; }
+    }
+    @media (orientation: landscape) {
+      .container { max-width: 960px; margin: 0 auto; }
+    }
   </style>
 </head>
 <body>
@@ -674,27 +690,46 @@
     return chunks.length ? chunks : [String(text || '')];
   }
 
-  // Installed PWAs (standalone) often stay silent unless speech starts
-  // synchronously inside the tap handler. So: prime voices + resume any
-  // AudioContext on first interaction, and speak immediately (no timer).
-  let audioCtx = null;
+  // Installed PWAs (standalone) often stay silent unless speech is
+  // unlocked by a real user gesture. Unlock with a silent utterance on
+  // first tap, and do NOT force a voice object: on many Android devices
+  // a mismatched voice makes playback silently fail. Setting lang only
+  // lets the device pick a working voice.
+  let speechUnlocked = false;
+  let speechKeepAliveId = null;
   function primeSpeech() {
     refreshVoices();
-    try {
-      const AC = window.AudioContext || window.webkitAudioContext;
-      if (AC && !audioCtx) audioCtx = new AC();
-      if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
-    } catch (e) {}
     try { if (speechSynthesis.paused) speechSynthesis.resume(); } catch (e) {}
+    if (!speechUnlocked && 'speechSynthesis' in window) {
+      speechUnlocked = true;
+      try {
+        const unlock = new SpeechSynthesisUtterance(' ');
+        unlock.volume = 0;
+        speechSynthesis.speak(unlock);
+      } catch (e) {}
+    }
   }
   document.addEventListener('pointerdown', primeSpeech, { passive: true });
+  document.addEventListener('touchend', primeSpeech, { passive: true });
+
+  function startSpeechKeepAlive() {
+    stopSpeechKeepAlive();
+    speechKeepAliveId = setInterval(() => {
+      try {
+        if (speechSynthesis.speaking && !speechSynthesis.paused) {
+          speechSynthesis.resume();
+        }
+      } catch (e) {}
+    }, 5000);
+  }
+  function stopSpeechKeepAlive() {
+    if (speechKeepAliveId) { clearInterval(speechKeepAliveId); speechKeepAliveId = null; }
+  }
 
   function makeUtterance(text, lang, rate) {
     const u = new SpeechSynthesisUtterance(text);
     u.lang = lang;
     u.rate = rate;
-    const voice = pickVoice(lang);
-    if (voice) u.voice = voice;
     return u;
   }
 
@@ -1235,10 +1270,12 @@
       listenUtterance = null;
       listenDay = null;
       listenChunks = [];
+      stopSpeechKeepAlive();
       setPlayPauseLabel();
       return;
     }
     const u = makeUtterance(listenChunks[listenChunkIndex], currentAccent, currentRate);
+    u.onstart = () => { if (listenUtterance === u) setPlayPauseLabel(); };
     u.onend = () => {
       if (listenUtterance !== u) return;
       listenChunkIndex++;
@@ -1249,16 +1286,18 @@
       listenUtterance = null;
       listenDay = null;
       listenChunks = [];
+      stopSpeechKeepAlive();
       setPlayPauseLabel();
       if (!e || e.error !== 'interrupted') {
         showToast('音声を再生できませんでした（端末の音声設定を確認してください）');
       }
     };
     listenUtterance = u;
-    // First chunk: speak synchronously in the tap handler (installed PWAs
-    // stay silent otherwise). Later chunks chain from onend, no cancel.
-    if (listenChunkIndex === 0 && (speechSynthesis.speaking || speechSynthesis.pending)) {
-      try { speechSynthesis.cancel(); } catch (e) {}
+    if (listenChunkIndex === 0) {
+      if (speechSynthesis.speaking || speechSynthesis.pending) {
+        try { speechSynthesis.cancel(); } catch (e) {}
+      }
+      startSpeechKeepAlive();
     }
     try { speechSynthesis.speak(u); } catch (e) {}
     setPlayPauseLabel();
@@ -1269,6 +1308,7 @@
     listenDay = null;
     listenChunks = [];
     listenChunkIndex = 0;
+    stopSpeechKeepAlive();
     try { speechSynthesis.cancel(); } catch (e) {}
     setPlayPauseLabel();
   }
