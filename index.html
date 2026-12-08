@@ -566,6 +566,7 @@
   <button onclick="stopSpeak()">■ 停止</button>
   <button id="accentBtn" onclick="toggleAccent()">UK英語</button>
   <button id="rateBtn" onclick="cycleRate()">1.0x</button>
+  <button onclick="testSpeech()">🔊 テスト</button>
 </div>
 
 <!-- BOTTOM NAVIGATION -->
@@ -673,19 +674,40 @@
     return chunks.length ? chunks : [String(text || '')];
   }
 
+  // Installed PWAs (standalone) often stay silent unless speech starts
+  // synchronously inside the tap handler. So: prime voices + resume any
+  // AudioContext on first interaction, and speak immediately (no timer).
+  let audioCtx = null;
+  function primeSpeech() {
+    refreshVoices();
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (AC && !audioCtx) audioCtx = new AC();
+      if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+    } catch (e) {}
+    try { if (speechSynthesis.paused) speechSynthesis.resume(); } catch (e) {}
+  }
+  document.addEventListener('pointerdown', primeSpeech, { passive: true });
+
+  function makeUtterance(text, lang, rate) {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = lang;
+    u.rate = rate;
+    const voice = pickVoice(lang);
+    if (voice) u.voice = voice;
+    return u;
+  }
+
   function speakText(text, lang, rate, opts = {}) {
     return new Promise(resolve => {
       if (!('speechSynthesis' in window)) { resolve(false); return; }
+      primeSpeech();
       const chunks = splitSpeechText(text);
       let settled = false;
       const done = (ok) => { if (!settled) { settled = true; resolve(ok); } };
       const speakNext = (i) => {
         if (i >= chunks.length) { done(true); return; }
-        const u = new SpeechSynthesisUtterance(chunks[i]);
-        u.lang = lang;
-        u.rate = rate;
-        const voice = pickVoice(lang);
-        if (voice) u.voice = voice;
+        const u = makeUtterance(chunks[i], lang, rate);
         if (opts.onStart && i === 0) u.onstart = opts.onStart;
         u.onend = () => speakNext(i + 1);
         u.onerror = (e) => {
@@ -696,8 +718,13 @@
         if (opts.track) opts.track(u);
         try { speechSynthesis.speak(u); } catch (e) { done(false); }
       };
-      try { speechSynthesis.cancel(); } catch (e) {}
-      setTimeout(() => speakNext(0), 60);
+      // Speak synchronously in the tap handler; only cancel first when
+      // something is actually playing (cancel+speak in the same tick is
+      // dropped by Chrome/Android, hence the guard).
+      if (speechSynthesis.speaking || speechSynthesis.pending) {
+        try { speechSynthesis.cancel(); } catch (e) {}
+      }
+      speakNext(0);
     });
   }
 
@@ -1185,12 +1212,20 @@
       }
       if (listenUtterance) { setPlayPauseLabel(); return; }
     }
+    primeSpeech();
     stopEarPlayer();
     listenUtterance = null;
     listenDay = Number(pack.day);
     listenChunks = splitSpeechText(pack.listening.script);
     listenChunkIndex = 0;
     speakListenChunk();
+  }
+
+  function testSpeech() {
+    primeSpeech();
+    speakText('Hello. This is a voice test.', currentAccent, 1.0).then(ok => {
+      showToast(ok ? '音声テストOK（聞こえましたか？）' : '音声テスト失敗：端末の音声設定を確認してください');
+    });
   }
 
   function speakListenChunk() {
@@ -1203,11 +1238,7 @@
       setPlayPauseLabel();
       return;
     }
-    const u = new SpeechSynthesisUtterance(listenChunks[listenChunkIndex]);
-    u.lang = currentAccent;
-    u.rate = currentRate;
-    const voice = pickVoice(currentAccent);
-    if (voice) u.voice = voice;
+    const u = makeUtterance(listenChunks[listenChunkIndex], currentAccent, currentRate);
     u.onend = () => {
       if (listenUtterance !== u) return;
       listenChunkIndex++;
@@ -1224,13 +1255,13 @@
       }
     };
     listenUtterance = u;
-    try { speechSynthesis.cancel(); } catch (e) {}
-    setTimeout(() => {
-      if (listenUtterance === u) {
-        try { speechSynthesis.speak(u); } catch (e) {}
-        setPlayPauseLabel();
-      }
-    }, 60);
+    // First chunk: speak synchronously in the tap handler (installed PWAs
+    // stay silent otherwise). Later chunks chain from onend, no cancel.
+    if (listenChunkIndex === 0 && (speechSynthesis.speaking || speechSynthesis.pending)) {
+      try { speechSynthesis.cancel(); } catch (e) {}
+    }
+    try { speechSynthesis.speak(u); } catch (e) {}
+    setPlayPauseLabel();
   }
 
   function stopSpeak() {
