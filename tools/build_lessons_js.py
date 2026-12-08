@@ -71,6 +71,13 @@ def write_bundle(found):
     return len(out.encode("utf-8"))
 
 
+def bump_cache_name(sw):
+    """Bump toeic900-pwa-vN so installed PWAs pick up the new precache."""
+    def _bump(m):
+        return f"{m.group(1)}v{int(m.group(2)) + 1}{m.group(3)}"
+    return re.sub(r"(const CACHE_NAME = 'toeic900-pwa-)v(\d+)(';)", _bump, sw, count=1)
+
+
 def sync_sw(found):
     """Refresh CORE_ASSETS in sw.js so new lessons are precached offline."""
     with open(SW_PATH, encoding="utf-8") as f:
@@ -81,6 +88,7 @@ def sync_sw(found):
     block = "const CORE_ASSETS = [\n" + "".join(f"  '{a}',\n" for a in assets) + "];"
     new_sw, n = re.subn(r"const CORE_ASSETS = \[.*?\];", block, sw, count=1, flags=re.S)
     if n:
+        new_sw = bump_cache_name(new_sw)
         with open(SW_PATH, "w", encoding="utf-8") as f:
             f.write(new_sw)
     return len(assets)

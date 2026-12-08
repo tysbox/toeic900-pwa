@@ -885,6 +885,16 @@
     for (const pack of (window.TOEIC_PRESET_LESSONS || [])) {
       if (pack && pack.day !== undefined) loadedMap.set(Number(pack.day), pack);
     }
+    // Render right away from the bundle so a cold start (installed PWA
+    // launched with the browser closed, possibly offline) shows the start
+    // screen immediately instead of waiting on network fetches below.
+    if (loadedMap.size > 0) {
+      allLessons = Array.from(loadedMap.values()).sort((a, b) => Number(a.day) - Number(b.day));
+      document.getElementById('totalLessonsCount').textContent = allLessons.length;
+      if (!loadedMap.has(Number(state.currentDay))) state.currentDay = allLessons[0].day;
+      syncVocabFromLessons();
+      renderAll();
+    }
 
     // Pick up any newer lessons deployed under data/ (catalog + probing).
     try {
@@ -958,6 +968,12 @@
       state.currentDay = allLessons[0].day;
     }
     syncVocabFromLessons();
+    if (allLessons.length === 0) {
+      const titleEl = document.getElementById('lessonTitleText');
+      if (titleEl) titleEl.textContent = '教材を読み込めませんでした（通信状態を確認して「再読込」をタップしてください）';
+      showToast('教材データが見つかりませんでした。通信状態を確認してください');
+      return;
+    }
     renderAll();
   }
 

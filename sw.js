@@ -1,4 +1,4 @@
-const CACHE_NAME = 'toeic900-pwa-v8';
+const CACHE_NAME = 'toeic900-pwa-v9';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -111,7 +111,16 @@ const CORE_ASSETS = [
 self.addEventListener('install', (event) => {
   self.skipWaiting();
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS).catch(() => {}))
+    // Cache assets one by one: cache.addAll is atomic, so a single failed
+    // asset (e.g. a 404 during deploy) would leave the cache empty and the
+    // installed PWA unable to start offline.
+    caches.open(CACHE_NAME).then((cache) =>
+      Promise.allSettled(
+        CORE_ASSETS.map((url) =>
+          cache.add(url).catch(() => {})
+        )
+      )
+    )
   );
 });
 
@@ -154,7 +163,17 @@ self.addEventListener('fetch', (event) => {
           }
           return res;
         })
-        .catch(() => caches.match(event.request))
+        .catch(async () => {
+          const cached = await caches.match(event.request);
+          if (cached) return cached;
+          // Navigation fallback: serve the cached app shell so the installed
+          // PWA still starts offline instead of showing a blank screen.
+          if (event.request.mode === 'navigate') {
+            const shell = await caches.match('./index.html');
+            if (shell) return shell;
+          }
+          return Response.error();
+        })
     );
     return;
   }
