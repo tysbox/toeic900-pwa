@@ -698,6 +698,34 @@
   // selects the en-GB / en-US voice matching the accent button.
   let speechUnlocked = false;
   let speechKeepAliveId = null;
+  // Screen wake lock: keep the display on during playback so the OS
+  // does not sleep and cut off speechSynthesis. Best-effort only:
+  // unsupported browsers / low-power mode may still suspend playback.
+  let wakeLockSentinel = null;
+  let wakeLockWanted = false;
+  async function acquireWakeLock() {
+    wakeLockWanted = true;
+    if (wakeLockSentinel || !('wakeLock' in navigator)) return;
+    try {
+      wakeLockSentinel = await navigator.wakeLock.request('screen');
+      wakeLockSentinel.addEventListener('release', () => { wakeLockSentinel = null; });
+      if (!wakeLockWanted) releaseWakeLock();
+    } catch (e) { wakeLockSentinel = null; }
+  }
+  function releaseWakeLock() {
+    wakeLockWanted = false;
+    if (wakeLockSentinel) {
+      try { wakeLockSentinel.release(); } catch (e) {}
+      wakeLockSentinel = null;
+    }
+  }
+  // The OS auto-releases the lock when the tab is hidden; re-acquire
+  // on return while playback is still wanted.
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible' && wakeLockWanted && !wakeLockSentinel) {
+      acquireWakeLock();
+    }
+  });
   function primeSpeech() {
     refreshVoices();
     try { if (speechSynthesis.paused) speechSynthesis.resume(); } catch (e) {}
@@ -714,6 +742,7 @@
   document.addEventListener('touchend', primeSpeech, { passive: true });
 
   function startSpeechKeepAlive() {
+    acquireWakeLock();
     stopSpeechKeepAlive();
     speechKeepAliveId = setInterval(() => {
       try {
@@ -1239,9 +1268,11 @@
     if (listenUtterance && listenDay === Number(pack.day)) {
       if (listenPaused) {
         listenPaused = false;
+        acquireWakeLock();
         try { speechSynthesis.resume(); } catch (e) {}
       } else {
         listenPaused = true;
+        releaseWakeLock();
         try { speechSynthesis.pause(); } catch (e) {}
       }
       setPlayPauseLabel();
@@ -1273,6 +1304,7 @@
       listenChunks = [];
       listenPaused = false;
       stopSpeechKeepAlive();
+      releaseWakeLock();
       setPlayPauseLabel();
       return;
     }
@@ -1290,6 +1322,7 @@
       listenChunks = [];
       listenPaused = false;
       stopSpeechKeepAlive();
+      releaseWakeLock();
       setPlayPauseLabel();
       if (!e || e.error !== 'interrupted') {
         showToast('音声を再生できませんでした（端末の音声設定を確認してください）');
@@ -1308,6 +1341,7 @@
     listenChunkIndex = 0;
     listenPaused = false;
     stopSpeechKeepAlive();
+    releaseWakeLock();
     try { speechSynthesis.cancel(); } catch (e) {}
     setPlayPauseLabel();
   }
@@ -1477,6 +1511,7 @@
 
   function stopEarPlayer() {
     earPlaying = false;
+    releaseWakeLock();
     earRunToken++;
     clearTimeout(earTimerId);
     try { speechSynthesis.cancel(); } catch (e) {}
@@ -1507,6 +1542,7 @@
       return;
     }
     stopSpeak();
+    acquireWakeLock();
     earPlaying = true;
     earRunToken++;
     document.getElementById('earPlayBtn').textContent = '⏸ 停止';
