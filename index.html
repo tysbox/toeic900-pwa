@@ -692,9 +692,8 @@
 
   // Installed PWAs (standalone) often stay silent unless speech is
   // unlocked by a real user gesture. Unlock with a silent utterance on
-  // first tap, and do NOT force a voice object: on many Android devices
-  // a mismatched voice makes playback silently fail. Setting lang only
-  // lets the device pick a working voice.
+  // first tap. Voice choice stays as before: pickVoice() selects the
+  // en-GB / en-US voice matching the accent button.
   let speechUnlocked = false;
   let speechKeepAliveId = null;
   function primeSpeech() {
@@ -730,6 +729,8 @@
     const u = new SpeechSynthesisUtterance(text);
     u.lang = lang;
     u.rate = rate;
+    const voice = pickVoice(lang);
+    if (voice) u.voice = voice;
     return u;
   }
 
